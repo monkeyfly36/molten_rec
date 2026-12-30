@@ -1,0 +1,900 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1021/acsanm.6c03542",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0302",
+      "source": {
+        "doi": "10.1021/acsanm.6c03542",
+        "journal": "ACS Applied Nano Materials",
+        "year": 2026
+      },
+      "product": {
+        "name": "LaNiO3",
+        "structure": "LaNiO3",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "La(NO3)3·6H2O",
+              "amount": 3.0,
+              "unit": "mmol"
+            },
+            {
+              "role": "base_precursor",
+              "name": "Ni(NO3)2·6H2O",
+              "amount": 2.999,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO2",
+              "amount": 4.14,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "porcelain_boat",
+            "atmosphere": null,
+            "temperature_C": 750,
+            "time_min": 120,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              426
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0303",
+      "source": {
+        "doi": "10.1021/acsanm.6c03542",
+        "journal": "ACS Applied Nano Materials",
+        "year": 2026
+      },
+      "product": {
+        "name": "LaNi0.7Co0.3O3",
+        "structure": "LaNiO3",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "La(NO3)3·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "base_precursor",
+              "name": "Ni(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Co(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO2",
+              "amount": null,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "porcelain_boat",
+            "atmosphere": null,
+            "temperature_C": 750,
+            "time_min": 120,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              341
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0304",
+      "source": {
+        "doi": "10.1021/acsanm.6c03542",
+        "journal": "ACS Applied Nano Materials",
+        "year": 2026
+      },
+      "product": {
+        "name": "LaNi0.5Fe0.5O3",
+        "structure": "LaNiO3",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "La(NO3)3·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "base_precursor",
+              "name": "Ni(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Fe(NO3)3·9H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO2",
+              "amount": null,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "porcelain_boat",
+            "atmosphere": null,
+            "temperature_C": 750,
+            "time_min": 120,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              327
+            ],
+            [
+              100,
+              478
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0305",
+      "source": {
+        "doi": "10.1021/acsanm.6c03542",
+        "journal": "ACS Applied Nano Materials",
+        "year": 2026
+      },
+      "product": {
+        "name": "La0.7Sr0.3Ni0.7Co0.3O3",
+        "structure": "LaNiO3",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "La(NO3)3·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "base_precursor",
+              "name": "Ni(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Co(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO2",
+              "amount": null,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "porcelain_boat",
+            "atmosphere": null,
+            "temperature_C": 750,
+            "time_min": 120,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              313
+            ],
+            [
+              100,
+              460
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0306",
+      "source": {
+        "doi": "10.1021/acsanm.6c03542",
+        "journal": "ACS Applied Nano Materials",
+        "year": 2026
+      },
+      "product": {
+        "name": "La0.8Sr0.2Ni0.5Fe0.5O3",
+        "structure": "LaNiO3",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "La(NO3)3·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "base_precursor",
+              "name": "Ni(NO3)2·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Fe(NO3)3·9H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO2",
+              "amount": null,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "porcelain_boat",
+            "atmosphere": null,
+            "temperature_C": 750,
+            "time_min": 120,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              297
+            ],
+            [
+              100,
+              438
+            ]
+          ],
+          "Stability": [
+            [
+              100,
+              48
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

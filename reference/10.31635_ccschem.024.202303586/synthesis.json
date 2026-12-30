@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.31635/ccschem.024.202303586",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0428",
+      "source": {
+        "doi": "10.31635/ccschem.024.202303586",
+        "journal": "CCS Chemistry",
+        "year": 2024
+      },
+      "product": {
+        "name": "p-L-IrO2",
+        "structure": "layered IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·xH2O",
+              "amount": 0.1,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 0.34,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "KOH",
+              "amount": 0.2244,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 150,
+            "time_min": 480,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 550,
+            "time_min": 180,
+            "heating_rate_C_per_min": 2,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5 M HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water_and_ethanol",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.1M_HClO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              270
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              200
+            ]
+          ]
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1630
+            ],
+            [
+              2000,
+              1780
+            ],
+            [
+              2700,
+              1900
+            ],
+            [
+              3000,
+              1920
+            ]
+          ],
+          "Stability": [
+            [
+              1000,
+              2300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0429",
+      "source": {
+        "doi": "10.31635/ccschem.024.202303586",
+        "journal": "CCS Chemistry",
+        "year": 2024
+      },
+      "product": {
+        "name": "n-L-IrO2",
+        "structure": "layered IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·xH2O",
+              "amount": 0.1,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 0.0425,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "KOH",
+              "amount": 0.0281,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 150,
+            "time_min": 480,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 550,
+            "time_min": 180,
+            "heating_rate_C_per_min": 2,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5 M HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water_and_ethanol",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.1M_HClO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              330
+            ]
+          ],
+          "Stability": null
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              2000,
+              1880
+            ],
+            [
+              3000,
+              2040
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0430",
+      "source": {
+        "doi": "10.31635/ccschem.024.202303586",
+        "journal": "CCS Chemistry",
+        "year": 2024
+      },
+      "product": {
+        "name": "rutile IrO2",
+        "structure": "rutile IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·xH2O",
+              "amount": 0.1,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 0.34,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 150,
+            "time_min": 480,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 550,
+            "time_min": 180,
+            "heating_rate_C_per_min": 2,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5 M HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water_and_ethanol",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.1M_HClO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              345
+            ]
+          ],
+          "Stability": null
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              2000,
+              1920
+            ],
+            [
+              3000,
+              2120
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}

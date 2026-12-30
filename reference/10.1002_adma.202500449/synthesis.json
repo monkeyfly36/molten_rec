@@ -1,0 +1,777 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1002/adma.202500449",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0340",
+      "source": {
+        "doi": "10.1002/adma.202500449",
+        "journal": "Advanced Materials",
+        "year": 2025
+      },
+      "product": {
+        "name": "Na/Hf-RuO2",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Salt_preheat_add",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "HfCl4",
+              "amount": 0.17,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 0.578,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropyl alcohol",
+              "amount": 5.4,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 180,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "isopropyl alcohol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "purified water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "purified water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": 360,
+            "time_min": 15,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3",
+              "amount": 0.397,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 180,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              238
+            ]
+          ],
+          "Stability": null
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 60
+          },
+          "Overpotential": [
+            [
+              1000,
+              1646
+            ]
+          ],
+          "Stability": [
+            [
+              500,
+              85
+            ]
+          ]
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": [
+            [
+              10,
+              1100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0341",
+      "source": {
+        "doi": "10.1002/adma.202500449",
+        "journal": "Advanced Materials",
+        "year": 2025
+      },
+      "product": {
+        "name": "Na-RuO2",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Salt_preheat_add",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 0.578,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropyl alcohol",
+              "amount": 5.4,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 180,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "isopropyl alcohol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "purified water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "purified water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": 360,
+            "time_min": 15,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3",
+              "amount": 0.397,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 180,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              229
+            ]
+          ],
+          "Stability": null
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 60
+          },
+          "Overpotential": null,
+          "Stability": [
+            [
+              500,
+              20
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0342",
+      "source": {
+        "doi": "10.1002/adma.202500449",
+        "journal": "Advanced Materials",
+        "year": 2025
+      },
+      "product": {
+        "name": "K/Hf-RuO2",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Salt_preheat_add",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "KNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "HfCl4",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              256
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}

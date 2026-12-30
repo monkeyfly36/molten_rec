@@ -1,0 +1,6 @@
+# reference 目录下的 PDF 不上传
+/reference/**/*.pdf
+/reference/**/*.PDF
+
+# macOS
+.DS_Store

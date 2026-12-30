@@ -1,0 +1,2229 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1038/s41467-025-56638-8",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0402",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Sr0.1Ta0.1Ru0.8O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": 0.24,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": 0.03,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              166
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              1000
+            ],
+            [
+              200,
+              200
+            ]
+          ]
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              500,
+              1580
+            ],
+            [
+              1000,
+              1820
+            ]
+          ],
+          "Stability": [
+            [
+              500,
+              400
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0403",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "Sr0.1Ta0.1Ru0.8O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_natural_cool",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": 0.24,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": 0.03,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              183
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0404",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-RuO2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              210
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              1000
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0405",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "RuO2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_natural_cool",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              243
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              300
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0406",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Sr0.1Ru0.9O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0407",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Ta0.1Ru0.9O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0408",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Sr0.033Ta0.033Ru0.933O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": 0.28,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": 0.01,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": 0.01,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0409",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Sr0.167Ta0.167Ru0.667O2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": 0.2,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": 0.05,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Sr(NO3)2",
+              "amount": 0.05,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0410",
+      "source": {
+        "doi": "10.1038/s41467-025-56638-8",
+        "journal": "Nature Communications",
+        "year": 2025
+      },
+      "product": {
+        "name": "TS-Zn0.1Nb0.1RuO2-x",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Molten_salt_quench",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "citric_acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "ultrasonic",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zn_salt",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Nb_salt",
+              "amount": null,
+              "unit": "mmol"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "quartz_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "quench",
+            "target": "room_temperature",
+            "solvent": "water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}
