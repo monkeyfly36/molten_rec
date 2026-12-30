@@ -1,0 +1,539 @@
+
+--- page 1 ---
+Mesoporous iridium oxide/Sb-doped SnO 2
+nanostructured electrodes for polymer electrolyte
+membrane water electrolysis
+Sang-Beom Han a,b, Yong-Hwan Mo b, Yong-Soo Lee b, Seul-Gi Lee a,
+Deok-Hye Park a, Kyung-Won Park a,*
+a Department of Chemical Engineering, Soongsil University, Seoul, 06978, Republic of Korea
+b Boyaz Energy, 165 Gasandigital 2-ro, Geumcheon-gu, Seoul, 08504, Republic of Korea
+highlights graphical abstract
+/C15 IrO2 and ATO nanostructures were
+synthesized with the Adams
+fusion method.
+/C15 The samples showed a well-deﬁned
+porous high-crystalline
+nanostructure.
+/C15 ATO nanoparticles were sur-
+rounded by IrO 2 nanoparticles
+without agglomeration.
+/C15 IrO2/ATO electrodes showed the
+superior OER properties.
+/C15 The improved activity results from
+favorable mass transfer of a reactant
+of the mesoporous nanostructure.
+article info
+Article history:
+Received 18 September 2019
+Received in revised form
+23 October 2019
+Accepted 17 November 2019
+Available online 9 December 2019
+Keywords:
+Iridium oxide
+Sb-doped SnO 2
+abstract
+In proton exchange membrane (PEM) water electrolysis, iridium oxide (IrO 2) has often been
+utilized as a main catalyst for the oxygen evolution reaction (OER) as a rate-determining
+step. In general, the performance of PEM water electrolysis is dominantly affected by the
+speciﬁc surface area and the porous structure of the IrO 2 catalyst. Thus, in this study, IrO 2
+and antimony-doped tin oxide (ATO) nanostructures with high speciﬁc surface areas were
+synthesized through the Adams fusion method. The as-prepared samples showed well-
+deﬁned porous high-crystalline nanostructures. The ATO nanoparticles as a support
+were surrounded by IrO 2 nanoparticles as a catalyst without serious agglomeration, indi-
+cating that the IrO 2 catalyst was uniformly distributed on the ATO support. Compared to
+* Corresponding author .
+E-mail address: kwpark@ssu.ac.kr (K.-W. Park).
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 45 (2020) 1409 e1416
+https://doi.org/10.1016/j.ijhydene.2019.11.109
+0360-3199/© 2019 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+Oxygen evolution reaction
+Polymer electrolyte membrane
+Water electrolysis
+pure IrO 2, the IrO 2/ATO mixture electrodes showed superior OER properties because of
+their increased electrochemical active sites.
+© 2019 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+Introduction
+Hydrogen generation can be realized using a variety of ap-
+proaches, including water electrolysis, natural gas reforming,
+the partial oxidation of fossil fuels, and the gasiﬁcation of
+biomasses [ 1,2]. Among these approaches, water electrolysis
+is known as an eco-friendly way to produce clean H 2 as an
+energy carrier [ 3]. In water electrolysis, proton exchange
+membrane (PEM), alkaline, and ceramic-based H 2 generation
+methods have been proposed [ 4]. PEM water electrolysis in
+particular exhibits a number of advantages, such as high ef-
+ﬁciency, high hydrogen production rate, the production of
+high purity hydrogen and oxygen, rapid system response, and
+high safety [ 5]. In PEM water electrolysis, iridium oxide has
+been utilized as a main catalyst for oxygen evolution reaction
+(OER) as a rate-determining step [ 6]. In general, the perfor-
+mances of electrochemical devices are mainly affected by the
+speciﬁc surface area and the porous structure of catalysts
+[7e9]. Thus, iridium oxide catalysts with high speciﬁc surface
+areas and porous nanostructures need to be prepared for
+high-performance water electrolysis [ 10].
+Iridium oxide has been synthesized using various prepa-
+ration methods, such as hydrolysis, chemical vapor deposi-
+tion, the colloid method, ultrasonic spray pyrolysis, and the
+molten salt method [ 11,12]. In particular, an iridium oxide
+nanoparticle prepared using the colloid method exhibited a
+fairly high speciﬁc surface area of ~200 m 2 g/C01 [13]. However,
+for high-performance electrolysis, an iridium oxide anode
+nanostructure catalyst with a signiﬁcantly high speciﬁc sur-
+face area needs to be synthesized [ 14]. Herein, we simply
+prepared a well-deﬁned porous iridium oxide (IrO 2) nano-
+structure with a high speciﬁc surface area using the Adams
+fusion method without any templates and/or additives [ 15]. In
+addition, an antimony-doped tin oxide (ATO) nanostructure
+as a support was synthesized using the Adams fusion method
+[16,17]. Powder mixtures of IrO2 catalyst and ATO support with
+different weight ratios (IrO 2/ATO) were prepared using a ball
+milling method. Compared to pure IrO 2, the IrO 2/ATO elec-
+trodes showed superior OER properties due to the increased
+electrochemical active sites. The mesoporous nanostructure
+and high speciﬁc surface areas of the electrodes can affect the
+catalytic activity because of the favorable mass transfer of a
+reactant.
+Experimental section
+Synthesis of iridium oxide and Sb-doped SnO 2
+Iridium oxide and antimony-doped tin oxide (ATO) were
+synthesized using the Adams fusion method [ 15,18]. The
+desired amount of IrCl 3 was dissolved into 150 mL de-ionized
+(DI) water at room temperature. Next, excessive NaNO 3 was
+added into the solution under sonication with stirring for
+30 min. The solvent in the solution was then evaporated at
+80 /C14C for 4 h. The remaining powder was calcined under an air
+atmosphere at 450 /C14C for 40 min. The calcined black powder
+was washed and ﬁltered with 0.5 M HCl solution, and dried at
+50 /C14C for 12hrs. To prepare ATO, the desired amount of
+SnCl4,5H2O was dissolved into 100 mL D.I. water with stirring
+for 30 min, and then 5% SbCl 3 was added, which was calcu-
+lated based on tin chloride, and the solution was continually
+stirred for 24 h. Then, excessive NaNO 3 was added into the
+solution under sonication with stirring for 30 min. The solvent
+in the solution was evaporated at 80 /C14C for 4 h. The remaining
+powder was calcined under an air atmosphere at 450 /C14C for
+40 min. Next, the calcined black powder was washed and
+ﬁltered with 0.5 M HCl solution, then dried at 50 /C14C for 12 h.
+Finally, the powder mixtures of IrO x and ATO with weight
+ratios of 7:3, 5:5 and 3:7 were placed into 300 mL Teﬂon bottles
+with zirconia balls and then homogenized using a ball mill
+machine (Changsha Deco Equipment Co., Ltd) at 150 rpm for
+1h .
+Structural characterization
+The crystalline structures of the samples were analyzed by X-
+ray Diffraction (XRD, Bruker, D2 Phase system). The particle
+sizes and structures of the samples were identiﬁed using high-
+resolution transmission electron microscope (HR-TEM, JEOL,
+JEM-F200) operating at 200 kV. Energy dispersive X-ray spec-
+troscopy (EDS, JEOL, JEM-F200) analysis was conducted to
+obtain the distribution of metal oxide sites such as Ir, Sn, Sb,
+and O. The N 2 adsorption and desorption isotherms of the
+samples were measured at 77 K. Prior to measurement, all of
+the samples were degassed at 350 /C14C for 4 h under vacuum
+condition. The speciﬁc surface areas of the samples were
+calculated using the Brunauer-Emmett-Teller (BET) equation
+with an N2 adsorption range from 0.01 to 0.3 relative pressure.
+Electrochemical characterization
+The electrochemical properties of the samples were charac-
+terized using a potentiostat (Metrohm Autolab, PGSTAT302N)
+in a three-electrode electrochemical cell at room temperature.
+A graphite rod and Ag/AgCl (in 3 M KCl) were used as the
+counter and reference electrodes, respectively. The working
+electrode was prepared by loading the prepared catalysts on
+the glassy carbon (GC) electrodes of the rotating disk electrode
+(RDE) system. The catalyst ink was prepared by mixing the as-
+prepared catalyst powder with DI water, isopropyl alcohol
+(IPA, Sigma Aldrich), and Naﬁon ionomer solution (5 wt%
+Naﬁon® ionomer, Sigma Aldrich) and 10 mL of the catalyst ink
+international journal of hydrogen energy 45 (2020) 1409 e14161410
+
+--- page 3 ---
+was dropped on the GC electrode. After being dried in a 50 /C14C
+oven for 10 min, the loading amount of the catalyst deposited
+on the GC electrode was ~200 mgc m /C02. The electrochemical
+performances of the samples were evaluated by cyclic vol-
+tammetry (CV) and linear sweep voltammetry (LSV). All of the
+electrode potentials were converted to reversible hydrogen
+electrode (RHE) using the Nernst equation.
+Preparation of membrane-electrode-assembly (MEA) and
+single cell test
+The MEAs with an active area of 5 cm 2 were prepared using
+catalyst-coated membranes (CCMs). The catalyst ink for the
+oxygen anode was prepared using a paste mixer (200 rpm,
+30 min) and under sonication (10 min) with the as-prepared
+catalyst powder with DI water, ethanol (Sigma Aldrich), and
+Naﬁon ionomer solution (5 wt% Naﬁon ® ionomer, Sigma
+Aldrich). The catalyst ink for the oxygen anode was coated on
+a Naﬁon membrane (211, Dupont) and the other side of the
+membrane was coated with a commercial Pt/C (40% Pt on
+Carbon paper, Fuel Cell Earth) for a hydrogen cathode through
+an ultrasonication spraying equipment (BE-CT-1901-400,
+Boyaz Energy Co.). The loading amounts of Pt/C and the as-
+prepared samples were 5 and 0.5 mg cm /C02, respectively.
+Following the catalyst spraying, 250 mL of 5 wt% Naﬁon ion-
+omer was additionally sprayed onto the electrodes, then dried
+on an 80 /C14C heated vacuum plate for 2 min. The MEAs were
+fabricated using a hot press at 120 /C14C under a pressure of 2 MPa
+for 2.5 min. A single cell with an active area of 5 cm 2 was
+assembled with the as-prepared MEA, gas diffusion layer (SGL
+39BC, SGL Carbon ltd.), and current collector (Pt-coated tita-
+nium plate). The performance of the single cell was measured
+using a computer-controlled power supply system (Boyaz
+Energy Co.) at 80 /C14C under a DI water ﬂow rate of 3 mL min /C01.
+Results and discussion
+Fig. 1 shows the XRD patterns of pure IrO 2, pure ATO, and
+power mixtures of IrO 2 and ATO (Ir/A-70, Ir/A-50, Ir/A-30)
+prepared using a ball milling method. The sample name of
+IrO2/ATO mixture has deﬁned as Ir/A-x. Ir, A, and x repre-
+sented into IrO 2, ATO, and ratio of IrO 2/ATO, respectively (i.e.
+Ir/A-70 ¼ 7:3 IrO 2/ATO). The pure IrOx sample showed char-
+acteristic peaks at 28.1 /C14, 34.6 /C14, 39.3 /C14, 54.2 /C14, 58.5 /C14, and 66.1 /C14,
+which corresponded to the (110), (101), (200), (211), (220), and
+(310) planes, respectively, of the rutile IrO 2 structure (JCPDS
+Cards No. 43 e1019, P42/mnm point group) [ 19]. The pure ATO
+sample showed characteristic peaks at 26.6 /C14, 33.8 /C14, 38.1 /C14, and
+51.8/C14 corresponding to the (110), (101), (200), and (211) planes,
+respectively (JCPDS Cards No. 88 e2348) [ 20]. Furthermore,
+using the Debye-Scherrer equation, the average particle sizes
+of IrO 2 and ATO were determined to be ~3.2 and ~4.9 nm,
+respectively. In particular, as the amount of ATO increased in
+the powder mixtures, the peaks corresponding to the (110)
+plane were shifted to those corresponding to the pure ATO
+and the intensities of the (211) plane gradually increased [ 15].
+This indicates that the crystal structures of IrO 2 and ATO were
+maintained following the ball milling process.
+Fig. 2 shows the N2 adsorption/desorption isotherms of the
+as-prepared pure IrO 2, ATO, Ir/A-70, Ir/A-50, and Ir/A-30. The
+pure IrO 2 and ATO samples exhibited H4 type and IV hyster-
+esis loops, respectively, indicating porous structures with
+fairly high speciﬁc surface areas of ~214 and ~131 m 2 g/C01,
+respectively. According to the literature, typically, IrO 2 and
+ 
+ Ir/A-70
+ Ir/A-50
+ Ir/A-30
+ ATO
+  Intensity (a.u.)
+10 20 30 40 50 60 70 80 
+2 theta (degree)
+Fig. 1 e XRD patterns of pure IrO 2, IrO 2/ATO mixtures, and
+pure ATO.
+ 
+  Ir/A-70
+  Ir/A-50
+  Ir/A-30
+  ATO
+20
+ Quantity Adsorbed (cm3/g STP)
+ 
+0.0 0.2 0.4 0.6 0.8 1.0 
+Relative Pressure (P/P0)
+Fig. 2 e N2 adsorption and desorption isotherms of pure
+IrO2, IrO 2/ATO mixtures, and pure ATO at 77 K.
+Table 1 e Textural properties of pure IrO 2, IrO2/ATO
+mixtures, and pure ATO.
+Catalyst BET surface
+areaa (m2/g)
+Pore volumeb
+(cm3/g)
+Pore Diameterc
+(nm)
+IrO2 214 0.13 2.1
+Ir/A-70 165 0.16 3.8
+Ir/A-50 144 0.13 3.8
+Ir/A-30 121 0.12 3.9
+ATO 131 0.12 3.3
+a Calculated using BET equation.
+b Pore volume evaluated from the N 2 adsorption-desorption
+isotherms.
+c Peak pore size determined from BJH desorption branch.
+international journal of hydrogen energy 45 (2020) 1409 e1416 1411
+
+--- page 4 ---
+ATO nanostructures had relatively lower speciﬁc surface
+areas than those of the samples synthesized in the present
+study [ 18,21e25]. The high speciﬁc surface areas of IrO 2 and
+ATO as a catalyst and a support, respectively, can affect the
+catalytic activity because of favorable mass transfer of a
+reactant. With a decreasing weight ratio of IrO 2, the speciﬁc
+surface areas of Ir/A-70, Ir/A-50, and Ir/A-30 decreased from
+165 to 121 m 2 g/C01, and the pore volumes of the powder mix-
+tures decreased from 0.16 to 0.12 cm 3 g/C01 (Table 1 ). Based on
+the BJH adsorption branch, the main pore diameters of pure
+IrO2 and ATO were determined to be 2.1and 3.3 nm, respec-
+tively. The IrO 2/ATO mixtures of Ir/A-70, Ir/A-50, and Ir/A-30
+showed pore diameters of 3.8, 3.8, and 3.9 nm, respectively,
+which were determined based on the BJH desorption branch.
+Fig. 3 shows the pore size distributions of the as-prepared pure
+IrO2, pure ATO, and IrO 2/ATO mixtures as measured using the
+adsorption and the desorption branches. The pure IrO 2 and
+pure ATO were found to have pore diameters of 4.0 and
+5.5 nm, respectively. In particular, the distinct peaks in the
+desorption branches, and not in the adsorption branches,
+appeared in pore diameters ranging from 3 to 4 nm, indicating
+a porous structure with a narrow inlet and a wide interior.
+Fig. 4 shows HR-TEM images of pure IrO 2, pure ATO, Ir/A-
+70, Ir/A-50, and Ir/A-30. The pure IrO 2 exhibited an average
+particle size of ~3 nm and a high crystalline structure with an
+interplanar spacing of 2.9 /C23A corresponding to the dominant
+{110} planes of the rutile structure ( Fig. 4 (a) and (f)). Further-
+more, the pure ATO showed an average particle size of ~5 nm
+as well as a high crystalline structure with an interplanar
+spacing of 1.4 /C23A corresponding to the dominant {110} planes of
+the rutile structure ( Fig. 4(e) and (j)). Thus, the results showed
+that the pure IrO 2 and ATO samples with fairly homogeneous
+nanostructures were successfully synthesized using the pre-
+sent synthesis method. As shown in the EDS mapping images
+(Fig. 5 ), the ATO nanoparticles as a support were surrounded
+by IrO 2 nanoparticles as a catalyst, indicating that the IrO 2
+catalyst was uniformly distributed on the ATO support
+without serous agglomeration.
+Fig. 6(a) shows CVs of the pure IrO 2 and IrO2/ATO mixtures
+measured with a sweeping rate of 50 mV s /C01 in 0.1 M HClO 4
+electrolyte solution at 25 /C14C. The active sites of oxide catalysts
+for electrochemical reactions, i.e., OER, are typically propor-
+tional to the value of voltammetric charge (q), which can be
+measured by integrating the cyclic voltammogram [ 26e28].
+The q values for the oxidation and the reduction reactions
+Fig. 3 e Pore size distribution of pure IrO 2, IrO 2/ATO
+mixtures, and pure ATO at (a) adsorption and (b)
+desorption branches.
+Fig. 4 e HR-TEM images of (a,f) pure IrO 2, (b,g) Ir/A-30, (c,h) Ir/A-50, (d,i) Ir/A-70, and (e,j) pure ATO.
+international journal of hydrogen energy 45 (2020) 1409 e14161412
+
+--- page 5 ---
+were determined by integrating the graphs with regard to the
+positive and the negative directions, respectively, based on a
+current density of 0 mA cm /C02. The q values of pure IrO 2, Ir/A-
+70, Ir/A-50, and Ir/A-30 for OER were 28.3, 36.1, 22.1, and
+10.9 mC cm /C02, respectively. The q values of pure IrO 2, Ir/A-70,
+Ir/A-50, and Ir/A-30 for HER were 28.5, 36.2, 22.3, and
+11.2 mC cm /C02, respectively. The total q values of pure IrO 2, Ir/
+A-70, Ir/A-50, and Ir/A-30 for OER were 56.7, 72.2, 44.2, and
+22.1 mC cm/C02, respectively (Table 2). As mentioned previously,
+the as-prepared IrO 2 showed a speciﬁc surface area
+(~214 m2 g/C01) four times higher than that of a commercial IrO 2
+(~50 m2 g/C01). Compared to the q values, among these samples,
+Ir/A-70 exhibited the highest q value, i.e., the highest active
+site for OER. Thus, Ir/A-70 with highest active site is expected
+to have the best electrocatalytic activity for OER. The points of
+inﬂexion were observed through the ﬁrst derivative curves in
+the HER ( Fig. 6 (b)). The currents for hydrogen underpotential
+deposition (H-UPD) in all of the samples appeared at ~0.23 V
+vs. RHE. For the pure IrO 2, Ir/A-70 and Ir/A-50, the electro-
+chemical reduction reactions of Ir2þ/Ir3þ and Ir3þ/Ir4þ occurred
+at 0.68 and 0.83 V vs. RHE, respectively. By contrast, Ir/A-30
+showed electrochemical reduction reactions of Ir 2þ/Ir3þ and
+Ir3þ/Ir4þ at 0.65 and 0.83 V vs. RHE, respectively. The lower
+reduction potentials of Ir/A-30 correspond to the increased
+activation energies for the reduction reactions.
+Fig. 7 shows LSVs of the pure IrO 2 and IrO 2/ATO mixtures
+measured in a potential range from 1.0 to 1.6 V vs. RHE with a
+sweeping rate of 5 mV s /C01 in 0.1 M HClO 4 electrolyte solution
+at 25 /C14C. It has been reported that the oxygen evolution reac-
+tion theoretically commences at 1.23 V vs. RHE. However, the
+onset potential of the samples for the OER was found to be
+Fig. 5 e EDS images of Ir-L, Sn eK, and Sb eK series of the IrO 2/ATO mixtures.
+Fig. 6 e (a) Cyclic voltammograms (CVs) and (b) ﬁrst
+derivative curves for pure IrO 2 and IrO 2/ATO mixtures in
+0.1 M HClO 4 solution at sweeping rate of 50 mV s ¡1.
+international journal of hydrogen energy 45 (2020) 1409 e1416 1413
+
+--- page 6 ---
+~1.4 V, due to the loss of energy (or latent heat) required for the
+phase transition of H 2O[ 11]. Furthermore, the overpotentials
+of pure IrO2, Ir/A-70, Ir/A-50, and Ir/A-30 at a current density of
+10 mA cm /C02 were 283, 256, 299, and 295 mV, respectively
+(Table 2).
+Fig. 8(a) shows polarization curves of the single cells with
+pure IrO 2 and IrO 2/ATO mixtures as anode catalysts and a
+commercial Pt/C as a cathode catalyst. The current densities
+of pure Ir/A-70, Ir/A-50, and Ir/A-30 at 1.6 V were 0.799, 0.838,
+0.789, and 0.578 A cm /C02, respectively ( Table 2 ). Generally, the
+utilization amount of IrO 2 catalyst for OER is a crucial
+consideration in terms of cost of the MEA for PEM water
+electrolysis. Notably, compared to pure IrO 2, Ir/A-70 and Ir/
+A-30 showed signiﬁcantly improved OER performances,
+despite the fact that the amount of IrO 2 was considerably
+reduced by up to 50 wt%. The superior OER properties of Ir/
+A-70 and Ir/A-50 may be attributed to the increased elec-
+trochemical active sites, as conﬁrmed by the CV ( Fig. 6 (a)).
+The polarization curves of the single cells were normalized
+with the amount of IrO 2 utilized at the cathode ( Fig. 8 (b)).
+The normalized current densities of pure IrO 2, Ir/A-70, Ir/A-
+50, and Ir/A-30 at 1.6 V were 80, 120, 158, and 193 mA mg /C02,
+respectively. As the amounts of ATO increased, the catalytic
+efﬁciencies of the catalysts were found to increase. The Ir/A-
+30 catalyst showed the highest normalized current density
+and the lowest current density at 1.6 V, which were attrib-
+uted to the absolute deﬁciency of the IrO 2 catalyst in Ir/A-30
+mixture.
+Conclusions
+In summary, porous iridium oxide and antimony-doped tin
+oxide nanostructures with high speciﬁc surface areas were
+synthesized through the Adams fusion method. Compared to
+pure IrO 2, the IrO 2/ATO electrodes showed superior OER
+properties due to the increased electrochemical active sites.
+The mesoporous nanostructure and high speciﬁc surface
+areas achieved when using IrO 2 and ATO as a catalyst and a
+support, respectively, can affect the catalytic activity in the
+Table 2 e Electrochemical properties of pure IrO 2, IrO2/ATO mixtures, and pure ATO.
+Catalyst CV a LSVb I@1.6 V (A/cm 2) I/mass@1.6 V (mA/mg)
+OER mC/cm2) HER (mC/cm 2) Total (mC/cm 2) Overpotential (V)
+IrO2 28.3 28.5 56.7 0.283 0.799 80
+Ir/A-70 36.1 36.2 72.2 0.256 0.838 120
+Ir/A-50 22.1 22.3 44.4 0.299 0.789 158
+Ir/A-30 10.9 11.2 22.1 0.295 0.578 193
+a Positive area (OER) and negative area (HER) were calculated by integrating the areas divided at 0 mA/cm 2 as y-axis.
+b Overpotential was calculated by difference value from 1.23 V at 10 mA/cm 2.
+Fig. 7 e Comparison of LSV curves for pure IrO 2 and IrO 2/
+ATO mixtures in 1 M HClO 4 electrolyte solution.
+Fig. 8 e (a) Polarization curves and (b) normalized curves
+during PEM water electrolysis using pure IrO 2 and IrO 2/
+ATO mixtures (cathode; 20 wt% Pt/C, temperature; 80 /C14C,
+and electrolyte; Naﬁon 117).
+international journal of hydrogen energy 45 (2020) 1409 e14161414
+
+--- page 7 ---
+IrO2/ATO electrodes due to the favorable mass transfer of a
+reactant.
+Acknowledgments
+This research was supported by the Hydrogen Energy Inno-
+vation Technology Development Program of the National
+Research Foundation of Korea (NRF) funded by the Korean
+government (Ministry of Science and ICT(MSIT)) (No.
+2019M3E6A1104186).
+references
+[1] Hosseini SE, Wahid MA. Hydrogen production from
+renewable and sustainable energy resources: promising
+green energy carrier for clean development. Renew Sustain
+Energy Rev 2016;57:850 e66. https://doi.org/10.1016/
+j.rser.2015.12.112.
+[2] Zeng K, Zhang D. Recent progress in alkaline water
+electrolysis for hydrogen production and applications. Prog
+Energy Combust Sci 2010;36:307 e26. https://doi.org/10.1016/
+j.pecs.2009.11.002.
+[3] Ursu´ a A, Gandı/C19a LM, Sanchis P. Hydrogen production from
+water electrolysis: current status and future trends. Proc IEEE
+2012;100:410e26. https://doi.org/10.1109/JPROC.2011.2156750.
+[4] Rashid M, Al Mesfer MK, Naseem H, Danish M. Hydrogen
+production by water electro lysis: a review of alkaline
+water electrolysis, PEM water electrolysis and high
+temperature water electrolysis. Int J Eng Adv Technol
+2015;4:80 e93.
+[5] Ito H, Maeda T, Nakano A, Takenaka H. Properties of Naﬁon
+membranes under PEM water electrolysis conditions. Int J
+Hydrogen Energy 2011;36:10527 e40. https://doi.org/10.1016/
+j.ijhydene.2011.05.127.
+[6] Pfeifer V, Jones TE, Velasco V /C19elez JJ, Massu /C19e C, Greiner MT,
+Arrigo R, et al. The electronic structure of iridium oxide
+electrodes active in water splitting. Phys Chem Chem Phys
+2016;18:2292e6. https://doi.org/10.1039/c5cp06997a.
+[7] Chen A, Nigro S. Inﬂuence of a nanoscale gold thin layer on
+Ti/SnO2-Sb2O5 electrodes. J Phys Chem B 2003;107:13341 e8.
+https://doi.org/10.1021/jp036138w.
+[8] Chen G, Li J, Lv H, Wang S, Zuo J, Zhu L. Mesoporous Co xSn(1 -
+x)O2 as an efﬁcient oxygen evolution catalyst support for SPE
+water electrolyzer. R Soc Open Sci 2019;6. https://doi.org/
+10.6084/m9.ﬁgshare. 182223.
+[9] Chen G, Chen X, Yue PL. Electrochemical behavior of novel
+Ti/IrOx-Sb2O5-SnO2 Anodes. J Phys Chem B 2002;106:4364 e9.
+https://doi.org/10.1021/jp013547o.
+[10] Tong L, Wang YC, Chen MX, Chen ZQ, Yan QQ, Yang CL, et al.
+Hierarchically porous carbons as supports for fuel cell
+electrocatalysts with atomically dispersed Fe eNx moieties.
+Chem Sci 2019. https://doi.org/10.1039/c9sc01154d.
+[11] Felix C, Bladergroen BJ, Linkov V, Pollet BG, Pasupathi S. Ex-
+situ electrochemical characterization of IrO 2 synthesized by
+a modiﬁed Adams fusion method for the oxygen evolution
+reaction. Catalysts 2019;9. https://doi.org/10.3390/
+catal9040318.
+[12] Ahmed J, Mao Y. Ultraﬁne iridium oxide nanorods
+synthesized by molten salt method toward electrocatalytic
+oxygen and hydrogen evolution reactions. Electrochim Acta
+2016;212:686e93. https://doi.org/10.1016/
+j.electacta.2016.06.122.
+[13] Song S, Zhang H, Ma X, Shao Z, Baker RT, Yi B.
+Electrochemical investigation of electrocatalysts for the
+oxygen evolution reaction in PEM water electrolyzers. Int J
+Hydrogen Energy 2008;33:4955 e61. https://doi.org/10.1016/
+j.ijhydene.2008.06.039.
+[14] Lee BS, Ahn SH, Park HY, Choi I, Yoo SJ, Kim HJ, et al.
+Development of electrodeposited IrO 2 electrodes as anodes
+in polymer electrolyte membrane water electrolysis. Appl
+Catal, B 2015;179:285 e91. https://doi.org/10.1016/
+j.apcatb.2015.05.027.
+[15] Puthiyapura VK, Mamlouk M, Pasupathi S, Pollet BG, Scott K.
+Physical and electrochemical evaluation of ATO supported
+IrO2 catalyst for proton exchange membrane water
+electrolyser. J Power Sources 2014;269:451 e60. https://
+doi.org/10.1016/j.jpowsour.2014.06.078.
+[16] Jung DW, Park DW. Synthesis of nano-sized antimony-doped
+tin oxide (ATO) particles using a DC arc plasma jet. Appl Surf
+Sci 2009;255:5409 e13. https://doi.org/10.1016/
+j.apsusc.2008.08.054.
+[17] Wang C, Lan F, He Z, Xie X, Zhao Y, Hou H, et al. Iridium-
+based catalysts for solid polymer electrolyte electrocatalytic
+water splitting. ChemSusChem 2019;12:1576 e90. https://
+doi.org/10.1002/cssc.201802873.
+[18] Xu J, Liu G, Li J, Wang X. The electrocatalytic properties of an
+IrO2/SnO2 catalyst using SnO 2 as a support and an assisting
+reagent for the oxygen evolution reaction. Electrochim Acta
+2012;59:105e12. https://doi.org/10.1016/
+j.electacta.2011.10.044.
+[19] Chen RS, Huang YS, Liang YM, Tsai DS, Chi Y, Kai JJ. Growth
+control and characterization of vertically aligned IrO 2
+nanorods. J Mater Chem 2003;13:2525 e9. https://doi.org/
+10.1039/b305602n.
+[20] Li M, Cai Z, Yang Y, Wang Y, Zhong H, Li T. Preparation and
+characterization of Sb-doped SnO 2 (ATO) nanoparticles with
+NIR shielding by an oxidation coprecipitation hydrothermal
+method. J Dispersion Sci Technol 2019:1 e9. https://doi.org/
+10.1080/01932691.2019.1645020.
+[21] Karimi F, Peppley BA. Metal carbide and oxide supports for
+iridium-based oxygen evolution reaction electrocatalysts for
+polymer-electrolyte-membrane water electrolysis.
+Electrochim Acta 2017;246:654 e70. https://doi.org/10.1016/
+j.electacta.2017.06.048.
+[22] Cruz JC, Rivas S, Beltran D, Meas Y, Ornelas R, Osorio-
+Monreal G, et al. Synthesis and evaluation of ATO as a
+support for Pt-IrO 2 in a unitized regenerative fuel cell. Int J
+Hydrogen Energy 2012;37:13522 e8. https://doi.org/10.1016/
+j.ijhydene.2012.06.095.
+[23] Xu J, Aili D, Li Q, Pan C, Christensen E, Jensen JO, et al.
+Antimony doped tin oxide modiﬁed carbon nanotubes as
+catalyst supports for methanol oxidation and oxygen
+reduction reactions. J Mater Chem 2013;1:9737 e45. https://
+doi.org/10.1039/c3ta11238a.
+[24] Gurrola MP, Guerra-Balc /C19azar M, /C19Alvarez-Contreras L, Nava R,
+Ledesma-Garcı´a J, Arriaga LG. High surface electrochemical
+support based on Sb-doped SnO 2. J Power Sources
+2013;243:826e30. https://doi.org/10.1016/
+j.jpowsour.2013.06.078.
+[25] Zhang J, Gao L. Synthesis and characterization of antimony-
+doped tin oxide (ATO) nanoparticles by a new hydrothermal
+method. Mater Chem Phys 2004;87:10 e3. https://doi.org/
+10.1016/j.matchemphys.2004.06.004.
+[26] Lodi G, Sivieri E, De Battisti A, Trasatti S. Ruthenium dioxide-
+based ﬁlm electrodes. III. Effect of chemical composition and
+international journal of hydrogen energy 45 (2020) 1409 e1416 1415
+
+--- page 8 ---
+surface morphology on oxygen evolution in acid solutions. J
+Appl Electrochem 1978;8:135 e43.
+[27] Ardizzone S, Fregonara G, Trasatti S. “Inner” and “outer”
+active surface of RuO 2 electrodes. Electrochim Acta
+1989;35:263e7.
+[28] Rozain C, Mayousse E, Guillet N, Millet P. Inﬂuence of iridium
+oxide loadings on the performance of PEM water electrolysis
+cells: Part I-Pure IrO 2-based anodes. Appl Catal, B
+2016;182:153e60. https://doi.org/10.1016/
+j.apcatb.2015.09.013.
+international journal of hydrogen energy 45 (2020) 1409 e14161416

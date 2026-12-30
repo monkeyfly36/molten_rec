@@ -1,0 +1,707 @@
+
+--- page 1 ---
+The acidic OER activation-decay process of highly
+active Ir eNi mixed oxide modiﬁed by capping
+agent for both particle ﬁning and Ir eOH formation
+Zhuo-Xin Lu a,b,c,d, Yan Shi a,b,c,**, Li-sha Shen a,b,c, Hong-yi Tan a,b,c,
+Zhi-Da Wang a,b,c, Chang-qing Guo a,b,c, Chang-Feng Yan a,b,c,*
+a Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, PR China
+b Guangdong Provincial Key Laboratory of New and Renewable Energy Research and Development, Guangzhou
+510640, PR China
+c Key Laboratory of Renewable Energy, Chinese Academy of Sciences, Guangzhou 510640, PR China
+d University of Chinese Academy of Sciences, Beijing 100049, PR China
+highlights
+/C15 Cysteamine$HCl modiﬁed c-NiIrMO performs a highest 2.51 times of Ir mass activity compared to nc-NiIrMO.
+/C15 Cysteamine$HCl not only plays a role in particle ﬁning but also contributes to the formation of active Ir eOH.
+/C15 For activation with Ni leaching, surface enlargement plays a key role for c-IrNiMO with Ni content lower than 40%.
+/C15 Formation of Ir eOH is the dominant factor for the activation of sample with higher Ni content.
+/C15 A three estep variation process dominated by Ni and Ir dissolution can be observed in the activation-decay process.
+article info
+Article history:
+Received 8 August 2022
+Received in revised form
+7 November 2022
+Accepted 10 November 2022
+Available online 9 December 2022
+Keywords:
+Mixed oxide
+Activation process
+Ni leaching
+Oxygen evolution reaction
+Water electrolysis
+abstract
+Developing highly active catalyst for oxygen evolution reaction (OER) with low noble metal
+loading is crucial for the application of proton exchange membrane (PEM) water electrol-
+ysis. Ir-transition metal (TM) binary catalyst with chemical leaching was reported to
+perform excellent activity with TM leaching. However, most of the studies on the
+activation-decay focused on the ﬁnal status, and the variation process remains unclear.
+With cysteamine$HCl, a modiﬁed facile molten salt method was applied to prepared highly
+active Ir eNi mixed oxide (c-xNiIrMO), which perform 5.5 times higher mass activity than
+commercial IrO 2. The variation of active surface area, intrinsic activity, conductivity of
+prepared catalyst layer during the activation process are studied to unveil the key factors
+for the activity enhancement. With further stability test, c-xNiIrMO with Ni content lower
+than 67% performs decrease intrinsic activity and improved kinetic performance in the ﬁrst
+hundred cycles. After obtaining a stable Ir 0.95Ni0.05Ox structure, further cycling results in
+typical activity decay with dissolution of Ir.
+© 2022 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+* Corresponding author .
+** Corresponding author .
+E-mail addresses: shiyan@ms.giec.ac.cn (Y. Shi), yancf@ms.giec.ac.cn (C.-F. Yan).
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 48 (2023) 7549 e7558
+https://doi.org/10.1016/j.ijhydene.2022.11.112
+0360-3199/© 2022 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+Introduction
+To address the problem of global warming and fossil fuel
+depletion, developing renewable energy becomes a key strat-
+egy for most of the countries. However, the intermittence and
+ﬂuctuation of renewable energy results in vast number of
+wasted energies if it is connected to electrical network
+directly. Thus, developing suitable energy storage technology
+is essential for the development of renewable energy. Water
+electrolysis is an ideal way for renewable energy storage with
+Power to Gas transformation, which could not only eliminate
+the waste of energy but also reduce carbon emission by
+providing green hydrogen to substitute the grey hydrogen and
+fossil fuel in industry and transportation section [ 1,2].
+Compared to traditional alkaline electrolysis and immature
+solid oxide electrolysis, polymer electrolyte membrane water
+electrolysis shows superiorities on high efﬁciency under high
+current density, high operating pressure and fast respond to
+variation of input voltage, which makes it more reliable on
+hydrogen produce with intermittent renewable power [ 3,4].
+Due to the sluggish kinetics, oxygen evolution reaction
+(OER) exhibits much higher overpotential than hydrogen
+evolution reaction (HER), which make OER the main issue in
+the voltage loss [ 5e7]. Besides, the harsh condition of OER in
+acidic environment makes the noble metal catalyst irre-
+placeable for anode electrode [ 8]. According to the typical
+volcano relationship between oxidizing enthalpy and OER
+activity reported by Trasatti [ 9], RuO 2 performs the best ac-
+tivity. However, the easily degradation of RuO 4 formed under
+the high potential of OER results in poor stability. Among all
+candidate, iridium is the ideal choice by considering both ac-
+tivity and stability. And high loading of costly iridium at anode
+is essential at present status. Reducing the loading amount,
+while maintaining its high activity and stability, is one of the
+key points to promote the application of PEM water electrol-
+ysis [10].
+To partially substitute Ir in anode electrocatalyst and to
+develop suitable support to disperse Ir-based electrocatalyst
+are the prevailing strategies. Owing to the harsh condition
+of acidic OER, most of studied on OER support focus on Ti-
+based [ 11e13]o rS n - b a s e dm a t e r i a l[14e16] with modiﬁca-
+tion to improve conductivity. Long term stability is a key
+issue for the anode support. W doped TiO 2 is promising
+alternative as anode support for OERelectrocatalyst. With
+IrOx@WeTiO2 as anode, single cell performance of 1.61 V @
+1A / c m2 with Ir loading of 0.11 mg/cm 2 and 450 h stable
+operation without signiﬁcant decay can be achieved [ 17].
+However, the complex synthesizing process makes it difﬁ-
+cult for large scale application. Developing Ir-based binary
+electrocatalysts prepared by facile method is a promising
+solution. A great many studies on Ir eRu binary catalyst for
+OER have been done to obtain optimized overall perfor-
+mance by combining the high stability of Ir and high activity
+of Ru [ 18e23]. To further increase the utilization of noble
+metal, enlarging active surface area and enhancing intrinsic
+activity are the main routes for the modiﬁcation of Ir based
+OER electrocatalyst [ 24]. Synthesizing nanostructure Ir-
+abundant metal binary catalyst followed by leaching pro-
+cess shows great potential to obtain nano-porous OER
+catalyst with high intrinsic activity [ 25,26]. Unlike the
+combination of Ir and inert oxide (Ti [ 27e29], Sn [ 30e32], Si
+[33,34], Ta [ 35,36]), which perform limited enhancement of Ir
+utilization, Ir coupled with Ni [ 37,38], Co [ 39e41]o rM n[ 42]
+show multiple-times increment of mass activity of Ir. And
+increment of two orders of magnitude on intrinsic activity
+of Ir can be observed from Ir eCo based perovskite oxide
+[43,44]. Nong has ﬁrstly report IrNi@IrO 2 core-shell catalyst
+[45,46]. Compared to pure Ir@IrO 2, IrNi 3.3@IrO2 perform 3
+and 1.6 times on the mass activity and active surface spe-
+ciﬁc activity respectively, which means that both active
+surface area and intrinsic activity are enhanced. To obtain a
+better understanding for the essence of the enhancement of
+OER performance, Reier [ 38] has study the inﬂuence of Ni
+content of IrNiO x thin ﬁlm on its morphology and surface
+element status after electrochemical leaching of Ni. And the
+increasing content of surface hydroxyl group plays a crucial
+role on the activity enhancement. Also, the Ni doping can
+facilitate. For typical (110) facet of IrO 2, Ni substituted at 5-
+coordinated Ir and 6-coordinated Ir can reduce the activa-
+tion energy barrier for breaking O eH bond and recombina-
+tion of adjacent O atoms respectively [ 37]. However,
+compared to IrO 2 synthesized with the same protocol, all
+t h eh i g h l ya c t i v eI reNi binary catalysts reported above show
+poorer stability. Also, 5% Ni doped IrO 2 shows attenuated
+performance in alkaline electrolyte as few oxygen vacancies
+have been formed [ 47], which means that activation process
+is important for the facilitation of OER activity of Ir-
+transition metal binary oxide. However, the variation pro-
+cess on both chemical and electrochemical status during
+the leaching of Ni is not clear. To obtain a better under-
+standing of the activation-decay process, it is crucial to
+further study the key factors and their contribution to ac-
+tivity enhancement and stability performance.
+In this work, a modiﬁed molten salt method with cys-
+teamine$HCl as capping agent is developed to prepare highly
+active IreNi mixed oxide, denoted as c-xNiIrMO (x represents
+the molecular ratio of NiO). The chemical and electrochemical
+variation of c-xNiIrMO during the activation-decay process
+were studied to clarify the contributing factors for the
+enhancement and attenuation of Ir eNi binary oxide catalyst.
+Experiment
+Preparation of NiIrMO
+NiIrMO were prepared by molten salt method reported by Lim
+[48] with modiﬁcation. Brieﬂy, a total amount of 0.335 mmol of
+H2IrCl6 and NiCl 2 with different ratio were dissolved into DI
+water. Cysteamine $HCl and 2.0 g NaNO 3 were added into the
+above solution and heated at 353 K under stirring to dry. The
+dried product was well-grinded and then calcined at 723 K for
+1 h to prepare c-xNiIrMO (x represent the molecular ration of
+Ni). The obtained sample was washed with DI water by
+ﬁltration to remove soluble impurity following by drying
+treatment. For comparation, Ir eNi mixed oxide without the
+modiﬁcation of cysteamine $HCl, denote as nc-xNiIrMO, were
+also prepared under the same protocol without adding
+cysteamine$HCl.
+international journal of hydrogen energy 48 (2023) 7549 e75587550
+
+--- page 3 ---
+Electrochemical analysis
+The electrochemical performance of xNiIrMO were studied in
+0.5 M H 2SO4 with CHI660e (Chenhua, Shanghai). All electro-
+chemical studies were conducted with a three-electrode sys-
+tem, in which xNiIrMO modiﬁed glassy carbon (GC) electrode,
+Platinum foil and Hg/HgSO4 electrode were applied as working
+electrode, counter electrode and reference electrode. The
+working electrode was prepared as followed: 6 mg of prepared
+catalyst was added into 4 ml ethanol-water solution (ethanol:
+water ¼ 1:3) with 20 ml 5% Naﬁon solution. And then 30 min
+ultrasonic treatment was conducted to obtain uniform cata-
+lyst ink. Polished GC electrode with effective area of
+7.065 /C2 10/C02 cm2 was ultrasonic cleaned in ethanol and water
+successively. Then 5 ml of catalyst ink was dropped onto GC
+and dried under infrared lamp.
+Characterization
+The morphology and element distribution of as-prepared
+samples was observed by Transmission electron microscope
+(TEM, JEM-2100 F). The elemental content of prepared catalyst
+was determined by Energy Dispersive Spectrometer (EDS) of
+Scanning electron microscope (SEM, Hitachi S4800). XRD was
+applied to study the crystal structure of prepared sample. The
+surface chemical state of xNiIrMO was analyzed by X-ray
+photoelectron spectroscopy (XPS, ESCALAB 250Xi spectrom-
+eter with Mg K a source with hv ¼ 1253.6 eV under vacuum).
+Fig. 1 e Inﬂuence of cysteamine ·HCl on the crystal structure (a) and surface O species (b) of 67NiIrMO.
+Table 1 e The fraction of surface O species of as-prepared, chemical etched and electrochemical activated c-xNiIrMO.
+Ni content Lattice O1 (Ir eOeIr) Lattice O2 (Ni eOeNi) hydroxyl
+as prepared etched activated as prepared etched activated as prepared etched activated
+0.2 0.314 0.242 0.182 0.170 / 0.061 0.515 0.758 0.772
+0.67 0.184 0.205 0.203 0.257 0.174 0.072 0.559 0.621 0.725
+0.8 0.093 0.107 0.160 0.326 0.264 0.173 0.581 0.629 0.667
+Fig. 2 e Comparation of mass activity at 1.6 V of nc-xNiIrMO and c-xNiIrMO(a); anodic charge q * calculated with CV curve
+with scan rate of 100 mV/s and active surface activity at 1.53 V of as prepared c-xNiIrMO (b).
+international journal of hydrogen energy 48 (2023) 7549 e7558 7551
+
+--- page 4 ---
+Inductively coupled plasma emission spectrometer (ICP-OES,
+OPTIMA 8000DV) was used to detect the dissolution amount of
+Ir in electrochemical test.
+Results and discussion
+Modiﬁed synthesis of IrNiMO
+A molten salt method was conducted to prepare Ir eNi MO
+mixed oxide with the modiﬁcation of cysteamine $HCl.
+Cysteamine$HCl, as capping agent, is applied to obtain ul-
+trasmall nanoparticles of binary metal mixed oxide. The
+average diameter of c-xNiIrMO ranges from 1.6 nm to 2.4 nm,
+which decreases with the increment of Ni content. While
+cysteamine$HCl is absent, NiO crystal with diameter larger
+than 150 nm would be formed for the sample with Ni ratio
+higher than 67% ( Fig. S1 ). By contrast, even distribution of Ir
+and Ni species for c-67NiIrMO is shown in TEM-EDS mapping
+image. Besides, nc-67NiIrMO presents sharp peaks at 37.2 /C14
+and 43.3 /C14 for (101) and (012) facet of NiO in XRD spectrum,
+while broad peaks are shown for sample prepared with
+Fig. 3 e ILTEM study on the morphology variation between as prepared c-xNiIrMO (left) and sample after CV test ranged
+from 0.4 to 1.5 V (right) of c-20NiIrMO (a, b), c-50NiIrMO (c, d), c-67NiIrMO (e, f) and c-80NiIrMO (g, h).
+international journal of hydrogen energy 48 (2023) 7549 e75587552
+
+--- page 5 ---
+cysteamine$HCl ( Fig. 1 a), which veriﬁes the effect of capping
+agent for particle ﬁning. Also, a negative shift of diffraction
+degree can be observed under the modiﬁcation of cys-
+teamine$HCl, which might be due to the lattice expansion
+caused by reducing particle size [ 49,50].
+XPS results in Fig. 1 b display the chemical state of sur-
+face O of as-prepared c-67NiIrMO and nc-67NiIrMO. Ac-
+cording to previous reports [ 51,52], higher content of Ir eOH
+groups facilitates the formation of electrophilic O species
+during OER process, leading to higher OER performance. As
+presented, peaks of lattice O at 529.5 eV and 530.1 eV are
+attributed to Ni eOeNi and Ir eOeIr bond, while peaks
+around 531.5 eV and 533.5 eV are corresponding to hydroxyl
+group and absorbed H 2O, respectively. With cys-
+teamine$HCl, the fraction of surface hydroxyl group of
+67NiIrMO increases from 44.0% to 54.9%, indicating the
+reductivity of cysteamine $HCl can facilitate the formation of
+IreOH. The modiﬁcation of cysteamine $HCl on surface eOH
+group also can be observed in the preparation of IrO x
+(Fig. S2 ). As for the inﬂuence of Ni modiﬁcation on surface O
+species, as shown at Table 1 and Fig. S3 , the content of
+hydroxyl group increases as the increment of Ni fraction in
+the c-xNiIrMO, which is in accordance with previous study.
+Peak locates at 535 eV originates from the ether group of
+Naﬁon ionomer [ 53,54].
+The difference of OER activity of c-xNiIrMO and nc-
+xNiIrMO are presented in Fig. 2 a. With the modiﬁcation of
+cysteamine$HCl, all c-xNiIrOx samples exhibits higher Ir mass
+activity at 1.6 V vs. RHE in 0.5 M H 2SO4 than nc-xNiIrMO under
+the same Ni content. And the difference become more obvi-
+ously with higher Ni content owing to the particle ﬁning effect
+as discussed above. Compared to nc-xNiIrMO, c-80NiIrMO and
+c-67NiIrMO perform increased Ir mass activity of 2.51 and 2.05
+times, which is 5.50 and 4.83 times higher than that of com-
+mercial IrO2 (Fig. S5).
+To better understand the inﬂuences of Ni content on active
+surface area and intrinsic activity, anodic charge q* integrated
+from CV curves is applied as a symbol of electrochemical active
+surface area, and OER performance is normalized by anodic
+charge q * to study intrinsic activity. Unlike the compact thin
+ﬁlm of IreNi mixed oxide [38], c-xNiIrMO nanoparticles exhibit
+decreasing q * with increasing Ni content ( Fig. 2 b), indicating
+the difference between planar thin ﬁlm and porous catalyst
+layer constructed by nanoparticle. The active area speciﬁc ac-
+tivity is also shown in Fig. 2b, c-xNiIrMO performs increasing
+intrinsic activity at 1.53 V with the increasing content of Ni
+under 80%, which is consistent to the trend of increasing sur-
+face hydroxyl group as discussed above.
+By contrast, c-20NiIrMO, which possess similar Ir eOH
+content and intrinsic activity with c-IrO x, displays 1.73 times
+mass activity. The enhanced performance should be owing to
+the increasing active surface area, which is consistent to the
+1.5 times increment of q *. With the increment of Ni content,
+the dominant factor of the enhancement of activity of c-
+NiIrMO switch from enlargement of active area to the pro-
+motion of intrinsic activity.
+Fig. 4 e Differences on CV for as prepared and activated c-20NiIrMO (a) and c-67NiIrMO (b); increment of active surface area
+denoted by anodic charge q * for activated c-xNiIrMO (c); The negative shift of Ir4f spectrum of activated c-67NiIrMO in XPS
+(d).
+international journal of hydrogen energy 48 (2023) 7549 e7558 7553
+
+--- page 6 ---
+Activation-decay process of c-xNiIrMO
+For the Ir-TM mixed oxides catalyst, it was reported that the
+chemical or electrochemical leaching of soluble oxide species
+in acid condition can lead to the enhancement of electro-
+chemical performance. Previous study reported that IrNiOx
+planar thin ﬁlm showed an activity improvement of 20 times
+on mass activity with Ni leaching compared to that of pure Ir
+oxide [ 38]. In this section, to present the OER performance
+variation of c-xNiIrMO nanoparticles in acid condition, an
+electrochemical activation process using CV scans with po-
+tential window ranged from 0.4 to 1.5 V were adopted.
+Morphology and chemical composition were also character-
+ized to understand the activation and deactivation process.
+Identical-location Transmission Electron Microscope
+(ILTEM) shows that signiﬁcant dissolution occurred when Ni
+content of mixed oxide is above 50%, which veriﬁes the Ni
+leaching process during the electrochemical test in acidic
+environment ( Fig. 3 ). For the samples with higher Ir content,
+such as c-20NiIrMO, only mild shrinkage can be observed.
+While isolated Ir oxide nanoparticle with ultrasmall diameter
+around 1 nm can be obtained after Ni leaching for c-80NiIrMO,
+which means that severely detachment of Ir oxide occur when
+Ni oxide is removed, which might be the reason for the
+decreasing q* for c-NiIrMO with Ni content higher than 40%.
+The surface electrochemistry of samples before and after
+activation was evaluated by CV curves. As presented in Fig. 4,
+two pair of peaks around 0.8 e1.0 V and 1.2 e1.4 V can be
+observed in both samples. The peak around 0.8 e1.0 V can be
+attributed to the Ir III/IrⅣ transformation, while the peak
+around 1.2 e1.4 V is corresponding to the transformation of
+IrⅣ/IrⅤ or Ni II/NiIII [55]. After 10 cycles activation, the anodic
+charge of c-NiIrMO increases ( Fig. 4 c), which indicates the
+enlargement of electrochemical active area. Also, it can be
+observed that there is a negative shift of the redox peak
+around 1.3 V, which may be related to the dissolution of Ni
+species. The leaching of Ni can be also veriﬁed by XPS results
+(Fig. 4 d). The signals around 66.5 eV which represents Ni
+species decreases, and the peak of Ir 4f slightly shift to nega-
+tive position, suggesting different electronic structure of Ir.
+The OER activity of activated c-xNiIrMO characterized by
+LSV shows a slightly increase after CV scans ( Fig. 5 a and
+Fig. S6), and the intrinsic activity normalized by anodic charge
+q* of samples with different Ni content are also enhanced
+(Fig. 5b). O1s spectra ( Fig. S7) shows that, after activation, the
+fraction of surface hydroxyl increases and the fraction of
+Fig. 5 e The difference of LSV curve of c-67NiIrMO with 10 cycles activation scan ranged from 0.4 to 1.5 V (a) and the
+difference of intrinsic activity at overpotential of 300 mV for as prepared and CV activated c-xNiIrMO (b); study on the
+contribution of electrochemical activation and chemical leaching of Ni on OER performance of c-67NiIrMO by LSV (c) and CV
+(d) for sample under chemical leaching-electrochemical activation process.
+international journal of hydrogen energy 48 (2023) 7549 e75587554
+
+--- page 7 ---
+lattice O corresponding to Ni eOeNi decrease, which veriﬁes
+that there are more Ir eOH groups form as the leaching out of
+Ni, which enhances the OER activity.
+For the activation of Ir oxides, some studies reported that
+the Ir dissolution and re-deposition in CV scans would be
+response for the performance enhancement [55]. Therefore, to
+clarify the contribution of chemical leaching of Ni and elec-
+trochemical activation for the activity improvement, in-situ
+chemical leaching of c-xNiIrMO catalyst layer were adopted
+by immersing sample modiﬁed GC electrode in 0.5 M H2SO4 for
+16 h to ensure a completely leaching out of Ni with acidic
+treatment. All the samples show enhanced OER activity after
+etching in acidic condition, which indicates that the chemical
+leaching of Ni can help to improve the performance. However,
+the contribution of CV scans cannot be excluded.
+To veriﬁes the contribution of electrochemical activation,
+CV scans ranged from 0.4 V to 1.5 V were adopted after
+chemical leaching. In Fig. 5 c, a slightly enhancement of OER
+performance can be observed for etched sample of c-67NiIrMO
+and c-80NiIrMO. As present in Table 1, the ratio of hydroxyl in
+surface O species can be further increased with electro-
+chemical activation ( Figs. S7 and S8 ), and thus results in pro-
+moted activity. Also, CV scan shows that, with
+electrochemical activation, peak current for Ir Ⅳ/IrⅤ trans-
+formation at 1.2 V decreases, while peak current corre-
+sponding to Ir III/IrⅣ transformation increases ( Fig. 5 d), which
+veriﬁes that electrochemical activation play a more important
+role in the transformation from IrO 2 to IrO(OH) x which is re-
+ported to be more active [ 56]. Unlike c-67NiIrMO, the OER
+activity of c- 80NiIrMO attenuates with continuous activation
+scan quickly ( Fig. S6f ), which might be due to the dissolution
+and detachment of unstable Ir species. As proven by the result
+of ICP-OES, etched 80NiIrMO shows 1.79 times losing amount
+of Ir than etched 67NiIrMO under the same protocol of CV scan
+ranged from 0.4 to 1.5 V for 50 cycles ( Table S1).
+For the etched samples of c-20NiIrMO, CV activation shows
+no difference on the polarization curve (Fig. S10). As present in
+Table 1 , etched 20NiIrMO perform similar containing of hy-
+droxyl group with the activated samples, which means that
+little active Ir eOH can be further formed by the electro-
+chemical activation treatment after etching, which may
+indicate that the defect induced by Ni leaching would be the
+key for the transformation of IrO x to IrO(OH) x during the
+electrochemical activation.
+Fig. 6 depicts the OER activity variation with continuous CV
+scans. Pure IrO 2 and c-xNiIrMO with high Ni content exhibit
+continuous degradation of OER current, while samples with
+relative low Ni content underwent an activation process fol-
+lowed by degradation. LSV curves in Fig. 6b and Fig. S11 shows
+that with leaching of Ni, there are signiﬁcant positive shift of
+onset potential with increased slope for all tested sample after
+250 cycles. The positive shift of onset potential indicates the
+decrease of intrinsic activity, which is consistent to the vari-
+ation of q * speciﬁc activity with the overpotential of 300 mV
+(Fig. S12). The decrease of intrinsic activity may be due to the
+partial loss of doped Ni, which could facilitate the oxidation
+and oxygen recombination steps in OER as reported by Fer-
+nando [37]. The optimized kinetic performance may be due to
+Fig. 6 e Current retention of c-xNiIrMO with stability test of 250 cycles and 1000 cycles (a); comparation of polarization curve
+of c-67NiIrMO with stability test(b); the difference on Tafel slope (c) and EIS (d) for c-xNiIrMO after stability test.
+international journal of hydrogen energy 48 (2023) 7549 e7558 7555
+
+--- page 8 ---
+formation of porous structure of the catalyst layer and in-
+crease of conductivity by dissolving NiO. The results of EIS are
+shown in Fig. 6d, the ohmic resistance, which obtained by the
+interception with X axis at high frequency region, decrease
+after stability test of 250 cycles, suggesting the reduction of
+resistance, while the charge transfer resistance increases with
+prolonged cycling. To verify the enhancement of kinetic
+properties [ 42,57], the variation of Tafel slope is plotted in
+Fig. 6 c. For the as prepared sample, Tafel slope ranged from
+47.4 to 56.9 mV/dec are obtained according to Ni content.
+Compared to the as prepared c-xNiIrMO, smaller Tafel slope
+around 41 mV/dec are observed after scan of 250 cycles. By
+contrast to c-NiIrMO, nc-NiIrMO shows no activity after 1000-
+cycle stability test, which is consistent to the result of chro-
+nopotentiometry test ( Fig. S13). It might be due to attenuated
+detachment of active Ir along with the dissolution of large
+block of NiO.
+To better understand the essence of activity degradation
+process, EDS was conducted to investigate the Ni content in
+CV scans. It is shown that the molar ratio of Ni are around 5%
+for all the c-NiIrMO with different initial Ir eNi ratio after 250
+cycles and 1000 cycles of CV scan, which means that a rela-
+tively stable composition of 0.95Ir-0.05Ni binary oxide in
+acidic environment can be formed. The stable chemical
+composition indicates that Ni leaching during CV scans may
+not the main reason of activity degradation and the degra-
+dation probably results from the dissolution of Ir.
+Conclusions
+Through molten salt method with cysteamine $HCl as capping
+agent, c-xNiIrMO nanoparticle with ultrasmall diameter can
+be obtained. Cysteamine $HCl plays a crucial role on particle
+ﬁning and facilitating the formation of Ir eOH group. By
+introducing NiO to obtain mixed oxide catalyst, c-xNiIrMo
+shows promoted mass activity and intrinsic activity with an
+utmost 5.5 times mass activity of 80NiIrMO compared to
+commercial IrO 2. The enhancement of OER performance of
+xNiIrMO is mainly due to the enlargement of active surface
+area and promotion of intrinsic activity with Ni leaching.
+Through the study of the activation process, increased active
+surface area is the main factor for activity enhancement of
+sample with low Ni content, while the enhanced intrinsic
+activity contributes mainly to the promotion of sample with
+Ni molecular ratio higher than 40%. Besides the chemical
+leaching of Ni, electrochemical activation also plays a key role
+on the further formation of active Ir eOH group. Also, the
+porous structure of xNiIrMO catalyst layer generated by Ni
+leaching facilitate its electrochemical performance. As both Ir
+and Ni species in the mixed oxide would be dissolved, two
+stages are presented in the stability test following activation.
+While a stable structure of Ir 0.95Ni0.5Ox is formed in the sta-
+bility test, although there is a signiﬁcant positive shift of onset
+potential, the enhanced kinetic performance and conductivity
+result in increased current density at high potential (1.6 V).
+With further stability test, the dissolution of Ir become
+dominant, which results in a typical decrease of OER activity
+of IrOx.
+Declaration of competing interest
+The authors declare that they have no known competing
+ﬁnancial interests or personal relationships that could have
+appeared to inﬂuence the work reported in this paper.
+Acknowledgment
+The authors are grateful for National Natural Science Foun-
+dation of China(52276222), STS Regional Key Project of Chi-
+nese Academy of Sciences (KFJ-STS-QYZD-2021-02-003),
+Guangzhou Key Area R&D Program of Science and Technology
+Plan Project (202103040002, 202206050003), and Strategic Pri-
+ority Research Program of the Chinese Academy of Sciences
+(XDA21070605).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.ijhydene.2022.11.112.
+references
+[1] Troncoso E, Newborough M. Electrolysers for mitigating wind
+curtailment and producing 'green' merchant hydrogen. Int J
+Hydrogen Energy 2011;36:120 e34.
+[2] Barbir F. PEM electrolysis for production of hydrogen from
+renewable energy sources. Sol Energy 2005;78:661 e9.
+[3] Ghribi D, Khelifa A, Dial S, Belhamel M. Study of hydrogen
+production system by using PV solar energy and PEM
+electrolyser in Algeria. Int J Hydrogen Energy 2013;38:8480e90.
+[4] Grigoriev SA, Porembsky VI, Fateev VN. Pure hydrogen
+production by PEM electrolysis for hydrogen energy. Int J
+Hydrogen Energy 2006;31:171 e5.
+[5] Du X, Huang J, Zhang J, Yan Y, Wu C, Hu Y, et al. Modulating
+electronic structures of inorganic nanomaterials for efﬁcient
+electrocatalytic water splitting. Angewan Chem-Inter Edit
+2019;58:4484e502.
+[6] Shi ZP, Wang X, Ge JJ, Liu CP, Xing W. Fundamental
+understanding of the acidic oxygen evolution reaction:
+mechanism study and state-of-the-art catalysts. Nanoscale
+2020;12:13249e75.
+[7] Jin D, Yu A, Lee Y, Kim MH, Lee C. NixRh1-xOy composite
+nanoﬁbres as highly efﬁcient and robust oxygen evolution
+electrocatalysts. J Alloys Compd 2020:836 .
+[8] Zhu L, Ma CL, Wang ZQ, Gong XQ, Cao LM, Yang J. Tuning the
+hybridization state of Ir-O to improve the OER activity and
+stability of iridium pyrochlore via Zn doping. Appl Surf Sci
+2022:576.
+[9] Trasatti S. Electrocatalysis in the anodic evolution of oxygen
+and chlorine. Electrochim Acta 1984;29:1503 e12.
+[10] Jensen AW, Sievers GW, Jensen KD, Quinson J, Arminio-
+Ravelo JA, Brueser V, et al. Self-supported nanostructured
+iridium-based networks as highly active electrocatalysts for
+oxygen evolution in acidic media. J Mater Chem
+2020;8:1066e71.
+[11] Kim MY, Ban HJ, Song YW, Lim J, Park SJ, Kim WJ, et al.
+Synthesis and electrochemical properties of nano-
+international journal of hydrogen energy 48 (2023) 7549 e75587556
+
+--- page 9 ---
+composite IrO2/TiO2 anode catalyst for SPE electrolysis cell.
+Int J Hydrogen Energy 2022;47:31098 e108.
+[12] Lv H, Zuo J, Zhou W, Shen X, Li B, Yang D, et al. Synthesis and
+activities of IrO2/Ti1-xWxO2 electrocatalyst for oxygen
+evolution in solid polymer electrolyte water electrolyzer. J
+Electroanal Chem 2019;833:471 e9.
+[13] Lu Z-X, Shi Y, Yan C-F, Guo C-Q, Wang Z-D. Investigation on
+IrO2 supported on hydrogenated TiO2 nanotube array as OER
+electro-catalyst for water electrolysis. Int J Hydrogen Energy
+2017;42:3572e8.
+[14] Ohno H, Nohara S, Kakinuma K, Uchida M, Uchida H. Effect
+of electronic conductivities of iridium oxide/doped SnO2
+oxygen-evolving catalysts on the polarization properties in
+proton exchange membrane water electrolysis. Catalysts
+2019;9.
+[15] Avila-Vazquez V, Galvan-Valencia M, Ledesma-Garcia J,
+Arriaga LG, Collins-Martinez VH, Guzman-Martinez C, et al.
+Electrochemical performance of a Sb-doped SnO2 support
+synthesized by coprecipitation for oxygen reactions. J Appl
+Electrochem 2015;45:1175 e85.
+[16] Gurrola MP, Gutierrez J, Rivas S, Guerra-Balcazar M,
+Ledesma-Garda J, Arriaga LG. Evaluation of the corrosion of
+Sb-doped SnO2 supports for electrolysis systems. Int J
+Hydrogen Energy 2014;39:16763 e70.
+[17] Min X, Shi Y, Lu Z, Shen L, Ogundipe TO, Gupta P, et al. High
+performance and cost-effective supported IrOx catalyst for
+proton exchange membrane water electrolysis. Electrochim
+Acta 2021:385 .
+[18] Cho Y-B, Yu A, Lee C, Kim MH, Lee Y. Fundamental study of
+facile and stable hydrogen evolution reaction at electrospun
+Ir and Ru mixed oxide nanoﬁbers. ACS Appl Mater Interfaces
+2018;10:541e9.
+[19] Owe L-E, Tsypkin M, Wallwork KS, Haverkamp RG, Sunde S.
+Iridium-ruthenium single phase mixed oxides for oxygen
+evolution: composition dependence of electrocatalytic
+activity. Electrochim Acta 2012;70:158 e64.
+[20] Ravichandran S, Bhuvanendran N, Xu Q, Maiyalagan T,
+Xing L, Su HE. Ordered mesoporous Pt-Ru-Ir nanostructures
+as superior bifunctional electrocatalyst for oxygen
+reduction/oxygen evolution reactions. J Colloid Interface Sci
+2022;608:207e18.
+[21] Martinez-Septimo A, Valenzuela MA, Del Angel P, de
+Gonzalez-Huerta GR. IrRuOx/TiO2 a stable electrocatalyst for
+the oxygen evolution reaction in acidic media. Int J Hydrogen
+Energy 2021;46:25918 e28.
+[22] Liu B, Wang S, Wang CY, Chen YQ, Ma BZ, Zhang JL. Surface
+morphology and electrochemical properties of RuO2-doped
+Ti/IrO2-ZrO2 anodes for oxygen evolution reaction. J Alloys
+Compd 2019;778:593 e602.
+[23] Jiang Y, Mao YN, Jiang YM, Liu H, Shen W, Li M, et al. Atomic
+equidistribution enhanced RuIr electrocatalysts for overall
+water splitting in the whole pH range. Chem Eng J 2022:450 .
+[24] Yin S, Wang Z, Qian X, Yang D, Xu Y, Li X, et al. PtM (M ¼ Co,
+Ni) mesoporous nanotubes as bifunctional electrocatalysts
+for oxygen reduction and methanol oxidation. ACS
+Sustainable Chem Eng 2019;7:7960 e8.
+[25] Alia SM, Shulda S, Ngo C, Pylypenko S, Pivovar BS. Iridium-
+based nanowires as highly active, oxygen evolution reaction
+electrocatalysts. ACS Catal 2018;8:2111 e20.
+[26] Xu S, Chen S, Tian L, Xia Q, Hu W. Selective-leaching method
+to fabricate an Ir surface-enriched Ir-Ni oxide electrocatalyst
+for water oxidation. J Solid State Electrochem
+2016;20:1961e70.
+[27] Bernsmeier D, Bernicke M, Schmack R, Sachse R, Paul B,
+Bergmann A, et al. Oxygen evolution catalysts based on Ir-Ti
+mixed oxides with templated mesopore structure: impact of
+Ir on activity and conductivity. ChemSusChem
+2018;11:2367e74.
+[28] Osman JR, Crayston JA, Pratt A, Richens DT. Sol-gel
+processing of IrO2-TiO2 mixed metal oxides based on a
+hexachloroiridate precursor. J Sol Gel Sci Technol
+2007;44:219e25.
+[29] Profeti D, Lassali TAF, Olivi P. Preparation of Ir0.3Sn(0.7-x)
+TixO2 electrodes by the polymeric precursor method:
+characterization and lifetime study. J Appl Electrochem
+2006;36:883e8.
+[30] Ferro S, Rosestolato D, Martinez-Huitle CA, De Battisti A. On
+the oxygen evolution reaction at IrO2-SnO2 mixed-oxide
+electrodes. Electrochim Acta 2014;146:257 e61.
+[31] Lu W, Yuan P, Wei F, Cheng K, Li W, Zhou Y, et al. Porous Ir-
+Sn binary oxide nanorod assembly as an efﬁcient
+electrocatalyst for water oxidation. Int J Electrochem Sci
+2018;13:3235e45.
+[32] Li G, Yu H, Wang X, Yang D, Li Y, Shao Z, et al. Triblock
+polymer mediated synthesis of Ir-Sn oxide electrocatalysts
+for oxygen evolution reaction. J Power Sources
+2014;249:175e84.
+[33] Zhang J-J, Hu J-M, Zhang J-Q, Cao C-N. IrO2-SiO2 binary oxide
+ﬁlms: geometric or kinetic interpretation of the improved
+electrocatalytic activity for the oxygen evolution reaction. Int
+J Hydrogen Energy 2011;36:5218 e26.
+[34] Wang X-M, Hu J-M, Zhang J-Q. IrO2-SiO2 binary oxide ﬁlms:
+preparation, physiochemical characterization and their
+electrochemical properties. Electrochim Acta
+2010;55:4587e93.
+[35] Yan Z, Zhao Y, Zhang Z, Li G, Li H, Wang J, et al. A study on
+the performance of IrO2-Ta2O5 coated anodes with surface
+treated Ti substrates. Electrochim Acta 2015;157:345 e50.
+[36] Hu JM, Zhang JQ, Meng HM, Cao CN. Microstructure,
+electrochemical surface and electrocatalytic properties of
+IrO2þTa2O5 oxide electrodes. J Mater Sci 2003;38:705 e12.
+[37] Godinez-Salomon F, Albiter L, Alia SM, Pivovar BS, Camacho-
+Forero LE, Balbuena PB, et al. Self-Supported hydrous
+iridium-nickel oxide two-dimensional nanoframes for high
+activity oxygen evolution electrocatalysts. ACS Catal
+2018;8:10498e520.
+[38] Reier T, Pawolek Z, Cherevko S, Bruns M, Jones T,
+Teschner D, et al. Molecular insight in structure and activity
+of highly efﬁcient, low-Ir Ir-Ni oxide catalysts for
+electrochemical water splitting (OER). J Am Chem Soc
+2015;137:13031e40.
+[39] Zhang Y, Wu C, Jiang H, Lin Y, Liu H, He Q, et al. Atomic
+iridium incorporated in cobalt hydroxide for efﬁcient oxygen
+evolution catalysis in neutral electrolyte. Adv Mater 2018;30 .
+[40] Yu A, Lee C, Kim MH, Lee Y. Nanotubular iridium-cobalt
+mixed oxide crystalline architectures inherited from cobalt
+oxide for highly efﬁcient oxygen evolution reaction catalysis.
+ACS Appl Mater Interfaces 2017;9:35057 e66.
+[41] Ma XP, Deng LL, Lu MT, He Y, Zou S, Xin Y. Heterostructure of
+core-shell IrCo@IrCoO (x) as efﬁcient and stable catalysts for
+oxygen evolution reaction. Nanotechnology 2022;33 .
+[42] Ghadge SD, Velikokhatnyi OI, Datta MK, Shanthi PM, Tan S,
+Damodaran K, et al. Experimental and theoretical validation
+of high efﬁciency and robust electrocatalytic response of
+one-dimensional (1D) (Mn,Ir)O-2:10F nanorods for the
+oxygen evolution reaction in PEM-based water electrolysis.
+ACS Catal 2019;9:2134 e57.
+[43] Chen YB, Sun YM, Wang MY, Wang JX, Li HY, Xi SB, et al.
+Lattice site-dependent metal leaching in perovskites toward
+a honeycomb-like water oxidation catalyst. Sci Adv 2021:7 .
+[44] Chen YB, Li HY, Wang JX, Du YH, Xi SB, Sun YM, et al.
+Exceptionally active iridium evolved from a pseudo-cubic
+perovskite for oxygen evolution in acid. Nat Commun
+2019;10.
+[45] Hong Nhan N, Oh H-S, Reier T, Willinger E, Willinger M-G,
+Petkov V, et al. Oxide-Supported IrNiOx core-shell particles
+international journal of hydrogen energy 48 (2023) 7549 e7558 7557
+
+--- page 10 ---
+as efﬁcient, cost-effective, and stable catalysts for
+electrochemical water splitting. Angewan Chem-Inter Edit
+2015;54:2975e9.
+[46] Nong HN, Gan L, Willinger E, Teschner D, Strasser P. IrOx
+core-shell nanocatalysts for cost- and energy-efﬁcient
+electrochemical water splitting. Chem Sci 2014;5:2955 e63.
+[47] Lee H, Kim JY, Lee S, Hong JA, Kim N, Baik J, et al.
+Comparative study of catalytic activities among transition
+metal-doped IrO2 nanoparticles. Sci Rep 2018;8 .
+[48] Lim J, Park D, Jeon SS, Roh C-W, Choi J, Yoon D, et al.
+Ultrathin IrO2 nanoneedles for electrochemical water
+oxidation. Adv Funct Mater 2018;28 .
+[49] Yang ER, Li GS, Zheng J, Fu CC, Zheng YL, Li LP. Kinetic
+control over YVO4:Eu3 þ nanoparticles for tailored structure
+and luminescence properties. J Phys Chem C
+2014;118:3820e7.
+[50] Tong WM, Li LP, Hu WB, Yan TJ, Li GS. Systematic control of
+monoclinic CdWO4 nanophase for optimum photocatalytic
+activity. J Phys Chem C 2010;114:1512 e9.
+[51] Reier T, Nong HN, Teschner D, Schloegl R, Strasser P.
+Electrocatalytic oxygen evolution reaction in acidic
+environments - reaction mechanisms and catalysts. Adv
+Energy Mater 2017;7 .
+[52] Cheng J, Yang J, Kitano S, Juhasz G, Higashi M, Sadakiyo M,
+et al. Impact of Ir-valence control and surface nanostructure
+on oxygen evolution reaction over a highly efﬁcient Ir-TiO2
+nanorod catalyst. ACS Catal 2019;9:6974 e86.
+[53] Andersen SM, Dhiman R, Skou E. X-ray photoelectron
+spectroscopy investigation on electrochemical degradation
+of proton exchange membrane fuel cell electrodes. J Power
+Sources 2015;282:87 e94.
+[54] Conde JJ, Chaparro AM, Ferreira-Aparicio P. Understanding
+the behavior of electrosprayed carbon black-naﬁon
+composite layers. Fuel Cell 2018;18:627 e39.
+[55] Lee WH, Yi J, Nong HN, Strasser P, Chae KH, Min BK, et al.
+Electroactivation-induced IrNi nanoparticles under different
+pH conditions for neutral water oxidation. Nanoscale
+2020;12:14903e10.
+[56] Spoeri C, Briois P, Hong Nhan N, Reier T, Billard A, Kuehl S,
+et al. Experimental activity descriptors for iridium-based
+catalysts for the electrochemical oxygen evolution reaction
+(OER). ACS Catal 2019;9:6653 e63.
+[57] Zaman WQ, Sun W, Tariq M, Zhou Z, Farooq U, Abbas Z, et al.
+Iridium substitution in nickel cobaltite renders high mass
+speciﬁc OER activity and durability in acidic media. Appl
+Catal B Environ 2019;244:295 e302.
+international journal of hydrogen energy 48 (2023) 7549 e75587558

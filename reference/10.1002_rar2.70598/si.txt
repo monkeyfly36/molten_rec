@@ -1,0 +1,161 @@
+
+--- page 1 ---
+Supporting information
+Synergistic cobalt and ytterbium co-doping enables robust and active
+IrRuOx for acidic oxygen evolution reaction
+Hang-Xing Ren1,2,3, Yue-Tao Sun2, Zhen Hao2,3, Shao-Bo Guo2,3, Xiao-Yu Meng2,3,
+Dong-Hui Feng2, Xuan Yang4, Chen-Fei Xu4, Xiao-Yang Wang4, Xin Liu5, Wen-Jiang
+Ding1
+1Center of Hydrogen Science, School of Materials Science and Engineering, Shanghai
+Jiao Tong University, Shanghai, China
+2Purification Equipment Research Institute of CSSC, Handan, China
+3PERIC Hydrogen Technologies Co., Ltd., Handan, China
+4State Key Laboratory of Precious Metal Functional Materials, School of Materials
+Science and Engineering, Tianjin University, Tianjin, China
+5State Key Laboratory of Engines, School of Mechanical Engineering, Tianjin
+University, Tianjin, China
+Correspondence: Hang-Xing Ren (renhx92@sjtu.edu.cn) | Xiao-Yang Wang
+(xywang53@tju.edu.cn) | Xin Liu (pdxinliu@tju.edu.cn) | Wen-Jiang Ding
+(wjding@sjtu.edu.cn)
+
+--- page 2 ---
+Experimental Section
+Chemicals
+Hexachloroiridium acid hydrate (H2IrCl6•xH2O, 99.9%), ruthenium chloride
+hydrate (RuCl3•xH2O, 99.9%), cobalt nitrate hexahydrate (Co(NO3)2 • 6H2O, 99%),
+ytterbium chloride (YbCl3, 99.9%), and sodium nitrate (NaNO3, 99%) were purchased
+from Aladdin Co., Ltd., China. Nafion solution (5 wt%, DuPont) and Nafion 115
+membrane (DuPont) were purchased from Suzhou Sinero technology Co. Ltd.
+Commercial Pt/C catalysts (60 wt%) and Commercial IrO2 were purchased from
+Johnson Matthey and Shanghai July Chemical Co., Ltd., respectively. Deionized water
+(DI, 18.2 MΩ cm at 25℃) was provided by the ultrapure water system (Milli-Q). All
+the chemicals were of analytical grade and used as received.
+Fig. S1 XPS survey spectra of IrRuCoYbOx and IrRuOx.
+
+--- page 3 ---
+Fig. S2 OER polarization curves (no iR correction) of IrRuCoYbOx, IrRuCoOx,
+IrRuYbOx, IrRuOx, and Com-IrO2.
+Fig. S3 EIS Nyquist plots of IrRuCoYbOx, IrRuCoOx, IrRuYbOx, IrRuOx, and Com-
+IrO2
+
+--- page 4 ---
+Fig. S4 CV curves recorded with (a) IrRuCoYbOx, (b) IrRuCoOx, (c) IrRuYbOx, (d)
+IrRuOx, and (e) Com-IrO2 in the potential region of 1.122-1.222 V vs. RHE at various
+scan rates.
+
+--- page 5 ---
+Fig. S5 Cdl plots of IrRuCoYbOx, IrRuCoOx, IrRuYbOx, IrRuOx, and Com-IrO2
+Table S1. Fitted EIS parameters derived from Fig. S3 for IrRuCoYbOx, IrRuCoOx,
+IrRuYbOx, IrRuOx, and Com-IrO2.
+Sample IrRuCoYbOx IrRuCoOx IrRuYbOx IrRuOx Com-IrO2
+Rs (ohm) 5.55 4.96 5.78 4.58 4.42
+Rct (ohm) 1.79 2.85 3.09 6.77 17.63
+
+--- page 6 ---
+Table S2. Comparison of OER performances in 0.5 M H2SO4 of IrRuCoYbOx with
+literature-reported Ir-based OER electrocatalysts.
+Electrocatalysts Electrolyte η @10 mAcm-2 (mV) Tafelslope (mVdec-1) References
+IrRuCoYbOx
+0.5 M H2SO4
+171 45.26 This work
+IrCAEN-1000-6 250 65.98 S1
+Ru0.9Ir0.1Ox 174 48 S2
+9R-BaIrO3 230 80 S3
+IrWB 291 78 S4
+AM-IrO2 230 53.8 S5
+Ir0.7Ru0.25Nb0.05O2 250 55.6 S6
+Ir-Ce SSO 238 65.9 S7
+RuIr-Co3O4 220 62.5 S8
+IrO2/S-450 276 46.52 S9
+H-IrOx FPs 262 55 S10
+Ru0.8Ir0.2Ox 189 57.1 S11
+IrO2/TSO 263 51 S12
+KIr4O8 266 48.2 S13
+Ir-Mn/TiO2 NWs 179 38.36 S14
+IrRuMnOx 200 44.26 S15
+IrO2-9La 245 58.1 S16
+Re0.1-IrO2 255 65.6 S17
+Ir-RuOx 240 45.16 S18
+Nd-IrO2 263 45.2 S19
+m-H 223 76.6 S20
+IrHfxOy 330 60 S21
+IrO2 NR 205 46.2 S22
+IrRuOx NMs 196 44.3 S23
+Ir/IrOx-SO3H 233 45.1 S24
+3R-IrO2 188 52 S25
+
+--- page 7 ---
+References
+[S1] Zhang, S. et al. Confined atom escape and nucleation delivering iridium-based
+nanoparticles with ultrahigh mass activity for acidic water oxidation. Adv.
+Energy Mater. 15, e03229 (2025).
+[S2] Xu, J. et al. Operando insights into bridging oxygen-driven RuOx lattice
+collapse and its mitigation strategy for durable industrial PEMWE, Angew.
+Chem. Int. Ed. 65, e20766 (2026).
+[S3] Li, N. et al. Identification of the active-layer structures for acidic oxygen
+evolution from 9R-BaIrO3 electrocatalyst with enhanced iridium mass activity.
+J. Am. Chem. Soc. 143, 18001-18009 (2021).
+[S4] Li, R. et al. IrW nanochannel support enabling ultrastable electrocatalytic
+oxygen evolution at 2 A cm-2 in acidic media. Nat. Commun. 12, 3540 (2021).
+[S5] Chong, L. et al. Synergistic Co-Ir/Ru composite electrocatalysts impart efficient
+and durable oxygen evolution catalysis in acid. Adv. Energy Mater. 13, 2302306
+(2023).
+[S6] Wang, H. et al. Stabilizing bulk lattice oxygen via the enhancement of Ir/Ru–
+O bonds for stable oxidation catalysts in acidic media. Appl. Catal. B Environ.
+371, 125219 (2025).
+[S7] Dong, Z. et al. Cerium dioxide as an electron buffer to stabilize iridium for
+efficient water electrolysis. Adv. Funct. Mater. 34, 2400809 (2024).
+[S8] Dajan, F. T. et al. Dual doping of ruthenium and iridium in octahedral sites of
+spinel Co3O4 nanoflowers for enhanced PEM water electrolysis. Small 21,
+e09147 (2025).
+[S9] Yang, C. et al. Sulfur-doped IrO2 enable pathway switch to lattice oxygen
+mechanism with enhanced stability for low iridium PEM water electrolysis. Adv.
+Mater. 37, 2507560 (2025).
+[S10] Xie, Z. et al. Honeycomb-structured IrOx foam platelets as the building block
+of anode catalyst layer in PEM water electrolyzer. Angew. Chem. Int. Ed. 64,
+e202415032 (2025).
+[S11] Yuan, Y. et al., Engineering high-density grain boundaries in Ru0.8Ir0.2Ox solid-
+solution nanosheets for efficient and durable OER electrocatalysis. Adv. Mater.
+37, 2501607 (2025).
+[S12] Li, H. et al. Ti-doped SnO2 supports IrO2 electrocatalysts for the oxygen
+
+--- page 8 ---
+evolution reaction (OER) in PEM water electrolysis. ACS Sustain. Chem. Eng.
+11, 1121-1132 (2023).
+[S13] Li, Z. et al. KIr4O8 nanowires with rich hydroxyl promote oxygen evolution
+reaction in proton exchange membrane water electrolyzer. Adv. Mater. 36,
+2402643 (2024).
+[S14] Duan, X. et al. Iridium- and oxophilic-manganese-doped TiO2 nanowires enable
+lattice oxygen activation and regeneration for efficient acidic water oxidation.
+Appl. Catal. B Environ. 393, 126793 (2026).
+[S15] Deng, R. et al. Rational design of β-MnO2 via Ir/Ru Co-substitution for
+enhanced oxygen evolution reaction in acidic media. ACS Catal. 15, 1782-1794
+(2025).
+[S16] Zhou, B. et al. Hydroxylation of IrO2 via La doping enhances oxygen evolution
+reaction performance for PEM water electrolysis. J. Pan, Chem. Eng. J. 521,
+166886 (2025).
+[S17] Huo, W. et al. Rhenium suppresses iridium (IV) oxide crystallization and enables
+efficient, stable electrochemical water oxidation. Small 19, 2207847 (2023).
+[S18] Qiu, C. et al. Low-iridium stabilized ruthenium oxide anode catalyst for durable
+proton-exchange membrane water electrolysis. Nat. Nanotechnol. 20, 1787-
+1795 (2025).
+[S19] Wang, Y. et al. High-performance low-iridium catalyst for water oxidation:
+Breaking long-ranged order of IrO2 by neodymium doping. Small 20, 2401964
+(2024).
+[S20] Xu, H. et al. Hydrogen bonds induced sabatier phenomenon for amorphous IrOx
+in acidic oxygen evolution reaction. ACS Nano 19, 27576-27586 (2025).
+[S21] Zhao, F. et al., Increasing iridium oxide activity for the oxygen evolution
+reaction with hafnium modification. J. Am. Chem. Soc. 143, 15616-15623
+(2021).
+[S22] Liao, F. et al. Iridium oxide nanoribbons with metastable monoclinic phase for
+highly efficient electrocatalytic oxygen evolution. Nat. Commun. 14, 1248
+(2023).
+[S23] Yu, G. et al. Constructing high coordination number of Ir-O-Ru bonds in IrRuOx
+nanomeshes for highly stable acidic oxygen evolution reaction. Nano Res. 17,
+5073-5079 (2024).
+[S24] Li, J. et al. Surface sulfonic-group bonded oxygen evolution catalyst for proton
+
+--- page 9 ---
+exchange membrane water electrolysis, Nat. Commun. 16, 9910 (2025).
+[S25] Fan, Z. et al. Extraordinary acidic oxygen evolution on new phase 3R-iridium
+oxide. Joule 5, 1-14 (2021).

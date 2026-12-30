@@ -1,0 +1,806 @@
+
+--- page 1 ---
+Supplementary Materials 
+Experimental Section 
+Chemicals and materials 
+All the reagents and solvents were commercially available as analytical grade 
+without further purification. HCl (37wt .%), H2SO4 (98%), NaNO3, NaCl, ethanol, 
+isopropanol, and aceton e were purchased from Sinopharm Chemical Reagent. 
+RuCl3‧xH2O was purchased from J&K Scientific. NH 4OH, Zr(NO3)4‧5H2O, and citric 
+acid were purchased from Macklin. Nafion (5wt.%) was purchased from 3A Materials. 
+Carbon paper (CP GDL) and Platinized Ti foam (Pt/Ti GDL) were purchased from 
+Suzhou Sinero Technology Co., Ltd. The ultrapure water (>  18.0 MΩ cm resistivity) 
+used during all the experiments was purified with a Millipore system. 
+Synthesis of MS-ZrRuO2, MS-RuO2, and ZrRuOX electrocatalysts 
+The citric acid (0.125 mmol) was prepared in water (30 mL) and ethanol (50 mL) 
+after sonication for 1 h. The 0.27 mmol RuCl 3‧xH2O and 0.03 mmol Zr(NO3)4‧5H2O 
+were added to the above solution under dropwise addition with stirring in an ice bath. 
+After stirring for 2 h, NH 4OH (25–30wt.%) was added dropwise into the reaction 
+solution to adjust the pH to around 6–7. After stirring for 4 h, the reaction solution bottle 
+was dried in a vacuum oven at 60 °C for 24 h. This precursor was pyrolyzed in a muffle 
+furnace with 5 g of molten salt (92wt.% NaNO3 and 8wt.% NaCl) at 350 °C for 2 h 
+(temperature rising rate, 10 °C/min) in air and naturally cooled. Finally, the molten salt 
+was removed by using a 0.5 M HCl solution (for 1 h), and the catalysts were washed 
+with enough water to obtain the MS-ZrRuO2 nanocatalysts. The ZrRuOX nanocatalysts 
+
+--- page 2 ---
+were obtained without molten salt. Without Zr(NO3)4‧5H2O, MS-RuO2 nanocatalysts 
+were prepared using a similar process.  And the MS(KNO 3-NaCl)-ZrRuO2 was 
+pyrolyzed in a muffle furnace with 5 g of molten salt (92wt.% KNO3 and 8wt.% NaCl) 
+at 350 °C for 2 h. 
+Electrochemical measurements 
+To prepare all MS-ZrRuO2 electrodes, the catalyst ink was prepared by suspending 
+5 mg of catalyst powder in a 1 mL solution consisting of 50 μL of 5wt.% Nafion (117 
+solutions, 3A Materials), 250 μL of ethanol, and 710 μL of distilled water. 400 μL of 
+ink was carefully distributed dropwise on the surface of CP (1 cm 2) and dried in the 
+vacuum oven at 60 °C. Electrochemical measurements were performed in a standard 
+three-electrode system (CHI 760F, USA) consisting of an MS-ZrRuO2 catalyst on CP 
+as a working electrode (2 mg cm −2), a Pt mesh counter electrode, and a Hg/Hg 2SO4 
+reference electrode. All potentials reported in our work are referenced to a reversible 
+hydrogen electrode (RHE) via the Nernst equation ( Eq. (S1)). The linear sweep 
+voltammetry curves were recorded at a scan rate of 5 mV s−1 in freshly prepared 0.5 M 
+H2SO4 (20 mL, pH ≈ 0, measured by the pH meter).  
+ERHE = EHg/Hg2SO4+0.059pH+EHg/Hg2SO4θ  (S1) 
+where ERHE is the converted potential vs. RHE, EHg/Hg2SO4 is the experimentally 
+measured potential against the Hg/Hg 2SO4 reference electrode, and EθHg/Hg2SO4 is the 
+standard potential of Hg/Hg2SO4 at 25 °C (0.652 V). 
+Before recording the electroactivity in 0.5 M H2SO4, the catalysts were activated 
+by 10 cycles of CV scans in a particular region (0.5 –0.9 V vs. Hg/Hg2SO4). To study 
+
+--- page 3 ---
+the OER electrocatalytic activity under acidic conditions, the polarization curves were 
+recorded from 0.5 to 0.9 V (vs. Hg/Hg2SO4) at a positive scan (scan rate of 5 mV/s) to 
+avoid the non -faradaic capacitance/current contribution. All electrochemical 
+characterizations were repeated at least 3 times for accuracy, with an error of less than 
+±5%. All the potentials during LSV measurements were automatically iR-corrected for 
+the ohmic resistance of the solution unless specified (90%). Chronopotentiometric (V-
+t) measurements were carried out on CP or Pt/Ti GDL at a constant current density in 
+the 0.5 M H2SO4 solution. In situ electrochemical impedance spectroscopy (In situ EIS) 
+was carried out on a CorrTest electrochemical workstation in a frequency range from 
+100 kHz to 0.01 Hz and a potential range from 1.0 to 1.6 V vs. RHE. Then, the 
+simulation and analysis of EIS data were carried out using ZView3 software and 
+DRTtools, ensuring the error was less than 10 −4. The electrochemical double -layer 
+capacitance (Cdl) of every electrocatalyst was assessed using cyclic voltammetry in a 
+non-Faradaic region (0–0.1 V vs. Hg/Hg2SO4) at scan rates of 10, 20, 30, 40, 50, and 
+60 mV s−1.  
+The electrochemical active surface area (ECSA) was obtained from the following 
+equation: 
+ECSA = Cdl/CS×S (S2) 
+where Cdl was determined by taking the slope of half the current differences that were 
+plotted as a function of the scan rate in a CV experiment. CS and S are the general 
+surface specific capacitance (0.040 mF cm−2) and geometric surface area of the working 
+electrode (1 cm2), respectively. The LSV curves normalized to ECSA were calculated 
+
+--- page 4 ---
+by dividing the LSV curves by the ECSA values. 
+The Tafel slope was calculated by the equation: 
+η = a+blogj (S3) 
+where η, a, b, and j represent the overpotential, the intercept, the Tafel slope, and the 
+geometric current density, respectively. 
+The mass activity (MA) was calculated using the following equation: 
+MA = (j×A)/mRu (S4) 
+where j (A cm−2) represents the current density collected at an overpotential of 250 mV; 
+A is the geometric area (1 cm 2), and mRu is the loading mass of Ru metal onto the 
+working electrode. 
+The turnover frequency (TOF) is generally considered to represent the intrinsic 
+catalytic activity of catalysts. In this work, the TOF (s −1) was calculated from the 
+following equation: 
+TOF = (j×A)/(4×F×nRu) (S5) 
+where j (A cm−2) represents the current density collected at an overpotential of 250 mV; 
+A is the geometric surface area of the working electrode (1 cm 2); F is the Faraday 
+constant (96485 C mol−1); nRu (mol) is the number of moles of Ru atoms, and 4 refers 
+to the number of electrons involved in OER. 
+PEMWE performance measurement 
+The activity and stability of the PEM water electrolyzer assembled with our 
+catalysts were measured under harsh conditions (80 °C). Specifically, the as-prepared 
+fresh MS-ZrRuO2 (4 mg cm−2) and commercial Pt/C (40%) (2 mg cm−2) were used as 
+
+--- page 5 ---
+anode and cathode catalysts of PEMWE, respectively. The N212 membrane (DuPont, 
+~50 μm) was successively treated with 3wt.% H2O2, deionized water, and 0.5 M H2SO4 
+at 80 °C for 1 h. Then, the treated N212 membrane was rinsed with deionized water. 
+Carbon paper (CP) was used as the cathode gas diffusion layer (GDL). The catalyst ink 
+for the cathode was prepared by ultrasonically mixing the catalyst (2 mg), Nafion 
+(DuPont, 5%, 0.25 mL), isopropanol (2 mL), and distilled water (0.25 mL). The 
+prepared cathode catalyst ink was sprayed onto N212 (surface area of 1 cm × 1 cm) at 
+50 °C. The catalyst-loaded PEM and CP were hot-pressed (10 psi, 120 °C, 3 min). Then, 
+our anode and CP/cathode on PEM were sandwiched between two bipolar plates to 
+complete the PEM electrolyzer (torque of 3 Nm). The PEM electrolyzers were tested 
+with distilled water (80 °C) feeding, which was circulated to the anode by a peristaltic 
+pump at a flow rate of 2 5 mL min−1. The polarization curve of the PEMWE was 
+collected at the cell voltage of 1.2–2.7 V (PWR401L, KIKUSUI, Japan), and stability 
+was tested by chronopotentiometry. 
+Material characterizations 
+Transmission electron microscope (TEM), aberration -corrected high-angle 
+annular dark -field scanning TEM (HAADF -STEM), and energy-dispersive 
+spectrometer (EDX) elemental mapping images were recorded on an FEI Spectra 
+aberration-corrected TEM at 300 kV and a Talos F200X TEM at 200 kV. The analyzed 
+samples were dispersed in ethanol, followed by the addition of a few drops onto lacey 
+carbon films supported on copper grids. The X -ray diffraction (XRD) spectra w ere 
+obtained with a Bruker D8 Advance X-ray Diffractometer applying Cu Kα radiation 
+
+--- page 6 ---
+from 10° to 80°. Raman spectra were measured using a HORIBA Raman spectrometer 
+at a 473 nm laser excitation wavelength. The surface elemental composition and 
+chemical bonding states of the products were studied with an X -ray photoelectron 
+spectrometer (XPS, Nexsa) with Al Kα radiation (λ = 8.34 A) as the excitation source. 
+All the XPS spectra were calibrated by shifting the detected carbon C 1s peak to 284.8 
+eV. ICP-OES was measured on a 5110 ICP-OES (Varian, US) for samples after dilution 
+with 1 mL of electrolytes using 0.5 M H 2SO4 (5 mL total) at regular intervals when 
+measuring in the cell at a current density of 10 mA cm −2. The in-situ attenuated total 
+reflection surface-enhanced infrared absorption spectroscopy (ATR -SEIRAS) was 
+conducted in this study. 
+In-situ differential electrochemical mass spectroscopy (DEMS) measurement 
+DEMS (Shanghai Pro -tech Limited Company, PM -DEMS) measurement was 
+conducted using the isotope 18O-labelling method. A Hg/Hg2SO4 electrode and a Pt wire 
+were used as the reference electrode and counter electrode, respectively. In this method, 
+the catalysts were first labeled by performing 5 CV cycles at a scan rate of 5 mV s−1 in 
+0.5 M H2SO4 (H218O) solution. Afterwards, the catalysts were rinsed with 0.5 M H2SO4 
+H216O solution to remove any 18O adsorbed on the surface. Finally, CV cycles were 
+performed in 0.5 M H2SO4/H216O solution at a scan rate of 5 mV s−1 within the potential 
+range (0.5–0.9 V vs. Hg/Hg2SO4), and the gas products generated during the reaction 
+were tested by real-time mass spectroscopy. 
+X-ray absorption spectroscopy 
+Ru and Zr K-edge X-ray absorption spectra for ZrRuO 2, X-ray absorption near-
+
+--- page 7 ---
+edge structure (XANES) and extended X-ray absorption fine structure (EXAFS), were 
+collected on the BL10C beamline (using a multiple-wiggler as a photon source) at the 
+Pohang light source (PLS-II) with top-up mode operation under a ring current of 300 
+mA at 3.0 GeV. The monochromatic X -ray beam could be obtained using a liquid-
+nitrogen-cooled Si (111) double crystal monochromator (Bruker ASC). For Ru and Zr 
+K-edge XAFS measurements, X-ray absorption spectroscopic data were recorded in a 
+transmittance mode using ionization chambers (IC SPEC, Oxford Ltd.) as photon 
+detectors. Energy calibration was simultaneously carried out for each measurement 
+with reference Ru and Zr foils placed in front of the third ion chamber. 
+XAFS data analysis 
+The XAFS data analysis was performed through the standard XAFS procedure [1–
+4]. Using the AUTOBK module in the UWXAFS package [5], the k3-weighted Ru K-
+edge EXAFS spectra, k3χ(k), have been obtained through background removal and 
+normalization processes. The k3χ(k) spectra have been Fourier-transformed (FT) in the 
+k ranges between 3.0 and 14.0 Å −1. The experimental FT spectra have been inversely 
+Fourier-transformed with the Hanning window function in the r-space range between 
+1.0 and 3.8 Å. To determine the EXAFS structural parameters for the first four bond 
+pairs in the r-space range, the non-linear curve-fitting process has been carried out by 
+using the single-scattering model. Theoretical single-scattering paths of each shell 
+around the central Ru element have been calculated with the FEFF9 code [6] under the 
+space group P42/mnm for the tetragonal RuO2 model (unit cell: a = 4.48 Å, c = 3.11 Å). 
+In the EXAFS curve fitting process with the FEFFIT module, the total amplitude 
+
+--- page 8 ---
+reduction factor, S02, was fixed to 0.83 for the Ru K-edge XAFS, which was obtained 
+after EXAFS fitting for the metallic Ru phase. The EXAFS structural parameters, 
+interatomic distance (r), coordination numbers (N), and Debye-Waller factor (σ2), have 
+been determined within the allowed R-factor value, which is a measure of the quality 
+of the fit with {Re Δχk2+ImΔχk2}/{Re(χkdata)2+Im(χkdata)2}, where χ(k) is the EXAFS 
+function and Δχ(k) means χ(k)data − χ(k)best-fitted. 
+Calculation methods 
+We have employed first-principles [7,8] to perform density functional theory (DFT) 
+calculations within the generalized gradient approximation (GGA) using the Perdew -
+Burke-Ernzerhof (PBE) [9] formulation. We have chosen the projected augmented 
+wave (PAW) potentials [10,11] to describe the ionic cores and take valence electrons 
+into account using a plane-wave basis set with a kinetic energy cutoff of 500 eV. The 
+GGA+U method was adopted in our calculations. The value of the effective Hubbard 
+U was set to 5.0 eV for Ru. Partial occupancies of the Kohn-Sham orbitals were allowed 
+using the Gaussian smearing method with a width of 0.05 eV. The electronic energy 
+was considered self-consistent when the energy change was smaller than 10 −5 eV. A 
+geometry optimization was considered convergent when the energy change was smaller 
+than 0.05 eV Å −1. The Brillouin zone integration was performed using 2 × 2  ×1 
+Monkhorst-Pack k-point sampling for a structure. Finally, the adsorption energies (Eads) 
+were calculated as Eads = Ead/sub−Ead−Esub, where Ead/sub, Ead, and Esub are the total 
+energies of the optimized adsorbate/substrate system, the adsorbate in the structure, and 
+the clean substrate, respectively. The free energy was calculated using the equation: 
+
+--- page 9 ---
+G = Eads+ZPE-TS (S6) 
+where G, Eads, ZPE, and TS are the free energy, total energy from DFT calculations, 
+zero-point energy and entropic contributions, respectively, where T is set to 300 K. 
+ 
+
+--- page 10 ---
+ 
+Fig. S1. Schematic illustration for the synthesis process of MS-ZrRuO2 catalysts. 
+ 
+
+
+--- page 11 ---
+ 
+Fig. S2. Classic schematic illustration of the LaMer model for the formation of particles, 
+reproduced from the literature. The curve depicts the given reactive monomer 
+concentration as a function of reaction time. Cs denotes the maximum soluble 
+(saturation) concentration. In virtue of the nucleation barrier, Cmin denotes the 
+theoretical minimum supersaturation for nucleation, and Cmax denotes the theoretical 
+maximum supersaturation concentration required for nucleation. The whole reaction 
+can be divided into three stages. Stage I: The input precursors (such as ruthenium 
+complexes) are converted to reactive monomers (such as Ru 3+). Stage II: When the 
+concentration of the reactive monomer reaches Cmax, instantaneous nucleation occurs, 
+causing a sharp concentration decrease. In molten salt, NO3− induces a burst nucleation 
+process and rapidly consumes supersaturated Ru3+. Stage III: The nuclei further grow 
+with diffusion control. The residual monomers above the saturation level gradually 
+deposit onto the as-generated nuclei, whereas Ostwald ripening and particle collision-
+coalescence lead to a broadened size distribution. 
+ 
+
+
+--- page 12 ---
+ 
+Fig. S3. (a) DTG of the precursor. (b) XRD patterns of MS-ZrRuO2 and MS(KNO3-
+NaCl)-ZrRuO2. (c) HRTEM image of MS(KNO 3-NaCl)-ZrRuO2. (d) STEM-EDX 
+mapping images of MS(KNO3-NaCl)-ZrRuO2. 
+ 
+
+
+--- page 13 ---
+ 
+Fig. S4. (a and b) HRTEM images of MS-ZrRuO2; the inset in (a) is selected area 
+electron diffraction (SAED), and the inset in (b) is the MS-ZrRuO2 nanoparticle size 
+distribution. (c) The elemental relative content of MS-ZrRuO2 based on EDX mapping. 
+ 
+
+
+--- page 14 ---
+ 
+Fig. S5. (a and b) HRTEM images of MS-RuO2; the inset in (a) is selected area electron 
+diffraction (SAED), and the inset in (b) is the MS-ZrRuO2 nanoparticle size distribution. 
+(c) STEM-EDX mapping images of MS-RuO2. (d) The elemental relative content of 
+MS-ZrRuO2 based on EDX mapping.  (e and f) HRTEM images of MS-RuO2 
+corresponding to the dashed area in Fig . 2(b) and the corresponding GPA image for 
+strain(εxy). 
+ 
+
+
+--- page 15 ---
+ 
+Fig. S6. (a) HRTEM image of ZrRuOX, and the inset is selected area electron diffraction 
+(SAED). (b) The elemental relative content of ZrRuO X based on EDX mapping. (c) 
+STEM-EDX mapping images of ZrRuOX. 
+ 
+
+
+--- page 16 ---
+ 
+Fig. S7. The XPS survey spectra of MS-ZrRuO2 and MS-RuO2. 
+ 
+
+
+--- page 17 ---
+ 
+Fig. S8. Ru oxidation states of ZrRuO X, MS-ZrRuO2, and MS-RuO2 estimated from 
+energy shifts (ΔE), using Ru foil (0) and RuO2 (+4) as reference standards. The dashed 
+line represents the linear calibration. 
+ 
+
+
+--- page 18 ---
+ 
+Fig. S9. (a–c) Ru K-edge EXAFS curves of MS-ZrRuO2, MS-RuO2, and ZrRuOX in k-
+space, respectively. 
+ 
+
+
+--- page 19 ---
+ 
+Fig. S10. Zr K-edge EXAFS spectra of MS-ZrRuO2 and ZrRuOX catalysts with Zr foil 
+and ZrO2 as references. 
+ 
+
+
+--- page 20 ---
+ 
+Fig. S11. Zr K -edge EXAFS curve s of MS -ZrRuO2 and ZrRuO X in k-space, 
+respectively. 
+ 
+
+
+--- page 21 ---
+ 
+Fig. S12. (a) Comparison of the effects of different calcination temperature s on the 
+activity. (b) Comparison of the effects of different Zr/Ru ratios on the activity.  
+ 
+ 
+Fig. S13. Overpotentials of MS-ZrRuO2, MS-RuO2, and Com-RuO2 at 10 mA cm−2. 
+ 
+
+
+--- page 22 ---
+ 
+Fig. S14. (a–d) CV curves (0–0.1 V vs. Hg/Hg2SO4) of all catalysts obtained at various 
+scan rates in 0.5 M H2SO4 electrolyte. 
+ 
+
+
+--- page 23 ---
+ 
+Fig. S15. ECSA-normalized LSV curves of all catalysts. 
+ 
+
+
+--- page 24 ---
+ 
+Fig. S16. CV curves (0.2–1.4 V vs. RHE) of MS-ZrRuO2 and MS-RuO2 obtained at 2 
+mV s−1 in 0.5 M H2SO4 electrolyte.  
+ 
+
+
+--- page 25 ---
+ 
+Fig. S17. (a and b) HRTEM images of MS-ZrRuO2 after 100 h CP test; the inset in (a) 
+shows the corresponding selected area electron diffraction (SAED). (c–f) STEM-EDX 
+mapping images of MS-ZrRuO2 after 100 h CP test. 
+ 
+
+
+--- page 26 ---
+ 
+Fig. S18. Chronopotentiometry curve of MS-ZrRuO2 anode-based electrolyzers at a 
+current density of 0.15 A cm−2. 
+ 
+
+
+--- page 27 ---
+ 
+Fig. S19. STEM-EDX mapping images of MS-ZrRuO2 after the OER reaction. 
+ 
+
+
+--- page 28 ---
+ 
+Fig. S20. (a) HRTEM image of MS -RuO2 after 40 CV cycl es. (b–d) STEM-EDX 
+mapping images of MS-RuO2 after the OER reaction. 
+ 
+
+
+--- page 29 ---
+ 
+Fig. S21. (a) HRTEM image of ZrRuO X after 40 CV cycl es. (b–e) STEM-EDX 
+mapping images of ZrRuOX after the OER reaction. 
+ 
+
+
+--- page 30 ---
+ 
+Fig. S22. (a–c) HRTEM images of MS -ZrRuO2 after 40 CV cycl es and the 
+corresponding GPA image for strain(εxy). (d–f) HRTEM images of MS-RuO2 after 40 
+CV cycles, corresponding to the dashed area in (d), and the corresponding GPA image 
+for strain(εxy). 
+ 
+
+
+--- page 31 ---
+ 
+Fig. S23. (a and b) Zr 3d XPS spectra of MS-ZrRuO2 and ZrRuOX samples before and 
+after 40 CV cycles. (c and d) Ru 3p and O 1s XPS spectra of the MS-RuO2 sample 
+before and after 40 CV cycles. 
+ 
+
+
+--- page 32 ---
+ 
+Fig. S24. (a) O 1s XPS spectra of the ZrRuOX sample before and after 40 CV cycles. 
+(b) The corresponding ZrRuOX undergoing dissolution.  
+ 
+
+
+--- page 33 ---
+ 
+Fig. S25. (a) Ru K-edge best-fitting EXAFS and FT-EXAFS (amplitude and real part) 
+curves of MS-ZrRuO2 and MS-RuO2 before and after 40 CV cycl es in k-space, 
+respectively. (b) Space group P42/mnm for the tetragonal RuO2 model (unit cell: a = 
+4.48 Å, c = 3.11 Å). 
+ 
+
+
+--- page 34 ---
+ 
+Fig. S26. (a and b) The Ru K-edge XANES of MS-RuO2 and ZrRuOX catalysts before 
+and after 40 CV cycles. 
+ 
+
+
+--- page 35 ---
+ 
+Fig. S27. (a and b) The Zr K-edge XANES and EXAFS of MS-ZrRuO2 and ZrRuOX 
+catalysts before and after 40 CV cycl es. (c and d) Zr K-edge EXAFS curves of MS-
+ZrRuO2 and ZrRuOX before and after 40 CV cycles in k-space, respectively. 
+ 
+
+
+--- page 36 ---
+ 
+Fig. S28. (a and b) DEMS signals of O2 products for MS-ZrRuO2 and MS-RuO2 in 0.5 
+M H2SO4 H218O electrolyte. 
+ 
+
+
+--- page 37 ---
+ 
+Fig. S29. DEMS signals of 34O2/32O2 products for MS-ZrRuO2 and MS-RuO2 in 0.5 M 
+H2SO4. 
+ 
+
+
+--- page 38 ---
+ 
+Fig. S30. (a and b) In situ EIS spectra measured on MS -ZrRuO2 and MS-RuO2 
+electrodes from 1.00 to 1.60 V vs. RHE with a 50 mV amplitude in 0.5 M H2SO4.  
+ 
+
+
+--- page 39 ---
+ 
+Fig. S31. (a) In situ EIS spectra simulated on the MS-RuO2 electrode from 1.00 to 1.60 
+V(vs. RHE with a 50 mV amplitude in 0.5 M H2SO4. (b) Bode plots on the MS-RuO2 
+electrode measured from 1.10 to 1.60 V vs. RHE with an amplitude of 100 mV in 0.5 
+M H2SO4. (c) The distribution of relaxation times (DRT) analysis from 1.00 to 1.60 V 
+vs. RHE with a 50 mV amplitude in 0.5 M H2SO4.  
+ 
+
+
+--- page 40 ---
+ 
+Fig. S32. (a and b) Structures of MS-ZrRuO2 and MS-RuO2. 
+ 
+
+
+--- page 41 ---
+ 
+Fig. S33. (a and b) The structures of H2O adsorption on MS-RuO2 and MS-ZrRuO2. 
+ 
+
+
+--- page 42 ---
+ 
+Fig. S34. (a) Schematic of the AEM pathway on the MS-ZrRuO2 surface. (b) Schematic 
+of the AEM pathway on the MS-RuO2 surface. 
+ 
+
+
+--- page 43 ---
+ 
+Fig. S35. (a) Schematic of the LOM pathway on the MS-ZrRuO2 surface. (b) Schematic 
+of the LOM pathway on the MS-RuO2 surface. 
+ 
+
+
+--- page 44 ---
+ 
+Fig. S36. Calculated LOM and AEM mechanism energy barrier diagrams on the MS-
+RuO2 configuration. 
+ 
+
+
+--- page 45 ---
+ 
+Fig. S37. Comparison of the energy barriers formed at the corresponding step in the 
+AEM pathway on MS-RuO2 and MS-RuO2. 
+ 
+
+
+--- page 46 ---
+ 
+Fig. S38. (a and b) DOS plots for MS-ZrRuO2 and MS-RuO2. 
+ 
+
+
+--- page 47 ---
+Table S1 
+The elemental relative content of MS-ZrRuO2 based on EDX mapping and XPS (at.%). 
+Samples Ru Zr O 
+TEM-EDX 26.47 3.28 70.25 
+XPS 25.34 3.35 71.31 
+ 
+
+--- page 48 ---
+Table S2 
+Structural parameters calculated from the EXAFS curve-fitting process for Ru K-edge 
+k3-weighted EXAFS spectra. 
+Sample Path 
+Energy 
+shift (eV) 
+Coordination 
+number 
+Interatomic 
+distance (Å) 
+Debye-
+Waller factor 
+(10−3 Å2) 
+Goodness of fit 
+(r-factor )** 
+MS-
+ZrRuO2 
+Before 
+OER 
+Ru-
+O1 
+7.33 
+(±1.47)* 
+5.98 (±0.26) 1.994 (±0.005) 
+2.72 
+(±0.32) 
+0.009 
+Ru-
+Ru 
+2.18 (±0.22) 3.141 (±0.008) 
+2.89 
+(±0.69) 
+Ru-
+O2 
+2.61 (±0.74) 3.392 (±0.017) 
+3.93 
+(±1.83) 
+Ru-
+Ru 
+6.93 (±0.75) 3.594 (±0.010) 
+5.04 
+(±0.65) 
+MS-
+ZrRuO2 
+After 
+OER 
+Ru-
+O1 
+2.30 
+(±1.38)* 
+5.98 (±0.26) 1.973 (±0.005) 
+2.44 
+(±0.28) 
+0.009 
+Ru-
+Ru 
+2.05 (±0.22) 3.119 (±0.007) 
+2.28 
+(±0.72) 
+Ru-
+O2 
+(fixed
+2.61 (±0.74) 3.392 (±0.017) 
+3.93 
+(±1.83) 
+
+--- page 49 ---
+) 
+Ru-
+Ru 
+7.57 (±0.54) 3.565 (±0.007) 
+4.26 
+(±0.58) 
+MS-
+RuO2 
+Before 
+OER 
+Ru-
+O1 
+2.39 
+(±1.79)* 
+6.08 (±0.33) 1.963 (±0.006) 
+2.89 
+(±0.36) 
+0.015 
+Ru-
+Ru 
+2.05 (±026) 3.107 (±0.009) 
+2.45 
+(±0.75) 
+Ru-
+O2 
+(fixed
+) 
+2.61 (±0.74) 3.392 (±0.017) 
+3.93 
+(±1.83) 
+Ru-
+Ru 
+7.54 (±0.75) 3.554 (±0.011) 
+4.97 
+(±0.85) 
+MS-
+RuO2 
+After 
+OER 
+Ru-
+O1 
+1.94 
+(±1.53)* 
+5.96 (±0.28) 1.961 (±0.005) 
+2.66 
+(±0.30) 
+0.011 
+Ru-
+Ru 
+2.05 (±0.22) 3.115 (±0.007) 
+2.25 
+(±0.63) 
+Ru-
+O2 
+(fixed
+) 
+2.61 (±0.74) 3.392 (±0.017) 
+3.93 
+(±1.83) 
+
+--- page 50 ---
+Ru-
+Ru 
+7.57 (±065) 3.561 (±0.009) 
+4.86 
+(±0.74) 
+ 
+* Each value in parentheses means the uncertainty obtained from the EXAFS fitting 
+process. 
+** R-factor value which is quality of the fit determined with 
+{ReΔχk2+ImΔχk2}/{Re(χkdata)2+Im(χkdata)2}, where χ(k) is the EXAFS function and Δχ(k) 
+means χ(k)data − χ(k)best-fitted.
+ 
+Table S3 
+Summary of OER performance of representative Ru-based and Ir-based electrocatalysts 
+reported in acidic electrolytes. 
+Electrocatalyst Electrolyte 
+Overpotential@10 mA cm−2 
+(mV) 
+Stability time 
+(h) 
+Ref. 
+MS-ZrRuO2 
+0.5 M 
+H2SO4 
+167 700 
+This 
+work 
+In0.17Ru0.83O2-350 
+0.5 M 
+H2SO4 
+177 20 [12] 
+Ag1/IrOX 
+0.5 M 
+H2SO4 
+224 50 [13] 
+Ru/Se-RuO2 
+0.5 M 
+H2SO4 
+190 24 [14] 
+
+--- page 51 ---
+Ru0.5Ir0.5O2 
+0.5 M 
+H2SO4 
+151 450 [15] 
+Ir-MoO3 
+0.5 M 
+H2SO4 
+156 48 [16] 
+3R-IrO2 
+0.5 M 
+H2SO4 
+188 500 [17] 
+Ir@Ni-NDC 
+0.5 M 
+H2SO4 
+219 35 [18] 
+Ir/Nb2O5−X 
+0.5 M 
+H2SO4 
+218 105 [19] 
+Ru0.85Zn0.15O2 
+0.5 M 
+H2SO4 
+190 50 [20] 
+Ru@V-RuO2/ 
+HMS 
+0.5 M 
+H2SO4 
+176 25 [21] 
+(Ru-W)OX 
+0.5 M 
+H2SO4 
+170 300 [22] 
+Ru(anc)-Co3O4 
+0.5 M 
+H2SO4 
+198 150 [23] 
+C-RuO2-RuSe-5 
+0.5 M 
+H2SO4 
+212 30 [24] 
+IrRu HNWs 
+0.5 M 
+H2SO4 
+215 200 [25] 
+
+--- page 52 ---
+Ru2(S3Se) 
+0.5 M 
+H2SO4 
+186 50 [26] 
+Ni-RuO2 
+0.1 M 
+HClO4 
+214 200 [27] 
+PtCo-RuO2/C 
+0.1 M 
+HClO4 
+212 100 [28] 
+IrOX/CeO2 
+0.5 M 
+H2SO4 
+220 300 [29] 
+ 
+ 
+
+--- page 53 ---
+Table S4 
+The fitting parameters of the in situ EIS data of MS-RuO2 anode-based electrolyzers. 
+Potential 
+(vs. RHE) 
+Rs (Ω) Q1 (F) Q1-n R1 (Ω) Q2 (F) Q2-n R2 (Ω) 
+1.00 2.795 0.1147 0.95818 3784 0.10845 0.71953 386.3 
+1.05 2.843 0.12255 0.95395 1839 0.13269 0.60113 25.57 
+1.10 2.675 0.16136 0.92086 1669 0.1459 0.52086 16.39 
+1.15 2.831 0.16249 0.94568 1427 0.16734 0.61753 4.584 
+1.20 2.912 0.18654 0.93577 848.9 0.17362 0.66897 3.684 
+1.25 2.914 0.18668 0.93921 736.2 0.18226 0.66925 3.622 
+1.30 2.914 0.18828 0.9404 567 0.19519 0.67375 3.424 
+1.35 2.89 0.19368 0.94828 117.1 0.21035 0.66274 3.238 
+1.40 2.874 0.19871 0.95625 7.342 0.24871 0.66728 3.197 
+1.45 2.69 0.20192 0.82245 0.70923 0.269 0.71412 3.069 
+1.50 2.783 0.207337 0.8367 0.60009 0.30118 0.8548 1.406 
+1.55 2.326 0.030294 0.77395 0.52176 0.15333 0.62171 1.033 
+1.60 2.336 0.028158 0.62107 0.15333 0.14972 0.76373 0.74624 
+
+--- page 54 ---
+ 
+Table S5 
+The fitting parameters of the in situ EIS data of MS-ZrRuO2 anode-based electrolyzers. 
+Potential 
+(vs. RHE) 
+Rs (Ω) Q1 (F) Q1-n R1 (Ω) Q2 (F) Q2-n R2 (Ω) 
+1.00 2.885 0.16344 0.9479 2014 0.1531 0.61474 38.13 
+1.05 2.872 0.18072 0.94407 1664 0.16468 0.63113 12.628 
+1.10 2.799 0.21328 0.94877 1467 0.18924 0.59174 3.609 
+1.15 2.932 0.24355 0.92395 1336 0.20254 0.6933 3.384 
+1.20 2.793 0.24158 0.94238 725 0.29849 0.58316 3.401 
+1.25 2.836 0.25282 0.93342 666.9 0.32282 0.6277 2.772 
+1.30 2.873 0.27302 0.93569 524.4 0.35257 0.65049 2.733 
+1.35 2.904 0.29004 0.94553 55.35 0.37645 0.67238 2.686 
+1.40 2.862 0.30219 0.94312 5.762 0.40846 0.66473 2.359 
+1.45 2.535 0.31157 0.91752 0.59956 0.41877 0.55568 2.132 
+1.50 2.558 0.33263 0.90203 0.52498 0.47633 0.62091 1.184 
+1.55 2.554 0.26095 0.91388 0.6656 0.10437 0.56045 0.68756 
+
+--- page 55 ---
+1.60 2.572 0.25862 0.87267 0.45109 0.074204 0.6155 0.53817 
+ 
+ 
+
+--- page 56 ---
+References 
+[1] J. Rehr, R. Albers, Rev. Mod. Phys. 72 (2000) 621–654. 
+[2] J. Rehr, R. Albers, Phys. Rev. B 41 (1990) 8139–8149. 
+[3] M. Newville, J. Synchrot. Radiat. 8 (2001) 96–100. 
+[4] B. Ravel, M. Newville, J. Synchrot. Radiat. 12 (2005) 537–541. 
+[5] E. Stern, M. Newville, B. Ravel, Physica B 208 (1995) 117–120. 
+[6] J. Rehr, J. Kas, F. Vila, Phys. Chem. Chem. Phys. 12 (2010) 5503–5513. 
+[7] G. Kresse, J. Furthmuller, Comput. Mater. Sci. 6 (1996) 15–50. 
+[8] G. Kresse, J. Furthmuller, Phys. Rev. B 54 (1996) 11169–11186. 
+[9] J. Perdew, K. Burke, M. Ernzerhof, Phys. Rev. Lett. 77 (1996) 3865–3868. 
+[10] G. Kresse, D. Joubert, Phys. Rev. B 59 (1999) 1758–1775. 
+[11] P. E. Blöchl, Phys. Rev. B 50 (1994) 17953–17979. 
+[12] S. Chen, C. Wang, F. Gao, J. Mater. Chem. A 10 (2022) 3722–3731. 
+[13] F. Zhang, C. Cheng, J. Wang, ACS Energy Lett. 6 (2021) 1588–1595. 
+[14] K. Huang, C. Lin, G. Yu, Adv. Funct. Mater. 33 (2023) 2211102. 
+[15] W. Zhu, X. Song, F. Liao, Nat. Commun. 14 (2023) 5365. 
+[16] X. Liu, S. Xi, H. Kim, Nat. Commun. 12 (2021) 5676. 
+[17] Z. Fan, Y. Ji, Q. Shao, Joule 5 (2021) 3221–3234. 
+[18] J. Yang, Y. Shen, Y. Sun, Angew. Chem. Int. Ed. 62 (2023) e202302220. 
+[19] Z. Shi, J. Li, J. Jiang, Angew. Chem. Int. Ed. 61 (2022) e202212341. 
+[20] L. Hou, Z. Li, H. Jang, Adv. Energy Mater. 13 (2023) 2300177. 
+[21] Y. Li, W. Wang, M. Cheng, Adv. Mater. 35 (2023) 2206351. 
+
+--- page 57 ---
+[22] L. Deng, S. Hung, Z. Lin, Adv. Mater. 35 (2023) 2305939. 
+[23] Y. Hao, S. Hung, W. Zeng, J. Am. Chem. Soc. 145 (2023) 23659–23669. 
+[24] J. Wang, C. Cheng, Q. Yuan, Chem 8 (2022) 1673–1687. 
+[25] L. Tao, F. Lv, D. Wang, Joule 8 (2024) 450–460. 
+[26] D. Chen, H. Zhao, R. Yu, Energy Environ. Sci. 17 (2024) 1885–1893. 
+[27] Z. Wu, F. Chen, B. Lie, Nat. Mater. 22 (2023) 100–108. 
+[28] H. Jin, S. Choi, G. Bang, Energy Environ. Sci. 15 (2022) 1119–1130. 
+[29] W. Gou, Z. Xia, X. Tan, Nano Energy 104 (2022) 107960.  

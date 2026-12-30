@@ -1,0 +1,701 @@
+
+--- page 1 ---
+Synthesis and characterization of electrocatalysts for the
+oxygen evolution in PEM water electrolysis
+E. Mayousse a,*, F. Maillard b, F. Fouda-Onana a, O. Sicardy a, N. Guillet a
+a Commissariat a` l’Energie Atomique et aux Energies Alternatives, Centre de Grenoble, DRT/LITEN/DEHT/LCPEM, 17 rue des Martyrs,
+38054 Grenoble Cedex 9, France
+b Laboratoire d’Electrochimie et de Physico-chimie des Mate ´riaux et des Interfaces (LEPMI), UMR 5279, CNRS/Grenoble INP/Universite ´ de
+Savoie/Universite´ Joseph Fourier, BP75, 38402 Saint Martin d’He `res, France
+article info
+Article history:
+Received 2 March 2011
+Received in revised form
+18 May 2011
+Accepted 23 May 2011
+Available online 28 June 2011
+Keywords:
+PEM water electrolysis
+Adams fusion synthesis
+Oxygen evolution reaction
+Iridium oxides
+Ruthenium oxides
+abstract
+IrO2,I r xSn(1/C0x)O2 (x ¼ 0.7, 0.5) and Ir xRu(1/C0x)O2 (x ¼ 0.7, 0.5) electrocatalysts for the oxygen
+evolution reaction (OER) have been synthesized using the Adams fusion method. The metal
+oxides were characterized via X-ray diffraction, scanning electron microscopy, inductively
+coupled plasma eatomic emission spectrometry and nitrogen adsorption edesorption
+measurements to have information about their crystallographic structure, chemical
+composition and morphology, respectively. A controlled bulk molar fraction of Ru or Sn
+was introduced in the IrO 2 lattice during the synthesis with no phase separation. The
+electrocatalytic activity of the synthesized oxides in the OER was studied in liquid elec-
+trolyte using porous rotating-disk electrodes, in “half-cell” conﬁguration and in a 5 cm 2
+proton-exchange membrane water electrolysis cell. An increase of the electrical perfor-
+mance was observed upon Ru insertion and a severe depreciation upon Sn insertion.
+Copyright ª 2011, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights
+reserved.
+1. Introduction
+The increasing world energy demand, combined with the
+approaching end of fossil energy sources, drives important
+research efforts towards new energy vectors such as hydrogen.
+Hydrogen can be used like a conventional fuel: burned using air
+in engines, turbines or boilers to provide energy or converted to
+electricity directly, without the thermodynamic limitations of
+a thermal process, in low temperature proton-exchange
+membrane fuel cells (PEMFC). For this use, high-purity
+hydrogen is required because carbon monoxide traces con-
+tained in natural gas reformate severely depreciate the PEMFC
+performance [1,2]. This makes water electrolysis an eco-
+friendly and economically interesting process to store the
+electricity produced by wind, hydro or solar power sources.
+As for PEM fuel cells, PEM water electrolysis systems are
+based on an expensive ion exchange membrane sandwiched
+between two catalytic layers (CL) comprising a catalyst,
+accelerating the rates of electrochemical reactions; an ion-
+omer, providing ﬂow of protons through the membrane-
+electrode assembly (MEA); and pores, providing access to the
+reactants/products to/from the catalyst surface. Because of
+their high catalytic activity for the hydrogen evolution reac-
+tion, platinum/palladium black and carbon-supported plat-
+inum [3] or palladium [4] nanoparticles are generally used at
+the cathode of PEM water electrolysers. At the opposite elec-
+trode, the anodic oxygen evolution reaction (OER) is associ-
+ated with substantial overpotential losses and durability
+issues, making the search of highly efﬁcient and stable elec-
+trocatalysts a priority.
+* Corresponding author .
+E-mail address: eric.mayousse@cea.fr (E. Mayousse).
+Available at www.sciencedirect.com
+journal homepage: www.el sevier.com/locate/he
+international journal of hydrogen energy 36 (2011) 10474 e10481
+0360-3199/$ e see front matter Copyright ª 2011, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights reserved.
+doi:10.1016/j.ijhydene.2011.05.139
+
+--- page 2 ---
+The anodic electrocatalyst in PEM water electrolyser
+systems is a compromise between stability, electrocatalytic
+activity and cost. The catalyst should be able to face high
+potential, highly acidic environment and moderate tempera-
+ture (<90 /C14C). These operating conditions render classical high
+surface area supports, such as carbon blacks, unstable (carbon
+can be oxidized at potentials above 0.206 V vs. SHE [5]) and
+many alternative supports have been investigated such as Sb-
+doped SnO 2 [6], TiC [7],o rT i nO(2n/C01) [8,9]. Similarly, noble
+metals such as Pt or Pd are corroded at cell voltages U above
+1.5 V [10,11] and inappropriate for industrial application.
+Finally, under reaction conditions, the surface of the catalyst
+should be covered but not “poisoned” by surface oxides i.e. the
+catalyst should not bind O too strongly so that bonds between
+metal ions and oxygenated species can be easily formed and
+broken [12]. Based on these requirements, powdered noble
+metal oxides represent the best compromise. Among them,
+iridium dioxide (IrO 2) is a pretty good candidate [12e21]. This
+oxide is active for the OER, chemically stable, a good electronic
+conductor but suffers of its high cost and scarcity. On the
+other hand, RuO 2 is considered as the most efﬁcient catalyst
+for the OER in alkaline media [12] but suffers instability at high
+potentials in acidic media [22]. Interestingly, it has been
+shown that the addition of IrO 2 to RuO 2 may enhance its
+stability in PEM water electrolysis without affecting the
+activity for the OER [6,16,23e27]. Tin oxides can also be added
+to IrO 2 or RuO 2 to decrease noble metal loadings [16,27e30].
+Finally, Ir eTa mixed oxides [31] or trimetallic oxides like Ir x-
+RuyTazO2 [32] or SnO2eIrO2eTa2O5 [33] were also synthesized
+and tested as electrocatalysts for the OER. The insertion of
+tantalum improves the stability of the oxides but does not
+render the catalyst more active for the OER.
+In this study, we report the synthesis by the Adams fusion
+method [34] and the characterization of IrO 2,I r xSn(1/C0x)O2
+(x ¼ 0.7, 0.5) and Ir xRu(1/C0x)O2 (x ¼ 0.7, 0.5) oxides as anodic
+electrocatalysts for PEM water electrolysis. The lattice struc-
+ture and the size of the crystallites were determined by X-ray
+diffraction (XRD), the bulk chemical composition of the
+synthesized materials by inductively coupled plasma eatomic
+emission spectrometry (ICP eAES) and the surface area by
+nitrogen adsorption edesorption measurements (BET). The
+surface reactivity of these oxides was investigated at different
+scales by cyclic voltammetry (CV) in rotating-disk electrode
+(RDE) or “half-cell” conﬁguration (membrane-electrode
+assembly). Their activity for the electrooxidation of water was
+also investigated in a 5 cm 2 single cell by steady-state polari-
+zation curves and impedance spectroscopy. For sake of
+comparing the results obtained in the different conﬁgurations
+(RDE, half-cell, single cell), all the experiments were per-
+formed at room temperature and atmospheric pressure.
+2. Experimental
+2.1. Preparation of the oxides
+IrO2,I r xSn(1/C0x)O2 and Ir xRu(1/C0x)O2 were prepared by chemical
+reduction using the Adams fusion method [34]. The metal
+precursors K 2IrCl6 (99.99% trace metals basis, Aldrich), SnCl 2
+(99.99%, SigmaeAldrich) and RuCl3 (99.98% trace metals basis,
+Aldrich) were dissolved in distilled MilliQ-grade water and
+mixed in excess amount of NaNO 3 (/C2199.0%, Sigma eAldrich).
+The quantities of metal precursors were calculated to be
+70 mol.% and 50 mol.% of iridium. The water was carefully
+evaporated at T ¼ 80 /C14C. Then, after being heated to T ¼ 500 /C14C
+at 50 /C14Cm i n/C01 under air, the mixture was kept for t ¼ 30 min at
+T ¼ 500 /C14C, cooled to room temperature and washed in water
+to remove the excess of salt. Finally, the recovered colloids
+were dried in air at T ¼ 80 /C14C for t ¼ 24 h. 300 mg of catalyst was
+approximately obtained for each synthesis. Commercial
+iridium dioxides from Aldrich (99.9% trace metals basis) or
+Surepure Chemetals (99.9%) were used to benchmark the
+activity of our home-made catalysts.
+2.2. Physico-chemical characterizations of the as-
+synthesized oxide powder
+2.2.1. X-ray diffraction
+The crystalline structure of the synthesized materials was
+obtained by X-ray diffraction in qe2q mode on a Bruker D8
+Advance X-ray diffractometer using a Cu K a1 radiation source
+(l ¼ 1.54056 /C23A). The diffraction data were collected at
+a constant rate of 0.1 /C14 min/C01 over an angle range of
+2q ¼ 12e85/C14. The average size of the crystallites was deter-
+mined using the Scherrer equation:
+L ¼ KlKa1
+b cos q0
+where L is the crystallite size ( /C23A), K is the so-called Scherrer
+constant (here K ¼ 0.89), lKa1 is the X-ray wavelength of Cu K a1
+(l ¼ 1.54056 /C23A), b is the full-width at half maximum (rad) of the
+considered diffraction peak and q0 is the Bragg angle (rad). The
+instrumental contribution to the diffraction peaks was
+measured under identical conditions using polycrystalline
+zirconia and was less than 10 /C03 rad for each experiment. This
+contribution was subtracted before determination of the
+crystallite size according to the following relation:
+b2 ¼ b2measured /C0 b2inst and considered pseudo-Voigt proﬁles for
+the diffracted peaks bmeasured and binst are the measured and
+the instrumental line widths, respectively).
+2.2.2. Field emission gun escanning electron microscope
+(FEGeSEM)
+The morphology of the synthesized powders was established
+by ﬁeld emission gun escanning electron microscope
+(FEGeSEM) measurements on a LEO 1530 equipped with
+a secondary electron detector inside the lens (In-lens detector)
+and a backscattered electron detector.
+2.2.3. Nitrogen adsorptionedesorption measurements
+The surface area of the oxide powders was measured by
+adsorption of liquid nitrogen on the sample on a Beckman
+Coulter SA3100. The analysis of the isotherms provided the
+BrunauereEmmeteTeller (BET) speciﬁc surface area. The
+outgasing was realized at T ¼ 300 /C14C during t ¼ 4h .
+2.2.4. Inductively coupled plasma eatomic emission
+spectrometry (ICP eAES)
+The metal content of each electrode was measured by
+inductively coupled plasma eatomic emission spectrometry
+international journal of hydrogen energy 36 (2011) 10474 e10481 10475
+
+--- page 3 ---
+(ICPeAES) measurements at the central service of analysis of
+the French National Center for Scientiﬁc Research (CNRS). The
+measurements have been conducted on a IRIS spectrometer
+from Thermo Fisher Scientiﬁc.
+2.3. Preparation of porous RDEs and catalytic layers for
+“half-cell” measurements
+The inks were prepared by mixing the catalyst powder (15 mg
+of IrO 2,I r xSn(1/C0x)O2 or Ir xRu(1/C0x)O2), the Naﬁon /C210 solution
+(5 wt.%, D2021, DuPont) and isopropanol (500 ml). The amount
+of Naﬁon/C210 added to the ink as a binder was kept to 10 wt.% of
+dry content to avoid electronic (particle insulation) or mass-
+transport (porosity ﬁlling) resistances within the catalytic
+layer. The inks were ﬁrst homogenised in an ultrasonic bath
+for t ¼ 2 h and then 10 ml of the mixture was deposited onto
+a gold disk (geometrical surface area 0.196 cm 2) and dried in
+air, so as to form a rotating-disk electrode (RDE). The elec-
+trodes used in RDE conﬁguration have a targeted loading of
+1m goxide cm/C02. The electrocatalytic activity of the synthesized
+materials for the OER was also determined in a “half-cell”
+conﬁguration ( Fig. 1 ). In this conﬁguration, the catalyst layer
+containing the synthesized powder was prepared by spraying
+the ink onto a Teﬂon /C210 support. A 1.5 cm 2 sample (14 mm
+diameter) was punched and the electrode was transferred
+from the Teﬂon /C210 support to a Naﬁon /C210 NRE 212 CS membrane
+by hot pressing at T ¼ 135 /C14C and 4 MPa (“decal method”). The
+electrodes used in the “half-cell” conﬁguration have a targeted
+loading of 2.5 mg oxide cm/C02 but slight differences inherent to
+the transfer process may occur and the weighted sample
+loading was ranging between 2 and 3 mg oxide cm/C02.
+2.4. Preparation of MEAs
+The MEAs were prepared using a commercial Pt/C catalyst
+(Tanaka TEC10V50E 46.1 wt.%, Pt) at the cathode and the
+commercial IrO 2 (Sigma Aldrich, Surepure Chemetals) or the
+synthesized IrO 2,I r xSn(1/C0x)O2 and Ir xRu(1/C0x)O2 oxide powders
+at the anode. The inks used for RDE and half-cell tests (10 wt.%
+Naﬁon/C210 at the anode and 27 wt.% at the cathode) were
+sprayed on a Teﬂon /C210 support and transferred on a Naﬁon /C210
+NRE 115 CS membrane (127 mm) by hot pressing (135 /C14C and
+4 MPa). The anode loading was targeted to be 2.5 mg oxide cm/C02
+but the weighted loadings were ranging between 2 and
+3m goxide cm/C02. The cathode was loaded at 0.5 mg Pt/C cm/C02.
+2.5. Electrochemical characterization
+The electrochemical characterization was carried out in 0.5 M
+H2SO4 at room temperature using a VMP2 electrochemical
+station (Bio-Logic, France). The catalytic layers prepared from
+Fig. 1 e Scheme of the three-electrode “half-cell” setup.
+Fig. 2 e Picture of the 5 cm 2 PEM water electrolyser single
+cell.
+Fig. 3 e (A) X-ray diffraction patterns of the synthesized Ir
+oxides, (B) and (C) lattice parameters a and c of the
+IrxSn1LxO2 oxides.
+international journal of hydrogen energy 36 (2011) 10474 e1048110476
+
+--- page 4 ---
+inks were used as working electrodes in the RDE or the “half-
+cell” conﬁguration ( Fig. 1 ). A Pt mesh served as counter elec-
+trode and an Hg/Hg 2SO4,K 2SO4 saturated electrode was used
+as a reference electrode (0.68 V vs. RHE). The electrolyte was
+deaerated via bubbling with N 2 before/during all the
+measurements. The potential of the working electrode was
+swept between 1.2 and 1.55 V vs. RHE for RDE tests and 1.2 and
+1.7 V vs. RHE for “half-cell” tests at low scan rate (1 mV s /C01).
+Electrochemical impedance spectroscopy (EIS) was used to
+measure the ohmic resistance of the MEA. The experiments
+were performed in the frequency range of 100 mHz to 200 kHz
+with a 10 mV amplitude of the sinusoidal potential perturba-
+tion. The data were modelled with the EC-Lab software.
+In cyclic voltammetry, the current ﬂowing through the
+electrodes contains both a faradaic (charge transfer due to the
+direct electrochemical water splitting) and a non faradaic
+(capacitive and pseudo-capacitive) contribution. During water
+electrooxidation at small overpotentials, the small faradaic
+current lies on top of a large capacitive current. For sake of
+reducing the capacitive effect and being able to plot the
+potential at constant current density with negligible shift of
+the oxidation current, the potential sweep rate was decreased
+to 1 mV s /C01. We also corrected the capacitive contribution in
+the cyclic voltammograms (CV) so as to allow determination
+of the true catalytic activity for the OER. The capacitance per
+geometrical unit area C s (F cm/C02) was deﬁned as:
+Cs ¼ CS ¼ QDU /C2 S ¼ jj1jþ
+/C12/C12j2/C12/C12
+vb
+(1)
+where Cs is the capacitance of the electrode, vb is the potential
+sweep rate (mV s /C01), j1 and j2 (mA cm/C02) are the current
+densities measured at E ¼ 1.28 V vs. RHE on the positive-going
+sweep and a tE ¼ 1.18 V vs. RHE on the negative-going sweep,
+respectively. The voltammograms presented in this study are
+all corrected from the capacitive effect.
+The single cell tests were carried out in a 5 cm 2 cell shown
+in (Fig. 2) at room temperature and atmospheric pressure. The
+cell was composed of stainless steel clamping plates and
+titanium ﬂow ﬁelds. A titanium sintered disc was used as
+current collector at the anode and a carbon paper (Freuden-
+berg H2315T10A) was used as gas diffusion layer at the
+cathode. The tests were performed with the VMP2 electro-
+chemical station (Bio-Logic, France) with a 20 A current
+booster.
+3. Results and discussions
+3.1. Physico-chemical characterizations of the
+synthesized powders
+3.1.1. Crystallographic structure
+Fig. 3 A shows the XRD diffractogram of the synthesized IrO 2,
+IrxSn(1/C0x)O2 and Ir xRu(1/C0x)O2 electrocatalysts (note that
+molybdenum was used as a reference material in the dif-
+fractograms). Since the atomic radius of iridium, tin and
+ruthenium is comparable (136, 134 and 141 pm, respectively),
+the corresponding metal oxide crystallize in the same tetrag-
+onal structure and the addition of either RuO 2 or SnO 2 to the
+IrO2 lattice does not yield a decrease in crystallinity. The
+lattice parameters a and c of the pure oxides (IrO 2, SnO 2 and
+RuO2) and the Ir xSn(1/C0x)O2 oxides are given in Table 1 and
+plotted in Fig. 3 B. There was no evidence of other crystalline
+compounds, which conﬁrms that the salt residues (NaNO 3,
+and NaCl) were eliminated during thorough washing of the
+synthesized “colloids”.
+The diffraction peaks of Ir xSn(1/C0x)O2 electrocatalysts are
+shifted towards smaller Bragg angles when x decreases, which
+is indicative of the lattice expansion ( cf. Table 1 and Fig. 3 A).
+The evolution of the lattice parameters is linear with the bulk
+molar fraction (mol.%) of inserted Sn, indicating that Vegard’s
+law applies to this solid solution. This shows that Ir xSn(1/C0x)O2
+oxides synthesized by the Adams fusion method are homo-
+geneous in composition, which is a prerequisite for a syner-
+getic effect [18]. Similarly, a solid solution forms upon
+insertion of Ru into the IrO 2 lattice (Table 1). The average size
+of the crystallites, calculated from the Scherrer equation on
+Table 1 e Lattice parameters a and c of the metal oxides
+synthesized in this study.
+a//C23Ac / /C23A
+IrO2 (15e870 JCPDS) 4.498 3.154
+SnO2 (41e1445 JCPDS) 4.659 3.189
+RuO2 (40e1290 JCPDS) 4.499 3.107
+IrO2 4.422 3.159
+Ir0.7Sn0.3O2 4.535 3.152
+Ir0.5Sn0.5O2 4.566 3.167
+Ir0.7Ru0.3O2 4.500 3.140
+Ir0.5Ru0.5O2 4.500 3.135
+Table 2 e Chemical composition, mean crystallite size and surface area of the metal oxides obtained by ICP eAES, XRD and
+BET, respectively.
+Targeted value
+of x in IrxM1/C0xO2
+1 1 0.7 (70 mol.%) 0.5 (50 mol.%) 0.7 (70 mol.%) 0.5 (50 mol.%)
+Element (M) ee Sn Sn Ru Ru
+Formula IrO2 Sigma IrO 2 synth Ir 0.7Sn0.3O2 Ir0.5Sn0.5O2 Ir0.7Ru0.3O2 Ir0.5Ru0.5O2
+Element Ir Ir Ir Sn Ir Sn Ir Ru Ir Ru
+(Ir/B)/wt.% 100 100 77.3 22.7 61.3 38.7 83.6 16.4 65.5 34.5
+(Ir/B)/mol.% 100 100 67.6 32.4 49.5 50.5 73.5 26.5 50.3 49.7
+Mean crystallite
+size/nm
+e 2.7 3.4 3.4 3.5 3.7
+Surface area/m 2 g/C01 35 105 107 113 131 174
+international journal of hydrogen energy 36 (2011) 10474 e10481 10477
+
+--- page 5 ---
+the (101) peak (2 q ¼ 34.8/C14, see Section 2.2.1), was always in the
+range of 3e4 nm, independent of the mol.% of Sn or Ru. This is
+in agreement with previous observations of Marshall et al. [27]
+that the addition of 30 and 50 mol.% of Sn does not inﬂuence
+the mean crystallite size in oxide powders prepared by the
+same technique. We also noticed the presence of metallic Ir in
+the commercial IrO 2 electrocatalyst (Sigma eAldrich) used as
+a reference material. Those observations parallel those
+previously reported by Cruz et al. [20].
+3.1.2. Chemical composition
+The bulk composition of the synthesized oxides was precisely
+determined by ICP eAES measurements ( Table 2 ). The weight
+and molar % for each catalyst found by XRD and ICP eAES are
+very close to the targeted composition, reﬂecting that the
+insertion of Sn or Ru atoms into the IrO 2 lattice proceeds
+homogeneously and evidencing that model electrocatalysts
+were synthesized by the Adams fusion method. In what
+follows, the synthesized catalysts will be designed as IrO 2,
+Ir0.7Sn0.3O2,I r0.5Sn0.5O2,I r0.7Ru0.3O2 and Ir0.5Ru0.5O2.
+3.1.3. Morphology
+It was of prime interest to synthesize electrocatalysts having
+narrow particle size distribution comprised in the nanometre
+size range so as to increase the number of catalytic sites for
+the OER. For that reason, the synthesis was performed during
+t ¼ 30 min at T ¼ 500 /C14C without any further annealing step, so
+as to limit the sintering of the nm-sized crystallites (see
+Section 3.1.1). Before comparing the different morphologies of
+the synthesized/commercial powders, we deﬁne the terms
+(particle, aggregate and agglomerate) used in this study. The
+particles have spherical shape, they are composed of several
+crystallites with various orientations and their size ranges
+from 50 to 200 nm. The aggregates are composed of at least
+two particles and their size ranges between 100 and 1000 nm.
+Finally, the agglomerates comprise several aggregates that are
+linked together by weak interactions. It is considered that the
+agglomerates can be broken fairly easily ( e.g. by an ultrasonic
+treatment).
+The speciﬁc surface area of the synthesized catalysts
+determined by BET (see Table 2 ) is around 100 m 2 g/C01, that is
+much larger than that measured for the commercial IrO 2
+catalysts (35 m 2 g/C01) and in agreement with the recent obser-
+vations of Cruz et al. [20]. The reason for that appears clearly
+in FEG eSEM images ( Fig. 4 ). Indeed, the synthesized IrO 2
+catalysts possess small particles, ca. 20 e200 nm, largely
+aggregated and agglomerated randomly (up to several
+micrometres). The size of the smallest particles observed by
+FEGeSEM (20 e30 nm) is much larger than the average size of
+the crystallites determined by XRD (2.7 nm), indicating that
+the particles are composed of individual crystallites.
+Conversely, the commercial IrO 2 particles possess a very
+“rough” and “porous” surface, and the size of the individual
+particles is in the micrometre range.
+3.2. Determination of the electrocatalytic activity
+3.2.1. Rotating-disk electrode (RDE) measurements
+RDE measurements were performed to evaluate the electro-
+catalytic properties of a thin layer of catalyst (catalyst and
+ionomer mixture) deposited onto a gold substrate (no oxida-
+tion current was measured on the gold substrate during
+potential sweeping between 1.2 and 1.55 V vs. RHE). Fig. 5 A
+presents the negative-going sweep of capacitance-corrected
+voltammograms obtained on a porous RDE (1 mV s /C01, 0.5 M
+H2SO4, room temperature). The electrochemical tests were
+performed at a rotation rate of 900 rpm so as to avoid ohmic
+drop caused by oxygen bubbles formed by the OER on the
+catalyst surface. The electrocatalytic activity of the commer-
+cial and the synthesized materials is compared in terms of (i)
+voltage measured at j ¼ 0.5 mA cm/C02 in RDE tests and (ii)
+current density measured at E ¼ 1.45 V vs. RHE for both RDE
+and “half-cell” conﬁgurations ( Table 3). We found higher OER
+activity for the in-house IrO 2 electrocatalyst compared to the
+commercial ones. In agreement with the literature [12,18,23],
+we also observed that the potential at j ¼ 0.5 mA cm/C02 is
+shifted towards negative potentials when RuO 2 is added to
+IrO2. Such behaviour could be attributed to a combination of
+both the better activity of RuO 2 relative to IrO 2 and a signiﬁ-
+cant increase of the BET surface area when RuO 2 is inserted
+inside the IrO2 lattice (Table 2). Conversely, adding Sn leads to
+an increase of the potential at j ¼ 0.5 mA cm/C02 (Table 3 ). The
+Fig. 4 e SEM images of the (A) synthesized (B) or
+commercial (Sigma eAldrich) IrO 2 oxides. Acceleration
+voltage 5 kV. In-lens detector.
+international journal of hydrogen energy 36 (2011) 10474 e1048110478
+
+--- page 6 ---
+latter is consistent with the fact that SnO 2 is not active for the
+OER and agrees with the previous observations of Marshall
+et al. that Sn addition to IrO 2 increases the resistivity of the
+synthesized materials [28].
+3.2.2. Half-cell measurements
+Half-cell measurements were performed to evaluate the
+electrocatalytic properties of a membrane-electrode assembly
+in operating conditions close to application but without any
+inﬂuence of the cathodic reaction. Typical polarization curves
+recorded in the “half-cell” conﬁguration are shown in Fig. 5 B
+and the associated current density measured at E ¼ 1.45 V vs.
+RHE is presented in Table 3. At low current density, the results
+are in agreement with those obtained on RDE experiments: Sn
+addition decreases the catalytic activity towards the OER
+while the overpotential of the reaction is signiﬁcantly reduced
+by Ru addition.
+3.2.3. Performance for PEM water electrolysis in a 5 cm 2
+single cell
+Finally, the performance of the synthesized materials was
+determined in a single cell using 5 cm 2 MEAs. Steady-state
+polarization curves are presented in Fig. 6 so as to establish
+the performance of the commercial and the synthesized Ir
+oxides in the OER. The cell voltages and the electrical efﬁ-
+ciencies at j ¼ 0.2 A cm/C02 are given in Table 3 . Obviously, due
+to the low ionic conduction of the Naﬁon /C210-based membrane
+at room temperature, the electrical performances are lower
+than for tests performed at higher temperature. Thus, cell
+voltages are reported at 0.2 A cm /C02 where values correspond
+to a higher electrical efﬁciency. Besides, in this range of
+potential, the stability and durability of the materials and
+components would be improved. Fig. 6 A shows that the
+synthesized IrO 2 catalyst performs better in the OER,
+compared to both commercial Surepure and the Sigma elec-
+trocatalysts. The cell voltage measured on the synthesized
+IrO2 is U ¼ 1.73 V at j ¼ 0.2 A cm/C02, translating into to an elec-
+trical efﬁciency of 85.5% and an electrical consumption of
+4.2 kWh per normal cubic metre of hydrogen produced. The
+reason for that is likely to be the larger BET surface area
+developed by the home-made electrocatalyst. Fig. 6 B
+compares the performance of the pure IrO 2 and the
+IrxSn(1/C0x)O2 and Ir xRu(1/C0x)O2 oxide powders. At low current
+densities, where ohmic resistivity and mass-transport
+phenomena can be neglected, the best performance is
+obtained for Ir 0.5Ru0.5O2 and Ir 0.7Ru0.3O2, conﬁrming previous
+Table 3 e Values of the anode potential at j [ 0.5 mA cmL2 and the current density at E [ 1.45 V vs. RHE during the OER for
+the different oxides elaborated in this study. 0.5 M H 2SO4 e Room temperature e RDE or “half-cell” conﬁguration. Values of
+the cell voltage and electrical efﬁciency at j [ 0.2 A cmL2 in complete single cell tests.
+Oxide
+IrO2
+synthesized
+Ir0.7Sn0.3O2
+synthesized
+Ir0.5Sn0.5O2
+synthesized
+Ir0.7Ru0.3O2
+synthesized
+Ir0.5Ru0.5O2
+synthesized
+E/V vs. RHE at j ¼ 0.5 mA cm/C02
+(RDE conﬁguration)
+1.46 1.47 1.48 1.44 1.42
+j/mA cm/C02 at E ¼ 1.45 V vs. RHE
+(RDE conﬁguration)
+0.30 0.25 0.20 0.70 1.50
+j/mA cm/C02 at E ¼ 1.45 V vs. RHE
+(“half-cell” conﬁguration)
+0.30 0.37 0.23 1.00 1.80
+U/V at j ¼ 0.2 A cm/C02 (single
+cell conﬁguration)
+1.73 1.75 1.77 1.73 1.69
+Efﬁciency (%) at j ¼ 0.2 A cm/C02
+(single cell conﬁguration)
+85.5 84.6 83.6 85.5 87.6
+Fig. 5 e Linear sweep voltammograms obtained in (A) RDE
+or (B) “half-cell” conﬁguration (10 wt.% Naﬁon /C210 content,
+negative-going sweep, scan rate 1 mV s L1, 0.5 M H 2SO4,
+atmospheric pressure and room temperature). The
+currents have been corrected from capacitive effects.
+international journal of hydrogen energy 36 (2011) 10474 e10481 10479
+
+--- page 7 ---
+experiments in RDE or “half-cell” conﬁguration. This ranking
+changes somewhat at higher current densities where the
+electrical performance of the IrO 2 electrocatalyst exceeds that
+of Ir0.7Ru0.3O2. Further work is ongoing to test the performance
+of these catalysts at T ¼ 60 /C14C, which obviously will improve
+the electrical performance.
+Fig. 7 shows the Nyquist diagrams obtained by electro-
+chemical impedance spectroscopy at j ¼ 0.4 A cm/C02. The
+values of the ohmic resistance obtained for MEAs composed of
+Naﬁon/C210 NRE CS 115 are almost identical for IrO 2 and
+Ir0.5Ru0.5O2 but increase largely when Sn is inserted into the
+lattice of the anodic electrocatalyst. The above may be
+understood by considering that Sn oxides are poorly con-
+ducting the electrons. The difference in performance of the
+IrxSn(1/C0x)O2 relative to IrO 2/Ir0.5Ru0.5O2 is close to 50/100 mV,
+respectively. However, considering that Ru oxides are not
+stable in acidic environment and that iridium is relatively
+costly, Sn-inserted IrO 2 electrocatalysts may be a good
+compromise to reduce the noble metal loading, and conse-
+quently the price of PEM water electrolyser systems.
+4. Conclusions
+In this work, metal oxide electrocatalysts of High speciﬁc
+surface area were synthesized by the Adams fusion method,
+deposited directly on a Naﬁon /C210 NRE CS 115 membrane and
+tested as anodic catalytic layers for PEM water electrolysis.
+The metal oxides were composed of small polycrystalline
+particles (20e 200 nm of diameter) and possess a surface area
+close to 100 m 2 g/C01 that is larger than that of the commercial
+IrO2 powders. XRD and ICP eAES measurements highlighted
+that the quantity of Ru or Sn inserted into the oxide lattice can
+be ﬁnely controlled via the Adams fusion method.
+In a second part, the catalytic activity of the metal oxide
+electrocatalysts in the oxygen evolution reaction was deter-
+mined in rotating-disk electrode or “half-cell” conﬁguration,
+and ﬁnally 5 cm 2 MEAs composed of the synthesized anodic
+electrocatalysts were tested in a real PEM water electrolysis
+single cell. All measurements were performed at room
+temperature and atmospheric pressure. These experiments
+conﬁrm that Ru-containing materials outperform the activity
+of the IrO 2 material. Indeed, the addition of 50 mol.% of Ru to
+IrO2 yields to a 50 mV decrease in cell voltage at j ¼ 0.5 A cm/C02
+(room temperature and atmospheric pressure). The best
+performance in the 5 cm 2 cell was obtained for the synthe-
+sized Ir 0.5Ru0.5O2 with U ¼ 1.69 V at j ¼ 0.2 A cm/C02 (room
+temperature, atmospheric pressure), corresponding to an
+electrical efﬁciency of 87.6% and an electrical consumption of
+4.1 kWh for each normal cubic metre of hydrogen produced.
+Further work is ongoing to investigate the performance of
+those catalysts at higher temperature close to T ¼ 60 /C14C.
+Conversely, electrochemical spectroscopy measurements
+revealed that the addition of low electron-conducting mate-
+rials, such as SnO 2, strongly depreciates the OER performance
+with a decrease of 60 mV in cell voltage under the same
+conditions. The catalytic trends observed in liquid electrolyte
+(RDE, “half-cell”) or solid electrolyte are comparable,
+Fig. 6 e Polarization curves obtained in a 5 cm 2 PEM cell at
+room temperature and atmospheric pressure with the
+commercial and the synthesized Ir oxides. The MEAs are
+composed of a Pt/C catalyst (Tanaka TEC10V50E 46.1 wt.%
+Pt) at the cathode and the commercial IrO 2 (Sigma Aldrich,
+Surepure Chemetals) or the synthesized IrO 2,I r xSn(1Lx)O2
+and Ir xRu(1Lx)O2 oxide powders at the anode. The
+electrodes were loaded at 2.5 mg oxide cmL2 at the anode
+and 0.5 mgPt cmL2 at the cathode. The Naﬁon /C210 content was
+10 wt.% at the anode and 27 wt.% at the cathode. The
+membrane was a Naﬁon /C210 NRE 115 CS.
+Fig. 7 e Impedance spectra acquired on the IrO 2,
+Ir0.5Ru0.5O2 and Ir 0.5Sn0.5O2 oxides in the PEM water
+electrolysis cell at j [ 0.40 A cmL2. Atmospheric pressure
+and room temperature. Other conditions see Fig. 6 .
+international journal of hydrogen energy 36 (2011) 10474 e1048110480
+
+--- page 8 ---
+indicating that various metal oxides can easily be screened
+before up-scaling to MEA.
+references
+[1] Maillard F, Peyrelade E, Soldo-Olivier Y, Chatenet M,
+Chaıˆnet E, Faure R. Is carbon-supported Pt eWOx composite
+a CO-tolerant material? Electrochim Acta 2007;52:1958 e67.
+[2] Micoud F, Maillard F, Gourgaud A, Chatenet M. Unique CO-
+tolerance of Pt eWOx materials. Electrochem Commun 2009;
+11:651e4.
+[3] Wendt H, Spinace ´ EV, Oliveira Neto A, Linardi M.
+Electrocatalysis and electrocatalysts for low temperature
+fuel cells: fundamentals, state of the art, research and
+development. Quim Nova 2005;28:1066 e75.
+[4] Grigoriev SA, Millet P, Fateev VN. Evaluation of carbon-
+supported Pt and Pd nanoparticles for the hydrogen
+evolution reaction in PEM water electrolysers. J Power
+Sources 2008;177:281 e5.
+[5] Galus Z, Bard A, Parsons R, Jordan J. Standard potentials in
+aqueous solution. New York: Marcel Dekker; 1985. p. 189.
+[6] Marshall AT, Haverkamp RG. Electrocatalytic activity of
+IrO2eRuO2 supported on Sb-doped SnO 2 nanoparticles.
+Electrochim Acta 2010;55:1978 e84.
+[7] Ma LR, Sui S, Zhai YC. Preparation and characterization of Ir/TiC
+catalyst for oxygen evolution. J Power Sources 2008;177:470e7.
+[8] Siracusano S, Baglio V, D’Urso C, Antonucci V, Arico ´ AS.
+Preparation and characterization of titanium suboxides as
+conductive supports of IrO 2 electrocatalysts for application
+in SPE electrolysers. Electrochim Acta 2009;54:4844 e50.
+[9] Chen G, Bare SR, Mallouka TE. Development of supported
+bifunctional electrocatalysts for unitized regenerative fuel
+cells. J Electrochem Soc 2002;149:1092 e9.
+[10] Guilminot E, Corcella A, Charlot F, Maillard F, Chatenet M.
+Detection of Pt zþ ions and Pt nanoparticles inside the
+membrane of a PEM fuel cell. J Electrochem Soc 2007;154:
+B96e105.
+[11] Dubau L, Maillard F, Chatenet M, Guetaz L, Andre ´ J,
+Rossinot E. Durability of Pt 3Co/C cathodes in a 16 cells PEMFC
+stack: macro and microstructural changes and degradation
+mechanisms. J Electrochem Soc 2010;157:B1887e 95.
+[12] Trasatti S. Electrocatalysis in the anodic evolution of oxygen
+and chlorine. Electrochim Acta 1984;29:1503 e12.
+[13] Millet P, Andolfatto F, Durand R. Design and performance of
+a solid polymer electrolyte water electrolyzer. Int J Hydrogen
+Energy 1996;21:87 e93.
+[14] Andolfatto F, Durand R, Michas A, Millet P, Stevens P. Solid
+polymer electrolyte water electrolysis: electrocatalysis and
+long-term stability. Int J Hydrogen Energy 1994;19:421 e7.
+[15] Zhang Y, Wang C, Wan N, Liu Z, Mao Z. Study on a novel
+manufacturing process of membrane electrode assemblies
+for solid polymer electrolyte water electrolysis. Electrochem
+Commun 2007;9:667 e70.
+[16] Grigoriev SA, Porembsky VI, Fateev VN. Pure hydrogen
+production by PEM electrolysis for hydrogen energy. Int J
+Hydrogen Energy 2006;31:171 e5.
+[17] Rasten E, Hagen G, Tunold T. Electrocatalysis in water
+electrolysis with solid polymer electrolyte. Electrochim Acta
+2003;48:3945e52.
+[18] Trasatti S. Physical electrochemistry of ceramic oxides.
+Electrochim Acta 1991;36:225 e41.
+[19] Ma L, Sui S, Zha Y. Investigations on high performance
+proton exchange membrane water electrolyzer. Int J
+Hydrogen Energy 2009;34:678 e84.
+[20] Cruz JC, Baglio V, Siracusano S, Ornelas R, Ortiz-Frade L,
+Arriaga LG, et al. Nanosized IrO 2 electrocatalysts for
+oxygen evolution in an SPE electrolyzer. J Nanopart Res
+2010;2.
+[21] Siracusano S, Baglio V, Di Blasi A, Briguglio N, Stassi A,
+Ornelas R, et al. Electrochemical characterization of single
+cell and short stack PEM electrolyzers based on a nanosized
+IrO2 anode electrocatalyst. Int J Hydrogen Energy 2010;35:
+5558e68.
+[22] Ko¨ tz R, Stucki S, Scherson D, Kolb DM. In situ identiﬁcation
+of RuO4 as the corrosion product during oxygen evolution on
+ruthenium in acid media. J Electroanal Chem 1984;172:211 e9.
+[23] Cheng J, Zhang H, Chen G, Zhang Y. Study of Ir xRu1/C0xO2
+oxides as anodic electrocatalysts for solid polymer
+electrolyte water electrolysis. Electrochim Acta 2009;54:
+6250e6.
+[24] Ko¨ tz R, Stucki S. Stabilization of RuO 2 by IrO 2 for anodic
+oxygen evolution in acid media. Electrochim Acta 1986;31:
+1311e6.
+[25] Stucki S, Scherer GG, Schlagowski S, Fischer E. PEM water
+electrolysers: evidence for membrane failure in 100kW
+demonstration plants. J Appl Electrochem 1998;28:1041 e9.
+[26] Baglio V, Di Blasi A, Denaro T, Antonucci V, Arico ´ AS.
+Synthesis, characterization and evaluation of IrO 2eRuO2
+electrocatalytic powders for oxygen evolution reaction. J
+New Mater Electrochem Syst 2008;11:105 e8.
+[27] Marshall AT, Borrensen B, Hagen G, Tsypkin M, Tunold R.
+Preparation and characterisation of nanocrystalline
+IrxSn1/C0xO2 electrocatalytic powders. Mater Chem Phys 2005;
+94:226e32.
+[28] Marshall AT, Borrensen B, Hagen G, Tsypkin M, Tunold R.
+Electrochemical characterisation of Ir xSn1/C0xO2 powders as
+oxygen evolution catalysts. Electrochim Acta 2006;51:3161 e7.
+[29] Marshall AT, Borrensen B, Hagen G, Tsypkin M, Tunold R.
+Hydrogen production by advanced proton exchange
+membrane (PEM) water electrolysers dreduced energy
+consumption by improved electrocatalysis. Int J Hydrogen
+Energy 2007;32:431e 6.
+[30] Wu X, Tayal J, Basu S, Scott K. Nano-crystalline Ru xSn1/C0xO2
+powder catalysts for oxygen evolution reaction in proton
+exchange membrane water electrolysers. Int J Hydrogen
+Energy, doi:10.1016/j.ijhydene.2011.01.067, in press.
+[31] Rasten E. Electrocatalysis in water electrolysis with solid
+polymer electrolyte. Ph.D. thesis, NTNT, Trondheim,
+Norway.
+[32] Marshall AT, Sunde S, Tsypkin M, Tunold R. Performance of
+a PEM water electrolysis cell using Ir xRuyTazO2
+electrocatalysts for the oxygen evolution electrode. Int J
+Hydrogen Energy 2007;32:2320 e4.
+[33] Ardizzone S, Bianchi CL, Cappelletti G, Ionita M, Minguzzi A,
+Rondinini S, et al. Composite ternary SnO 2eIrO2eTa2O5 oxide
+electrocatalysts. J Electroanal Chem 2006;589:160 e6.
+[34] Adams R, Shriner RL. Platinum oxide as a catalyst in the
+reduction of organic compounds. III. Preparation and
+properties of the oxide of platinum obtained by the fusion of
+chloroplatinic acid with sodium nitrate. J Am Chem Soc 1923;
+45:2171e9.
+international journal of hydrogen energy 36 (2011) 10474 e10481 10481

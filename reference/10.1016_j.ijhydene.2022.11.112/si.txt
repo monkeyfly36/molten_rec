@@ -1,0 +1,98 @@
+
+--- page 1 ---
+The activation-decay process of highly active Ir-
+Ni mixed oxide prepared by capping agent 
+assisted facile synthesis for OER in acidic 
+environment 
+Zhuo-Xin Lua,b,c,d, Yan Shia,b,c,*, Li-sha Shena,b,c, Hong-yi Tana,b,c, Zhi-Da Wanga,b,c, 
+Chang-qing Guoa,b,c, Chang-Feng Yana,b,c,* 
+a. Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, 
+Guangzhou 510640, P. R. China. 
+b. Guangdong Provincial Key Laboratory of New and Renewable Energy Research 
+and Development, Guangzhou 510640, P. R. China. 
+c. Key Laboratory of Renewable Energy, Chinese Academy of Sciences, Guangzhou 
+510640, P. R. China. 
+d. University of Chinese Academy of Sciences, Beijing 100049, P. R. China 
+
+--- page 2 ---
+   
+  
+  
+Figure S1. Comparison on morphology and element distribution of c-67NiIrMO and nc-
+67NiIrMO. 
+ 
+ 
+
+
+--- page 3 ---
+ 
+  （a）                                  (b) 
+ 
+Figure S2. The influence of cysteamine·HCl on surface oxygen group (a) and activity (b) of 
+IrOx prepared with molten salt method (loading amount of IrOx is 106μg/cm
+2
+) 
+ 
+ 
+Figure S3. XPS fitting for O1s orbit of as prepared c-xNiIrMO.  
+ 
+
+
+--- page 4 ---
+ 
+Figure S4. XRD spectra for c-xNiIrMO with different Ni content 
+ 
+ 
+Figure S5. Activity comparation of c-xNiIrMO with LSV under a scan rate of 10 mV/s. 
+ 
+
+
+--- page 5 ---
+ 
+Figure S6. Geometric area specific activity of as prepared and activated c-xNiIrMO under 
+scan rate of 10 mV/s (a-e); the variation of OER activity and q* of c-80NiIrMO under 
+continuous scan of activation. 
+ 
+
+
+--- page 6 ---
+ 
+Figure S7. XPS fitting for O1s orbit of c-xNiIrMO after activation of 10 cycles CV scan ranged 
+from 0.4-1.5 V. 
+ 
+ 
+Figure S8. XPS fitting for O1s orbit of c-xNiIrMO after chemical etching in 0.5M H2SO4 for 
+16h. 
+ 
+
+
+--- page 7 ---
+ 
+Figure S9. XPS fitting for O1s orbit of c-xNiIrMO after stability test of 1000 cycles CV scan 
+ranged from 0.4-1.5 V. 
+ 
+ 
+Figure S10. study on the contribution of electrochemical activation and chemical leaching of 
+Ni on OER performance of c-20NiIrMO by LSV 
+ 
+
+
+--- page 8 ---
+ 
+Figure S11. Comparation of LSV of c-xNiIrMO under stability test. 
+ 
+ 
+Figure S12. Decay of intrinsic activity of c-xNiIrMO after 250 cycles of CV scan ranged from 
+0.4 to 1.5 V. 
+ 
+ 
+Figure S13. Chronopotentiometry test of c-67NiIrMO and nc-67NiIrMO 
+ 
+
+
+--- page 9 ---
+Table S1. The ICP-OES result of Ir dissolution for electrochemical leaching of chemical 
+etched c-xNiIrMO 
+ c-20NiIrMO c-67NiIrMO c-80NiIrMO 
+Ir concentration (mg/L) 0.038 0.048 0.086 
+ 

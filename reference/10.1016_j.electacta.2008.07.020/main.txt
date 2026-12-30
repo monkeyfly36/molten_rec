@@ -1,0 +1,521 @@
+
+--- page 1 ---
+Electrochimica Acta 54 (2008) 566–573
+Contents lists available at ScienceDirect
+Electrochimica Acta
+journal homepage: www.elsevier.com/locate/electacta
+Oxygen reduction behavior of rutile-type iridium oxide in sulfuric acid solution
+Norihiro Yoshinaga, Wataru Sugimoto, Yoshio Takasu∗
+Department of Fine Materials Engineering, Faculty of Textile Science and Technology, Shinshu University, 3-15-1 Tokida, Ueda 386-8567, Japan
+article info
+Article history:
+Received 21 December 2007
+Received in revised form 1 1 July 2008
+Accepted 13 July 2008
+Available online 22 July 2008
+Keywords:
+Iridium oxide
+Oxygen reduction reaction
+Electrocatalyst
+Fuel cell
+Oxide cathode
+abstract
+Two different forms of rutile-type iridium oxide catalysts were prepared: IrO2-coated titanium plate elec-
+trocatalysts prepared by a dip-coating method (IrO 2/Ti) and iridium oxide nanoparticles (IrO 2) prepared
+by a wet method, the Adams fusion method. The catalytic behavior of the oxygen reduction reaction (ORR)
+was evaluated by cyclic voltammetry in 0.5 M H2SO4 at 60 ◦C. Both catalysts were found to exhibit consid-
+erable activity for the ORR; however, the former oxide electrodes showed higher activity than the latter
+ones. All the IrO 2/Ti catalyst electrodes heat-treated at a temperature between 400 ◦C and 550 ◦C showed
+ca. 0.84 V (vs. RHE) of the onset potential for the ORR, EORR, where the reduction current of oxygen had
+begun to be observed during the cathodic potential sweep of the test electrodes. It has been conﬁrmed
+clearly that IrO2, but neither metallic Ir nor the hydrated IrO 2, behaves as an active catalyst for the ORR in
+an acidic solution. It was also demonstrated that the enlargement of the surface area of the IrO 2/Ti with
+the help of lanthanum is effective for the enhancement of the catalytic activity in the reaction.
+© 2008 Elsevier Ltd. All rights reserved.
+1. Introduction
+Fuel cells have attracted the public’s attention from both an envi-
+ronmental and a convenience perspective but the technology has
+not yet become beneﬁcial to the public in terms of availability, cost,
+durability, size, and so forth.
+Although the typical cathode catalyst used for polymer elec-
+trolyte fuel cells (PEFCs) is PtCo/C, due to its high oxygen reduction
+activity [1–4], further enhancement of both catalytic activity and
+durability is needed before its use becomes practical. The overpo-
+tential for the oxygen reduction reaction (ORR) needs to be reduced,
+and the dissolution of the metal elements has to be minimized
+[5]. Various approaches have been conducted to overcome these
+problems, including alloying Pt with other metals and searching for
+other suitable compounds, including oxides [6–8], carbides [9,10],
+nitrides, silicides, metal complexes [1 1,12], and other compounds
+[13–16]. Recently, some interesting studies on the development of
+Pt-free oxide cathodes, such as TaO 0.92N1.05 and ZrO2−x,h a v eb e e n
+reported [1 7,18]. Although these and numerous other studies have
+signiﬁcantly contributed to the development of PEFC and DMFC,
+further investigation is still required for the improvement of both
+activity and durability. Iridium oxide is a typical material that resists
+corrosion in acidic solutions. Since IrO 2 is one of the outstand-
+ing electrocatalysts for oxygen evolution, IrO2–Ta2O5/Ti electrodes
+[19,20] have been used as oxygen-evolving anodes in the indus-
+∗ Corresponding author. Tel.: +81 268 21 5451; fax: +81 268 22 9048.
+E-mail address: ytakasu@shinshu-u.ac.jp (Y. Takasu).
+trial electro-plating process. The IrO 2–RuO2–TiO2/Ti ternary oxide
+electrode is widely used as the Dimensionally Stable Anode (DSA®)
+catalyst electrode in the electrolysis process for chlorine produc-
+tion in chlor-alkali industries [21]. Although basic investigations on
+the ORRs of iridium metal [22,23], iridium alloy electrodes [24,25],
+unhydrated or hydrated iridium oxide as support of platinum par-
+ticles [26,27] as well as the ORR of iridium oxide in an alkaline
+solution [28,29] have been published. Studies on crystalline irid-
+ium oxide in acidic solutions have scarcely been reported on to date
+[30,31]. In previous investigations [30,31], these authors reported
+results concerning the ORR activity of a dip-coated IrO 2/Ti electro-
+catalyst.
+This study presents fundamental results on the iridium oxide
+catalysts for ORR, using both iridium oxide coated on a Ti plate
+substrate prepared by a dip-coating method (IrO 2/Ti) and IrO 2
+nanoparticles prepared by a wet method, the Adams fusion method.
+Besides the fundamental information on the electrocatalytic prop-
+erty of IrO2, the results must provide ideas to design less-expensive
+oxide cathode catalysts for the ORR.
+2. Experimental
+2.1. Preparation of IrO 2/Ti electrodes by a dip-coating method
+Rutile-type IrO 2-coating ﬁlm was prepared on a Ti plate
+(10 mm× 10 mm× 1 mm) substrate by a conventional dip-
+coating method using a butanolic solution of iridium chloride
+([IrCl3] = 0.5 M). The titanium substrates were etched with 10%
+oxalic acid at 80 ◦C for 1 h, and then rinsed with deionized water
+0013-4686/$ – see front matter © 2008 Elsevier Ltd. All rights reserved.
+doi:10.1016/j.electacta.2008.07.020
+
+--- page 2 ---
+N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573 567
+Fig. 1. (A) A typical SEM image of an IrO 2 /Ti electrode prepared by the dip-coating method at 450 ◦ C: the crystallites part (a) and the ﬂat part (b). (B) High magniﬁcation SEM
+images of the crystallites part (a) and the ﬂat part (b) shown in Fig. 1(A).
+before the dipping procedure. Calcination of the dip-coated salts
+was conducted at various air temperatures between 400 ◦C and
+550 ◦C. The dip-drying/calcination (alternating 10 min each) proce-
+dure was repeated seven times. An IrO2/Ti electrode with extremely
+enlarged surface area was prepared using a dip-coating solution
+containing IrCl 3 and LaCl 3 in butanol ([IrCl 3] = [LaCl3] = 0.5 M)
+[32,33]. After the dip-drying/calcination (450 ◦C, 10 min) proce-
+dure was repeated seven times, any of the lanthanum species
+were completely removed with 0.5 M H 2SO4 at 60 ◦C. No traces of
+lanthanum species were detected after the acid treatment. This
+electrode was denoted to be La2O3-treated IrO2/Ti electrode in this
+study.
+2.2. Preparation of IrO 2 nanoparticles by the Adams fusion
+method
+Iridium oxide powder, IrO 2, was prepared by the Adams fusion
+method [34]. A metal precursor (H2IrCl6·nH2O) was added to 10 mL
+of 2-propanol to achieve a total metal concentration of 0.07 mol L−1.
+This was magnetically stirred for 2 h to ensure complete dissolution
+of the precursor; this was followed by the addition of 10 g of ﬁnely
+ground NaNO3. This solution–NaNO 3 mixture was heated at an air
+temperature of 70◦C until completely dry. The dry salt mixture was
+then placed into a preheated furnace between 400 ◦C and 500 ◦C
+for 30 min. The fused salt–oxide mixture was cooled down slowly
+to room temperature, then washed three times in deionized water
+to remove the remaining salts. The iridium oxide was separated by
+centrifugation and the recovered oxide powder dried in air at 70◦C.
+2.3. Electrochemical measurements
+The ORR activity of these oxide electrodes was evaluated by
+cyclic voltammetry (CV) in 0.5 M H 2SO4 using a beaker-type elec-
+trolytic cell, in a stationary state at 60 ◦C. The test electrode of
+the IrO2 nanoparticles was prepared using the thin-ﬁlm electrode
+method [35,36]. Brieﬂy, 10 /H9262g of the oxide powder was dispersed
+in 10 mL of water and was subjected to ultrasoniﬁcation for 30 min.
+Then, 40 /H9262L of the oxide powder dispersion was dropped onto
+a mirror-polished glassy carbon (GC) of the rotating disk elec-
+trode (0.196 cm2 exposed surface). After drying at 60 ◦C, 20 /H9262Lo f
+a 0.03 wt.% Naﬁon® alcoholic dispersion was also dropped onto the
+electrode surface to stabilize the oxide particles on the GC surface.
+A carbon felt, rather than Pt, was used as the counter electrode in
+order to avoid the deposition of Pt onto the test electrode through
+dissolution. Although an Ag/AgCl reference electrode was used, the
+electrode potential is presented vs. RHE. A Luggin capillary faced the
+working electrode at a distance of 2 mm. All electrode potentials are
+referred to the RHE( t) scale, corrected for temperature effect. For
+the ORR experiment, oxygen gas was bubbled into the 0.5 M H2SO4
+solution at 60 ◦C.
+3. Results and discussion
+3.1. Surface morphology and structure of IrO 2/Ti electrodes
+prepared at various temperatures
+The IrO 2/Ti electrodes prepared by this dip-coating method
+show typical surface morphology and crystal structure, as reported
+in many studies so far[37–41]. The typical scanning electron micro-
+graph (SEM) of an IrO 2/Ti electrode prepared at 450 ◦C is shown in
+Fig. 1(A) and (B). The white particles seen in the SEM image are IrO2
+crystallites (Fig. 1(B)-(a)), and the ﬂat part is also composed of ﬁne
+IrO2 particles that are connected to each other to form a porous
+structure ( Fig. 1 (B)-(b)). The X-ray diffraction (XRD) patterns of
+the IrO 2/Ti electrodes prepared at various temperatures between
+400 ◦C and 550 ◦C are shown in Fig. 2 . These patterns show that
+Fig. 2. XRD patterns of IrO 2 /Ti electrodes prepared at various temperatures by the
+dip-coating method. Preparation temperatures: (a) 400◦ C, (b) 450◦ C, (c) 500 ◦ C, and
+(d) 550 ◦ C.
+
+--- page 3 ---
+568 N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573
+Fig. 3. Cyclic voltammograms of IrO2 /Ti electrodes prepared at various temperatures. Preparation temperatures: (A) 400◦ C, (B) 450 ◦ C, (C) 500 ◦ C, and (D) 550 ◦ C. Electrolytes:
+broken lines (a), in N 2 -saturated 0.5 M H2 SO4 ,6 0 ◦ C; solid lines (b), in O 2 -saturated 0.5 M H2 SO4 ,6 0 ◦ C. Electrode potential sweep rate: 5 mV s−1 .
+rutile-type IrO 2 was formed on the Ti substrate under the prepa-
+ration temperatures. Both the intensity and half-width of these
+diffraction peaks, especially the (1 1 0) diffraction peak at 2/DC2 =2 7 . 7◦,
+show that the crystallinity of IrO 2 increases with heat-treatment
+temperature.
+3.2. ORR behavior of IrO 2/Ti electrodes
+Fig. 3 shows CVs of the IrO 2/Ti electrodes heat-treated at
+various temperatures for 10 min, between 400 ◦C and 550 ◦C, in
+N2-saturated 0.5 M H 2SO4 (dotted lines (a)) and in O 2-saturated
+0.5 M H2SO4 (solid lines (b)). During both potential scans (anodic
+and cathodic potential sweeps), an additional cathodic current was
+observed for those CVs measured with an O 2-saturated solution,
+as compared with those measured with an N 2-saturated solu-
+tion. This additional cathodic current is due to the ORR on each
+of the oxide electrodes. Fig. 4 shows the ORR cathodic current
+curves presented in each geometric surface area, for the elec-
+trodes, which were obtained by subtracting the voltammogram
+of the O 2-saturated solution during a cathodic scan from that of
+the N 2-saturated electrolytes. With an increase in heat-treatment
+temperature, the cathodic current for the ORR decreases. In order
+to clarify the effect of the heat-treatment temperature of IrO 2/Ti
+on the current density, the current densities per effective surface
+area of these electrodes must be compared, where the effective
+surface area does not mean the real surface area determined by
+the BET (Burnauer–Emmett–Teller) method but the surface area
+which contributes to the ORR reaction under static condition with-
+out rotating of the test electrode in the electrolyte. Although it is
+not easy to determine the effective surface area of these electrodes
+in the ORR reaction, the current densities for the ORR on these
+electrodes can be estimated by the division of the current shown
+in Fig. 4 with the pseudo-capacitance of these IrO 2/Ti electrodes.
+The estimated surface area (ESA) of these electrodes was evaluated
+using the cyclic voltammograms measured on the N 2-saturated
+electrolytes shown inFig. 3, assuming that of the monolayer capaci-
+tance of the IrO2 was 80 /H9262Fc m−2, the same as that of RuO 2 [42,43].
+The j–E curves of these electrodes are shown in Fig. 5 . Since the
+voltammetry was carried out under a stationary state, the ORR-
+Fig. 4. ORR-current curves of IrO 2 /Ti electrodes prepared at various temperatures.
+Preparation temperatures: (a) 400 ◦ C, (b) 450 ◦ C, (c) 500 ◦ C, and (d) 550 ◦ C. Elec-
+trolyte: 0.5 M H2 SO4 ,6 0 ◦ C. Electrode potential sweep rate: 5 mV s−1 .
+
+--- page 4 ---
+N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573 569
+Fig. 5. ORR-current curves presented by current density determined by the esti-
+mated surface area (ESA) which was evaluated with the pseudo-capacitance of each
+IrO2 /Ti electrode prepared at various temperatures. Preparation temperatures: (a)
+400 ◦ C, (b) 450◦ C, (c) 500◦ C, and (d) 550◦ C. Electrolyte: 0.5 M H2 SO4 ,6 0◦ C. Electrode
+potential sweep rate: 5 mV s−1 . The estimated surface area (ESA) of these electrodes
+was evaluated using the cyclic voltammograms measured on the N2 -saturated elec-
+trolytes shown in Fig. 3, assuming that of the monolayer capacitance of the IrO2 was
+80 /H9262Fc m−2 .
+current densities of these electrodes must be compared carefully;
+however, the j–E curve characteristics of these electrodes with a
+current density (j) lower than ca. 0.5 /H9262Ac m−2 are almost the same.
+This strongly suggests that the quality of the active sites of these
+IrO2/Ti electrodes for the ORR was the same, even if heat-treatment
+temperature was different under these conditions. The EORR values,
+which mean the electrode potential where the reduction current
+of oxygen that began to be observed during the cathodic poten-
+tial sweep of the test oxide electrodes of these electrodes may also
+be the same, ca. 0.84 V (vs. RHE). The IrO 2 layers of these IrO 2/Ti
+electrodes were not hydrated oxide but anhydrous oxide, because
+the XRD peak intensity of these electrodes were strong ( Fig. 2) and
+the proﬁles of the cyclic voltammograms of them in N 2-saturated
+solution ( Fig. 5 ) were almost same in spite of the decrease in the
+pseudo-capacitance with the preparation temperature. However,
+a more precise examination of the current density and the EORR
+is needed to understand the effect of heat-treatment temperature
+on the quality of the active sites on the IrO 2/Ti catalyst electrode.
+In particular, the potential effect of titanium ions diffused from the
+oxide/titanium interface to the IrO2 oxide layer, when the electrode
+is heat-treated at high temperature, must be checked. In spite of the
+potential effect of titanium ions from the oxide/titanium interface,
+DSA-type electrodes have many advantages: the coating layer is
+composed of ﬁne oxide particles connected to each other to form
+a micro/mesoporous structure, the titanium substrate is protected
+from corrosion by the formation of a dense oxide layer at the inter-
+face between the porous oxide coating and titanium substrate, and
+preparation of the electrodes is easy and useful for the search of
+new electrocatalysts.
+3.3. Enhancement of the ORR activity of IrO 2/Ti electrode
+In order to ﬁnd any methods to enhance the ORR activity of less-
+expensive oxides, the authors have examined the enhancement of
+the catalytic activity of IrO 2/Ti electrode for the ORR using two
+different methods. The ﬁrst method is the formation of a solid solu-
+tion to change the valency of iridium ions with another element,
+vanadium for example [31], and the second one is the use of rare
+earth elements to enlarge the surface area of oxides [32,33]. When
+Fig. 6. A typical SEM image of a La 2 O3 -treated IrO2 /Ti electrode.
+a DSA-type binary oxide electrode was prepared with a dip-coating
+solution containing iridium salt and a rare earth salt, the resulting
+electrode was composed of a composite oxide of each element so
+long as the calcination temperature was not too high. Since the rare
+earth oxide can easily be removed by acid, a porous IrO 2 layer with
+extremely enlarged surface area remained after the acid treatment
+of the composite electrode.
+A typical SEM image of a La 2O3-treated IrO 2/Ti electrode pre-
+sented in Fig. 6 shows no existence of large crystallites besides
+many mesopores. An elemental X-ray analysis showed no trace of
+lanthanum remained in the oxide coating after the acid treatment.
+A steady-state cyclic voltammogram of this electrode is given in
+Fig. 7 with that of the IrO 2/Ti electrode prepared at 450 ◦C already
+presented in Fig. 3(b) for comparison. The pseudo-capacitance of
+the former electrode, (a), is about 8.5 times as large as that of
+the latter one, (b). Therefore, an IrO 2/Ti electrode with highly
+enlarged surface area was prepared by the dip-coating method with
+the help of lanthanum during the preparation procedure of the
+electrode. Fig. 8 shows the ORR behavior of three different oxide
+electrodes prepared at 450 ◦C; the IrO 2/Ti electrode, the La 2O3-
+treated IrO 2/Ti electrode, and the porous Ir 0.6V0.4O2/Ti electrode,
+Fig. 7. Steady-state cyclic voltammograms of a La 2 O3 -treated IrO2 /Ti electrode and
+of the IrO 2 /Ti electrode prepared at 450 ◦ C presented in Fig. 3 (b). Electrodes: (a)
+La2 O3 -treated IrO 2 /Ti electrode and (b) IrO 2 /Ti electrode prepared at 450 ◦ Cp r e -
+sented in Fig. 3(b).
+
+--- page 5 ---
+570 N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573
+Fig. 8. ORR-current curves of the La 2 O3 -treated IrO2 /Ti electrode, the IrO 2 /Ti elec-
+trode and the porous Ir 0.6 V0.4 O2 /Ti electrode. Electrodes: (a) IrO 2 /Ti electrode, (b)
+La2 O3 -treated IrO 2 /Ti electrode, (c) a platinum plate electrode, and (d) porous
+Ir0.6 V0.4 O2 /Ti electrode [31]. The preparation temperature of these oxide electrodes
+was 450 ◦ C.
+Fig. 9. XRD patterns of IrO 2 nanoparticles prepared by the Adams fusion method.
+Heat-treatment temperatures: (a) 400 ◦ C, (b) 450 ◦ C, and (c) 500 ◦ C.
+Fig. 10. (A) TEM images with different magniﬁcations of IrO 2 nanoparticles heat-treated (A) at 400 ◦ C, (B) at 450 ◦ C, and (C) at 500 ◦ C: (a) low magniﬁcation and (b): high
+magniﬁcation.
+
+--- page 6 ---
+N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573 571
+which was reported in the previous paper [31]. The ORR charac-
+teristics of a platinum plate electrode are also presented in Fig. 8
+for comparison. The La 2O3-treated IrO 2/Ti electrode, (b), showed
+higher current density for the ORR than that of the IrO2/Ti electrode,
+(a), and its onset potential for the ORR, EORR, was ca. 0.88 V vs. RHE
+which is somewhat higher than the value of the IrO 2/Ti electrode,
+0.84 V vs. RHE. As has been discussed in the previous paper [31],
+the porous Ir 0.6V0.4O2/Ti electrode showed the onset potentials
+for the ORR to be EORR = 0.90 V and EORR-20 = 0.86 V vs. RHE, where
+EORR-20 means the electrode potential where the oxygen reduc-
+tion current attained 20 /H9262Ac m−2-(geometric) [31] and exhibited
+twice the activity of a ﬂat Pt plate electrode at 0.8 V (vs. RHE), when
+the current density for the ORR was evaluated with the geometric
+surface area. This oxide electrode may have a roughness factor of
+several decades; therefore, the actual effective surface area of this
+porous oxide electrocatalyst requires evaluation. Although the ORR
+activity of both oxide electrodes of the La 2O3-treated IrO 2/Ti and
+the Ir0.6V0.4O2/Ti were still lower than the platinum electrode, the
+enlargement of the surface area of the IrO 2/Ti oxide electrode with
+the help of lanthanum and the formation of the solid solution with
+appropriate other elements, vanadium in this case, can consider-
+ably enhance the catalytic activity of the IrO 2/Ti oxide electrode.
+When the current density for the ORR of each geometric surface
+area of the La 2O3-treated IrO 2/Ti electrode shown in Fig. 7 was
+divided by the pseudo-capacitance, the voltammogram presented
+by the j(ESA)–E curve did not rest on the group of the voltammo-
+grams shown in Fig. 5, but the voltammogram rested on about half
+of the j(ESA) for the IrO2/Ti electrode prepared at 450◦C in the region
+lower than ca. 1.0 /H9262Ac m−2. This deviation must be caused either
+by the extremely enhanced surface area or by the possibly char-
+acteristic pore structure of the IrO 2 formed by the dissolution of
+lanthanum oxide from the Ir–La composite oxide layer. These meth-
+ods provide useful information on the design of the oxide cathode
+catalysts using less-expensive elements.
+3.4. Characteristics of IrO 2 nanoparticles synthesized using the
+Adams fusion method
+In order to evaluate the ORR characteristics of IrO 2 without the
+potential effect of titanium ions on the catalytic behavior of IrO 2/Ti
+electrocatalysts, iridium oxide powder was synthesized using the
+Adams fusion method. InFig. 9, the XRD patterns of the IrO2 powder
+heat-treated at 400 ◦C, 450 ◦C, or 500 ◦C for 30 min in air are pre-
+sented. The intensity of the rutile-type XRD peaks increased with an
+increase in heat-treatment temperature; however, that of the (1 0 1)
+at 2 /DC2 = ca. 34.6 ◦ increased slightly, and its half-width decreased
+considerably with temperature, showing an increase in crystallite
+size. Fig. 10(A)–(C) shows the transmission electron micrographs
+(TEM) of these IrO 2 powders. The increase in crystallite size along
+with heat-treatment temperature is clearly demonstrated in these
+photographs. Lattice stripes are observed on the IrO 2 crystallites
+heat-treated at every temperature.
+3.5. ORR behavior of IrO 2 nanoparticles
+Fig. 1 1(A)–(C) shows cyclic voltammograms of the IrO 2 parti-
+cles in N2-saturated 0.5 M H2SO4 (broken lines) and in O2-saturated
+0.5 M H2SO4 (solid lines) measured in a stationary state and rotated
+at 2000 rpm (long- and short-dashed lines). As in the case of the
+IrO2/Ti electrodes, an additional cathodic current due to the ORR
+was observed on each of the oxide electrodes. The apparent onset
+electrode potentials for the ORR ( EORR) on IrO 2 heat-treated at
+Fig. 1 1. (A) Cyclic voltammograms of IrO 2 nanoparticles heat-treated at 400 ◦ C. Electrolytes: broken line (a), N 2 -saturated 0.5 M H 2 SO4 ,6 0 ◦ C; solid line (b) and long- and
+short-dashed lines (c), O 2 -saturated 0.5 M H2 SO4 ,6 0 ◦ C. For the solid line (b), the electrode was not rotated. For the long- and short-dashed line (c), the electrode was rotated
+at 2000 rpm. Electrode potential sweep rate: 5 mV s−1 . Cyclic voltammograms of IrO2 nanoparticles heat-treated (B) at 450 ◦ C and (C) at 500 ◦ C. The electrolyte, measurement
+conditions and nomination of the voltammograms are same as the caption of Fig. 5(a).
+
+--- page 7 ---
+572 N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573
+400 ◦C, 450 ◦C, and 500 ◦C were ca. 0.60 V (vs. RHE), ca. 0.69 V (vs.
+RHE), and ca. 0.62 V (vs. RHE), respectively. As for the reason why the
+onset potential for the ORR of these IrO2 electrodes was lower than
+that for the IrO 2/Ti electrodes, ﬁve possible explanations could be
+pointed out: (1) the effects of the Naﬁon ® ionomer; (2) the resis-
+tance between IrO 2 nanoparticles and glassy carbon, IrO 2–GC, as
+well as that of among IrO 2 nanoparticles contacting each other,
+IrO2–IrO2; (3) titanium ions from the oxide–Ti substrate interface;
+(4) the amount of the hydrated water around IrO 2 crystallites;
+and (5) the particle size of IrO 2. For the CV of the IrO 2/Ti elec-
+trodes, no Naﬁon ® ionomer is needed; however, Naﬁon ® ionomer
+was used for the preparation of the IrO 2 test electrodes in order
+to ﬁx the IrO 2 powder to the GC surface. It has been conﬁrmed
+that the addition of the Naﬁon® ionomer to the IrO2 powder some-
+what suppresses the catalytic activity of the catalysts for the ORR.
+In addition, the two possible contact resistances between IrO 2–GC
+and IrO 2–IrO2 must be evaluated in future. The potential effect of
+the titanium ions was described above (Section 3.2). The change in
+the CV proﬁles of the IrO 2 electrodes in the N 2-saturated solution,
+along with heat-treatment temperature, strongly suggests that the
+iridium oxide nanoparticles heat-treated at 400 ◦C, at least, are
+hydrated state particles like IrO2·nH2O. Because the IrO2 crystallites
+are surrounded by a water layer, the specimen must have showed
+lower ORR activity than the both specimens, IrO2/Ti electrodes and
+IrO2 powder electrodes heat-treated at temperatures higher than
+450 ◦C. Ioroi et al. [44] used iridium oxide calcined at 400 ◦Ci na i r
+as the support of platinum electrocatalyst for the unitized regen-
+erative fuel cell (URFC), which is an electrochemical cell working
+both as a fuel cell and as a water electrolyzer [45]. Yao et al. also
+used iridium oxide as support for platinum electrocatalyst of the
+URFC, while Ioroi used a hydrated iridium oxide [27]. Since those
+iridium-supported platinum catalysts were examined as both oxy-
+gen reduction and oxygen evolution catalysts, the catalytic behavior
+of individual iridium oxide for the ORR has not been discussed at
+length in the research. The particle size of primary IrO 2 crystallites
+of the IrO2/Ti electrode shown in Fig. 1(B)-(b) was 3–8 nm in diam-
+eter and those synthesized by the Adams fusion method shown in
+Fig. 10(A)–(C) was 3–10 nm in diameter. Therefore, it is not easy to
+attribute the difference of the onset potentials for the ORR between
+the IrO2 particle electrodes and the IrO 2/Ti electrodes to the differ-
+ence of their particle size of IrO 2. Among the ﬁve possible reasons
+discussed above, the forth reason, i.e. the amount of the hydrated
+water around IrO2 crystallites, must be probable and predominant.
+It must also be noted that only a slight deviation is observed
+above ca. 0.2 V (vs. RHE) between the ORR current on the electrodes
+rotated at 2000 rpm and on the electrodes maintained in a station-
+ary state. That is, the comparison of the ORR current among these
+oxide electrodes is not meaningless, so long as we use the values in
+the low current density region.
+Pauporté et al. investigated the valency of iridium ions in the
+iridium oxide ﬁlm prepared by sputtering using X-ray absorption
+spectroscopy (XAS) at the L 3 edge of iridium atoms in 1 M H 2SO4,
+and determined the valency of iridium to be between 3 and 3.85
+when the potential varied from −0 . 2V t o+1V ( v s .SCE) [46].I fw e
+apply their results to our ﬁndings, the valency of the iridium ion at
+0.69 V (vs. RHE) and the EORR of the IrO 2 electrode heat-treated at
+400 ◦C correspond to about 0.35. The most important ﬁnding in this
+study is that IrO 2, not metallic Ir, behaves as an active catalyst for
+the ORR in 0.5 H 2SO4 at 60 ◦C, and the highest EORR was ca. 0.84 V
+(vs. RHE) on the IrO 2/Ti electrodes.
+4. Conclusions
+The electrocatalytic ORR of iridium oxide coating prepared on a
+titanium substrate using a dip-coating method (IrO 2/Ti), as well as
+iridium oxide nanoparticles (IrO 2) prepared by the Adams fusion
+method, was investigated by changing the heat-treatment air tem-
+perature at the ﬁnal stage of each of these methods. Although both
+rutile-type oxide catalysts were found to exhibit considerable activ-
+ity for the ORR in 0.5 M H2SO4 at 60 ◦C, the former oxide electrodes
+showed greater activity than the latter ones. The most active cata-
+lyst was IrO2/Ti heat-treated at 400 ◦C, showing ca. 0.84 V (vs. RHE)
+of the onset potential for the ORR, EORR, so long as evaluated by
+cyclic voltammetry. However, both the activity and the EORR seem
+to be almost the same among the IrO2/Ti electrodes heat-treated at
+different temperatures between 400 ◦C and 550 ◦C, given the cur-
+rents for the ORR on IrO 2/Ti electrodes were evaluated with their
+surface areas. It must be noted that IrO 2, but neither metallic Ir nor
+hydrated IrO2, behaves as an active catalyst for the ORR in an acidic
+solution.
+We have previously demonstrated that the catalytic activity
+of an IrO 2/Ti electrode for the ORR can be greatly enhanced by
+the formation of a solid solution with another element, vana-
+dium for example, as well as with the increase in surface area
+[31]. The onset potential for the ORR of the Ir 0.6V0.4O2/Ti electrode
+was higher than that of a Pt plate electrode, although the cur-
+rent density was expressed with the current per geometric surface
+area.
+The catalytic performance of rutile-type oxide of IrO2 on the ORR
+may provide useful insight into how to design the oxide cathode
+catalyst. This investigation using iridium oxide as the cathode is
+the ﬁrst step towards the development of less-expensive and anti-
+corrosive oxide cathodes in the future.
+Acknowledgement
+This work was supported in part by the “Polymer Electrolyte Fuel
+Cell Program; Development of Next Generation Technology” from
+the New Energy and Industrial Technology Development Organiza-
+tion (NEDO) of Japan.
+References
+[1] B.C. Beard, P.N. Ross, J. Electrochem. Soc. 137 (1990) 3368.
+[2] T. Toda, H. Igarashi, H. Uchida, M. Watanabe, J. Electrochem. Soc. 146 (1999)
+3750.
+[3] U.A. Paulus, T.J. Schmidt, H.A. Gasteiger, R.J. Behm, J. Electrochem. Soc. 495
+(2001) 134.
+[4] H. Yang, W. Vogel, C. Lamy, N. Alonso-Vante, J. Phys. Chem. B 108 (2004) 1 1024.
+[5] P. Yu, M. Pemberton, P. Plasse, J. Power Sources 144 (2005) 1 1.
+[6] B. Wang, J. Power Sources 152 (2005) 15.
+[7] J.-H. Kim, A. Ishihara, S. Mitsushima, N. Kamiya, K.-I. Ota, Electrochim. Acta 52
+(2007) 2492.
+[8] J. Prakash, D.A. Tryk, W. Aldred, E.B. Yeager, J. Appl. Electrochem. 29 (1999) 1463.
+[9] F. Mazza, S. Trassatti, J. Electrochem. Soc. 1 10 (1963) 847.
+[10] K. Lee, A. Ishihara, S. Mitsushima, N. Kamiya, K.-I. Ota, Electrochim. Acta 49
+(2004) 3479.
+[1 1] E. Claud, T. Addou, J.-M. Latour, P. Aldebert, J. Appl. Electrochem. 28 (1998) 57.
+[12] J.P. Collman, P.S. Wagenknecht, J.E. Hutchison, Angew. Chem. Int. Ed. Engl. 33
+(1994) 1537.
+[13] D. Susac, A. Sode, L. Zhu, P.C. Wong, M. Teo, D. Bizzotto, K.A.R. Mitchell, R.R.
+Parsons, S.A. Campbell, J. Phys. Chem. B 1 10 (2006) 10762.
+[14] K. Lee, L. Zhang, J. Zhang, Electrochem. Commun. 9 (2007) 1 704.
+[15] N.A. Vante, H. Tributsch, Nature 323 (1986) 431.
+[16] O. Savadogo, K. Lee, K. Oishi, S. Mitsushima, N. Kamiya, K.-I. Ota, Electrochem.
+Commun. 6 (2004) 105.
+[17] A. Ishihara, K. Lee, S. Doi, S. Mitsushima, N. Kamiya, M. Hara, K. Domen, K.
+Fukuda, K.-I. Ota, Electrochem. Solid-State Lett. 8 (2005) A201.
+[18] Y. Liu, A. Ishihara, S. Mitsushima, N. Kamiya, K.-I. Ota, Electrochem. Solid-State
+Lett. 8 (2005) A400.
+[19] J. Rolewicz, Ch. Comminellis, E. Plattner, J. Hinden, Chimia 42 (1988) 75.
+[20] J. Rolewicz, Ch. Comminellis, E. Plattner, J. Hinden, Electrochim. Acta 33 (1988)
+573.
+[21] K. Kameyama, K. Tsukada, K. Yahikozawa, Y. Takasu, J. Electrochem. Soc. 141
+(1994) 643.
+[22] D.S. Gnanamuthu, J.V. Petrocelli, J. Electrochem. Soc. 1 14 (1967) 1036.
+[23] A.J. Appleby, J. Electroanal. Chem. 27 (1970) 325.
+[24] K. Lee, L. Zhang, J. Zhang, J. Power Sources 165 (2007) 108.
+
+--- page 8 ---
+N. Yoshinaga et al. / Electrochimica Acta 54 (2008) 566–573 573
+[25] K. Lee, L. Zhang, J. Zhang, J. Power Sources 1 70 (2007) 291.
+[26] T. Ioroi, K. Kitazawa, K. Yasuda, Y. Yamamoto, H. Takenaka, J. Electrochem. Soc.
+147 (2000) 2018.
+[27] W. Yao, J. Yang, J. Wang, Y. Nuli, Electrochem. Commun. 9 (2007) 1029.
+[28] C.-C. Chang, T.-C. Wen, J. Electrochem. Soc. 143 (1996) 1485.
+[29] C.-C. Chang, T.-C. Wen, Mater. Chem. Phys. 47 (1997) 203.
+[30] Y. Takasu, W. Sugimoto, M. Yoshitake, Electrochemistry 75 (2007) 105.
+[31] Y. Takasu, N. Yoshinaga, W. Sugimoto, Electrochem. Commun. 10 (2008)
+668.
+[32] Y. Murakami, T. Kondo, Y. Shimoda, H. Kaji, K. Yahikozawa, Y. Takasu, J. Alloys
+Compd. 239 (1996) 1 1 1.
+[33] Y. Murakami, T. Nakamura, X.-G. Zhang, Y. Takasu, J. Alloys Compd. 259 (1997)
+196.
+[34] R. Adams, R. Shriner, J. Am. Chem. Soc. 45 (1923) 2171.
+[35] T.J. Schmidt, U.A. Paulus, H.A. Gasteiger, R.J. Behm, J. Electroanal. Chem. 508
+(2001) 41.
+[36] U.A. Paulus, T.J. Schmidt, H.A. Gasteiger, R.J. Behm, J. Electroanal. Chem. 495
+(2001) 134.
+[37] B.E. Conway, J. Electrochem. Soc. 138 (1991) 1539.
+[38] S. Trasatti, P. Kurzweil, Platinum Met. Rev. 38 (1994) 46.
+[39] T. Arikawa, Y. Takasu, Y. Murakami, K. Asakura, Y. Iwasawa, J. Phys. Chem. B 102
+(1998) 3736.
+[40] K. Tsukada, K. Kameyama, K. Yahikozawa, Y. Takasu, Kagaku Denki (presently
+Electrochemistry) 61 (1993) 435.
+[41] L.D. Burke, E.J.M. O’Sullican, J. Electroanal. Chem. 1 1 7 (1989) 155.
+[42] P. Siviglia, A. Daghetti, S. Trasatti, Colloids Surf. 7 (1983) 15.
+[43] S. Lavine, A.L. Smith, Discuss. Faraday Soc. 128 (1981) 2141.
+[44] T. Ioroi, K. Kitazawa, K. Yasuda, Y. Yamamoto, H. Takenaka, J. Appl. Electrochem.
+31 (2001) 1 1 79.
+[45] F. Mitlitsky, B. Myers, A. Weisberg, Energy Fuels 12 (1998) 56.
+[46] T. Pauporté, D. Aberdam, J.-L. Hazemann, R. Faure, R. Durand, J. Electroanal.
+Chem. 465 (1999) 88.

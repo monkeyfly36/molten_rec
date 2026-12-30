@@ -1,0 +1,40 @@
+[
+  {
+    "uid": "PNSC2026-01",
+    "Structure": "high-entropy oxide",
+    "DOI": "10.1016/j.pnsc.2026.07.013",
+    "Journal": "Progress in Natural Science: Materials International",
+    "Publication_date": 2026,
+    "Application": "OER",
+    "Base_precursor": "[\"H2IrCl6·xH2O\", null]",
+    "Dopant_precursor": "[[\"RuCl3·xH2O\", null], [\"Co(NO3)2·6H2O\", 0.1], [\"MnCl2·4H2O\", 0.1], [\"Nd(NO3)3·xH2O\", null]]",
+    "Elements": "[\"Ru\", \"Co\", \"Mn\", \"Nd\"]",
+    "Salt": "[[\"NaNO3\", 3.08]]",
+    "Temperature": 550,
+    "Time": 0.5,
+    "Product": "IrRuCoMnNdOx",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"Three-Electrode\",\"Electrolyte\":\"0.5M_H2SO4\",\"Temp_C\":25}",
+    "Overpotential": "[[10,188]]",
+    "Stability": "[[10,300]]"
+  },
+  {
+    "uid": "PNSC2026-02",
+    "Structure": "IrOx",
+    "DOI": "10.1016/j.pnsc.2026.07.013",
+    "Journal": "Progress in Natural Science: Materials International",
+    "Publication_date": 2026,
+    "Application": "OER",
+    "Base_precursor": "[\"H2IrCl6·xH2O\", null]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"NaNO3\", 3.08]]",
+    "Temperature": 550,
+    "Time": 0.5,
+    "Product": "IrOx",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"Three-Electrode\",\"Electrolyte\":\"0.5M_H2SO4\",\"Temp_C\":25}",
+    "Overpotential": "[[10,288]]",
+    "Stability": "null"
+  }
+]

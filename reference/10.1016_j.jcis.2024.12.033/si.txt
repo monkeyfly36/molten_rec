@@ -1,0 +1,1019 @@
+
+--- page 1 ---
+1 
+ 
+Supplementary Material 
+ 
+IrO2/MnO2 metal oxide-support interaction enables 
+robust acidic water oxidation  
+ 
+Fengge Wang1,2, Zhen Wang2, Jiaxi Sui2, Shilin Ling2, Wei Zhang2, Yaotian Yan1, 
+Junlei Qi*1 and Xiaoyan Luo*2 
+ 
+1. State Key Laboratory of Precision Welding & Joining of Materials and Structures, 
+Harbin Institute of Technology, Harbin, China 
+2. De partment of Energy and Environmental Materials,  Suzhou Laboratory, 388 
+Ruoshui Road, Suzhou, China 
+ 
+*Corresponding author s. E-mail addresses: luoxy@szlab.ac.cn (Xiaoyan Luo), 
+qijunlei@hit.edu.cn (Junlei Qi) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- page 2 ---
+2 
+ 
+Table S1 The mass concentration of Ir and Mn in IrO 2/MnO2 with different molar 
+ratio of by ICP -OES measurement. The experiment was repeated three times to 
+reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 3 ---
+3 
+ 
+Table S2 The comparison of overpotential (mV ) at 10 mA cm-2 and mass activity for 
+OER with some representative Ir-based electrocatalysts in acidic media. 
+Catalysts Electrolyte Ir loading (wt％) 
+Overpotential
+（10 mA cm-2） 
+Mass 
+activity  
+(A g-1) 
+() 
+Ref. 
+IrO2/MnO2 0.5M H2SO4 20.5 300 45 This work 
+IrO2 0.5M H2SO4 77.5 320 6.5 This work 
+K0.25IrO2 0.1M HClO4 82.1 350 19 [1] 
+Ir/TiO2-MoOx 0.05M H2SO4 26 300 
+-- 
+382 
+[2] 
+TiN/IrO2-31 0.5M H2SO4 31 313 874(380) [3] 
+30Ir/Au/CP 0.5M H2SO4 60 318.7 2780(345) [4] 
+W-TiO2@IrO2 0.1M HClO4 46.7 308 720(330) [5] 
+Ir/SiO2 0.1M HClO4 58 305 50(250) [6] 
+IrO2@Ir/TiN 0.5M H2SO4 60 265 480.4(370) [7] 
+IrO2/Nb0.05Ti0.95
+O2 
+0.5M H2SO4 26 300 
+450(370) 
+[8] 
+Ir/Ti4O7 0.5M H2SO4 25 340 20 [9] 
+Pt-Ir/TiC 0.1M HClO4 40 320 150(320) [10] 
+IrO2/α‐MnO2 0.5M H2SO4 5 320 216.67 [11] 
+IrRuOx/TNT 0.5M H2SO4 80 270 1(374) [12] 
+IrO2@TaB2 0.1M HClO4 16 288 345 [13] 
+Ca2IrO4 0.1M HClO4 57.1 370 44 [14] 
+IrO2-MoO3 0.1M HClO4 36.4 336 340 [15] 
+
+--- page 4 ---
+4 
+ 
+Table S3 Activity and stability comparisons with Ir-based catalysts in literature.  
+The activities are summarized in terms of current densities at a  cell potential of 1.9 V. 
+As the activity is  strongly influenced by the different membranes used in the PEM  
+electrolyzer, the types of membrane used are also listed. The stability is summarized 
+in terms of degradation rate. 
+Samples  
+Electrolyte 
+ 
+Membrane 
+Activity 
+(A cm-2 
+@1.9 V) 
+Operation 
+time / h 
+Degradation 
+rate / μV h-1 References 
+IrO2/MnO2 H2O N115 2.05 100@1 A cm-2 100 This work 
+IrO2/ATO H2O N115 1.7 - - [16] 
+Ir/CP H2O NR212 1.45 12@1 A cm-2 14576 [17] 
+30Ir/Au/CP H2O NR212 3.5 20@1 A cm-2 2407 [4] 
+Ir/B4C H2O N115 2.6 48@1 A cm-2 2288 [18] 
+c-IrOx-MoO3/Ti H2O - 1.2 24@0.5 A cm-2 2080 [19] 
+F108-Ir0.6Sn0.4O2 H2O N115 - 200@0.5 A cm-2 135 [20] 
+IrSn H2O N115 2 100@1 A cm-2 480 [21] 
+Sr1.7Ru5Ir1O13.7 H2O NR212 - 150@1 A cm-2 553 [22] 
+Ir0.7Ru0.3O2 H2O NR212 - 400@1 A cm-2 43 [23] 
+Ir@WOxNRs H2O N115 1.81 1030@0.5 A cm-2 49.7 [24] 
+IrO2/Ti1-xWxO2 H2O N117 1.3 100@1 A cm-2 1000 [25] 
+W0.7Ir0.3Oy 0.1 M HClO4 NR212 0.61 1030@0.5 A 333 [26] 
+
+--- page 5 ---
+5 
+ 
+cm-2 
+IrO2@TiN1+x H2O N117 1.95 100@1 A cm-2 - [27] 
+IrOx NP/NF H2O N115 2.51 150@2 A cm-2 200 [28] 
+GB-
+Ta0.1Tm0.1Ir0.8O2-
+δ 
+0.5 M H2SO4 N117 1.8 
+500@1.5 A 
+cm-2 160 [29] 
+IrO2@TaB2 H2O N115 2.52 100@1 A cm-2 100 [13] 
+Ir/Nb2O5-x H2O N115 3.2 2000@2 A cm-2 50 [30] 
+ 
+ 
+ 
+
+--- page 6 ---
+6 
+ 
+ 
+Fig. S1 The synthesis steps of IrO2/MnO2. 
+ 
+
+
+--- page 7 ---
+7 
+ 
+ 
+Fig. S2 (a) I-Ir/MnO2 along with the standard PDF cards.  (b) Enlarged XRD patterns 
+of I-Ir/MnO2.  
+ 
+The diffraction peak of I -Ir/MnO2 synthesized by conventional chemical immersion 
+only points to α -MnO2, possibly due to the low amount of doped iridium ( Fig. S2a). 
+On closer inspection (Fig. S2b), the diffraction peak is shifted to a lower angle due to 
+the radius of the Ir atom being larger than the radius of the Mn atom. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 8 ---
+8 
+ 
+ 
+Fig. S3  The percentage of particle distribution for IrO 2/MnO2. The experiment was 
+repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 9 ---
+9 
+ 
+ 
+Fig. S4 (a) and (b) TEM images of the M -IrO2. (c) HAADF-STEM image of the M -
+IrO2. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 10 ---
+10 
+ 
+ 
+Fig. S5 N2 adsorption-desorption isotherms of (a) MnO 2 and IrO2/MnO2, and (b) M-
+IrO2. The experiment was repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 11 ---
+11 
+ 
+ 
+Fig. S6  Selected area fast Fourier transform pattern in region of Fig. 1e. The 
+experiment was repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 12 ---
+12 
+ 
+ 
+Fig. S7 (a) SEM image of the IrO2/MnO2-10. (b) SEM image of the IrO2/MnO2-2.  
+ 
+ 
+
+
+--- page 13 ---
+13 
+ 
+ 
+Fig. S8 (a) TEM and (b) HRTEM images of I-Ir/MnO2. According to the TEM image, 
+I-Ir/MnO2 nanorods are about 20 -30 nm in diameter ( Fig. S8a). The experiment was 
+repeated three times to reduce the experimental error. 
+ 
+Meanwhile, the I-Ir/MnO2 sample exhibits expanded lattice fringes ( Fig. S8b), which 
+is consistent with the  previous XRD result . Compared to α-MnO2, (220) and (211) 
+lattices of I -Ir-MnO2 are typically expanded by 5% and 1%, respectively , suggesting 
+the lattice strain caused by Ir doping. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 14 ---
+14 
+ 
+ 
+Fig. S 9 (a) XPS Mn 2p spectra, ( b) XPS O1s spectra of as -synthesized I-Ir/MnO2. 
+The experiment was repeated three times to reduce the experimental error. 
+ 
+ Note that for I-Ir/MnO2, the Mn3+/Mn4+ ratio drops to 0.257 ( Fig. S9a). The content 
+of defects -associated oxygen  changes little ( Fig. S 9b), indicating that iridium atom 
+embedding did not have a significant effect on electron transfer. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 15 ---
+15 
+ 
+ 
+Fig. S10 The comparison of TOF values and the mass activities of the catalysts at an 
+overpotential of 300 mV.  The experiment was repeated three times to reduce the 
+experimental error. 
+ 
+ 
+
+
+--- page 16 ---
+16 
+ 
+ 
+Fig. S11 LSV of the catalysts in 0.5 M H 2SO4 electrolyte. The experiment was 
+repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 17 ---
+17 
+ 
+ 
+Fig. S 12 CV curves of ( a) MnO 2, ( b) IrO 2, ( c) M -IrO2, ( d) IrO 2/MnO2, ( e) 
+IrO2/MnO2-10, (f) IrO2/MnO2-2, by varying the scan rates from 10 to 50 mV s -1. The 
+experiment was repeated three times to reduce the experimental error.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 18 ---
+18 
+ 
+ 
+Fig. S13 CV curves of I-Ir/MnO2. The experiment was repeated three times to reduce 
+the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 19 ---
+19 
+ 
+ 
+Fig. S 14 (a) C dl and ( b) Specific activities of as -prepared samples normalized by 
+ECSA. The experiment was repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 20 ---
+20 
+ 
+ 
+Fig. S15 (a) LSV, (b) EIS, (c) ECSA, (d) TOF and ( e) Mass activity of IrO2/MnO2-x 
+catalysts in 0.5 M H 2SO4 electrolyte. The experiment was repeated three times to 
+reduce the experimental error. 
+ 
+The Mn/Ir atomic ratio of IrO 2/MnO2-10, IrO2/MnO2, and IrO 2/MnO2-2 measured by 
+ICP-OES is 12, 7, and 3, respectively. The OER overpotential at 10 mA cm −2 first 
+decreases, then increases with the reduction of Mn/Ir atomic ratios and the lowest 
+value at the actual Mn/Ir atomic ratio of 7 ( Fig. S15 a). The above changes further 
+indicate the effect of IrO 2 loading on catalytic activity, which may affect the mass 
+transfer and electrical conductivity of the corresponding active layer (Fig. S15b and c). 
+IrO2/MnO2 with a theoretical Mn/Ir atomic ratio of 5 (the actual value of 7) exhibits 
+the best OER activity overall. In addition, when the Ir content increased from 14.4 wt % 
+to 22.7 wt %, the TOFs at each Ir site and mass activity were similar in different 
+samples (Fig. S15d and e). Therefore, it can be safely concluded that the Ir site is the 
+active OER site in the study potential range and not the Mn site.  Dilution or 
+concentration of Ir at the reaction interface does not affect the intrinsic activity ( Fig. 
+S15a). 
+ 
+ 
+ 
+ 
+
+
+--- page 21 ---
+21 
+ 
+ 
+Fig. S16 XRD of IrO2/MnO2 before and after long-term stability test. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 22 ---
+22 
+ 
+ 
+Fig. S17 (a), (b) and (c) HRTEM images of IrO 2/MnO2 after long-term stability test. 
+The experiment was repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 23 ---
+23 
+ 
+ 
+Fig. S18 The polarization curves for OER of ( a) IrO 2/MnO2 and (b) IrO 2 in H 2SO4 
+electrolyte with different pH.  (c) The polarization curves  of the IrO2/MnO2 and IrO 2 
+recorded with and without the addition of 0.2 M tetramethylammonium (TMA +), at a 
+scan rate of 10 mV s -1. The experiment was repeated three times to reduce the 
+experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 24 ---
+24 
+ 
+ 
+Fig. S19 XPS spectra of IrO 2/MnO2 before and after long -term stability test. ( a) Mn 
+2p, (b) Ir 4f, and (c) O 1s Ir 4f XPS spectra.  The experiment was repeated three times 
+to reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 25 ---
+25 
+ 
+ 
+Fig. S 20 Calibration of reference electrodes. CV profile for defining reversible 
+hydrogen potential in 0.5 M H 2SO4. The experiment was repeated three times to 
+reduce the experimental error. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 26 ---
+26 
+ 
+ 
+Fig. S21 The optimized atomic models of heterogeneous interface between IrO 2 and 
+MnO2. 
+ 
+We perform Raman, XPS and DFT analysis to confirm the electron transfer from Ir to 
+Mn, leading to Ir species with a higher valence state, as well as the increased 
+proportion of high -spin Mn 3+, which may facilitate the electrocatalytic OER 
+performance. Such conclusion is consistent with some recent reports on Ir -supported 
+on Mn and Mo -based supports ( Adv. Funct. Mater., 2021, 31, 2008812; Adv. Sci., 
+2023, 10, 2205920; Chem. Eng. J., 2023, 475, 146255). We also notice the electron 
+transfer from Ta to Ir ( J. Power Sources, 2023, 575, 233174). This is reasonable due 
+to the different physical property between Mn, Mo and Ta, all of which achieve 
+supported products with moderate electronic structure and enhanced acidic OER 
+performance. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 27 ---
+27 
+ 
+ 
+Fig. S22 Local ball-and-stick model of (a) IrO 2@MnO2 and (b) IrO2. The typical Ir-O 
+bond lengths of 1.952 Å and 1.998 Å for Ir O2/MnO2 and IrO 2 are presented.  The 
+experiment was repeated three times to reduce the experimental error. 
+ 
+ 
+ 
+
+
+--- page 28 ---
+28 
+ 
+ 
+Fig. S23 The charge density difference for IrO2/MnO2. Yellow and blue contours 
+represent electron accumulation and depletion, respectively. 
+ 
+ 
+
+
+--- page 29 ---
+29 
+ 
+Fig. S24 G stands for the reaction Gibbs free energy. The experiment was repeated 
+three times to increase the accuracy. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 30 ---
+30 
+ 
+ 
+Fig. S25 Cross-section SEM image of CCM employing 20.5  wt% IrO 2/MnO2 anode 
+layer and 20% wt Pt/C cathode layer. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 31 ---
+31 
+ 
+ 
+Fig. S26 Photographs of the PEMWE structure. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 32 ---
+32 
+ 
+Reference 
+[1] S. W, S. Y, G. XQ, C. LM, Y. J, - Hollandite Structure K(x≈0.25)IrO 2 Catalyst 
+with Highly Efficient Oxygen, D - 101504991 (- 1944-8252 (Electronic))  - 820-
+6. 
+[2] E.-J. Kim, J. Shin, J. Bak, S.J. Lee, K.h. Kim, D. Song, J. Roh, Y. Lee, H. Kim, 
+K.-S. Lee, E. Cho, Stabilizing role of Mo in TiO2 -MoOx supported Ir catalyst 
+toward oxygen evolution reaction, Applied Catalysis B -Environmental 280 
+(2021). https://doi.org/10.1016/j.apcatb.2020.119433. 
+[3] K. Zhang, W. Mai, J. Li, H. Wang, G. Li, W. Hu, Highly scattered Ir oxides on TiN 
+as an efficient oxygen evolution reaction electrocatalyst in acidic media, Journal 
+of Materials Science 55(8) (2020) 3507 -3520. https://doi.org/10.1007/s10853 -
+019-04201-4. 
+[4] H. Kim, J. Kim, J. Kim, G.H. Han, W. Guo, S. Hong, H.S. Park, H.W. Jang, S.Y . 
+Kim, S.H. Ahn, Dendritic gold-supported iridium/iridium oxide ultra-low loading 
+electrodes for high -performance proton exchange membrane water electrolyzer , 
+Applied Catalysis B -Environmental 283 (2021). 
+https://doi.org/10.1016/j.apcatb.2020.119596. 
+[5] Z. Fang, Z. Tang, S. Lin, R. Li, X. Cheng, J. Tian, L. Liu, J. Peng, S. Liu, B. Fu, J. 
+Wu, T.J.C. Deng, Doped TiO2-Supported IrO2 Electrocatalyst with High Activity 
+and Durability toward the Acidic Oxygen Evolution Reaction,  (2023). 
+[6] Y. Sugita, T. Tamaki, H. Kuroki, T. Yamaguchi, Connected  iridium nanoparticle 
+catalysts coated onto silica with high density for oxygen evolution in polymer 
+electrolyte water electrolysis, Nanoscale Advances 2(1) (2020) 171 -175. 
+https://doi.org/10.1039/c9na00568d. 
+[7] G. Li, K. Li, L. Yang, J. Chang, R. Ma, Z. Wu, J. Ge, C. Liu, W. Xing, Boosted 
+Performance of Ir Species by Employing TiN as the Support toward Oxygen 
+Evolution Reaction, Acs Applied Materials & Interfaces 10(44) (2018) 38117 -
+38124. https://doi.org/10.1021/acsami.8b14172. 
+[8] W. Hu, S. Chen, Q. Xia, IrO 2/Nb-TiO2 electrocatalyst for oxygen evolution 
+
+--- page 33 ---
+33 
+ 
+reaction in acidic medium, International Journal of Hydrogen Energy 39(13) 
+(2014) 6967-6976. https://doi.org/10.1016/j.ijhydene.2014.02.114. 
+[9] L. Wang, P. Lettenmeier, U. Golla -Schindler, P. Gazdzicki, N.A. Canas, T. 
+Morawietz, R. Hiesgen, S.S. Hosseiny, A.S. Gago, K.A. Friedrich, 
+Nanostructured Ir -supported on Ti 4O7 as a cost -effective anode for proton 
+exchange membrane (PEM) electrolyzers , Physical Chemistry Chemical Physics 
+18(6) (2016) 4487-4495. https://doi.org/10.1039/c5cp05296c. 
+[10] R.E. Fuentes, H.R. Colon -Mercado, M.J. Martinez -Rodriguez, Pt -Ir/TiC 
+Electrocatalysts for PEM Fuel Cell/Electrolyzer Process, Journal of the 
+Electrochemical Society 161(1) (2014) F77 -F82. 
+https://doi.org/10.1149/2.050401jes. 
+[11] Z. Wang, W. Gao, Q. Xu, X. Ren, S. Xu, S. Zhu, X. Niu, X. Li, R. Zhao, Y. Han, 
+G. Li, Q. Wang, Influence of the MnO 2 Phase on Oxygen Evolution Reaction 
+Performance for Low -Loading Iridium Electrocatalysts, Chemelectrochem 8(2) 
+(2021) 418-424. https://doi.org/10.1002/celc.202001513. 
+[12] H.B. Dehkordi, M.J.I.J.o.H.E. Zhiani, A novel Ir –Ru-based nanoparticle 
+supported on ordered electrochemically synthesized TiO 2-nanotube as a highly 
+active and stable oxygen evolution reaction catalyst for water splitting in acidic 
+media,  (2023). 
+[13] Y. Wang, M. Zhang, Z. Kang, L. Shi, Y. Shen, B. Tian, Y. Zou, H. Chen, X. Zou, 
+Nano-metal diborides-supported anode catalyst with strongly coupled TaO x/IrO2 
+catalytic layer for low -iridium-loading proton exchange membrane electrolyzer, 
+Nature communications 14(1) (2023). https://doi.org/10.1038/s41467 -023-
+40912-8. 
+[14] Y. Wu, W. Sun, Z. Zhou, W.Q. Zaman, M. Tariq, L. Cao, J. Yang, Highly 
+Efficient Oxygen Evolution Activity of Ca2IrO4 in an Acidic Environment due to 
+Its Crystal Configuration, Acs Omega 3(3) (2018) 2902 -2908. 
+https://doi.org/10.1021/acsomega.8b00015. 
+[15] M. Tariq, W.Q. Zaman, W. Sun, Z. Zhou, Y. Wu, L.-m. Cao, J. Yang, Unraveling 
+
+--- page 34 ---
+34 
+ 
+the Beneficial Electrochemistry of IrO 2/MoO3 Hybrid as a Highly Stable and 
+Efficient Oxygen Evolution Reaction Catalyst, Acs Sustainable Chemistry & 
+Engineering 6(4) (2018) 4854 -4862. 
+https://doi.org/10.1021/acssuschemeng.7b04266. 
+[16] V.K. Puthiyapura, M. Mamlouk, S. Pasupathi, B.G. Pollet, K. Scott, Physical and 
+electrochemical evaluation of ATO supported IrO 2 catalyst for proton exchange 
+membrane water electrolyser, Journal of Power Sources 269 (2014) 451 -460. 
+https://doi.org/https://doi.org/10.1016/j.jpowsour.2014.06.078. 
+[17] J.H. Oh, G.H. Han, H. Kim, H.W. Jang, H.S. Park, S.Y. Kim, S.H. Ahn, Activity 
+and stability of Ir -based gas diffusion electrode for proton exchange membrane 
+water electrolyzer , Chemical Engineering Journal 420 (2021) 127696. 
+https://doi.org/https://doi.org/10.1016/j.cej.2020.127696. 
+[18] J. Islam, S.-K. Kim, P.T. Thien, M.-J. Kim, H.-S. Cho, W.-C. Cho, C.-H. Kim, C. 
+Lee, J.H. Lee, Enhancing the activity and durability of iridium electrocatalyst 
+supported on boron carbide by tuning the chemical state of iridium for oxygen 
+evolution reaction, Journal of Power Sources 512 (2021) 230506. 
+https://doi.org/https://doi.org/10.1016/j.jpowsour.2021.230506. 
+[19] Y. Chen, D. Liu, Q. Zhao, X. Long, J. Wang, J. Zhang, X.-Z. Fu, J.-L. Luo, IrOx-
+MoO3 nano-heterostructure electrocatalysts for efficient acidic water oxidation, 
+Chemical Engineering Journal 475 (2023). 
+https://doi.org/10.1016/j.cej.2023.146255. 
+[20] G. Li, H. Yu, D. Yang, J. Chi, X. Wang, S. Sun, Z. Shao, B. Yi, Iridium-Tin oxide 
+solid-solution nanocatalysts  with enhanced activity and stability for oxygen 
+evolution, Journal of Power Sources 325 (2016) 15 -24. 
+https://doi.org/https://doi.org/10.1016/j.jpowsour.2016.06.004. 
+[21] G. Jiang, H. Yu, J. Hao, J. Chi, Z. Fan, D. Yao, B. Qin, Z. Shao, An effective 
+oxygen electrode based on Ir 0.6Sn0.4O2 for PEM water electrolyzers, Journal of 
+Energy Chemistry 39 (2019) 23 -28. 
+https://doi.org/https://doi.org/10.1016/j.jechem.2019.01.011. 
+
+--- page 35 ---
+35 
+ 
+[22] Y. Wen, P. Chen, L. Wang, S. Li, Z. Wang, J. Abed, X. Mao, Y. Min, C.T. Dinh, 
+P.D. Luna, R. Huang, L. Zhang, L. Wang, L. Wang, R.J. Nielsen, H. Li, T. 
+Zhuang, C. Ke, O. Voznyy, Y. Hu, Y. Li, W.A. Goddard Iii, B. Zhang, H. Peng, 
+E.H. Sargent, Stabilizing Highly Active Ru Sites by Suppressing Lattice Oxygen 
+Participation in Acidic Water Oxidation, Journal of the American Chemical 
+Society 143(17) (2021) 6482-6490. https://doi.org/10.1021/jacs.1c00384. 
+[23] L. Wang, V.A. Saveleva, S. Zafeiratos, E.R. Savinova, P. Lettenmeier, P. 
+Gazdzicki, A.S. Gago, K.A. Friedrich, Highly active anode electrocatalysts 
+derived from electrochemical leaching of Ru from metallic Ir 0.7Ru0.3 for proton 
+exchange membrane electrolyzers, Nano Energy 34 (2017) 385 -391. 
+https://doi.org/https://doi.org/10.1016/j.nanoen.2017.02.045. 
+[24] G. Jiang, H. Yu, Y. Li, D. Yao, J. Chi, S. Sun, Z. Shao, Low-Loading and Highly 
+Stable Membrane Electrode Based on an Ir@WO xNR Ordered Array for PEM 
+Water Electrolysis, ACS Applied Materials & Interfaces 13(13) (2021) 15073 -
+15082. https://doi.org/10.1021/acsami.0c20791. 
+[25] H. Lv, J. Zuo, W. Zhou, X. Shen, B. Li, D. Yang, Y. Liu, L. Jin, C. Zhang, 
+Synthesis and activities of IrO 2/Ti1−xWxO2 electrocatalyst for oxygen evolution 
+in solid polymer electrolyte water electrolyzer, Journal of Electroanalytical 
+Chemistry 833 (2019) 471 -479. 
+https://doi.org/https://doi.org/10.1016/j.jelechem.2018.12.008. 
+[26] T. Yan, S. Chen, W. Sun, Y. Liu, L. Pan, C. Shi, X. Zhang, Z.-F. Huang, J.-J. Zou, 
+IrO2 Nanoparticle -Decorated Ir -Doped W 18O49 Nanowires with High Mass 
+Specific OER Activity for Proton Exchange Membrane Electrolysis, ACS 
+Applied Materials & Interfaces 15(5) (2023) 6912 -6922. 
+https://doi.org/10.1021/acsami.2c20529. 
+[27] S. Wang, H. Lv, S. Bi, T. Li, Y. Sun, W. Ji, C. Feng, C. Zhang, Defects tailoring 
+IrO2@TiN1+x nano-heterojunctions for superior water oxidation activity and 
+stability, Materials Chemistry Frontiers 5(22) (2021) 8047 -8055. 
+https://doi.org/10.1039/D1QM00845E. 
+
+--- page 36 ---
+36 
+ 
+[28] F. Hegge, F. Lombeck, E. Cruz Ortiz, L. Bohn, M. von Holst, M. Kroschel, J. 
+Hübner, M. Breitwieser, P. Strasser, S. Vierrath, Efficient and Stable Low Iridium 
+Loaded Anodes for PEM Water Electrolysis Made Possible by Nanofiber 
+Interlayers, ACS Applied Energy Materials 3(9) (2020) 8276 -8284. 
+https://doi.org/10.1021/acsaem.0c00735. 
+[29] S. Hao, H. Sheng, M. Liu, J. Huang, G. Zheng, F. Zhang, X. Liu, Z. Su, J. Hu, Y. 
+Qian, L. Zhou, Y. He, B. Song, L. Lei, X. Zhang, S. Jin, Torsion strained iridium 
+oxide for efficient acidic water oxidation in proton exchange membrane 
+electrolyzers, Nature Nanotechnology 16(12) (2021) 1371 -U76. 
+https://doi.org/10.1038/s41565-021-00986-1. 
+[30] Z. Shi, J. Li, J. Jiang, Y. Wang, X. Wang, Y. Li, L. Yang, Y. Chu, J. Bai, J. Yang, J. 
+Ni, Y. Wang, L. Zhang, Z. Jiang, C. Liu, J. Ge, W. Xing, Enhanced Acidic Water 
+Oxidation by Dynamic Migration of Oxygen Species at the Ir/Nb 2O5−x 
+Catalyst/Support Interfaces, Angewandte Chemie International Edition 61(52) 
+(2022). https://doi.org/10.1002/anie.202212341. 
+ 
+ 
+ 
+ 
+ 

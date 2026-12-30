@@ -1,0 +1,169 @@
+
+--- page 1 ---
+Supplementary information 
+ 
+ 
+IrO2 supported on TiC and Ti2AlC for improved 
+OER performances for PEMWE 
+ 
+ 
+ 
+Simoné Karelsa, Franschke Anrid Soudensa, Deep Lata Singha, Vladimir Linkova, Sivakumar 
+Pasupathia 
+ 
+aHySA Systems, University of the Western Cape, Cape Town, 7535, South Africa 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+--- page 2 ---
+ 
+Figure S1. HRSEM analysis at 500 nm magnification of (a) -(c) Ir xTC1-x, (d)-(f) Ir xTAC1-x and (g) commercial 
+IrO2. 
+  
+
+
+--- page 3 ---
+ 
+Figure S2: EDX spectra of (a)-(c) IrxTC1-x, (d)-(f) IrxTAC1-x and (g) commercial IrO2. 
+  
+
+
+--- page 4 ---
+ 
+Figure S3. STEM-ADF analysis at 200 nm magnification of (a) -(c) Ir xTC1-x, (d) -(f) Ir xTAC1-x and (g ) 
+commercial IrO2. 
+  
+
+
+--- page 5 ---
+ 
+Figure S4. HRTEM analysis at 20 nm magnification of (a)-(b) IrxTC1-x, (c)-(d) IrxTAC1-x 
+and (e) commercial IrO2. 
+  
+
+
+--- page 6 ---
+ 
+Figure S5. SAED analysis at 5 nm magnification of (a)-(b) IrxTC1-x, (c)-(d) IrxTAC1-x 
+and (e) commercial IrO2. 
+ 
+  
+
+
+--- page 7 ---
+Table S1: The Ir(III)/Ir(IV) redox couples’ anodic/cathodic peak potentials of the IrxTC1-x, IrxTAC1-x 
+and commercial IrO2 catalysts. 
+Sample name Ir(III)/Ir(IV) 
+anodic redox 
+couple (V) 
+Ir(III)/Ir(IV) 
+cathodic redox 
+couple (V) 
+Ir(IV)/Ir(V) 
+anodic redox 
+couple (V) 
+Ir(IV)/Ir(V) 
+cathodic redox 
+couple (V) 
+Ir20TC80 0.77 0.72 - - 
+Ir40TC60 0.90 0.83 1.26 1.23 
+Ir60TC40 0.84 0.75 1.22 1.19 
+Ir80TC20 0.81 0.74 1.23 1.17 
+Ir20TAC80 - - 1.16 1.12 
+Ir40TAC60 0.92 0.91 1.15 1.14 
+Ir60TAC40 0.93 0.92 1.16 1.15 
+Ir80TAC20 0.94 0.91 1.17 1.16 
+Commercial IrO2 0.74 0.75 1.16 1.15 
+ 
+  
+
+--- page 8 ---
+ 
+Figure S6. (a)-(b) Comparative LSV analysis at 2 mVs-1 with iR compensation, and (c)-(d) 
+Tafel slopes obtained from polarization curves compared to commercial IrO 2 in 0.5 M 
+H2SO4. 
+ 
+  
+
+
+--- page 9 ---
+Table S2. Electrochemical properties of IrxTC1-x, IrxTAC1-x, and commercial IrO2 catalysts. 
+Sample name Onset 
+potential (V) 
+Overpotential 
+at 10 mA cm-2 
+(mV) 
+Tafel slopes 
+(mV dec-1) Mass activity (A g-1) Stability at 10 mA cm-2 (h) 
+Ir20TC80 1.58 440 131.9 8.86 - 
+Ir40TC60 1.52 300 68.0 70.37 4.7 
+Ir60TC40 1.49 280 65.7 115.45 9.9 
+Ir80TC20 1.47 260 62.8 167.31 73.1 
+Ir20TAC80 1.51 290 64.4 0.1 0.9 
+Ir40TAC60 1.49 280 54.3 119.25 5.5 
+Ir60TAC40 1.48 270 52.0 129.51 7.3 
+Ir80TAC20 1.46 250 47.5 168.09 58.3 
+Commercial 
+IrO2 
+1.55 410 200.4 15.56 4.7 
+ 
+  
+
+--- page 10 ---
+Table S3. Charge transfer resistance of IrxTC1-x and IrxTAC1-x catalysts. 
+Sample name Charge transfer resistance (Ω) 
+Ir20TC80 11.32 
+Ir40TC60 10.27 
+Ir60TC40 9.83 
+Ir80TC20 9.36 
+Ir20TAC80 11.36 
+Ir40TAC60 10.21 
+Ir60TAC40 9.33 
+Ir80TAC20 9.19 
+ 
+  
+
+--- page 11 ---
+Table S4. Catalyst stability at various potential differences. 
+Sample name Current density at 1.6 V 
+(mA cm-2) Current density at 1.9 V (mA cm-2) 
+Ir20TC80 0.13 7.50 
+Ir40TC60 25.19 160.65 
+Ir60TC40 45.09 304.24 
+Ir80TC20 74.49 313.11 
+Ir20TAC80 44.11 234.25 
+Ir40TAC60 59.23 272.82 
+Ir60TAC40 65.58 306.57 
+Ir80TAC20 85.70 307.82 
+Commercial IrO2 16.57 219.61 
+ 
+ 
+ 
+  
+
+--- page 12 ---
+ 
+Figure S7. Comparative CP analysis of (a) Ir xTC1-x and (b) Ir xTAC1-x catalysts compared to 
+commercial IrO2 in 0.5 M H2SO4 at 10 mA cm-2. 
+  
+
+
+--- page 13 ---
+ 
+Figure S8. (a)-(b) Post-HRSEM analysis and (c)-(d) Post-EDX spectra of 80 wt% IrO2 loading 
+on TMC supports. 

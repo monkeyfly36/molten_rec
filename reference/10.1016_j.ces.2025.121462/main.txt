@@ -1,0 +1,821 @@
+
+--- page 1 ---
+Chemical Engineering Science 309 (2025) 121462
+Available online 28 February 2025
+0009-2509/© 2025 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Dispersing high loading and uniform IrO2 nanoparticles on acid-resistant 
+oxides by combined ball milling and Adams fusion strategy for proton 
+exchange membrane electrolyzer
+Tianqing Yan a,b,c, Hao Li a,b,c, Muhammad Ajmal a,b,c, Chengxiang Shi a,b,c,d,  
+Ruijie Gao a,b,c,d, Lun Pan a,b,c,d, Xiangwen Zhang a,b,c,d,  
+Zhen-Feng Huang a,b,c,d,*
+ , Ji-Jun Zou a,b,c,d
+a Key Laboratory for Green Chemical Technology of the Ministry of Education, School of Chemical Engineering and Technology, Institute of Molecular Plus, Tianjin 
+University, Tianjin 300072, China
+b Collaborative Innovative Center of Chemical Science and Engineering (Tianjin), Tianjin 300072, China
+c Zhejiang Institute of Tianjin University, Ningbo, Zhejiang 315201, China
+d Haihe Laboratory of Sustainable Chemical Transformations, Tianjin 300192, China
+ARTICLE INFO
+Keywords:
+Water oxidation
+Supported catalyst
+IrO2 nanoparticle
+Ball milling
+PEMWE
+ABSTRACT
+Iridium and ruthenium-based electrocatalysts are the most promising anode catalysts for proton exchange 
+membrane water electrolysis (PEMWE). However, their application is limited by the scarcity of these materials. 
+To address this challenge, we introduced ball milling technology into the Adams fusion method for dispersing 
+nanosized IrO2 with high loading on acid-resistant oxides, enabling gram-scale production per batch. This 
+approach allows for precise control over nanoparticle size and distribution, ensuring uniform dispersion on the 
+support with an average particle size of approximately 2 nm. In PEMWE, the IrO2/MnO2 catalyst, with 40 wt% Ir 
+loading, requires only 1.90 V to reach 3 A cm-2, outperforming the commercial catalyst with 75 wt% Ir loading. 
+Furthermore, this method is adaptable for RuO2 and can be extended to other supports such as TiO2 and SnO2. 
+This work offers a promising method for the large-scale production of low-cost, highly efficient and stable oxygen 
+evolution catalysts for PEMWE applications.
+1. Introduction
+The depletion of fossil fuel reserves and the intensification environ-
+mental issues related to energy consumption have attracted critical 
+concerns (Bui and Tseng, 2022; Mirkin et al., 2024). Significant efforts 
+have been made to develop renewable energy sources such as solar, 
+hydro, biomass, and wind energy, aiming to transform the industrial 
+structure that heavily relies on traditional fossil fuel energy (Hameed 
+et al., 2022; Turner, 2022). Hydrogen energy, often hailed as the 
+“cleanest energy carrier,” is gaining recognition due to its environ-
+mentally friendly combustion and oxidation products (Chu and 
+Majumdar, 2012; Du et al., 2022; Qyyum et al., 2021; Yan et al., 2023a). 
+Among the various methods of hydrogen generation, the extraction of 
+green hydrogen via renewable energy sources using proton exchange 
+membrane water electrolyzers (PEMWE) is one of the most efficient 
+approaches (Gao et al., 2024; Ishaq et al., 2022). PEMWE exhibits 
+advantages such as high electrical efficiency, rapid response time, and 
+compact system design (Sezer et al., 2025). However, the overall effi-
+ciency of water electrolysis is mainly limited by the sluggish oxygen 
+evolution reaction (OER), which involves a complex four-step proton- 
+coupled electron transfer process. Noble metal materials such as IrO2, 
+RuO2 and their combinations have been favored as anode catalysts in 
+commercial applications due to their outstanding activity (Chen et al., 
+2024; Chen et al., 2022; Pang et al., 2024). Yet, these catalysts often 
+employed as nanoparticles, are prone to aggregation, which reduces the 
+exposure of active sites and thereby diminishes their efficiency (Cao 
+et al., 2022; Gao et al., 2022). Meanwhile, noble metals are scarce and 
+expensive, which significantly increases the overall cost and limits the 
+scalability of PEMWE technologies (Yu et al., 2022; Yuan et al., 2024). 
+Furthermore, they are vulnerable to overoxidation and dissolution 
+under the OER conditions, posing a major challenge in developing 
+efficient, stable, and cost-effective catalysts (Duan et al., 2024; Zhang 
+* Corresponding author.
+E-mail address: zfhuang@tju.edu.cn (Z.-F. Huang). 
+Contents lists available at ScienceDirect
+Chemical Engineering Science
+journal homepage: www.elsevier.com/locate/ces
+https://doi.org/10.1016/j.ces.2025.121462
+Received 6 January 2025; Received in revised form 9 February 2025; Accepted 27 February 2025  
+
+--- page 2 ---
+Chemical Engineering Science 309 (2025) 121462
+2
+et al., 2023a).
+Loading nanostructured active materials onto a suitable support is a 
+widely used strategy to enhance catalyst activity and stability (An et al., 
+2021; Bai et al., 2023; Shi et al., 2022; Wang et al., 2024a; Yan et al., 
+2023b; Yoon et al., 2024). Traditional loading techniques, such as wet 
+impregnation and deposition–precipitation, are simple and convenient; 
+however, they often lack the precision needed to ensure controlled 
+loading (Li et al., 2019). It is still challenging to achieve uniform 
+dispersion of active species on the support surface, a crucial factor in 
+supported catalyst preparation, as uneven loading can lead to incon-
+sistent catalytic performance. Moreover, precise control over the 
+loading amount is vital for balancing catalytic activity, since insufficient 
+loading reduces the availability of active sites, while excessive loading 
+can result in particle agglomeration and diminished efficiency. Addi-
+tionally, regulating nanoparticle size and morphology is key to maxi-
+mizing the active surface area, while preventing aggregation, which can 
+further compromise catalytic performance (Xu et al., 2024; Zhang et al., 
+2017). The performance of the supported catalyst is greatly influenced 
+by the properties of the support materials, including the stability, con-
+ductivity, and interaction with the loaded metal nanoparticles (Chen 
+et al., 2020; Wang et al., 2023a; Zaman et al., 2024; Zheng et al., 2022). 
+Anchoring IrO2 nanoparticles on a highly conductive Ti4O7 support 
+forms Ir-O-Ti bonds at the interface, which stabilize the lattice oxygen in 
+IrO2 and provide a stable lattice oxygen mechanism pathway for OER 
+catalysis (Qin et al., 2024). Yang et al. found that surface hydroxylation 
+enhances the interaction between IrO2 and the TiO2 support, 
+accelerating the formation of high-valence Irx+ at the OH-rich interface, 
+which facilitates the reduction of the adsorption free energy of in-
+termediates (Yang et al., 2024).
+Some acid-resistant metal oxides such as TiO2, SnO2 and MnO2 have 
+been used as supports for OER due to their low cost, environmental 
+sustainability, and abundant availability (B¨ohm et al., 2020; Shi et al., 
+2021; Su et al., 2024; Wang et al., 2022a; Zhou et al., 2023). Particu-
+larly, MnO2 stands out because of its diverse crystal structures and 
+unique electrochemical properties (Guo et al., 2023; He and Liao, 2023; 
+Sabat´e and Sabater, 2021; Wang et al., 2023b). The presence of multiple 
+Mn valence states (Mn4+, Mn3+ and Mn2+) within MnO2 has been shown 
+to enhance OER activity, particularly in forms with higher Mn3+ con-
+tent, abundant oxygen vacancies, and structural disorder (Yang et al., 
+2021). The Mn3+/Mn4+ redox cycle also facilitates charge transfer 
+during the OER process (Qin et al., 2023; Wang et al., 2021; Zhou et al., 
+2018). IrOx is loaded onto MnO2 nanosubstrates with different phases 
+(α-MnO2, δ-MnO2, and ε-MnO2), exhibiting different OER activities, 
+which are related to the varying interaction strengths between the active 
+Ir sites and the reaction intermediates (O and OOH), regulated by the 
+redox-active substrate (Zeng et al., 2023). Despite the existence of highly 
+active OER catalysts, significant challenges remain in realizing their 
+large-scale production and practical application under industrial 
+conditions.
+Herein, by coupling ball-milling with the Adams fusion method, we 
+achieved uniform loading of IrO2 nanoparticles on the thermally stable 
+β-MnO2 phase, enabling gram-scale production per batch. The MnO2 
+Fig. 1. XRD patterns of (a) IrO2/MnO2, (e) IrO2/TiO2 and (i) IrO2/SnO2 catalyst, TEM and HRTEM images of (b, c) IrO2/MnO2-24 wt%, (f, g) IrO2/TiO2-32 wt% and 
+(j, k) IrO2/SnO2-24 wt% catalyst, particle size statistics of IrO2 particles loaded on (d) IrO2/MnO2-24 wt%, (h) IrO2/TiO2-32 wt%, and (l) IrO2/SnO2-24 wt% catalyst.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 3 ---
+Chemical Engineering Science 309 (2025) 121462
+3
+support enhanced the dispersion of IrO2 nanoparticles, with an average 
+particle size of approximately 2 nm, increasing the exposure of active 
+sites and preventing aggregation during the OER process. This 
+improvement is attributed to the strong interaction between MnO2 and 
+IrO2, where Ir facilitates electron transfer to Mn. The exposed Ir4+ and 
+Ir3+ species, along with abundant hydroxyl groups, significantly boost 
+the catalytic activity of the OER. The resulting IrO2/MnO2 catalyst, with 
+40 wt% Ir loading, demonstrates a remarkably low overpotential of 282 
+mV at a current density of 10 mA cm-2 in the three-electrode system. 
+More importantly, when used in PEMWE, this catalyst requires the 
+operating voltage of only 1.90 V to achieve a current density of 3 A cm-2 
+at 80 ◦C, which is substantially lower than the 2.24 V needed by com-
+mercial Umicore-IrO2 catalyst with 75 wt% Ir loading, meeting the DOE 
+2025 performance target (1.90 V @ 3 A cm-2). Moreover, this method is 
+versatile and can be adapted for the fabrication of RuO2-based catalysts, 
+as well as extended to other supports such as TiO2 and SnO2.
+2. Results and discussion
+2.1. Synthesis of supported catalyst
+The metal oxide support was dispersed in isopropanol, added with 
+different proportions of H2IrCl6 and excess NaNO3, and dispersed uni-
+formly by ultrasonication. The resulting solution was transferred to a 
+ball mill at 400 r⋅min-1 for 4 h. After drying, calcinated at 400 ◦C for 2 h 
+to obtain solid powder. The obtained solid powder was washed by 
+centrifugation and freeze-dried to obtain IrO2/MO2 (M = Mn, Ti, Sn) 
+catalysts with different loadings. The H2IrCl6 was replaced by RuCl3 to 
+obtain catalysts loaded with RuO2.
+2.2. Structural analysis of supported catalysts
+MnO2, TiO2, and SnO2 were used to support IrO2 or RuO2 nano-
+particles with various loading amounts. To prepare catalysts with uni-
+formly loaded precious metals, we combined ball milling with the 
+Adams fusion method. This synthesis method, which involves ultra-
+sonication, ball milling, controlled calcination temperature, and freeze- 
+drying, ensures high dispersion uniformity of precious metal oxides and 
+enhances metal-support interactions. The Adams fusion method was first 
+proposed by Adams and Shriner (Adams and Shriner, 1923). This 
+method effectively promotes the oxidation of metal salts through the 
+strong oxidizing action of sodium nitrate during high-temperature 
+roasting, ensuring the smooth conversion of metal precursors into the 
+desired metal oxides (Carmo et al., 2013). Ball milling facilitates fine 
+distribution of the precursors, effectively preventing agglomeration 
+(Amusat et al., 2021). This process aids in better embedding of metal 
+ions into the support and increases the nucleation sites at the metal 
+oxide-support interfaces. Consequently, it lays the foundation for oxide 
+formation during subsequent calcination, thereby enhancing metal- 
+support interactions. From XRD patterns (Fig. 1a, e, and i), the 
+diffraction peaks observed in each catalyst sample correspond well with 
+the pure support, indicating that the uniform and fine distribution of 
+IrO2 particles across the supports (Pinna and Niederberger, 2008). In 
+SEM oberservations MnO2 appeared as smooth nanorods as shown in 
+Fig. S1 (Supporting Information, SI). However, as the Ir loading was 
+increased from 8 wt% to 40 wt%, tiny particles began to emerge on the 
+surface of MnO2 nanorods. IrO2 particles consistently exhibit excellent 
+dispersion within the MnO2 support. Notably, the pure IrO2 particles 
+predominantly range in size from 8-10 nm and exhibited severe 
+agglomeration, leading to the smallest BET surface area (9.49 m2/g) 
+Fig. 2. (a) XPS survey of IrO2/MnO2-24 wt% catalyst, IrO2 and MnO2. High resolution XPS spectra of (b) Ir 4f, (c) Mn 2p and (d) O 1s orbitals.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 4 ---
+Chemical Engineering Science 309 (2025) 121462
+4
+(Table S1 and Fig. S2, SI). Loading IrO2 on MnO2 remarkably increased 
+the specific surface area (57.42 m2/g) and exposed more active sites. 
+The TEM and HRTEM images of the IrO2/MnO2 catalyst with 24 wt% Ir 
+loading (Fig. 1b, c and S3, SI) reveal clearly defined lattice fringes, with 
+IrO2 particles evenly distributed across the support with negligible 
+agglomeration. Fig. 1d displays the size statistics of the IrO2 particles in 
+the samples, ranging from 1.2-2.0 nm. In the IrO2/MnO2 catalyst with 8 
+wt% Ir loading, the particle sizes mainly range from 1.0 to 1.6 nm, as 
+seen in Fig. S4 (SI). When the Ir loading increased to 40 wt%, as depicted 
+in Fig. S5 (SI), the IrO2 particles supported on the surface exhibit slightly 
+larger sizes, ranging from 1.6 to 2.2 nm. This is due to the limited 
+numbers of nucleation sites provided by the support. When the con-
+centration of Ir precursor salts increases, there may initially be enough 
+nucleation sites; however, as the iridium salts continue to increase, these 
+sites gradually become saturated. At this point, excess Ir ions are more 
+likely to grow on the already formed particles rather than forming new 
+smaller particles (Aldebasi et al., 2023).
+Moreoer, this synthesis method can also be employed to prepare 
+catalysts with uniformly dispersed IrO2 particles ranging in size from 1.4 
+to 2.2 nm using TiO2 (Fig. 1f-h and S6-S9, SI) and SnO2 (Fig. 2j, k, l and 
+S10, SI) as supports. Table S2 (SI) displays the ICP results for each 
+catalyst, confirming that the actual loading of precious metal closely 
+matches with the intended feed ratio. Under laboratory conditions, 
+gram-scale target catalyst can be prepared in one batch (Fig. S11, SI). 
+These results, combined with the morphological characterizations, 
+demonstrate the versatility of the preparation method, suggesting that 
+industrial-scale production is feasible.
+Regulating the interaction between the support and active compo-
+nents is important for improving the catalytic performance. Here the 
+interaction between the metal particles and the support is discussed with 
+IrO2/MnO2 catalyst as an example. The XPS survey (Fig. 2a) confirms 
+that the elements Ir, Mn, and O are the major components in the IrO2/ 
+MnO2 catalyst. For the IrO2/MnO2-24 wt% catalyst, the high resolution 
+XPS spectra of Ir 4f shown in Fig. 2b revealed characteristic peaks at 
+62.38 eV and 65.28 eV, corresponding to 4f7/2 and 4f5/2 orbitals 
+respectively (Tang et al., 2024). Compared with pure IrO2, the binding 
+energies of characteristic peaks are shifted 0.3 eV towards the higher 
+binding energy (Fig. S12a, SI). Conversely, when compared with MnO2, 
+the Mn 2p XPS spectra shift 0.4 eV towards lower binding energy 
+(Fig. S12b, SI). The results reveal a decrease in the valence state of Mn 
+and an increase in that of Ir, accompanied by electron transfer from Ir to 
+Mn. This suggests a robust interaction between IrO2 and support (Wang 
+et al., 2024b; Xu et al., 2023). The Ir 4f spectrum was analyzed using 
+three pairs of peaks, each fitted with identical line-shape functions, 
+Fig. 3. OER performance of supported catalysts in 0.1 M HClO4. (a) iR-corrected linear sweep voltammetry curves, (b) Electrochemical impedance spectroscopy 
+measurements at 1.65 V vs. RHE, (c) Mass activity and TOF plots, (d) Corresponding Tafel slope values, (e) Double-layer charging current vs. scan rate. The linear 
+slope is equivalent to the double-layer capacitance (Cdl), (f) Chronopotentiometric response at constant OER current density of 10 mA cm  2 of IrO2/MnO2 catalyst, 
+(g) iR-corrected linear sweep voltammetry curves, (h) Mass activity, (i) Chronopotentiometric response at constant OER current density of 10 mA cm  2 of IrO2/TiO2 
+and IrO2/SnO2 catalyst.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 5 ---
+Chemical Engineering Science 309 (2025) 121462
+5
+representing the valence states of Ir3+, Ir4+, and a satellite signal 
+respectively (Chong et al., 2023; Gou et al., 2022). During OER, the 
+interconversion between Ir3+ and Ir4+ plays an important role in the 
+oxidation of the hydroxyl (Pfeifer et al., 2016; Sp¨ori et al., 2019). The 
+Mn 2p spectra, displayed in Fig. 2c, feature peaks at 652.48 eV and 
+640.88 eV that are associated with Mn3+, while the other two peaks at 
+654.48 eV and 643.08 eV are indicative of Mn4+ (Wang et al., 2022b; 
+Zhang et al., 2023b). The O 1s spectra of IrO2/MnO2-24 wt% catalyst 
+shown in Fig. 2d feature peaks at 528.68 eV, 530.28 eV, and 531.68 eV 
+corresponding to the lattice oxygen, surface adsorbed oxygen (hydroxyl 
+oxygen) and water, respectively (Zhao et al., 2020; Zhao et al., 2023). 
+When compared with MnO2, there is a notable increase in the content of 
+adsorbed oxygen, as seen in Fig. S12c (SI). The presence of Mn3+ with 
+surface adsorbed oxygen on the catalyst surface facilitates electron 
+transfer during the oxidation process, while also contributing to the 
+maintenance of its electrochemical stability (Yang et al., 2024). The XPS 
+analysis was also conducted for IrO2/TiO2 and IrO2/SnO2 catalysts 
+(Fig. S13 and S14, SI). Due to the greater stability of the supports 
+compared to MnO2, no significant changes were observed in the binding 
+energies of the Ti 2p and Sn 3d orbitals, while the Ir 4f orbitals shifted 
+towards higher binding energies, indicating an alteration in the elec-
+tronic structure of surface IrO2. More notably, compared to the pure 
+supports, the catalysts loaded with noble metals exhibited a significant 
+increase in surface adsorbed oxygen content (Fig. S13c and S14c, SI), 
+including a substantial amount of hydroxyl groups, consistent with the 
+previous results.
+To further demonstrate the superiority of this synthesis method, we 
+also prepared IrO2/MnO2 catalysts using both the precipitation method 
+and the conventional Adams fusion method. The precipitation method 
+involves adjusting the pH to induce the precipitation of Ir salts, which 
+are subsequently calcined to form oxides (Kim et al., 2021). However, 
+due to low precipitation efficiency, some Ir salts may not completely 
+convert to Ir(OH)x and instead remain in a free state, leading to losses 
+during subsequent washing and separation steps. When the loading 
+amounts of Ir were set at 24 wt% and 40 wt%, the actual loading ob-
+tained was only 1.37 wt% and 10.75 wt% (Table S3, SI), respectively. 
+This result highlights the efficiency issues inherent in the precipitation 
+method, making it challenging to enhance the loading of precious 
+metals. In TEM images, we found it difficult to observe IrO2 particles on 
+the surface of MnO2 due to the low actual loading of 1.37 wt% (Fig. S15a 
+and b, SI). In samples with a practical loading of 10.75 wt%, we 
+observed IrO2 particles approximately 3–6 nm in size (Fig. S15c and d, 
+SI). This indicates that the precipitation method does not effectively 
+control particle size. In contrast, when using the conventional Adams 
+fusion method, which employs stirring instead of ball milling, the actual 
+loading of the samples was consistent with the feed ratio. However, TEM 
+images revealed significant aggregation of the IrO2 particles (Fig. S16, 
+SI). Although the particle size of IrO2 remained around 2 nm, the metal- 
+support interaction was poorer. Compared to pure IrO2, the binding 
+energy shift of the Ir 4f peak was minimal, with only a 0.1 eV change, 
+which is less than the 0.3 eV shift observed after ball milling (Fig. S17, 
+SI). The aggregation of particles may reduce the contact area between 
+the metal and the support, decreasing the exposure of reactive active 
+sites. In summary, the combined approach of ball milling and the Adams 
+fusion method enhances the loading of precious metals on the support 
+while ensuring optimal dispersion and reinforcing the metal-support 
+interactions.
+2.3. Electrochemical performance in three-electrode system
+The OER activity of supported catalysts was evaluated in 0.1 M 
+HClO4 at room temperature using a typical three-electrode 
+Fig. 4. (a) XRD patterns of IrO2/MnO2, (b) particle size statistics of IrO2 particles loaded on IrO2/MnO2-24 wt% catalyst, (c, d) HRTEM images of IrO2/MnO2-24 wt% 
+catalyst after OER in acid.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 6 ---
+Chemical Engineering Science 309 (2025) 121462
+6
+electrochemical device. Fig. 3a displays the polarization curves of IrO2/ 
+MnO2 catalysts with varying loadings. When a small quantity of IrO2 (Ir 
+< 24 wt%) is loaded on the MnO2 support, there is an increase in the 
+active sites of the catalyst, which correspondingly enhances the catalytic 
+activity. At the precious metal loading of 24 wt%, the catalyst achieves 
+an overpotential of merely 268 mV to reach a current density of 10 mA 
+cm-2. This could be explained by the strong interaction between the 
+support and IrO2, which enhances the activity of Ir sites. Moreover, the 
+high dispersion of IrO2 nanoparticles on the support exposes more active 
+sites and increases the utilization of Ir (Zeng et al., 2023). As the loading 
+of Ir exceeded 24 wt% in the IrO2/MnO2 catalysts, the diffusion of re-
+actants may be hindered by the high loading of the catalyst in the three- 
+electrode system, leading to a decrease in catalytic activity. For a cata-
+lyst with 40 wt% Ir loading, 282 mV is required to reach 10 mA cm-2. 
+The optimal activity of IrO2/TiO2 and IrO2/SnO2 catalysts is observed at 
+overpotentials of 284 mV and 293 mV, respectively, with a loading ca-
+pacity of 32 wt% for IrO2/TiO2 and 24 wt% for IrO2/SnO2. All supported 
+catalysts exhibited superior OER activity compared to IrO2. Fig. 3b 
+demonstrates that at a 24 wt%, the catalyst exhibits the lowest charge 
+transfer resistance and fastest charge transfer rate, indicating superior 
+catalytic activity. The Tafel curve further unveils the OER kinetics, 
+showing a lower Tafel slope of 46.28 mV dec-1 for IrO2/MnO2-24 wt% 
+catalyst compared to the other catalysts and IrO2 (Fig. 3d).
+In order to compare the number of catalytic active sites in the OER 
+process, the cyclic voltammetry curves of the catalysts at different sweep 
+speeds were tested to calculate the Cdl value of the catalysts, which is 
+proportional to the ECSA (Fig. S18, SI). It is worth noting that at 24 wt% 
+loading, the Cdl value is the highest as shown in Fig. 3e. This increase 
+suggests that IrO2 loading on MnO2 significantly increases the electro-
+chemical area and creates more reactive sites. These changes facilitate a 
+faster OER at the catalytic interface, which is consistent with the Tafel 
+slope and LSV data.
+The intrinsic activity of each sample was determined by normalizing 
+the ECSA and BET surface areas, with the sample containing a 24 wt% Ir 
+loading displaying the highest intrinsic activity, as shown in Fig. S19
+(SI). At the constant potential of 1.53 V vs. RHE, all catalysts show 
+higher mass activity and TOF than pure IrO2, as illustrated in Fig. 3c. 
+This demonstrates that the interaction between the support and the 
+precious metal improved its intrinsic activity, ensuring that the active 
+sites are fully exposed and effectively utilized. Specifically, the IrO2/ 
+MnO2-24 wt% catalyst achieves a mass activity of 898.003 A gIr-1 and a 
+TOF of 0.0455 s-1 at an overpotential of 300 mV, which are approxi-
+mately 197.36 and 20.68 times greater, respectively, than that of com-
+mercial IrO2 (4.55 A gIr-1, 0.0022 s-1). The specific electrochemical 
+properties of catalysts supported by TiO2 and SnO2 are shown in Fig. 3g, 
+h, S20 and S21 (SI). The OER activities of these catalysts are comparable 
+to the IrO2/MnO2 series, featuring minimal overpotentials of 284 mV 
+and 293 mV, respectively. As the loading increases, the overpotential 
+also increases, suggesting that 24 wt% is close to the optimal mass ac-
+tivity and the TOF. Particularly, at 24 wt% the catalyst achieves mass 
+activities of 388.28 A gIr-1 and 396.68 A gIr-1 at 1.53 V, respectively. To 
+assess the durability of catalyst, stability test was performed at a current 
+density of 10 mA cm-2. As shown in Fig. 3f and i, the OER activity of 
+IrO2/MnO2-24 wt% catalyst does not decline considerably during 100 h 
+of continuous operation, significantly outperforming IrO2. Using other 
+supports, the related catalysts also maintained long-term stability, as 
+displayed in the Table S4 and 5 (SI), which demonstrated that the re-
+ported synthesis method is effective for a variety of acid-resistant 
+supports.
+2.4. Structural analysis of supported catalysts after OER
+The catalyst samples were also analyzed after OER to more thor-
+oughly assess the stability of supported catalyst. According to the XRD 
+pattern, the diffraction peaks after OER are consistent with the initial 
+catalyst sample, retaining good crystallization without structure trans-
+formation   a further indication of the stability of the support MnO2 
+(Fig. 4a). Additionally, during OER, the IrO2 nanoparticles do not un-
+dergo further oxidation or dissolution. TEM images revealed that the 
+size of IrO2 particles remains between 1.4 and 1.8 nm, consistent with 
+their size distribution prior to the reaction, as seen in Fig. 4b. The 
+interaction between the precious metal and the support inhibits the 
+Fig. 5. PEM electrolyzer demonstration. (b) E-I curves measured at 30 ◦C, 60 ◦C and 80 ◦C using IrO2/MnO2-40 wt% catalyst as anode catalyst, (c) Performance 
+comparison between prepared catalyst with high loading and Umicore IrO2 at 80◦C, (d) Mass activity for prepared catalyst with high loading and commercial IrO2 at 
+80 ◦C, (e) Chronopotentiometry tests of the IrO2/MnO2-40 wt% catalyst at 1.0 A cm  2 in the PEM electrolyzer measured at 80 ◦C, (f) Comparison of energy con-
+sumption and efficiency values between our catalysts and IrO2.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 7 ---
+Chemical Engineering Science 309 (2025) 121462
+7
+oxidation of Ir to a higher valence state, which could prevent its disso-
+lution (Oh et al., 2016; Silva et al., 2021). IrO2 particles still retain good 
+crystallinity and uniform distribution, confirming the stability of the 
+supported catalyst structure (Fig. 4c and d). The IrO2 nanoparticles 
+remain finely distributed on the support and do not grow or aggregate 
+under electrochemical conditions.
+2.5. Electrochemical performance in PEMWE
+In view of the outstanding performance and universality of the 
+supported catalyst in the three-electrode system, their activity and sta-
+bility were further evaluated in the PEMWE using a Nafion 212 mem-
+brane (Fig. 5a and Table S6, SI). As shown in Fig. S22 and S23 (SI), the 
+performance in PEMWE gradually enhances with an increase in tem-
+perature. For IrO2/MnO2-24 wt% catalyst, a voltage of 3.50 V was 
+required to reach 3 A cm-2 at room temperature; however, when the 
+temperature rises to 60 ◦C and 80 ◦C, the required voltage drops to 2.84 
+V and 2.59 V, respectively. Interestingly, although the IrO2/TiO2-32 wt 
+% catalyst performed slightly worse than the IrO2/MnO2-24 wt% in the 
+three-electrode system, it outperformed in the PEMWE, requiring only 
+2.44 V to achieve 3 A cm-2. This enhanced performance may be attrib-
+uted to the distinct operating conditions in PEMWE. In the three- 
+electrode system, the transport of water and ions is relatively unhin-
+dered, allowing the catalyst’s intrinsic activity to be fully realized. In 
+contrast, in a practical PEMWE, the catalyst loading plays a more critical 
+role (Wang et al., 2022c). The higher noble metal loading in the IrO2/ 
+TiO2-32 wt% catalyst results in a more concentrated distribution of 
+active sites. Under higher current densities and more demanding oper-
+ational conditions, the increased noble metal content enhances the 
+stability of the catalyst, leading to superior performance compared to 
+IrO2/MnO2-24 wt% catalyst, which has a lower Ir loading (Tao et al., 
+2024). Furthermore, these supported catalysts demonstrated signifi-
+cantly higher mass activity (Fig. S23c, SI) compared to Umicore-IrO2 
+(1245.7 A gIr-1 @ 2 V, 80 ◦C). The commercially available Umicore-IrO2, 
+supported on TiO2, exhibits a closely bound particulate structure 
+(Fig. S24). The mass activity of IrO2/MnO2-24 wt% catalyst can reach 
+5036.0 A gIr-1 when the cell voltage is 2.0 V, which is 4.04 times more 
+than Umicore-IrO2. The mass activity of IrO2/TiO2-32 wt% catalyst also 
+reached 3120.0 A gIr-1 @ 2 V, surpassing that that of Umicore-IrO2. 
+Additionally, the stability of the supported catalyst was also evaluated at 
+the current density of 500 mA cm-2 (Fig. S22d-f, SI). The IrO2/MnO2-24 
+wt% catalyst maintained stable operation for 160 h without a significant 
+rise in cell voltage.
+To achieve enhanced activity in PEMWE, we further increased the Ir 
+loading of various catalysts to 40 wt% (Fig. 5b, S25a and b, SI). 
+Notably, IrO2/MnO2-40 wt% catalyst demonstrated superior activity 
+compared to the commercial Umicore-IrO2 (Fig. 5c and d). Specifically, 
+with the IrO2/MnO2 catalyst used as the anode, a current density of 3 A 
+Fig. 6. HRTEM images of (a) RuO2/MnO2-24 wt%, (b) RuO2/TiO2-32 wt% and (c) RuO2/SnO2-24 wt% catalyst. Particle size statistics of noble metal oxide particles 
+of (d) RuO2/MnO2-24 wt%, (e) RuO2/TiO2-32 wt% and (f) RuO2/SnO2-24 wt% catalyst. iR-corrected linear sweep voltammetry curves of (g) RuO2/MnO2, (h) RuO2/ 
+TiO2 and (i) RuO2/SnO2 catalyst.
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 8 ---
+Chemical Engineering Science 309 (2025) 121462
+8
+cm-2 was achieved at a remarkably low voltage of 1.90 V, meeting the U. 
+S. Department of Energy’s 2025 target (1.90 V @ 3 A cm-2), with a mass 
+activity of 7155.8 A gIr-1and better than most previouslyreported data 
+(Fig. S25c, SI). In contrast, the commercial Umicore-IrO2 catalyst, which 
+uses TiO2 as a support with an Ir loading of 75 wt%, demonstrated 
+comparable activity but required a much higher loading. This highlights 
+the effectiveness of our synthesis method, which not only enhances the 
+intrinsic activity of the catalyst but also significantly reduces the 
+precious metal content. Moreover, the IrO2/MnO2-40 wt% catalyst 
+exhibited enhanced stability during long-term operation and was less 
+susceptible to deactivation. It maintained stable performance over 100 h 
+at a current density of 1 A cm-2, with a degradation rate of 670.53  µV 
+h-1, which is comparable to our tested IrO2 and superior to some pre-
+viously reported catalysts (Fig. 5e, S23d and S25d). Remarkably, at a 
+current density of 3 A cm-2, the catalyst achieved an energy efficiency of 
+77.74 %, saving 0.81 kWh of electricity per standard cubic meter of 
+hydrogen produced compared to Umicore IrO2 (Fig. 5f). The calculated 
+cost of hydrogen production, based on gasoline gallon equivalent (GGE), 
+was as low as $1.01 at 3 A cm-2, which is significantly below the DOE 
+target of $2.00 (Ge et al., 2023; Kang et al., 2023). These results clearly 
+demonstrate the potential for industrial applications.
+2.6. The universality of the method
+RuO2 is susceptible to oxidative dissolution under acidic OER con-
+ditions. However, by loading it onto a robust support, strong metal- 
+support interactions can effectively mitigate excessive oxidation (Sun 
+et al., 2022). The commercially available RuO2 particles have sizes 
+primarily in the 8–12 nm range (Fig. S26, SI). Inspired by the successful 
+loading of IrO2 nanoparticles, RuCl3 was used as a precursor to achieve 
+uniform dispersion of RuO2 nanoparticles on an acid-resistant support. 
+As anticipated, RuO2 was uniformly distributed across the support with 
+well-defined crystallinity, and the particle size was predominantly in the 
+range of 1–2 nm (Fig. 6a-f and S27-29, SI). XRD patterns showed only 
+the characteristic peaks of the support, with no discernible RuO2 
+diffraction peaks (Fig. S30, SI), confirming the high dispersion and small 
+particle size of RuO2. Compared to pristine RuO2, all supported catalysts 
+exhibited significantly improved OER performance (Fig. 6g-i and S31- 
+33, SI), which can be attributed to the finely dispersed noble metal and 
+the strong metal-support interactions. Notably, the RuO2/MnO2-24 wt% 
+catalyst exhibited high activity, requiring only 262 mV to achieve a 
+current density of 10 mA cm-2. Moreover, the stability of Ru-based 
+catalysts was substantially enhanced compared to pure RuO2, with the 
+RuO2/MnO2 catalyst maintaining stable performance over 100 h at 10 
+mA cm-2. Similar activity trends were observed for the RuO2/TiO2 and 
+RuO2/SnO2 catalysts in three-electrode systems. Detailed electro-
+chemical performance metrics for all catalysts are provided in Table S7
+(SI).
+3. Conclusion
+We have adopted a universal and scalable method that combines ball 
+milling technology with the Adams fusion method to disperse high- 
+loading IrO2 or RuO2 nanopaticles onto various acid-resistant sup-
+ports. The resulting catalyst demonstrated high OER activity, arributed 
+to the strong metal-support interactions. Notably, the IrO2/MnO2 cata-
+lyst with 40 wt% Ir loading achieved a current density of 10 mA cm-2 at 
+an exceptionally low overpotential of only 282 mV in the three-electrode 
+system. When used in PEMWE, this catalyst achieved 3 A cm-2 at a 
+remarkably low cell voltage of 1.90 V, outperforming commercial 
+Umicore-IrO2 catalysts with 75 wt% Ir loading and meeting DOE 2025 
+target. Additionally, it maintained stability over 100 h at 1 A cm-2. We 
+believe this approach offers significant potential for the large-scale 
+production of highly efficient and stable oxygen evolution catalysts 
+with reduced noble metal content, specifically tailored for PEMWE 
+applications.
+CRediT authorship contribution statement
+Tianqing Yan: Writing – original draft, Validation, Methodology, 
+Investigation, Conceptualization. Hao Li: Writing – review & editing, 
+Investigation. Muhammad Ajmal: Writing – review & editing. 
+Chengxiang Shi: Validation, Investigation. Ruijie Gao: Methodology, 
+Investigation. Lun Pan: Writing – review & editing, Validation. 
+Xiangwen Zhang: Validation, Investigation. Zhen-Feng Huang: 
+Writing – review & editing, Supervision, Conceptualization. Ji-Jun Zou: 
+Writing – review & editing, Supervision, Project administration, 
+Conceptualization.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgements
+The authors appreciate the support from the National Key R&D 
+Program of China (2020YFA0710000) and the National Natural Science 
+Foundation of China (22278307, 22222808, 21978200), and the Haihe 
+Laboratory of Sustainable Chemical Transformations, and the China 
+Postdoctoral Science Foundation (2022 M712349).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.ces.2025.121462.
+Data availability
+Data will be made available on request.
+References
+Adams, R., Shriner, R.L., 1923. Platinum oxide as a catalyst in the reduction of organic 
+compounds. III. preparation and properties of the oxide of platinum obtained by the 
+fusion of chloroplatinic acid with sodium nitrate. J. Am. Chem. Soc. 45 (9), 
+2171–2179. https://doi.org/10.1021/ja01662a022.
+Amusat, S.O., Kebede, T.G., Dube, S., Nindi, M.M., 2021. Ball-milling synthesis of biochar 
+and biochar–based nanocomposites and prospects for removal of emerging 
+contaminants: a review. J. Water Process. Eng. 41. https://doi.org/10.1016/j. 
+jwpe.2021.101993.
+An, L., Wei, C., Lu, M., Liu, H., Chen, Y., Scherer, G.G., Fisher, A.C., Xi, P., Xu, Z.J., 
+Yan, C.H., 2021. Recent development of oxygen evolution electrocatalysts in acidic 
+environment. Adv. Mater. 33 (20), 31. https://doi.org/10.1002/adma.202006328.
+Bai, X.F., Zhang, X.P., Sun, Y.J., Huang, M.C., Fan, J.T., Xu, S.Y., Li, H., 2023. Low 
+ruthenium content confined on boron carbon nitride as an efficient and stable 
+electrocatalyst for acidic oxygen evolution reaction. Angew. Chem. Int. Ed. 62 (38), 
+8. https://doi.org/10.1002/anie.202308704.
+B¨ohm, D., Beetz, M., Schuster, M., Peters, K., Hufnagel, A.G., D¨oblinger, M., B¨oller, B., 
+Bein, T., Fattakhova-Rohlfing, D., 2020. Efficient OER catalyst with low Ir volume 
+density obtained by homogeneous deposition of iridium oxide nanoparticles on 
+macroporous antimony-doped tin oxide support. Adv. Funct. Mater. 30 (1), 14. 
+https://doi.org/10.1002/adfm.201906670.
+Bui, T.D., Tseng, M.-L., 2022. A data-driven analysis on sustainable energy security. 
+J. Glob. Inf. Manag. 30 (6), 38. https://doi.org/10.4018/jgim.287608.
+Cao, X.J., Huo, J.J., Li, L., Qu, J.P., Zhao, Y.F., Chen, W.H., Liu, C.T., Liu, H., Wang, G.X., 
+2022. Recent advances in engineered Ru-based electrocatalysts for the hydrogen/ 
+oxygen conversion reactions. Adv. Energy Mater. 12 (41), 29. https://doi.org/ 
+10.1002/aenm.202202119.
+Carmo, M., Fritz, D.L., Mergel, J., Stolten, D., 2013. A comprehensive review on PEM 
+water electrolysis. Int. J. Hydrogen Energy 38 (12), 4901–4934. https://doi.org/ 
+10.1016/j.ijhydene.2013.01.151.
+Chen, H., Shi, L., Liang, X., Wang, L., Asefa, T., Zou, X., 2020. Optimization of active sites 
+via crystal phase, composition, and morphology for efficient low-iridium oxygen 
+evolution catalysts. Angew. Chem. Int. Ed. 59 (44), 19654–19658. https://doi.org/ 
+10.1002/anie.202006756.
+Chen, Y.P., Shang, C.Y., Xiao, X., Guo, W.H., Xu, Q., 2024. Recent progress of 
+electrocatalysts for acidic oxygen evolution reaction. Coord. Chem. Rev. 508, 20. 
+https://doi.org/10.1016/j.ccr.2024.215758.
+Chen, Z., Guo, L., Pan, L., Yan, T., He, Z., Li, Y., Shi, C., Huang, Z.F., Zhang, X., Zou, J.J., 
+2022. Advances in oxygen evolution electrocatalysts for proton exchange membrane 
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 9 ---
+Chemical Engineering Science 309 (2025) 121462
+9
+water electrolyzers. Adv. Energy Mater. 12, 2103670. https://doi.org/10.1002/ 
+aenm.202103670.
+Chong, L.A., Wen, J.G., Song, E.R., Yang, Z.Z., Bloom, I.D., Ding, W.J., 2023. Synergistic 
+CoIr/Ru composite electrocatalysts impart efficient and durable oxygen evolution 
+catalysis in acid. Adv. Energy Mater., 14. https://doi.org/10.1002/ 
+aenm.202302306.
+Chu, S., Majumdar, A., 2012. Opportunities and challenges for a sustainable energy 
+future. Nature 488 (7411), 294–303. https://doi.org/10.1038/nature11475.
+Du, N., Roy, C., Peach, R., Turnbull, M., Thiele, S., Bock, C., 2022. Anion-exchange 
+membrane water electrolyzers. Chem. Rev. 122 (13), 11830–11895. https://doi.org/ 
+10.1021/acs.chemrev.1c00854.
+Duan, Y., Wang, L.-L., Zheng, W.-X., Zhang, X.-L., Wang, X.-R., Feng, G.-J., Yu, Z.-Y., 
+Lu, T.-B., 2024. Oxyanion engineering on ruo2 for efficient proton exchange 
+membrane water electrolysis. Angew. Chem. Int. Ed., e202413653. https://doi.org/ 
+10.1002/anie.202413653.
+Gao, J., Liu, Y., Liu, B., Huang, K.-W., 2022. Progress of heterogeneous Iridium-based 
+water oxidation catalysts. ACS Nano 16 (11), 17761–17777. https://doi.org/ 
+10.1021/acsnano.2c08519.
+Gao, X.Q., Chen, Y.T., Wang, Y.J., Zhao, L.Y., Zhao, X.Y., Du, J., Wu, H.X., Chen, A.B., 
+2024. Next-generation green hydrogen: progress and perspective from electricity, 
+catalyst to electrolyte in electrocatalytic water splitting. Nano-Micro Lett. 16 (1), 49. 
+https://doi.org/10.1007/s40820-024-01424-2.
+Ge, S.Y., Xie, R.K., Huang, B., Zhang, Z.Y., Liu, H.M., Kang, X., Hu, S.Q., Li, S.H., Luo, Y. 
+T., Yu, Q.M., Wang, J.W., Chai, G.L., Guan, L.H., Cheng, H.M., Liu, B.L., 2023. 
+A robust chromium-iridium oxide catalyst for high-current-density acidic oxygen 
+evolution in proton exchange membrane electrolyzers. Energy Environ. Sci. 16 (9), 
+10. https://doi.org/10.1039/d3ee01192e.
+Gou, W., Xia, Z., Tan, X., Xue, Q., Ye, F., Dai, S., Zhang, M., Si, R., Zou, Y., Ma, Y., Ho, J. 
+C., Qu, Y., 2022. Highly active and stable amorphous IrOx/CeO2 nanowires for acidic 
+oxygen evolution. Nano Energy 104, 107960. https://doi.org/10.1016/j. 
+nanoen.2022.107960.
+Guo, M.W., Deng, R.R., Wang, C.W., Zhang, Q.B., 2023. Recent progress of advanced 
+manganese oxide-based materials for acidic oxygen evolution reaction: 
+fundamentals, performance optimization, and prospects. J. Energy Chem. 78, 
+537–553. https://doi.org/10.1016/j.jechem.2022.11.054.
+Hameed, A., Batool, M., Liu, Z., Nadeem, M.A., Jin, R., 2022. Layered double hydroxide- 
+derived nanomaterials for efficient electrocatalytic water splitting: recent progress 
+and future perspective. ACS Energy Lett. 7 (10), 3311–3328. https://doi.org/ 
+10.1021/acsenergylett.2c01362.
+He, G., Liao, Y., 2023. Modification of micro/nanoscaled manganese dioxide-based 
+materials and their electrocatalytic applications toward oxygen evolution reaction. 
+J. Mater. Chem. A 11 (13), 6688–6746. https://doi.org/10.1039/d2ta09165h.
+Ishaq, H., Dincer, I., Crawford, C., 2022. A review on hydrogen production and 
+utilization: challenges and opportunities. Int. J. Hydrog. Energy 47 (62), 
+26238–26264. https://doi.org/10.1016/j.ijhydene.2021.11.149.
+Kang, X., Yang, F.N., Zhang, Z.Y., Liu, H.M., Ge, S.Y., Hu, S.Q., Li, S.H., Luo, Y.T., Yu, Q. 
+M., Liu, Z.B., Wang, Q., Ren, W.C., Sun, C.H., Cheng, H.M., Liu, B.L., 2023. 
+A corrosion-resistant RuMoNi catalyst for efficient and long-lasting seawater 
+oxidation and anion exchange membrane electrolyzer. Nat. Commun. 14 (1), 10. 
+https://doi.org/10.1038/s41467-023-39386-5.
+Kim, E.-J., Shin, J., Bak, J., Lee, S.J., Kim, K.h., Song, D., Roh, J., Lee, Y., Kim, H., Lee, K.- 
+S., Cho, E., 2021. Stabilizing role of Mo in TiO2-MoOx supported Ir catalyst toward 
+oxygen evolution reaction. Appl. Catal. B 280, 119433. https://doi.org/10.1016/j. 
+apcatb.2020.119433.
+Li, H., Chen, C., Yan, D., Wang, Y., Chen, R., Zou, Y., Wang, S., 2019. Interfacial effects in 
+supported catalysts for electrocatalysis. J. Mater. Chem. A 7 (41), 23432–23450. 
+https://doi.org/10.1039/c9ta04888j.
+Mirkin, C.A., Sargent, E.H., Schrag, D.P., 2024. Energy transition needs new materials. 
+Science 384 (6697), 713. https://doi.org/10.1126/science.adq3799.
+Oh, H.S., Nong, H.N., Reier, T., Bergmann, A., Gliech, M., de Araujo, J.F., Willinger, E., 
+Schlogl, R., Teschner, D., Strasser, P., 2016. Electrochemical catalyst-support effects 
+and their stabilizing role for IrOx nanoparticle catalysts during the oxygen evolution 
+reaction. J. Am. Chem. Soc. 138 (38), 12552–12563. https://doi.org/10.1021/ 
+jacs.6b07199.
+Pang, B., Feng, S., Xu, Y., Chen, H., Li, J., Yuan, Y., Zou, X., Tian, X., Kang, Z., 2024. Ru 
+doped Ir nanowires for high-efficient and durable proton exchange membrane water 
+electrolyzers. Adv. Funct. Mater. 34 (52). https://doi.org/10.1002/ 
+adfm.202411062.
+Pfeifer, V., Jones, T.E., Wrabetz, S., Massu´e, C., V´elez, J.J.V., Arrigo, R., Scherzer, M., 
+Piccinin, S., H¨avecker, M., Knop-Gericke, A., Schl¨ogl, R., 2016. Reactive oxygen 
+species in iridium-based OER catalysts. Chem. Sci. 7 (11), 6791–6795. https://doi. 
+org/10.1039/c6sc01860b.
+Pinna, N., Niederberger, M., 2008. Surfactant-free nonaqueous synthesis of metal oxide 
+nanostructures. Angew. Chem. Int. Ed. 47 (29), 5292–5304. https://doi.org/ 
+10.1002/anie.200704541.
+Qin, Y., Liu, Y., Zhang, Y., Gu, Y., Lian, Y., Su, Y., Hu, J., Zhao, X., Peng, Y., Feng, K., 
+Zhong, J., Rummeli, M.H., Deng, Z., 2023. Ru-substituted MnO2 for accelerated 
+water oxidation: the feedback of strain-induced and polymorph-dependent structural 
+changes to the catalytic activity and mechanism. ACS Catal. 13 (1), 256–266. 
+https://doi.org/10.1021/acscatal.2c04759.
+Qin, Y., Wang, Y., Wen, R., Wang, L., Dou, M., Wang, F., 2024. Interface-engineering 
+strategy for boosting low-Ir catalytic water oxidation using a conductive Ti4O7 
+support. ACS Catal. 14 (18), 13915–13926. https://doi.org/10.1021/ 
+acscatal.4c03862.
+Qyyum, M.A., Dickson, R., Shah, S.F.A., Niaz, H., Khan, A., Liu, J.J., Lee, M., 2021. 
+Availability, versatility, and viability of feedstocks for hydrogen production: product 
+space perspective. Renew. Sust. Energ. Rev. 145, 12. https://doi.org/10.1016/j. 
+rser.2021.110843.
+Aldebasi, S.M., Tar, H., Beji, L., Kouki, N., Morlet-Savary, F., Alminderej, F.M., Aroua, L. 
+M., Lalevee, J., 2023. Photochemical synthesis of noble metal nanoparticles: 
+influence of metal salt concentration on size and distribution. Int. J. Mol. Sci. 24 
+(18). https://doi.org/10.3390/ijms241814018.
+Sabat´e, F., Sabater, M.J., 2021. Recent manganese oxide octahedral molecular sieves 
+(OMS-2) with isomorphically substituted cationic dopants and their catalytic 
+applications. Catalysts 11 (10). https://doi.org/10.3390/catal11101147.
+Sezer, N., Bayhan, S., Fesli, U., Sanfilippo, A., 2025. A comprehensive review of the state- 
+of-the-art of proton exchange membrane water electrolysis. Mater. Sci. Energy 
+Technol. 8, 44–65. https://doi.org/10.1016/j.mset.2024.07.006.
+Shi, Z.P., Li, J., Jiang, J.D., Wang, Y.B., Wang, X., Li, Y., Yang, L.T., Chu, Y.Y., Bai, J.S., 
+Yang, J.H., Ni, J., Wang, Y., Zhang, L.J., Jiang, Z., Liu, C.P., Ge, J.J., Xing, W., 2022. 
+Enhanced acidic water oxidation by dynamic migration of oxygen species at the Ir/ 
+Nb2O5-x catalyst/support interfaces. Angew. Chem. Int. Ed. 61 (12), 11. https://doi. 
+org/10.1002/anie.202212341.
+Shi, Z.P., Wang, Y., Li, J., Wang, X., Wang, Y.B., Li, Y., Xu, W.L., Jiang, Z., Liu, C.P., 
+Xing, W., Ge, J.J., 2021. Confined Ir single sites with triggered lattice oxygen redox: 
+toward boosted and sustained water oxidation catalysis. Joule 5 (8), 2164–2176. 
+https://doi.org/10.1016/j.joule.2021.05.018.
+Silva, C.D.F.d., Claudel, F., Martin, V., Chattot, R., Abbou, S., Kumar, K., Jim´enez- 
+Morales, I., Cavaliere, S., Jones, D., Rozi`ere, J., Sol`a-Hernandez, L., Beauger, C., 
+Faustini, M., Peron, J., Gilles, B., Encinas, T., Piccolo, L., Lima, F.H.B.d., Dubau, L., 
+Maillard, F., 2021. Oxygen evolution reaction activity and stability benchmarks for 
+supported and unsupported IrOx electrocatalysts. ACS Catal. 11 (7), 4107–4116. 
+https://doi.org/10.1021/acscatal.0c04613.
+Sp¨ori, C., Briois, P., Nong, H.N., Reier, T., Billard, A., Kühl, S., Teschner, D., Strasser, P., 
+2019. Experimental activity descriptors for iridium-based catalysts for the 
+electrochemical oxygen evolution reaction (OER). ACS Catal. 9 (8), 6653–6663. 
+https://doi.org/10.1021/acscatal.9b00648.
+Su, H., Yang, C.Y., Liu, M.H., Zhang, X., Zhou, W.L., Zhang, Y.H., Zheng, K., Lian, S.X., 
+Liu, Q.H., 2024. Tensile straining of iridium sites in manganese oxides for proton- 
+exchange membrane water electrolysers. Nat. Commun. 15 (1), 11. https://doi.org/ 
+10.1038/s41467-023-44483-6.
+Sun, S.C., Jiang, H., Chen, Z.Y., Chen, Q., Ma, M.Y., Zhen, L., Song, B., Xu, C.Y., 2022. 
+Bifunctional WC-supported RuO2 nanoparticles for robust water splitting in acidic 
+media. Angew. Chem. Int. Ed. 61 (21), 9. https://doi.org/10.1002/anie.202202519.
+Tang, J., Liu, X., Xiong, X., Zeng, Q., Ji, Y., Liu, C., Li, J., Zeng, H., Dai, Y., Zhang, X., 
+Li, C., Peng, H., Jiang, Q., Zheng, T., Pao, C.W., Xia, C., 2024. Ruthenium single- 
+atom modulated protonated iridium oxide for acidic water oxidation in proton 
+exchange membrane electrolysers. Adv. Mater., e2407394. https://doi.org/ 
+10.1002/adma.202407394.
+Tao, H.B., Liu, H., Lao, K.J., Pan, Y.P., Tao, Y.B., Wen, L.R., Zheng, N.F., 2024. The gap 
+between academic research on proton exchange membrane water electrolysers and 
+industrial demands. Nat. Nanotechnol., 3. https://doi.org/10.1038/s41565-024- 
+01699-x.
+Turner, J.M., 2022. The matter of a clean energy future. Science 376 (6600), 1361. 
+https://doi.org/10.1126/science.add5094.
+Wang, H., Zhang, K.H.L., Hofmann, J.P., de la Pe˜na O’Shea, V.A., Oropeza, F.E., 2021. 
+The electronic structure of transition metal oxides for oxygen evolution reaction. 
+J. Mater. Chem. A 9 (35), 19465–19488. https://doi.org/10.1039/d1ta03732c.
+Wang, K., Wang, Y., Yang, B., Li, Z., Qin, X., Zhang, Q., Lei, L., Qiu, M., Wu, G., Hou, Y., 
+2022a. Highly active ruthenium sites stabilized by modulating electron-feeding for 
+sustainable acidic oxygen-evolution electrocatalysis. Energy Environ. Sci. 15 (6), 
+2356–2365. https://doi.org/10.1039/d1ee03610f.
+Wang, P., Zhang, S.Q., Wang, Z.B., Mo, Y.H., Luo, X.Y., Yang, F., Lv, M.L., Li, Z.X., Liu, X. 
+W., 2023a. Manganese-based oxide electrocatalysts for the oxygen evolution 
+reaction: a review. J. Mater. Chem. A 11, 5476–5494. https://doi.org/10.1039/ 
+d2ta09039b.
+Wang, T.Z., Cao, X.J., Jiao, L.F., 2022b. PEM water electrolysis for hydrogen production: 
+fundamentals, advances, and prospects. Carbon Neutral. 1, 19. https://doi.org/ 
+10.1007/s43979-022-00022-8.
+Wang, W., Li, C., Zhou, C., Xiao, X., Li, F., Huang, N.Y., Li, L., Gu, M., Xu, Q., 2024a. 
+Enrooted-type metal-support interaction boosting oxygen evolution reaction in 
+acidic media. Angew. Chem. Int. Ed. 63 (28). https://doi.org/10.1002/ 
+anie.202406947.
+Wang, X.J., Wan, X.H., Qin, X.X., Chen, C., Qian, X.S., Guo, Y.Z., Xu, Q.J., Cai, W.B., 
+Yang, H., Jiang, K., 2022c. Electronic structure modulation of RuO2 by TiO2 enriched 
+with oxygen vacancies to boost acidic O2 evolution. ACS Catal. 12 (15), 9437–9445. 
+https://doi.org/10.1021/acscatal.2c01944.
+Wang, Y.N., Zhang, M.C., Kang, Z.Y., Shi, L., Shen, Y.C., Tian, B.Y., Zou, Y.C., Chen, H., 
+Zou, X.X., 2023b. Nano-metal diborides-supported anode catalyst with strongly 
+coupled TaOx/IrO2 catalytic layer for low-iridium-loading proton exchange 
+membrane electrolyzer. Nat. Commun. 14 (1), 12. https://doi.org/10.1038/s41467- 
+023-40912-8.
+Wang, Y.N., Zhao, Z.C., Liang, X., Zhao, X., Wang, X.Y., Jana, S., Wu, Y.A., Zou, Y.C., 
+Li, L., Chen, H., Zou, X.X., 2024b. Supported IrO2 nanocatalyst with multilayered 
+structure for proton exchange membrane water electrolysis. Adv. Mater., 10. https:// 
+doi.org/10.1002/adma.202407717.
+Xu, G., Yue, M., Qian, Z., Du, Z., Xie, X., Chen, W., Zhang, Y., Li, J., 2023. Metal-support 
+interactions alter the active species on IrOx for electrocatalytic water oxidation. 
+J. Mater. Chem. A 11 (28), 15204–15210. https://doi.org/10.1039/d3ta02115g.
+Xu, H., Liu, R., Zhao, J., Tian, K., Gong, H., Hou, L., Yuan, C., 2024. Progress in carbon- 
+free oxygen evolution electrocatalysts for high-current-density water electrolysis in 
+T. Yan et al.                                                                                                                                                                                                                                     
+
+--- page 10 ---
+Chemical Engineering Science 309 (2025) 121462
+10
+acid media. J. Mater. Chem. a. 12, 31717–31739. https://doi.org/10.1039/ 
+d4ta05278a.
+Yan, D.F., Mebrahtu, C., Wang, S.Y., Palkovits, R., 2023a. Innovative electrochemical 
+strategies for hydrogen production: from electricity input to electricity output. 
+Angew. Chem. Int. Ed. 62 (16), 22. https://doi.org/10.1002/anie.202214333.
+Yan, T.Q., Chen, S.Y., Sun, W.D., Liu, Y.Z., Pan, L., Shi, C.X., Zhang, X.W., Huang, Z.F., 
+Zou, J.J., 2023b. IrO2 Nanoparticle-decorated Ir-doped W18O49 nanowires with high 
+mass specific OER activity for proton exchange membrane electrolysis. ACS Appl. 
+Mater. Interfaces 11. https://doi.org/10.1021/acsami.2c20529.
+Yang, C., Ling, W., Zhu, Y., Yang, Y., Dong, S., Wu, C., Wang, Z., Yang, S., Li, J., 
+Wang, G., Huang, Y., Yang, B., Cheng, Q., Liu, Z., Yang, H., 2024. Surface 
+hydroxylation engineering to boost oxygen evolution reaction on IrO2/TiO2 for PEM 
+water electrolyzer. Appl. Catal. B 358, 124462. https://doi.org/10.1016/j. 
+apcatb.2024.124462.
+Yang, R., Fan, Y., Ye, R., Tang, Y., Cao, X., Yin, Z., Zeng, Z., 2021. MnO2 -based materials 
+for environmental applications. Adv. Mater. 33 (9), e2004862. https://doi.org/ 
+10.1002/adma.202004862.
+Yoon, H., Song, H.J., Hyoung, J.S., Jung, S.W., Haryanto, A., Lee, C.W., Kim, D.-W., 
+2024. Facet-engineered ruthenium oxide on titanium oxide oxygen evolution 
+electrocatalysts for proton-exchange membrane water electrolysis. Appl. Catal. B 
+358. https://doi.org/10.1016/j.apcatb.2024.124382.
+Yu, Z., Si, C., Escobar-Bedia, F.J., LaGrow, A.P., Xu, J., Sabater, M.J., Amorim, I., 
+Araujo, A., Sousa, J.P.S., Meng, L., Faria, J.L., Concepcion, P., Li, B., Liu, L., 2022. 
+Bifunctional atomically dispersed ruthenium electrocatalysts for efficient bipolar 
+membrane water electrolysis. Inorg. Chem. Front. 9 (16), 4142–4150. https://doi. 
+org/10.1039/d2qi00892k.
+Yuan, S., Zhao, C., Li, H., Shen, S., Yan, X., Zhang, J., 2024. Rational electrode design for 
+low-cost proton exchange membrane water electrolyzers. Cell Rep. Phys. Sci. 5 (3). 
+https://doi.org/10.1016/j.xcrp.2024.101880.
+Zaman, S., Khalid, M., Shahgaldi, S., 2024. Advanced electrocatalyst supports for proton 
+exchange membrane water electrolyzers. ACS Energy Lett. 9 (6), 2922–2935. 
+https://doi.org/10.1021/acsenergylett.4c00275.
+Zeng, Y., Yan, L., Tian, S., Sun, X., 2023. Loading IrOx clusters on MnO2 boosts acidic 
+water oxidation via metal-support interaction. ACS Appl. Mater. Interfaces 15 (40), 
+47103–47110. https://doi.org/10.1021/acsami.3c11038.
+Zhang, D.F., Li, M.N., Yong, X., Song, H.Q., Waterhouse, G.I.N., Yi, Y.F., Xue, B.J., 
+Zhang, D.L., Liu, B.Z., Lu, S.Y., 2023a. Construction of Zn-doped RuO2 nanowires for 
+efficient and stable water oxidation in acidic media. Nat. Commun. 14 (1), 13. 
+https://doi.org/10.1038/s41467-023-38213-1.
+Zhang, H., Liu, G., Shi, L., Ye, J., 2017. Single-atom catalysts: emerging multifunctional 
+materials in heterogeneous catalysis. Adv. Energy Mater. 8 (1). https://doi.org/ 
+10.1002/aenm.201701343.
+Zhang, X.Y., Feng, C., Dong, B., Liu, C.G., Chai, Y.M., 2023b. High-voltage-enabled stable 
+cobalt species deposition on MnO2 for water oxidation in acid. Adv. Mater., 12. 
+https://doi.org/10.1002/adma.202207066.
+Zhao, D., Dai, M., Zhao, Y., Liu, H., Liu, Y., Wu, X., 2020. Improving electrocatalytic 
+activities of FeCo2O4@FeCo2S4@PPy electrodes by surface/interface regulation. 
+Nano Energy 72, 8. https://doi.org/10.1016/j.nanoen.2020.104715.
+Zhao, W., Xu, F., Liu, L., Liu, M., Weng, B., 2023. Strain-induced electronic structure 
+modulation on MnO2 nanosheet by Ir incorporation for efficient water oxidation in 
+acid. Adv. Mater., e2308060. https://doi.org/10.1002/adma.202308060.
+Zheng, X.Z., Qin, M.K., Ma, S.X., Chen, Y.Z., Ning, H.H., Yang, R., Mao, S.J., Wang, Y., 
+2022. Strong oxide-support interaction over IrO2/V2O5 for efficient pH-universal 
+water splitting. Adv. Sci. 9 (11). https://doi.org/10.1002/advs.202104636.
+Zhou, L., Shinde, A., Montoya, J.H., Singh, A., Gul, S., Yano, J., Ye, Y., Crumlin, E.J., 
+Richter, M.H., Cooper, J.K., Stein, H.S., Haber, J.A., Persson, K.A., Gregoire, J.M., 
+2018. Rutile alloys in the Mn-Sb-O system stabilize Mn3+ to enable oxygen 
+evolution in strong acid. ACS Catal. 8 (12), 10938–10948. https://doi.org/10.1021/ 
+acscatal.8b02689.
+Zhou, L.X., Shao, Y.F., Yin, F., Li, J., Kang, F.Y., Lv, R.T., 2023. Stabilizing non-iridium 
+active sites by non-stoichiometric oxide for acidic water oxidation at high current 
+density. Nat. Commun. 14 (1), 12. https://doi.org/10.1038/s41467-023-43466-x.
+T. Yan et al.                                                                                                                                                                                                                                     

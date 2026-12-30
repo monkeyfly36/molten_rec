@@ -1,0 +1,1074 @@
+
+--- page 1 ---
+Research Article
+Oxygen vacancy shortened oxophilic Mo-lattice Ru dual sites in
+ruthenium oxide with accelerated oxygen–oxygen radical coupling for
+efficient acidic oxygen evolution reaction
+Hao Deng1, Chung-Li Dong 2, Ta Thi Thuy Nga 2, Yiduo Wang 1, Yiqing Wang 1 and Shaohua Shen 1,3
+1State Key Laboratory of Multiphase Flow in Power Engineering, Xi ’an Jiaotong University, Xi’an, China; 2Department of Physics, Tamkang University, New Taipei City,
+Taiwan and 3Xi’an Jiaotong University Suzhou Academy, Suzhou, China
+Abstract
+Activating and manipulating the reaction pathway at active sites is essential for the design of Ru-based electrocatalysts. Herein, oxophilic Mo
+atoms were atomically dispersed in the oxygen-vacancy-enriched RuO2 lattices (Mo–RuO2-x) through molten salt treatment, in which oxygen-
+vacancy-shortened Ru –Mo dual sites are constructed and responsible for the improved acidic oxygen evolution reaction (OER). The Mo –
+RuO2–x electrocatalyst exhibits a low overpotential of 191 mV at 10 mA cm /C02 for acidic OER and maintains sustained operation exceeding
+500 h. More excitingly, the proton exchange membrane water electrolyzer (PEMWE) assembled with Mo –RuO2-x as the anode could survive
+from a 500 h operation at 1 A cm/C02, with a cell voltage of 1.63 V. Experimental characterizations and theoretical calculations together evidence
+that the oxygen-vacancy-shortened Ru –Mo dual sites efficiently activate the oxide path mechanism (OPM), with oxophilic Mo possessing a
+higher d-band center than Ru, which favors the adsorption of O* intermediates and accelerates the *OO* coupling process for the improved
+acidic OER performance. This work demonstrates an alternative approach for the regulation of OPM at dual sites via lattice and oxophilicity
+engineering, which is guiding the design of Ru-based electrocatalysts toward industrial-level PEMWE.
+Impact Statement
+Green hydrogen produced from renewable electricity is essential for decarbonizing hard-to-abate sectors. Proton exchange membrane water
+electrolyzer (PEMWE) represents the leading technology for efficient hydrogen production, yet its widespread deployment is severely
+constrained by the prohibitive cost and scarcity of noble Ir-based anode catalysts. With Ir prices exceeding US$140 g /C01 and global PEMWE
+capacity needing to reach hundreds of gigawatts by 2030, this bottleneck becomes increasingly critical. Ru offers a cost-effective alternative at
+approximately US$16 g/C01, but conventional RuO2 catalysts suffer from rapid dissolution and deactivation under acidic oxidizing conditions, as
+induced by the lattice-oxygen-mediated degradation pathway. Herein, oxophilic Mo atoms were atomically dispersed in the oxygen-vacancy-
+enriched RuO2 lattice (Mo–RuO2-x) through a molten salt treatment, thereby constructing oxygen-vacancy-shortened Ru –Mo dual sites that
+are responsible for the improved acidic oxygen evolution reaction (OER). The Mo –RuO2-x electrocatalyst delivers a low overpotential of
+191 mV at 10 mA cm /C02 for acidic OER and maintains durable operation for over 500 h. More remarkably, a PEMWE assembled with Mo –
+RuO2-x as the anode sustains 500 h operation at 1 A cm /C02, with a cell voltage of only 1.63 V. Experimental characterizations and theoretical
+calculations together reveal that the oxygen-vacancy-shortened Ru –Mo dual sites efficiently activate the oxide path mechanism (OPM). The
+oxophilic Mo possesses a higher d-band center than Ru, which favors the adsorption of O* intermediates and accelerates the *OO* coupling
+process, thus enhancing the acidic OER performance. This work demonstrates an alternative approach for regulating the OPM at dual sites via
+lattice and oxophilicity engineering, providing guidance for the design of Ru-based electrocatalysts toward industrial-level PEMWE.
+Keywords: Asymmetric dual sites; Electrocatalysis; Oxygen evolution reaction; Oxygen –oxygen radical coupling; Ruthenium oxide
+(Received: 04 August 2026 UTC; revised: 08 September 2026 UTC; accepted: 21 September 2026 UTC)
+1. Introduction
+Water electrolysis powered by renewable energy sources (e.g., solar,
+wind) represents a technologically viable pathway for green
+hydrogen production and plays a critical role in achieving global
+carbon neutrality [ 1, 2, 3]. Among the available water electrolysis
+technologies, proton exchange membrane water electrolyzer
+(PEMWE) stands out for industrial application, due to the large
+current density (1 –2Ac m /C02), high energy efficiency (>85%), and
+rapid dynamic response (<5 s) [ 4, 5]. However, the harsh acidic
+operation conditions and sluggish anodic oxygen evolution reac-
+tion (OER) kinetics in PEMWE significantly accelerate the
+corrosion and dissolution of electrocatalysts, which directly limit
+the widespread development [ 6, 7]. Although the utilization of
+Cite this article: H. Deng, C.-L. Dong, T. T. T. Nga, Y. Wang, Y. Wang and S. Shen.
+‘Oxygen vacancy shortened oxophilic Mo-lattice Ru dual sites in ruthenium oxide with
+accelerated oxygen –oxygen radical coupling for efficient acidic oxygen evolution
+reaction’. Cambridge Materials: Energy , 1, e5: (2026), 1 –13.
+https://doi.org/10.1017/S2978169826000045
+© The Author(s), 2026. Published by Cambridge University Press. This is an Open Access article, distributed under the terms of the Creative Commons At tribution licence ( http://
+creativecommons.org/licenses/by/4.0), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.
+Corresponding author: Shaohua Shen; Email: shshen_xjtu@mail.xjtu.edu.cn
+Cambridge Materials: Energy (2026), 1, e5, 1 –13
+doi:10.1017/S2978169826000045
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 2 ---
+noble Ir-based electrocatalysts can offer remarkable corrosion
+resistance and high OER performance, the high price of Ir (~US
+$140 gIr/C01) severely hampers large-scale applications [ 8]. In com-
+parison, Ru-based electrocatalysts exhibit better catalytic activity
+and lower prices (~US$16 g Ru/C01)[ 8] has been considered a prom-
+ising alternative for acidic OER electrocatalysts. Nevertheless, the
+OER pathway happening on Ru-based electrocatalysts usually fol-
+lows the lattice-oxygen-mediated mechanism (LOM) [ 9, 10], with
+the participation of lattice oxygen in electrocatalysts for acidic OER,
+which induces the over-oxidation of Ru sites and then the forma-
+tion of soluble high-valence Ru species, resulting in the deactivation
+of Ru-based electrocatalysts [ 11, 12]. Thus, significant efforts have
+been devoted to steering the OER pathway of Ru-based electro-
+catalysts for enhanced OER stability toward practical application of
+PEMWE.
+The adsorbate evolution mechanism (AEM) happening at the
+metallic active sites of electrocatalysts has been demonstrated with
+long-term stability for acidic OER [ 13]. However, the AEM path-
+way is limited by the scaling relationship between the adsorption
+energies of OH* and OOH* intermediates, with a theoretical min-
+imum overpotential of ca. 370 ± 100 mV [ 14, 15]. Recently, the
+oxide path mechanism (OPM) has been proposed and verified to
+break the scaling relationship in the AEM without sacrificing OER
+stability [ 16], which is believed to be determined by the Ru –Ru
+interatomic distance of Ru-based electrocatalysts [ 17]. It was
+revealed that the shortened Ru –Ru interatomic distance allows
+the direct oxygen –oxygen radical (*OO*) coupling for activating
+OPM, bypassing the generation of OOH* intermediates to break the
+AEM limitation [18]. In general, shortening the Ru–Ru interatomic
+distance and activating the OPM could be achieved by constructing
+oxygen vacancies in RuO 2 [9, 19]. For instance, by introducing
+oxygen vacancies in amorphous RuO x, the Ru –Ru interatomic
+distance was slightly reduced in RuO x as compared to RuO 2, and
+thus triggering the OPM happened on RuOx, with a current density
+of 10 mA cm /C02 reached for acidic OER at a small overpotential of
+215 mV [ 9]. Incorporating heteroatoms with small atomic radii to
+build asymmetric Ru–M (M: heteroatoms) dual sites has also been
+considered an efficient strategy for triggering OPM [ 20–25]. For
+example, by incorporating Ga single atoms into RuO 2 lattices, the
+obtained Ga 0.2Ru0.8O2 exhibited a significantly decreased inter-
+atomic distance between Ru and Ga, as compared to Ru –Ru in
+RuO2 [22]. This decreased Ru –Ga interatomic distance triggered
+the OPM happening over Ga 0.2Ru0.8O2, which required low over-
+potentials of 188 and 219 mV at 10 and 100 mA cm/C02, respectively,
+with a long-term stability of 800 h at 100 mA cm /C02 for acidic OER.
+Notably, to maintain the OPM occurring in acidic OER, those
+reported heteroatoms (e.g., V [ 21], Cr [ 25], Mn [ 24], Co [ 23], Ga
+[22]) should possess high resistance to acid corrosion and atomic
+radii much smaller than the Ru atom to shorten the Ru –M inter-
+atomic distance. It is undoubted that the atomic radii of
+heteroatoms mainly serve as a threshold for activating OPM, while
+the oxophilicity of heteroatoms would be determinative to the
+*OO* coupling process at the Ru –M dual sites. However, heteroa-
+toms with higher oxophilicity values (e.g., Mo (0.6), Ce (0.9), La
+(1.0)) than Ru (0.4) usually exhibit large atomic radii [26, 27], which
+makes it challenging to shorten the Ru–M distance and thus leads to
+their limited attention to achieve OPM. Given the coordination
+numbers (CN) matched between Mo–O (CNMo-O = 6) in MoO3 and
+Ru–O (CNRu-O = 6) in RuO 2, Mo-incorporated RuO 2 would keep
+the rutile phase. It is thus rationally anticipated that the enhance-
+ment in acidic OER performance over Mo-incorporated RuO2 with
+oxygen vacancies introduced to shorten the interatomic distance to
+trigger OPM, and highly oxophilic heteroatoms incorporated to
+create asymmetric Ru –Mo dual sites to accelerate the *OO* coup-
+ling process for improved OPM.
+As motivated by the above insights, herein, oxophilic Mo atoms
+were atomically dispersed in the oxygen-vacancy-enriched RuO 2
+lattices (Mo–RuO2-x), with asymmetric Ru–Mo dual sites created to
+be responsible for the accelerated *OO* coupling process for effi-
+cient acidic OER. The obtained Mo –RuO2-x electrode exhibits
+excellent acidic OER performance, with low overpotentials of 191
+and 234 mV to achieve current densities of 10 and 100 mA cm /C02,
+respectively, and maintains sustained operation at 10 mA cm /C02
+exceeding 500 h. More encouragingly, the PEMWE assembled with
+Mo–RuO2-x as the anode and Pt/C as the cathode could be survive
+from a 500 h operation at an industrial-level current density of 1 A
+cm/C02, with a cell voltage of 1.63 V. As revealed by experimental
+characterizations and theoretical calculations, the asymmetric Ru –
+Mo dual sites with interatomic distances shortened by the intro-
+duced oxygen vacancies could trigger the OPM, while the
+incorporated oxophilic Mo atoms, exhibiting a higher d-band
+center than Ru, facilitate the adsorption of O* intermediates and
+accelerate the *OO* coupling process in OPM for the improved
+acidic OER performance. These findings should guide the regula-
+tion of the *OO* coupling process for efficient acidic OER, which
+also proposes an alternative strategy for the design of highly active
+and stable Ru-based electrocatalysts via lattice and oxophilicity
+engineering for industrial-level PEMWE.
+2. Methods
+2.1. Materials
+Titanium felt (TF, thickness: 0.4 mm) was purchased from Zhejiang
+Jiuyu Technology Co., Ltd (China). Carbon paper (CP, thickness:
+0.3 mm) was purchased from Shanghai Hesen Technology Co., Ltd
+(China). Sodium nitrate (NaNO 3, analytical reagent), ammonium
+chloride (NH4Cl, analytical reagent), hydrochloric acid (HCl, 36 wt
+%), and sulfuric acid (H 2SO4,9 5 –98 wt%) were purchased from
+Sinopharm Chemical Reagent Co., Ltd (SCRC). Ammonium
+molybdate tetrahydrate ((NH 4)6Mo7O24/C14H2O, 98%), ruthenium
+trichloride trihydrate (RuCl 3/C13H2O, 98%), tetramethylammonium
+sulfate (TMA 2SO4, 98%), and Nafion solution (5 wt%) were pur-
+chased from Shanghai Macklin Biochemical Co., Ltd. Pt/C (40 wt%
+Pt) was purchased from Johnson Matthey Company. Teflon emul-
+sion (60 wt%) was purchased from Shanghai Aladdin Biochemical
+Technology Co., Ltd. All the aqueous solutions were prepared with
+ultrapure water (18.25 M Ω cm).
+2.2. Electrocatalyst Preparation
+First, the precursory salt was obtained by vaporizing a solution
+(20 mL) containing 0.059 mol of NaNO 3, 0.320 mmol of
+RuCl3/C13H2O, and 0.011 mmol of (NH 4)6Mo7O24/C14H2O at 90°C
+for 12 h. After grinding, the above precursory salt was placed in
+the crucible and calcined in air at 350°C for 2 h for a molten salt
+treatment. During the calcination, the NaNO 3 molten salt could
+induce the gradual nucleation and crystallization of RuO2, with Mo
+atoms incorporated into the RuO 2 lattices. After cooling to room
+temperature and removing NaNO3 by water washing, RuO2 incorp-
+orated with oxygen vacancies and Mo atoms (Mo–RuO2-x) could be
+obtained for efficient acidic OER. To further improve the OER
+activity of Mo –RuO2-x, the Ru:Mo molar ratio for precursory salt
+was optimized, with a value of 8:2 to achieve the highest OER
+2 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 3 ---
+activity (Supplementary Figure S1 ). The oxygen-vacancy-enriched
+RuO2 (RuO2-x) was prepared by the same process, except that
+NH4Cl was used to replace (NH 4)6Mo7O24/C14H2O in the precursor
+salt. To heal the oxygen vacancies in Mo –RuO2-x,M o –RuO2 was
+prepared by annealing Mo –RuO2-x in air at 500°C for 10 h.
+2.3. Characterizations
+Scanning electron microscopy (SEM, ZEISS GeminiSEM 500),
+aberration-corrected high-angle annular dark-field scanning trans-
+mission electron microscopy (AC HAADF-STEM, JEOL JEM-
+ARM200F), transmission electron microscopy (TEM, Talos
+F200X), and corresponding energy-dispersive X-ray spectroscopy
+(EDS) were used to record the morphology and elementary com-
+positions of electrocatalysts. Powder X-ray diffraction (XRD)
+patterns were collected on X-ray diffractometer (SHIMADZU,
+XRD-6100). Inductively coupled plasma-mass spectrometry
+(ICP-MS) was carried out with a NexION 350D (PerkinElmer)
+system. For digesting the catalyst, freshly prepared aqua regia
+solution (3:1 in V/V ratio of 36 wt% HCl and 68 wt% HNO 3) was
+introduced into a 100 mL Teflon-lined autoclave, with 1.0 mg of
+Mo–RuO2-x immersed into the above solution. The sealed autoclave
+was maintained at 150°C for 2 hours. After cooling to room
+temperature, Mo–RuO2-x should be fully dissolved, with the super-
+natant carefully collected, diluted, and used for the ICP-MS
+measurements ( Supplementary Table S1 ). Electronic structures
+and elemental states were explored by X-ray photoelectron spec-
+troscopy (XPS, Thermo Fisher, ESCALAB Xi +), with binding
+energies calibrated by the C 1 s line (284.8 eV). Synchrotron X-
+ray absorption spectroscopy (XAS) was obtained at BL20A at
+National Synchrotron Radiation Research Center, Taiwan. The
+acquired XAS data were analyzed according to the standard pro-
+cedure by using the ATHENA and ARTEMIS modules
+implemented in the IFEFFIT software packages.
+In situ Raman spectra were obtained from a Raman spectrom-
+eter (RENISHAW, inVia) with an electrochemical workstation
+(CHI 660E). A three-electrode system was used in a home-made
+Teflon cell with a quartz window, with an Au-coated glassy carbon
+electrode, graphite rod, and Hg/Hg 2SO4 (in saturated K 2SO4
+solution) electrode used as the working, counter, and reference
+electrodes, respectively. 0.5 M H 2SO4 aqueous solution was used
+as the electrolyte. For preparing the working electrodes, 2.5 mg of
+catalyst powder was dispersed in 1 mL of an isopropanol aqueous
+solution (1:1 by volume), with the addition of 20 μLo fN a f i o n
+solution (5 wt%). The above solution was ultrasonicated for
+30 min until a well-dispersed catalyst ink formed. The working
+electrodes were then fabricated by drop-casting the catalyst ink on
+a 4 mm Au-coated glassy carbon electrode with the mass loading
+of 0.51 mg cm /C02. The Raman signals were collected at potentials
+from open circuit potential (OCP) to 1.53 V versus RHE, with the
+532 nm laser set at 25 mW and collecting time of 20 seconds for
+three times.
+In situ attenuated total reflection surface-enhanced infrared
+spectroscopy (ATR-SEIRAS IR, Bruker, INVENIO X) was per-
+formed in a homemade Teflon cell, with an Au-coated Si
+hemisphere, graphite rod, and Hg/Hg 2SO4 (in saturated K 2SO4
+solution) serving as the working, counter, and reference electrodes,
+respectively. The working electrodes were prepared by drop-casting
+the above catalyst ink on a 25 mm Au-coated Si hemisphere with a
+mass loading of ca. 0.1 mg cm /C02. The background was subtracted
+under OCP. The signals of ATR-SEIRAS IR between 1000 and
+4000 cm /C01 were collected with the potential applied for at least
+5 min to obtain stable OER intermediates. The broad peak located at
+ca. 1230 cm /C01 should be attributed to the Si –O–Si vibration from
+the Si hemisphere [ 28]. Furthermore, the Si hemisphere is usually
+accompanied by a Si cutoff region at the range of 1075 –1150 cm/C01,
+as documented in a previous report [ 29].
+In-situ differential electrochemical mass spectroscopy (DEMS)
+was conducted on an in-situ DEMS setup (QAS 100, Shanghai
+Linglu Instruments Co., Ltd). A typical three-electrode cell was
+connected to the mass spectrometer, with Au-coated porous Teflon
+film, saturated Ag/AgCl electrode, and Pt wire served as working,
+reference, and counter electrodes, respectively. The working elec-
+trodes were prepared by drop-casting the above catalyst ink on a
+50 μm thick Au-coated porous Teflon film, with a mass loading of
+ca. 0.7 mg cm /C02. For labeling the catalyst with isotope 18O, the
+working electrodes were subjected to cyclic voltammetry (CV) from
+at 1.2 to 1.6 V versus RHE for five cycles at a scan rate of 5 mV s/C01 in
+18O-labeled 0.5 M H2SO4. Then, the 18O-labeled working electrodes
+were rinsed with H216O several times to remove the residual H218O.
+Finally, the 18O-labeled working electrodes were subjected to CV
+from 1.2 to 1.6 V versus RHE using H 216O as the solvent, while the
+oxygen was detected by mass spectrometry.
+For pH-dependent measurements, the electrolyte was prepared
+by mixing 0.5 M H2SO4 and 0.5 M K2SO4 in different volume ratios
+to achieve the desired pH values of 0.5, 0.6, 0.7, 0.8, and 0.9, as
+measured by a calibrated pH meter. A typical three-electrode system
+was employed for evaluating the OER activity of the electrocatalyst
+at each pH, comprising a catalyst-coated glassy carbon electrode
+(with a catalyst loading of 0.51 mg cm/C02) as the working electrode, a
+graphite rod as the counter electrode, and an Ag/AgCl (saturated
+KCl) electrode as the reference electrode. All the potentials were
+calibrated tothe RHEscaleusing ERHE =EAg/AgCl+ 0.197+ 0.059× pH.
+The current densities at 1.45 V versus RHE were specifically
+recorded.
+2.4. Electrochemical Measurements
+The electrocatalytic activity for OER was evaluated on a CHI 660E
+electrochemical workstation in a three-electrode cell. The com-
+mercial RuO 2,R u O2-x,a n dM o–RuO2-x catalysts were employed
+as the working electrodes, with graphite rod and Hg/Hg 2SO4 (in
+saturated K 2SO4 solution) electrodes used as the counter and
+reference electrodes, respectively. For preparing the working elec-
+trodes, 2.5 mg of catalyst powder was dispersed in 1 mL solution
+containing isopropanol and water (1:1 by volume), with the
+addition of 20 μL Nafion solution (5 wt%). The above solution
+was ultrasonicated for 30 min until a well-dispersed catalyst ink
+formed. The working electrodes were then fabricated by drop-
+casting the catalyst ink on a 5 mm glassy-carbon rotating disk
+electrode with a mass loading of ca. 0.51 mg cat cm/C02.T h eO E R
+activity of the working electrode s was measured at a rotation rate
+of 1600 rpm, using 0.5 M O 2-saturated H 2SO4 solution as the
+electrolyte. Linear sweep voltammetry (LSV) measurements were
+conducted at room temperature from 1.25 to 1.60 V versus RHE
+with a scan rate of 5 mV s /C01. The iR correction (100%) was
+performed manually, where R represents the ohmic resistance as
+determined by electrochemical impedance spectroscopy (EIS) in
+the high-frequency region [ 30, 31]. Tafel plots were calculated
+from LSV results according to the equation: η = a + b log|j|, in
+which η is the overpotential, a is the intercept, b is the Tafel slope,
+and |j| is the absolute value of current density. EIS measurements
+were carried out at a frequency range of 0.1 Hz to 100 kHz at a
+controlled potential of 0.8 V versus Hg/Hg 2SO4. CVs were carried
+Cambridge Materials: Energy 3
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 4 ---
+out with scan rates varying from 20 to 100 mV s /C01 in a non-
+Faradaic region (between 0.45 and 0.55 V versus Hg/Hg 2SO4),
+with double-layer capacitances ( Cdl) calculated from the equation:
+((Ja /C0 Jc)/2)/ν,w h e r eJa and Jc were the positive and negative scan
+currents at 0.5 V versus Hg/Hg 2SO4, respectively. Electrochemical
+active surface areas (ECSAs) were calculated by the double-layer
+capacitance method by following the formula of ECSAs = Cdl/Cs
+(Cs represents the specific capacitance of samples, which was
+assumed to be 35 μFc m/C02 in 0.5 M H 2SO4)[ 32]. The calibration
+of Hg/Hg 2SO4 reference electrode was carried out in the high
+purity hydrogen saturated 0.5 M H 2SO4 electrolyte with Pt foil
+as working electrode, by following the equation: E(RHE) = E(Hg/
+Hg2SO4) + 0.682 V. To conduct the chronopotentiometry meas-
+urements at constant OER current density of 10 mA cm /C02,t h e
+working electrode is prepared by drop-casting the above catalyst
+ink on a piece of carbon paper with the mass loading of
+2.5 mg cm /C02. The mass activities of Ru for RuO 2,R u O2-x,a n d
+Mo–RuO2-x were calculated by dividing the current density in the
+LSV curves by the mass of Ru obtained from ICP-MS.
+2.5. Proton Exchange Membrane Water Electrolyzer Test
+To evaluate the application potential of the Mo –RuO2-x electrode
+for industrial water splitting, a PEMWE was assembled with Mo –
+RuO2-x as the anode and commercial Pt/C (40 wt% Pt) as the
+cathode (Mo –RuO2-x||Pt/C PEMWE) for acidic water electrolysis
+at a temperature of 80°C, with Nafion N115 membrane as elec-
+trolyte. To prepare the anode and cathode, the catalysts were
+dispersed in a mixture of water and isopropanol, with the addition
+o fN a f i o ni o n o m e rt oa c h i e v ea ni o n o m e rm a s sf r a c t i o no f3 0w t %
+at the anode and 35 wt% at the cathode, respectively. In addition,
+the Teflon emulsion was added to the anode catalyst ink with a
+mass fraction of 10 wt%, to enhance the stability of PEMWE [ 33].
+After ultrasonication in a low-temperature water bath, the homo-
+geneous catalyst ink could be obtained. The cathode catalysts were
+sprayed on the cleaned titanium felt with a mass loading of ca. 0.3
+mgPt cm/C02. As for the anode, the catalysts were first sprayed on
+one side of Teflon films (thickness: 0.2 mm), with a mass loading
+of ca. 1.25 mg Ru cm/C02. Subsequently, the Teflon-supported anode
+catalysts and Nafion N115 membrane were hot-pressed together
+at 135°C for 5 min under a pressure of 10 MPa. After cooling, the
+Teflon on the surface was carefully peeled off to get the catalyst-
+coated membrane (CCM) as the anode. Then, the Mo –RuO2-x||Pt/
+C PEMWE was integrated with an active area of 1 cm2 and fed with
+ultrapure water into the anode at 40 mL min /C01, for water-splitting
+electrolysis. The electrolysis performance in PEMWE was evalu-
+ated at a Metrohm Autolab electrochemical workstation
+(PGSTAT302N), with polarization curves obtained by LSV meas-
+urements from 1.2 to 2.2 V and stability tests conducted by a
+chronoamperometry at 1 A cm /C02. Additionally, RuO 2 was used to
+r e p l a c et h ea n o d eo fM o–RuO2-x||Pt/C PEMWE with a mass
+loading of ca. 1.90 mg Ru cm/C02,f o ra s s e m b l i n gt h eR u O2||Pt/C
+PEMWE as a reference.
+2.6. Density Functional Theory Calculations
+All theoretical calculations in this study were based on Density
+Functional Theory, implemented in the Vienna Ab initio Simu-
+lation Package (VASP) [ 34, 35, 36]. The Perdew –Burke–
+Ernzerhof (PBE) functional was employed for the electronic
+exchange and correlation [ 37]. The plane wave pseudopotential
+with a kinetic cutoff energy of 400 eV within the projector
+augmented wave (PAW) method was used for the theoretical
+calculations. The Brillouin zone was sampled using a
+3×2×1 k-point mesh in the Gamma-centered setup for the
+calculations on the surface. The self-consistent total energy con-
+vergence criterion was less than 10 /C05 eV per atom, and the atom
+positions were optimized until the Hellmann –Feynman force on
+each atom was smaller than 0.05 eV Å /C01. A vacuum region of
+about 15 Å was used to avoid interactions between the surface and
+its periodic images.
+The AEM for OER in acidic media follows four elementary steps:
+Step 1:H2OlðÞ + ∗ ! OH∗ +e ‐ +H + ΔG1.
+Step 2:OH∗ ! O∗ +e ‐ +H + ΔG2.
+Step 3:O∗ +H 2OlðÞ! OOH∗ +e ‐ +H + ΔG3.
+Step 4:OOH∗ ! ∗ +O 2 gðÞ +e ‐ +H + ΔG4.
+where * is a metal active site on electrocatalysts, and O*, OH*, and
+OOH* are the adsorbed intermediates. (l) and (g) represent the
+liquid and gas phases of H 2O and O 2, respectively.
+The LOM for OER in acidic media follows six elementary steps:
+Step 1:H2OlðÞ + ∗ ! OH∗ +e ‐ +H + ΔG1.
+Step 2:OH∗ ! O∗ +e ‐ +H + ΔG2.
+Step 3:O∗ ! OO∗ +O v ΔG3.
+Step 4:OO∗ +O v ! ∗ +O v +O 2 gðÞ ΔG4.
+Step 5:∗ +O v +H 2OlðÞ! ∗ +O v +O H+e ‐ +H + ΔG5.
+Step 6:∗ +O v +O H ! ∗ +e ‐ +H + ΔG6.
+where Ov represents the oxygen vacancy near the metal site, formed
+by the lattice oxygen that participated in the acidic OER, and OO* is
+the adsorbed intermediate before releasing O 2.
+The OPM for OER in acidic media follows five elementary steps:
+Step 1:H2OlðÞ + ∗ + ∗ ! OH∗ + ∗ +e ‐ +H + ΔG1.
+Step 2:OH∗ + ∗ +H 2OlðÞ! OH∗ +O H∗ +e ‐ +H + ΔG2.
+Step 3:OH∗ +O H∗ ! O∗ +O H∗ +e ‐ +H + ΔG3.
+Step 4:O∗ +O H∗ ! ∗OO∗ +e ‐ +H + ΔG4.
+Step 5:∗OO∗ ! ∗ + ∗ +O 2 gðÞ ΔG5.
+where *OO* represents direct oxygen –oxygen radical coupling on
+the dual active sites and serves as the key intermediate of the OPM.
+Gibbs free energy difference ( ΔG) for the water redox reactions
+was calculated according to the approach proposed by Nørskov et
+al. [38], as defined below:
+ΔG = ΔEDFT + ΔEZPE /C0 TΔS
+where ΔEDFT, ΔEZPE, and ΔS were denoted as the DFT-calculated
+electronic energy difference between reactants and products of
+reactions, the zero-point energy correction, and the vibrational
+entropy at T = 300 K, respectively. The ideal gas approximation
+was used for O2 and H2, and the harmonic approximation was used
+for adsorbates.
+The Mo –RuO2-x structure model was obtained from the
+results of AC HAADF-STEM images, which consists of a four-
+layer RuO 2 (110) surface, with oxygen vacancies and a Mo atom
+incorporated in the lattice. The number of oxygen vacancies was
+set to control the oxidation state of Ru to be +3.36, close to the
+value of +3.10 as determined by Ru K-edge X-ray absorption
+near-edge structure (XANES) spectra ( Supplementary Figure S7 ).
+The asymmetric Ru –Mo dual sites were constructed by replacing
+one surface Ru atom with one Mo atom for building the Mo –
+RuO2-x slab model. During the structural optimization, the top
+two layers of atoms of Mo –RuO2-x were allowed to relax, while the
+bottom two layers of atoms were constrained to simulate the bulk
+structure.
+4 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 5 ---
+3. Results and Discussion
+Herein, to introduce oxygen vacancies into the RuO 2 lattices along
+with the incorporation of heterogeneous Mo atoms (Mo –RuO2-x),
+aN a N O3 solution dissolved with RuCl 3 and (NH 4)6Mo7O24 was
+vaporized and further calcined at 350°C ( Figure 1a ). During the
+calcination process, the NaNO 3 molten salt would provide oxide
+anions (O 2/C0)t ob o n dw i t hR uc a t i o n s[ 39], followed by the
+gradual nucleation and crystallization of RuO 2 phases. Such
+nucleation and crystallization process allows the Mo atoms to be
+incorporated in the RuO 2 lattices. After cooling to room tempera-
+ture and removing NaNO 3 by water washing, the composition-
+optimized Mo –RuO2-x (Supplementary Figure S1 )c o u l db e
+obtained for efficient acidic OER, with Ru:Mo atomic ratio deter-
+mined to be 4.8:1 by ICP-MS ( Supplementary Table S1 ). As a
+reference, RuO 2-x was prepared by following the same procedure
+without (NH 4)6Mo7O24 added in NaNO 3 solution. XRD patterns
+reveal four peaks located at 2 θ = 28.01°, 35.05°, 54.25°, and 66.99°
+for RuO 2-x and Mo –RuO2-x (Figure 1b ), corresponding to the
+rutile RuO 2 phases. With XRD peaks related to MoO 3 hardly
+detected, the Mo atoms should be incorporated and highly dis-
+persed in the RuO 2 lattices without aggregation. It should be
+carefully noted that the XRD peaks exhibit a full width at half
+maximum (FWHM) much larger for RuO 2-x and Mo–RuO2-x than
+commercial RuO 2 (Figure 1b), implying a more disordered crystal
+structure or smaller crystal size of RuO 2 phases as induced by
+molten salt treatment. High-resolution transmission electron
+microscopy (HRTEM) image dis plays an ultrasmall nanorod
+structure with an average width of 3.9 ± 1.1 nm for Mo –RuO2-x
+(Figure 1c ), with homogeneous distribution of Ru, Mo, and O
+elements ( Figure 1d ). The formation of this nanorod architecture
+Figure 1. (a) Schematic process for the synthesis of Mo –RuO2-x nanorods. (b) XRD patterns of RuO 2, RuO 2-x, and Mo –RuO2-x. (c) HRTEM images, (d) energy-dispersive X-ray
+spectroscopy with elemental mappings, and (e –g) AC HAADF-STEM images of Mo –RuO2-x with fast Fourier transform pattern (inset in (f)). (h) Line-scanning intensity profile (L 1)o f
+Mo–RuO2-x obtained from the area highlighted with a red frame in (f).
+Cambridge Materials: Energy 5
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 6 ---
+is attributed to NH 4+ in the precursor molten salt, which directs
+the linear alignment of Ru atoms during crystallization ( -
+Supplementary Figure S2 )[ 40]. However, this structural feature
+contributes negligibly to the enhanced OER activity ( -
+Supplementary Figure S3 ). AC HAADF-STEM images identify
+the atomic structure of Mo –RuO2-x nanorods with side surfaces
+terminated by the RuO 2 (110) plane of lattice spacing determined
+to be 3.17 Å (Figure 1e). With the rectangular nanorods ( Figure 1f)
+grown along the [001] zone axis ( Figure 1f , inset), the atomic
+arrangements at the top surface of Mo –RuO2-x, aligning well with
+the RuO2 structural model, exhibit the (110) and (200) planes with
+lattice spacings determined to be 3.17 Å and 2.25 Å ( Figure 1g ),
+respectively. The atomic intensity profile ( Figure 1h )s h o w st h e
+absence of some O atoms in the Mo –RuO2-x lattices (Figure 1f, g),
+suggesting that abundant oxygen vacancies are generated during
+the molten salt treatment, which are induced by the rapid nucle-
+ation and crystallization of RuO 2 phases and stabilized by the
+molten salt environment [ 41]. These HRTEM and AC HAADF-
+STEM images provide evidence that the Mo –RuO2-x nanorods are
+enriched with oxygen vacancies, along with heterogeneous Mo
+incorporated in the RuO 2 lattices via molten salt treatment.
+With Mo atoms incorporated and oxygen vacancies enriched in
+the Mo–RuO2-x lattices, the chemical compositions and electronic
+structures of RuO2-x and Mo–RuO2-x were investigated by XPS. As
+shown in Figure 2a, the Ru 3d XPS spectra reveal the Ru4+ and Ru3+
+3d5/2 signals located at ca. 281.3 and 282.2 eV [ 42], respectively,
+with Ru4+/Ru3+ ratio calculated to be smaller for both RuO2-x (0.83)
+and Mo –RuO2-x (0.81) than RuO 2 (0.97), which suggests the
+decreased Ru oxidation states as induced by the introduced oxygen
+vacancies, as supported by O 1 s XPS spectra. Four distinct O 1 s
+signals could be observed at ca. 529.9, 530.9, 531.9, and 533.3 eV
+(Figure 2b), assigned to the lattice oxygen (OL), the oxygen vacancy
+(Ov), the adsorbed hydroxyl (O OH), and the adsorbed molecular
+water (OH2O), respectively [43, 44]. It should be noted that the O v/
+OL ratios are significantly larger for RuO 2-x (0.64) and Mo–RuO2-x
+(0.69) than RuO 2 (0.42) (Figure 2b), indicating the abundant oxy-
+gen vacancies introduced into the lattices of RuO2-x and Mo–RuO2-
+x, as further verified by electron paramagnetic resonance (EPR)
+spectra (Figure 2c), with the EPR signals at g = 2.003, related to the
+oxygen vacancy [ 43], much stronger for both RuO 2-x and Mo –
+RuO2-x than RuO2. Note the very similar Ru 4+/Ru3+,O v/OL ratios
+and EPR signals for RuO 2-x and Mo –RuO2-x (Figure 2c ), the
+Figure 2. (a) Ru 3d, (b) O 1 s XPS spectra, and (c) EPR spectra of RuO 2, RuO2-x,a n dM o–RuO2-x. (d) Normalized XANES and (e) EXAFS spectra of Mo foil, MoO 2,M o O3, and Mo–RuO2-x
+collected at Mo K-edge. (f) Wavelet transform analysis of the Mo K-edge EXAFS spectra of Mo foil, MoO3, and Mo–RuO2-x. (g) Normalized XANES and (h) EXAFS spectra of Ru foil, RuO2,
+RuO2-x, and Mo –RuO2-x collected at the Ru K-edge.
+6 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 7 ---
+incorporation of Mo atoms would not significantly alter the elec-
+tronic structure of oxygen-vacancy-enriched RuO 2-x nanorods
+obtained via molten salt treatment.
+XAS measurements were further carried out for RuO 2-x and
+Mo–RuO2-x to determine the atomic coordination structures, with
+XANES spectra and extended X-ray absorption fine structure
+(EXAFS) spectra recorded at Mo and Ru K-edge. One would note
+an obvious pre-edge peak at ca. 20006 eV in the normalized XANES
+spectra collected at Mo K-edge ( Figure 2d ), which should be
+attributed to the electric-dipole forbidden 1 s ! 4d transition in
+the highly distorted MoO 6 octahedra [ 45, 46]. The pre-edge peak
+intensity is significantly lower for Mo –RuO2-x than MoO3 (Figure
+2d), indicating a less distorted MoO 6 octahedra structure in Mo –
+RuO2-x. By evaluating the first derivative of XANES spectra col-
+lected at Mo K-edge, the average oxidation state of Mo in the bulk of
+Mo–RuO2-x was determined to be +6 ( Supplementary Figure S4 ).
+Note the slightly lower oxidation state for surface Mo species
+(Supplementary Figure S5 ), the unsaturated Mo coordination on
+the surface enables the formation of Ru–Mo dual sites. The Fourier-
+transform (FT) EXAFS spectra were collected at Mo K-edge further
+present two distinct peaks located at ca. 1.23 Å and 1.72 Å for MoO3
+as reference (Figure 2e), assigned to the Mo–O scattering path in the
+high-distortion MoO 6 octahedra. In comparison, with Mo atoms
+incorporated into Mo–RuO2-x, only one peak could be observed at
+ca. 1.26 Å ( Figure 2e ), suggesting that Mo atoms should be well
+dispersed in the Mo –RuO2-x lattices with a low-distortion MoO 6
+octahedra structure. Furthermore, the peak positioned at ca. 3.25 Å
+could be assigned to the Mo–Mo scattering path in MoO3, while the
+negatively shifted peak observed at ca. 3.19 Å should belong to the
+Mo–Ru scattering path in Mo–RuO2-x. By fitting the EXAFS spectra
+(Supplementary Figure S6 ), the Mo –Ru bond length (3.130 Å) is
+determined to be shorter in Mo –RuO2-x than the Mo –Mo bond
+length (3.633 Å) in MoO3 (Supplementary Table S2). To distinguish
+the Mo –Ru scattering path, the wavelet transform analysis was
+performed on the Mo K-edge EXAFS spectra ( Figure 2f ). With
+Mo foil and MoO 3 as references (Figure 2f, upper and middle), the
+intensity maximum in Mo –RuO2-x (Figure 2f, bottom) positioned
+at k ≈ 6–10 Å/C01, R+ ΔR ≈ 1–1.5 Å should be attributed to the Mo–O
+scattering path, accompanied by a faint second coordination shell
+detected at k ≈ 8–10 Å/C01, R+ ΔR ≈ 2.5–3 Å, which well suggests the
+atomically dispersed Mo species and the Mo –Ru bonds formed in
+Mo–RuO2-x [47]. The normalized XANES spectra collected at Ru
+K-edge were then examined with very similar absorption profiles
+for RuO 2-x and Mo –RuO2-x (Figure 2g ), with the Ru average
+oxidation state calculated to be +3.1 from the first derivative of
+Ru K-edge XANES spectra ( Supplementary Figure S7 ). In the
+EXAFS spectra collected at Ru K-edge (Figure 2h), the peak located
+at ca. 1.50 Å should be attributed to Ru –O scattering path in RuO 2
+as reference, with intensity significantly decreased for both RuO 2-x
+and Mo –RuO2-x. Such a decreased intensity indicates the
+much reduced Ru –O coordination number for RuO 2-x and
+Mo–RuO2-x (CNRu-O = 5.2) relative to RuO 2 (CNRu-O =6 . 1 )
+(Supplementary Table S2 ) ,a ss u p p o r t e db yt h ef i t t e dE X A F S
+spectra ( Supplementary Figure S8 ), which should be attributed
+to the abundant oxygen vacancies introduced into RuO2-x and Mo–
+RuO2-x via molten salt treatment. One could note another peak
+located at ca. 3.19 Å for both RuO 2-x and Mo–RuO2-x in the Ru K-
+edge EXAFS spectra, corresponding to the Ru –Ru/Mo scattering
+path (Figure 2h). By further fitting the EXAFS spectra, the Ru –Ru/
+Mo bond lengths are determined to be 3.148 Å and 3.143 Å for
+RuO2-x and Mo –RuO2-x (Supplementary Table S2 ), respectively,
+much shorter than RuO2 (3.155 Å), which suggests that the Ru–Ru/
+Mo interatomic distance would be shortened by the introduced
+oxygen vacancies in the RuO 2-x lattices. These spectral analyses
+demonstrate that Mo atoms are atomically dispersed in the Mo –
+RuO2-x lattices with the oxygen vacancies enriched via molten salt
+treatment, which should be responsible for the shortened Ru –Ru/
+Mo interatomic distance, with asymmetric Ru –Mo dual sites cre-
+ated to trigger the OPM for the improved acidic OER performance,
+as revealed in the following discussions.
+The acidic OER activity of the obtained Mo –RuO2-x electrode
+was evaluated in 0.5 M H 2SO4 electrolyte, with a graphite rod and
+Hg/Hg2SO4 electrodes used as the counter and reference electrodes,
+respectively. The Mo–RuO2-x electrode exhibits a small OER over-
+potential of only 191 and 234 mV at the current densities of 10 and
+100 mA cm /C02 (Figure 3a), respectively, outperforming the RuO 2-x
+(213 and 283 mV) and RuO 2 (252 and 346 mV) electrodes ( Fig-
+ure 3a). The mass activity of Mo –RuO2-x is calculated to be 723 A
+gRu/C01 at 1.50 V versus RHE ( Figure 3b), much larger than RuO 2-x
+(206 A g Ru/C01), RuO2 (89 A g Ru/C01)( Figure 3b), and most reported
+Ru-based electrocatalysts for acidic OER (Supplementary Table S3).
+Such great enhancement in intrinsic OER activity originated from
+the asymmetric Ru–Mo dual sites could be evidenced by the much
+reduced Tafel slope (40.51 mV dec/C01) for Mo–RuO2-x as compared
+to RuO 2 (80.69 mV dec /C01) and RuO 2-x (55.21 mV dec /C01)( Fig-
+ure 3c ), suggesting the significantly improved OER kinetics, as
+further verified by the EIS, with the charge transfer resistance
+(Rct) obviously decreased from 19.07 Ω cm2 for RuO 2 to
+5.36 Ω cm2 for RuO 2-x and then to 3.99 Ω cm2 for Mo –RuO2-x
+(Figure 3d and Supplementary Figure S9 ). This great reduction in
+Rct should be attributed to the significantly increased ECSAs for
+Mo–RuO2-x (897 cm2) relative to RuO 2 (77 cm2) and even RuO 2-x
+(360 cm2)( Figure 3e), as determined from current-scan rate plots (-
+Supplementary Figure S10 ). Notably, chronopotentiometry
+measurements show a slight increase in the overpotentials
+(ΔE = 44 mV) for OER at a current density of 10 mA cm /C02 during
+500 h operation (Figure 3f), indicating the excellent stability of Mo–
+RuO2-x for acidic OER, with the incorporated Mo atoms featured
+with high resistance against acid corrosion (Supplementary Figures
+S11 and S12). More encouragingly, the obtained Mo –RuO2-x elec-
+trode exceeds the most reported Ru-based electrocatalysts toward
+high activity and long-term stability for acidic OER (Supplementary
+Table S3).
+To evaluate the application potential of the Mo –RuO2-x elec-
+trode for industrial water splitting, the PEMWE was assembled
+with Mo–RuO2-x as the anode and commercial Pt/C as the cathode
+for water electrolysis. The Mo –RuO2-x anode catalyst was loaded
+on a Nafion N115 membrane to achieve the CCM, with a uniform
+thickness of ca. 9 μm observed from the cross-sectional SEM
+image (Supplementary Figure S13 ). The polarization curves reveal
+a cell voltage of 1.63 V for the Mo –RuO2-x||Pt/C PEMWE to reach
+the current density of 1 A cm /C02 (Figure 3g), much lower than that
+required by RuO 2||Pt/C PEMWE (1.73 V). This significant
+decrease in cell voltage realized over the Mo –RuO2-x||Pt/C
+PEMWE could be inferred from the fitted EIS plots, with Rct
+greatly reduced from 0.28 Ω cm2 for the RuO 2||Pt/C PEMWE to
+0.19 Ω cm2 for the Mo –RuO2-x||Pt/C PEMWE ( Supplementary
+Figure S14 ), indicating improved kinetics for water electrolysis.
+The overvoltage, which includes kinetic overvoltage, ohmic over-
+voltage, and mass-transfer ove rvoltage, was then analyzed to
+elucidate the origin of the high-performance water electrolysis
+activity achieved by the Mo –RuO2-x||Pt/C PEMWE. It is observed
+that the kinetic overvoltage is much lower in the Mo –RuO2-x||Pt/C
+PEMWE than in the RuO 2||Pt/C PEMWE at a current density of 1
+Cambridge Materials: Energy 7
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 8 ---
+Ac m /C02 (Supplementary Figure S15 ), suggesting the favorable
+reaction kinetics of the Mo –RuO2-x anode catalyst. Chronopoten-
+tiometry measurements further show that Mo –RuO2-x||Pt/C
+PEMWE could be stably operated at the current density of 1 A
+cm/C02 for at least 500 h, with a voltage decay rate of 0.3 mV h /C01
+(Figure 3h ). All the above electrochemical results demonstrate
+that the Mo –RuO2-x electrode, as an anode in PEMWE, exhibits
+excellent activity and stability for water splitting, standing
+among the highest levels reported for Ru-based electrocatalysts
+(Supplementary Table S4 ), which could be utilized as a promising
+acidic OER catalyst in industrial PEMWE.
+As inferred from the much improved OER stability of Mo –
+RuO2-x compared to RuO 2 (Figure 3f ), the reaction pathway for
+acidic OER over Mo–RuO2-x should not root in the LOM. The pH-
+dependent activity was then conducted and plotted to deepen the
+insights into the reaction pathway occurring at the RuO2-x and Mo–
+RuO2-x electrodes ( Figure 4a and Supplementary Figure S16 ). At
+the potential of 1.45 V versus RHE for RuO 2, the significant linear
+dependence of the logarithm of OER current density on the pH
+values with a slope of /C01.74 (Figure 4a) suggests that RuO2 should
+drive OER by following the LOM via the nonconcerted proton-
+electron transfer (nCPET) process [ 48]. In comparison, the loga-
+rithm of OER current density displays a reduced linear dependence
+on pH values with a slope of /C00.86 and /C0 0.61 for RuO2-x and Mo–
+RuO2-x (Figure 4a), respectively, indicating that OER happens with
+the AEM or OPM via the concerted proton-electron transfer
+(CPET) process [ 49]. The reaction pathway with oxygen atoms
+for O 2 generation was then investigated by in situ DEMS, with
+electrodes labelled with isotope 18O( Figure 4b and
+Supplementary Figure S17 ). It is noted that with OER happening
+in H 216O serving as the solvent, the reaction pathway following
+AEM or OPM should generate 32O2 through the coupling of two
+16O atoms from H216O, while the reaction pathway following LOM
+would create 34O2 by coupling one 18O atom from the catalyst
+lattice with another 16O from H216O. Therefore, the reaction path-
+way could be distinguished by analyzing the integral area ratio of
+Figure 3. (a) LSV plots, (b) mass activities, (c) Tafel slope, (d) EIS plots, and (e) ECSAs of RuO2, RuO2-x, and Mo–RuO2-x. (f) Chronopotentiometry measurements of RuO2, RuO2-x, and
+Mo–RuO2-x for stability test recorded at 10 mA cm /C02. (g) Polarization curves of the Mo –RuO2-x||Pt/C and RuO 2||Pt/C PEMWE. (h) Chronopotentiometry measurements of the
+assembled Mo–RuO2-x||Pt/C PEMWE operated at the current density of 1 A cm /C02.
+8 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 9 ---
+34O2/32O2 from the DEMS measurements. It is revealed that the
+integral area ratio of 34O2/32O2 for RuO 2-x and Mo –RuO2-x is
+calculated to be 0.49% and 0.45% ( Figure 4b ), respectively, very
+close to the natural isotopic abundance (0.41%) [ 9], indicating that
+AEM or OPM should dominate on the RuO 2-x and Mo –RuO2-x
+electrocatalysts for acidic OER. In contrast, a much higher integral
+area ratio of 34O2/32O2, detected at 0.79% for RuO 2 (Figure 4b ),
+implies the involvement of the LOM in the acidic OER over RuO 2.
+To further identify LOM occurring at RuO 2, the tetramethylam-
+monium cation (TMA+) was used to probe the O 22/C0 intermediates
+derived via LOM, due to its strong interaction with negative oxy-
+genated species [ 50]. As shown in Figure 4c, with TMA + added to
+the electrolyte, the OER activity displays a much more significant
+decrease for RuO 2 than RuO 2-x and Mo –RuO2-x, evidencing that
+the OER happening on RuO 2 should follow LOM.
+To distinguish the oxygen-containing intermediates generated
+during OER for confirmation on different reaction pathways, i.e.,
+AEM, OPM, and LOM, in situ attenuated total refraction surface-
+enhanced infrared spectroscopy (ATR-SEIRAS) was performed
+over these obtained electrocatalysts. With the potentials increasing
+from 1.4 V to 1.5 V versus RHE, a significant peak located at ca.
+1050 cm /C01 (Figure 4d –f) could be observed on all the electrodes,
+attributed to the OO* intermediates adsorbed at Ru sites before O 2
+release in LOM or OPM (Supplementary Table S5)[ 51]. It is noted
+that one weak peak at ca. 1190 cm /C01 also appears in RuO 2 (Figure
+4d) at 1.5 V versus RHE, assigned to the OOH* intermediates
+(Supplementary Table S5 )[ 21], suggesting that AEM should be
+triggered on the RuO 2 surface at high potentials. For RuO 2-x and
+Mo–RuO2-x, an additional peak located at 1025 cm /C01 is clearly
+detected at 1.3 –1.6 V versus RHE ( Figure 4e , f), which should be
+attributed to the *OO* intermediates directly coupled at the Ru–Ru/
+Mo dual sites ( Supplementary Table S5 )[ 52]. Such coupled *OO*
+intermediates demonstrate that OPM has been activated at the
+oxygen vacancies of the shortened Ru –Ru/Mo dual sites, thus
+improving the OER activity (Supplementary Figure S18). By further
+noting the signal of *OO* intermediates emerging at 1.3 V versus
+Figure 4. (a) Logarithm of OER current densities at 1.45 V versus RHE plotted with different pH values for RuO 2, RuO2-x and Mo–RuO2-x. (b) Integral area ratio of 34O2/32O2 for RuO2,
+RuO2-x, and Mo –RuO2-x, as determined by DEMS measurements. (c) LSV curves of RuO 2, RuO2-x, and Mo –RuO2-x measured in 0.5 M H 2SO4 with/without 0.01 M TMA +. ATR-SEIRAS
+spectra of oxygen-containing intermediates over (d) RuO 2, (e) RuO2-x, and (f) Mo –RuO2-x in 0.5 M H2SO4, collected from OCP to 1.6 V versus RHE in a three-electrode system. In situ
+Raman spectra of metal-oxygen bonds at (g) RuO 2, (h) RuO 2-x, and (i) Mo –RuO2-x in 0.5 M H 2SO4, collected from OCP to 1.5 V versus RHE in a three-electrode system.
+Cambridge Materials: Energy 9
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 10 ---
+RHE for Mo–RuO2-x, lower than 1.4 V versus RHE for RuO 2-x,i ti s
+deduced that the Mo atoms dispersed in the Mo –RuO2-x lattice
+could accelerate the *OO* coupling process in OPM. To elucidate
+the underlying mechanism of the *OO* coupling process, the
+signals related to the metal-oxygen bonds during acidic OER were
+monitored by in situ Raman spectra. Three Raman bands are
+obviously positioned at ca. 515, 640 and 702 cm /C01 (Figure 4g –i),
+corresponding to the Eg bending, A1g stretching, and B2g stretching
+vibrations of Ru –O bonds in RuO 2, respectively [ 53]. With the
+potentials increasing from 1.3 V to 1.4 V versus RHE, two weak
+Raman bands attributed to the Ru 4+–O and Ru 3+–O bonds grad-
+ually disappear at ca. 430 and 589 cm /C01 for RuO2 (Figure 4g), [42],
+respectively, which implies the over-oxidation of Ru sites with
+soluble high-valence Ru species formed over RuO 2, responsible
+for the deactivation of OER ( Figure 3f ). In comparison, both
+RuO2-x and Mo –RuO2-x display the almost unchanged signals of
+Ru4+–O and Ru 3+–O bonds ( Figure 4h, i), suggesting the Ru –Ru/
+Mo dual sites stabilized by switching the reaction pathway from
+LOM to OPM. One would note that an additional Raman band
+positioned at ca. 796 cm /C01 for Mo –RuO2-x (Figure 4i ), which
+should be related to the A g stretching vibration of Mo = O bonds
+[54]. With the potential increased from OCP to 1.5 V versus RHE,
+this Mo = O signal shows negligible change, indicative of abundant
+oxygen radical (O*) intermediates preferentially adsorbed at the
+oxophilic Mo atoms, which would participate in and accelerate the
+*OO* coupling process at the asymmetric Ru –Mo dual sites,
+thereby greatly improving the OER activity. Given the Mo atoms
+serving as active sites with high resistance against acid corrosion,
+the Mo –RuO2-x electrode thus achieves a significantly enhanced
+OER stability as compared to RuO2-x (Figure 3f). These experimen-
+tal results reveal that the oxophilic Mo incorporated into Mo –
+RuO2-x should preferentially adsorb the O* intermediates and then
+accelerate the *OO* coupling process in OPM, contributing to the
+improved OER activity.
+As inspired by the above analysis, the OPM could be efficiently
+triggered over Mo –RuO2-x incorporated with abundant oxygen
+vacancies and oxophilic Mo atoms for the accelerated *OO* coup-
+ling process and thus the excellent acidic OER performance. To
+support this experimental deduction, Gibbs free energy changes
+were then calculated for each elementary step over the optimized
+Mo–RuO2-x model structure (Supplementary Figure S19) with OER
+happening via AEM, LOM, and OPM (Figure 5a). It is clear that the
+coupling process of *OO* intermediates (OH* + O* ! *OO* + H+
++ e/C0) acts as the rate-determining step (RDS) for OPM, with energy
+barrier calculated to be ΔG = 1.55 eV ( Figure 5a ), which is much
+lower than those of LOM (ΔG = 2.52 eV) and AEM (ΔG = 1.97 eV),
+as limited by the generation of OO* intermediates from the bonding
+of OL and O* (O* + OL ! OO* + Ov) and the generation of OOH*
+Figure 5. (a) Calculated Gibbs free energy diagrams for OER over Mo –RuO2-x following AEM, LOM, and OPM. (b) Projected density of states of Ru 4d, Mo 4d, and O 2p orbitals
+calculated for Mo –RuO2-x. (c) Differential charge density patterns of *OO* intermediates adsorbed at the Ru –Ru dual sites in RuO 2-x (upper) and Ru –Mo dual sites in Mo –RuO2-x
+(bottom). The yellow and cyan contours represent electron accumulation and depletion regions, respectively. (d) Schematic illustration of LOM forOER over RuO2 and OPM for OER
+over Mo–RuO2-x.
+10 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 11 ---
+from O* via water dissociation (O* + H 2O ! OOH* + H + + e/C0)
+(Figure 5a ), respectively. By further calculating the Gibbs free
+energy changes for RuO 2 and RuO 2-x, it is observable that RuO 2
+should follow LOM with an energy barrier of RDS (OO* + Ov ! O2
++*+O v)o f ΔG = 1.71 eV ( Supplementary Figures S20a and S21),
+while RuO 2-x should follow OPM with an energy barrier of RDS
+(OH* + O* ! *OO* + H + + e/C0)o f ΔG = 1.65 eV ( Supplementary
+Figures S20b and S21). Given the energy barrier of RDS (OH* + O*
+! *OO* + H+ + e/C0)a tR u–Mo dual sites on Mo–RuO2-x (Figure 5a)
+much smaller than at Ru –Ru dual sites on RuO 2-x (Supplementary
+Figure S20b ) and Mo –RuO2-x (Supplementary Figure S20c ), it is
+confirmed that the oxygen-vacancy-shortened Ru –Mo dual sites
+could accelerate the *OO* coupling process for the improved OER
+activity. The projected densities of states (PDOS) of Ru, Mo, and O
+atoms were further calculated to understand the *OO* coupling
+process at the electronic structure level. RuO2-x exhibits an obvious
+downshift in the O p-band centers (Ep)o f /C03.87 eV as compared to
+RuO2 (/C03.48 eV) ( Supplementary Figures S22a and S22b), with a
+negligible change in the Ru d-band centers (Ed, /C01.57 eV for RuO2-x
+and /C01.55 eV for RuO 2), suggesting that oxygen vacancies could
+weaken the Ru-O covalency for inhibiting the LOM [ 55]. With
+oxophilic Mo incorporated into Mo –RuO2-x, the calculated
+PDOS reveals Ed of /C01.56 eV for Ru atoms and Ep of /C03.89 eV
+for O atoms in Mo –RuO2-x (Figure 5b ), very similar to RuO 2-x
+(Supplementary Figure S22b), indicating that the incorporated Mo
+atoms should not significantly disturb the electronic structure of
+RuO2-x, as supported by the previous XPS and XANES analysis
+(Figure 2a–h). One could further note a much higher Ed (/C00.44 eV)
+for Mo atoms than Ru atoms ( /C01.56 eV) in Mo –RuO2-x, which
+demonstrates that the Mo sites featured with high oxophilicity
+would preferentially adsorb O* intermediates to accelerate
+the *OO* coupling process at the asymmetric Ru –Mo dual sites
+(Supplementary Figure S23 ), well matching the in situ Raman
+spectra ( Figure 4g –i). Differential charge density patterns were
+performed to reveal the charge transfer behaviors in the *OO*
+coupling process ( Figure 5c ). With charge accumulated at the
+*OO* intermediates, the Ru –Mo dual sites in Mo –RuO2-x present
+a more delocalized charge depletion as compared to the Ru–Ru dual
+sites in RuO 2-x (Figure 5c), which should be related to the shorter
+interatomic distance for Ru –Mo (2.78 Å) in Mo –RuO2-x than Ru–
+Ru (2.98 Å) in RuO2-x. This structural feature then enables efficient
+charge transfer and the accelerated *OO* coupling process at the
+surface of Mo–RuO2-x. These theoretical analyses conclude that the
+oxygen-vacancy-shortened Ru–Mo dual sites activate the OPM by
+leveraging the oxophilic nature of Mo atoms to stabilize O* inter-
+mediates, which facilitates the *OO* coupling process ( Figure 5d)
+and reduces the energy barrier for OPM, consequently improving
+the acidic OER activity.
+4. Conclusion
+In summary, highly oxophilic Mo atoms were atomically dispersed in
+the oxygen-vacancy-enriched RuO2 lattices through molten salt treat-
+ment. The optimized Mo–RuO2/C0ₓ electrocatalyst achieves a low OER
+overpotential of 191 mV at 10 mA cm /C02 and exhibits remarkable
+stability exceeding 500 h. Impressively, the PEMWE assembled with
+Mo–RuO2-x as the anode and Pt/C as the cathode could be operated
+stably for at least 500 h at the industrial-level current density of 1 A
+cm/C02, with a cell voltage of 1.63 V. It is experimentally and theoret-
+ically revealed that the oxygen-vacancy-shortened Ru–Mo dual sites
+effectively activate the OPM, with oxophilic Mo possessing a higher d-
+band center than Ru, which favors the adsorption of O* intermediates
+and accelerates the *OO* coupling process at the asymmetric Ru–Mo
+dual sites, thereby improving the acidic OER performance. This study
+demonstrates a promising approach for the regulation of the *OO*
+coupling process at dual sites via lattice and oxophilicity engineering,
+and guides the design of applicable Ru-based electrocatalysts for
+industrial-level PEMWE.
+Open peer review. To view the open peer review materials for this article,
+please visit http://doi.org/10.1017/S2978169826000045.
+Supplementary material. To view supplementary material for this article,
+please visit http://doi.org/10.1017/S2978169826000045.
+Author contributions. Conceptualization: H.D. and S.S; Funding acquisition: S.
+S; Investigation: H.D.; Investigation (synchrotron radiation research): C-L.D., T.T.
+T.N.; Methodology: H.D., Y.W., Y.W.; Project administration: S.S.; Resources: S.S.;
+Supervision: S.S.; Writing– original draft: H.D.; Writing – review: S.S.
+Financial support. The authors thank the financial support from the National
+Natural Science Foundation of China (Grant No. 52488201, 52225606), the Key
+R&D Program of Shaanxi Province (No. 2024CY-GJHX-28), and the Leadership
+Talent Program (Science and Education) of SIP.
+Competing interests. The authors declare that they have no competing
+interests.
+Data availability statement. The data of this work are available from the
+corresponding author upon reasonable request.
+References
+1. J. A. Turner, ‘Sustainable hydrogen production’. Science, 305(5686): (2004),
+972–974. https://doi.org/10.1126/science.1103197.
+2. I. Staffell, D. Scamman, A. Velazquez Abad et al., ‘The role of hydrogen and
+fuel cells in the global energy system ’. Energy & Environmental Science ,1 2
+(2): (2019), 463 –491. https://doi.org/10.1039/C8EE01157E.
+3. D. Zhao, Y. Wang, C.-L. Dong et al., ‘Boron-doped nitrogen-deficient
+carbon nitride-based Z-scheme heterostructures for photocatalytic overall
+water splitting ’. Nature Energy , 6(4): (2021), 388 –397. https://doi.org/
+10.1038/s41560-021-00795-9.
+4. R.-T. Liu, Z.-L. Xu, F.-M. Li et al., ‘Recent advances in proton exchange
+membrane water electrolysis ’. Chemical Society Reviews , 52(16): (2023),
+5652–5683. https://doi.org/10.1039/D2CS00681B.
+5. Z. W. Seh, J. Kibsgaard, C. F. Dickens et al., ‘Combining theory and
+experiment in electrocatalysis: Insights into materials design ’. Science, 355
+(6321): (2017), eaad4998. https://doi.org/10.1126/science.aad4998.
+6. Q. Wang, Y. Cheng, H. B. Tao et al., ‘Long-term stability challenges and
+opportunities in acidic oxygen evolution electrocatalysis ’. Angewandte
+Chemie, International Edition , 62(11): (2023), e202216645. https://doi.
+org/10.1002/anie.202216645.
+7. H. Deng, C.-L. Dong, Y.-C. Huang et al., ‘Manipulating the electrochemical
+surface reconstruction of nickel foam via electrolyte engineering for effi-
+cient oxygen evolution reaction at industrial-level current density ’. ACS
+Materials Letters, 6(8): (2024), 3272 –3281. https://doi.org/10.1021/acsma-
+terialslett.4c00633.
+8. H. Wu, J. Chang, J. Yu et al., ‘Atomically engineered interfaces inducing
+bridging oxygen-mediated deprotonation for enhanced oxygen evolution in
+acidic conditions ’. Nature Communications , 15(1): (2024), 10315. https://
+doi.org/10.1038/s41467-024-54798-7.
+9. Y. Mu, J. Fan, T. Gao et al., ‘Tuning Ru-O coordination for switching redox
+centers in acidic oxygen evolution electrocatalysis ’. Angewandte Chemie,
+International Edition, 64(21): (2025), e202504876. https://doi.org/10.1002/
+anie.202504876.
+10. C. Zhou, L. Li, Z. Dong et al., ‘Pinning effect of lattice Pb suppressing lattice
+oxygen reactivity of Pb-RuO 2 enables stable industrial-level electrolysis ’.
+Nature Communications , 15(1): (2024), 9774. https://doi.org/10.1038/
+s41467-024-53905-y.
+Cambridge Materials: Energy 11
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 12 ---
+11. W. Hu, B. Huang, M. Sun et al., ‘Doping Ti into RuO2 to accelerate bridged-
+oxygen-assisted deprotonation for acidic oxygen evolution reaction ’.
+Advanced Materials , 37(3): (2025), e2411709. https://doi.org/10.1002/
+adma.202411709.
+12. H. Liu, Z. Zhang, J. Fang et al., ‘Eliminating over-oxidation of ruthenium
+oxides by niobium for highly stable electrocatalytic oxygen evolution in
+acidic media ’. Joule, 7(3): (2023), 558 –573. https://doi.org/10.1016/j.
+joule.2023.02.012.
+13. Y. Yang, J. Guo, L. Xu et al., ‘Bond engineering: weakening Ru–O covalency
+for efficient and stable water oxidation in acidic solutions’. Journal of Energy
+Chemistry, 102: (2025), 1 –9. https://doi.org/10.1016/j.jechem.2024.09.070.
+14. J. Song, C. Wei, Z.-F. Huang et al., ‘A review on fundamentals for designing
+oxygen evolution electrocatalysts’. Chemical Society Reviews, 49(7): (2020),
+2196–2214. https://doi.org/10.1039/C9CS00607A.
+15. J. Rossmeisl, Z. W. Qu, H. Zhu, G. J. Kroes and J. K. Nørskov, ‘Electrolysis of
+water on oxide surfaces ’. Journal of Electroanalytical Chemistry , 607(1-2):
+(2007), 83–89. https://doi.org/10.1016/j.jelechem.2006.11.008.
+16. C. Lin, J.-L. Li, X. Li et al., ‘In-situ reconstructed Ru atom array on α-MnO2
+with enhanced performance for acidic water oxidation ’. Nature Catalysis,4
+(12): (2021), 1012 –1023. https://doi.org/10.1038/s41929-021-00703-0.
+17. Z.-H. Yin, H. Liu, J.-S. Hu and J.-J. Wang, ‘The breakthrough of oxide
+pathway mechanism in stability and scaling relationship for water oxida-
+tion’. National Science Review , 11(11): (2024). https://doi.org/10.1093/nsr/
+nwae362.
+18. C. Rong, X. Huang, H. Arandiyan et al., ‘Advances in oxygen evolution
+reaction electrocatalysts via direct oxygen-oxygen radical coupling path-
+way’. Advanced Materials, 37(9): (2025), 2416362. https://doi.org/10.1002/
+adma.202416362.
+19. B. Yang, X. Zheng, X. Jin et al., ‘Modulating the atomic local structure of
+ruthenium oxide for enhanced oxygen evolution reaction ’. Nano Research,
+18(8): (2025), 94907589. https://doi.org/10.26599/NR.2025.94907589.
+20. W. Zhang, C. Zhu, Y. Wen et al., ‘Strontium doped IrOX triggers direct O-O
+coupling to boost acid water oxidation electrocatalysis ’. Angewandte Che-
+mie, International Edition , 64(6): (2025), e202418456. https://doi.org/
+10.1002/anie.202418456.
+21. H. Wu, Z. Fu, J. Chang et al., ‘Engineering high-density microcrystalline
+boundary with V-doped RuO 2 for high-performance oxygen evolution in
+acid’. Nature Communications, 16(1): (2025), 4482.https://doi.org/10.1038/
+s41467-025-59472-0.
+22. H. Wang, C. Lin, L. Tan et al., ‘Atomic Ga triggers spatiotemporal coord-
+ination of oxygen radicals for efficient water oxidation on crystalline RuO2’.
+Nature Communications , 16(1): (2025), 3976. https://doi.org/10.1038/
+s41467-025-58346-9.
+23. J. Liang, X. Gao, K. Xu et al., ‘Unraveling the asymmetric O-O radical
+coupling mechanism on Ru-O-Co for enhanced acidic water oxidation ’.
+Small, 19(45): (2023), 2304889. https://doi.org/10.1002/smll.202304889.
+24. Q. Ji, B. Tang, X. Zhang et al., ‘Operando identification of the oxide path
+mechanism with different dual-active sites for acidic water oxidation ’.
+Nature Communications , 15(1): (2024), 8089. https://doi.org/10.1038/
+s41467-024-52471-7.
+25. X. Cao, H. Qin, J. Zhang, X. Chen and L. Jiao, ‘Regulation of oxide pathway
+mechanism for sustainable acidic water oxidation’. Journal of the American
+Chemical Society , 146(46): (2024), 32049 –32058. https://doi.org/10.1021/
+jacs.4c12942.
+26. X. Liang, Z. Zhang, Z. Wang et al., ‘Breaking the H 2O dissociation-OH
+desorption scaling relationship in alkaline hydrogen evolution by oxophilic
+single atom M 1-Run electrocatalysts’. Energy & Environmental Science ,1 8
+(9): (2025), 4302 –4311. https://doi.org/10.1039/D5EE00152H.
+27. K. P. Kepp, ‘A quantitative scale of oxophilicity and thiophilicity’. Inorganic
+Chemistry, 55(18): (2016), 9461 –9470. https://doi.org/10.1021/acs.inorg-
+chem.6b01702.
+28. L. Wang, S.-F. Hung, S. Zhao et al., ‘Modulating the covalency of Ru-O bonds
+by dynamic reconstruction for efficient acidic oxygen evolution’. Nature Com-
+munications, 16(1): (2025), 3502.https://doi.org/10.1038/s41467-025-58654-0.
+29. T. A. Morhart, B. Unni, M. J. Lardner and I. J. Burgess,‘Electrochemical ATR-
+SEIRAS using low-cost, Micromachined Si Wafers’. Analytical Chemistry,8 9
+(21): (2017), 11818–11824. https://doi.org/10.1021/acs.analchem.7b03509.
+30. S. Zhao, Q. Dang, A. Cao et al., ‘Hydroxylation strategy enables Ru-Mn
+oxide for stable proton exchange membrane water electrolysis under 1 A
+cm/C02’. ACS Nano , 19(9): (2025), 8773 –8785. https://doi.org/10.1021/acs-
+nano.4c15900.
+31. Z. Shi, J. Li, Y. Wang et al., ‘Customized reaction route for ruthenium oxide
+towards stabilized water oxidation in high-performance PEM electrolyzers’.
+Nature Communications , 14(1): (2023), 843. https://doi.org/10.1038/
+s41467-023-36380-9.
+32. J. Huang, H. Sheng, R. D. Ross et al., ‘Modifying redox properties and local
+bonding of Co 3O4 by CeO 2 enhances oxygen evolution catalysis in acid ’.
+Nature Communications , 12(1): (2021), 3036. https://doi.org/10.1038/
+s41467-021-23390-8.
+33. C. Han, T. Bian, A. Proskurin et al., ‘Minimizing bulk oxygen transport
+resistance of PEMWE by adding PTFE to tuning wettability and pore size in
+the anode catalyst layer ’. Electrochimica Acta, 513: (2025), 145581. https://
+doi.org/10.1016/j.electacta.2024.145581.
+34. G. Kresse and D. Joubert, ‘From ultrasoft pseudopotentials to the projector
+augmented-wave method ’. Physical Review B , 59(3): (1999), 1758 –1775.
+https://doi.org/10.1103/PhysRevB.59.1758.
+35. G. Kresse and J. Furthmüller, ‘Efficiency of ab-initio total energy calcula-
+tions for metals and semiconductors using a plane-wave basis set ’.
+Computational Materials Science , 6(1): (1996), 15 –50. https://doi.org/
+10.1016/0927-0256(96)00008-0.
+36. G. Kresse and J. Hafner, ‘Ab initio molecular dynamics for liquid metals ’.
+Physical Review B , 47(1): (1993), 558 –561. https://doi.org/10.1103/Phys-
+RevB.47.558.
+37. J. P. Perdew, K. Burke and M. Ernzerhof, ‘Generalized gradient approxi-
+mation made simple ’. Physical Review Letters , 77(18): (1996), 3865 –3868.
+https://doi.org/10.1103/PhysRevLett.77.3865.
+38. J. K. Nørskov, J. Rossmeisl, A. Logadottir et al., ‘Origin of the overpotential
+for oxygen reduction at a fuel-cell cathode ’. The Journal of Physical
+Chemistry B , 108(46): (2004), 17886 –17892. https://doi.org/10.1021/
+jp047349j.
+39. C. Hu, K. Yue, J. Han et al., ‘Misoriented high-entropy iridium ruthenium
+oxide for acidic water splitting ’. Science Advances, 9(37): (2023), eadf9144.
+https://doi.org/10.1126/sciadv.adf9144.
+40. J. Lim, D. Park, S. S. Jeon et al., ‘Ultrathin IrO 2 nanoneedles for electro-
+chemical water oxidation ’. Advanced Functional Materials , 28(4): (2018),
+1704796. https://doi.org/10.1002/adfm.201704796.
+41. Y. Feng, M. Wang, H. Zhang et al., ‘Engineering electrocatalytic structures
+through molten salt-mediated mechanistic control ’. EcoEnergy, 3(4):
+(2025), e70022. https://doi.org/10.1002/ece2.70022.
+42. D. Zhang, M. Li, X. Yong et al., ‘Construction of Zn-doped RuO2 nanowires
+for efficient and stable water oxidation in acidic media ’. Nature Communi-
+cations, 14(1): (2023), 2517. https://doi.org/10.1038/s41467-023-38213-1.
+43. C. Wang, X. Wu, H. Sun et al., ‘An asymmetric RE-O-Ru unit with bridged
+oxygen vacancies accelerates deprotonation during acidic water oxidation ’.
+Energy & Environmental Science, 18(9): (2025), 4276–4287. https://doi.org/
+10.1039/D5EE00281H.
+44. L. Wu, Q. Wu, Y. Han et al., ‘Strengthening the synergy between oxygen
+vacancies in electrocatalysts for efficient glycerol electrooxidation ’.
+Advanced Materials , 36(26): (2024), 2401857. https://doi.org/10.1002/
+adma.202401857.
+45. A. Gaur, M. Stehle, K. V. Raun et al., ‘Structural dynamics of an iron
+molybdate catalyst under redox cycling conditions studied with in situ
+multi edge XAS and XRD ’. Physical Chemistry Chemical Physics , 22(20):
+(2020), 11713–11723. https://doi.org/10.1039/D0CP01506G.
+46. H. Duan, J. Dong, X. Gu et al., ‘Hydrodeoxygenation of water-insoluble bio-
+oil to alkanes using a highly dispersed Pd-Mo catalyst ’. Nature Communi-
+cations, 8(1): (2017), 591. https://doi.org/10.1038/s41467-017-00596-3.
+47. Y. Wu, Y. Zhao, P. Zhai et al., ‘Triggering lattice oxygen activation of single-
+atomic Mo sites anchored on Ni-Fe oxyhydroxides nanoarrays for electro-
+chemical water oxidation ’. Advanced Materials , 34(29): (2022), 2202523.
+https://doi.org/10.1002/adma.202202523.
+48. L. Giordano, B. Han, M. Risch et al., ‘pH dependence of OER activity of
+oxides: Current and future perspectives’. Catalysis Today, 262: (2016), 2–10.
+https://doi.org/10.1016/j.cattod.2015.10.006.
+49. Z. Liu, W. Shen, X. Liang et al., ‘Dual-regulation engineering of spinel
+Co3O4 via Mo electron buffering and asymmetric sites coupling for acidic
+oxygen evolution reaction ’. ACS Catalysis , 15(11): (2025), 8943 –8953.
+https://doi.org/10.1021/acscatal.5c01192.
+12 Hao Deng et al.
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.
+
+--- page 13 ---
+50. N. Yao, H. Jia, J. Zhu et al., ‘Atomically dispersed Ru oxide catalyst with
+lattice oxygen participation for efficient acidic water oxidation’. Chem, 9(7):
+(2023), 1882–1896. https://doi.org/10.1016/j.chempr.2023.03.005.
+51. H. Jia, H. Wang, F. Yan et al., ‘Fe dimers incorporated within Ni(OH) 2
+nanosheets to enable rapid oxygen radical coupling and exceptional dur-
+ability in oxygen evolution ’. Applied Catalysis B: Environment and Energy ,
+364: (2025), 124861. https://doi.org/10.1016/j.apcatb.2024.124861.
+52. C. Lang, J. Li, K. R. Yang et al., ‘Observation of a potential-dependent switch
+of water-oxidation mechanism on Co-oxide-based catalysts ’. Chem, 7(8):
+(2021), 2101–2117. https://doi.org/10.1016/j.chempr.2021.03.015.
+53. D. Chen, R. Yu, K. Yu et al., ‘Bicontinuous RuO 2 nanoreactors for acidic
+water oxidation’. Nature Communications, 15(1): (2024), 3928. https://doi.
+org/10.1038/s41467-024-48372-4.
+54. B. Zou, X. Wang, Y. Zhou et al., ‘Optical effect modulation in polarized
+Raman spectroscopy of transparent layered α-MoO3’. Small, 19(19): (2023),
+2206932. https://doi.org/10.1002/smll.202206932.
+55. J. Yang, K. An, Z. Yu et al., ‘Effect of cation and anion vacancies in
+ruthenium oxide on the activity and stability of acidic oxygen evolution ’.
+ACS Catalysis, 14(23): (2024), 17739–17747. https://doi.org/10.1021/acsca-
+tal.4c02779.
+Cambridge Materials: Energy 13
+Downloaded from https://www.cambridge.org/core. 30 Dec 2026 at 07:29:50, subject to the Cambridge Core terms of use.

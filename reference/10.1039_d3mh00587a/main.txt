@@ -1,0 +1,665 @@
+
+--- page 1 ---
+This journal is © The Royal Society of Chemistry 2023 Mater. Horiz., 2023, 10, 4589–4596 |  4589
+Cite this: Mater. Horiz., 2023,
+10, 4589
+Densely populated tiny RuO 2 crystallites
+supported by hierarchically porous carbon
+for full acidic water splitting†
+Bo Yu, ab Jin-Hang Liu, c Shuaibiao Guo, a Guanlin Huang, d Shengjia Zhang, e
+Shuangqiang Chen,
+ a Xiaopeng Li,* d Yong Wang
+ *ab and Li-Ping Lv
+ *ab
+The exploitation of highly active bifunctional electrocatalysts
+for the oxygen evolution reaction (OER) and hydrogen evolution
+reaction (HER) in acidic media has been a subject receiving immense
+interest. However, the existing catalysts usually suﬀer from low
+catalytic eﬃciency and poor corrosion resistance under acidic
+conditions. Herein, we report a facile molten salt method to
+fabricate ruthenium dioxide nanoparticles supported by hierarchi-
+cally porous carbon (RuO 2/PC) as a bifunctional electrocatalyst for
+full water splitting under strong acidic conditions. The formation of
+a densely populated nanocrystalline RuO 2/carbon heterostructure
+helps expose catalytic sites, accelerates the mass transfer rate, and
+further enhances the acid resistance of RuO 2 nanoparticles. The
+as-synthesized RuO 2/PC consequently exhibits superior catalytic
+performance for the OER with an overpotential of 181 mV upon
+10 mA cm /C02 compared to that of the commercial RuO 2 (343 mV)
+and a comparable performance to Pt/C for the HER (47.5 mV upon
+10 mA cm /C02) in 0.5 M H 2SO4. The RuO 2/PC shows promising
+stability with little degradation over B24 h. Impressively, the water
+electrolyzer based on RuO 2/PC shows an overpotential of 326 mV
+at 10 mA cm /C02, much lower than that of the electrolyzer based on
+the combination of Pt/C and RuO 2 (400 mV), indicating its great
+potential towards practical application.
+Introduction
+Growing concerns regarding the energy crisis and environ-
+mental pollution issues have attracted considerable eﬀorts to
+develop sustainable energy sources as viable alternatives to
+traditional fossil fuels. 1–3 Electrocatalytic water splitting repre-
+sents an efficient and renewable energy conversion technology
+that involves two main reactions, the oxygen evolution reaction
+(OER) at the anode and the hydrogen evolution reaction (HER)
+at the cathode. 4 Platinum- and iridium-based materials are
+regarded as efficient electrocatalysts and have been well inves-
+tigated for the HER and OER, respectively. 5 However, their high
+cost and low natural abundance seriously hinder the wide-
+spread application of this technology. Moreover, few of these
+a Department of Chemical Engineering, School of Environmental and Chemical
+Engineering, Shanghai University, Shanghai, 200444, China.
+E-mail: liping_lv@shu.edu.cn
+b Key Laboratory of Organic Compound Pollution Control Engineering (MOE)
+Shanghai University, Shanghai, 200444, China. E-mail: yongwang@shu.edu.cn
+c School of Chemistry and Chemical Engineering, Jiangxi Province Engineering
+Research Center of Ecological Chemical Industry, Jiujiang University,
+Jiujiang 332005, China
+d College of Materials Science and Engineering, Donghua University, Shanghai,
+201620, China. E-mail: xiaopeng.li@dhu.edu.cn
+e School of Mechanical Engineering, Energy and Power Engineering program,
+Shanghai JiaoTong University, Shanghai, 200240, China
+† Electronic supplementary information (ESI) available. See DOI: https://doi.org/
+10.1039/d3mh00587a
+Received 19th April 2023,
+Accepted 3rd August 2023
+DOI: 10.1039/d3mh00587a
+rsc.li/materials-horizons
+New concepts
+The existing bifunctional electrocatalysts for the oxygen evolution reac-
+tion (OER) and hydrogen evolution reaction (HER) usually suﬀer from low
+catalytic eﬃciency and poor corrosion resistance under strong acidic
+conditions. Herein, we report a simple molten salt method to prepare
+densely populated tiny RuO 2 crystallites on hierarchically porous carbon
+(RuO2/PC). The carbon support of high surface area uptakes molten salts
+RuCl3 and NaNO 3, and its tortuous pores that serve as a confinement
+chamber for the reaction between RuCl 3 and NaNO 3 upon heating,
+restricting the growth of RuO 2 crystallites. The as-synthesized RuO 2/PC
+exhibits outstanding bifunctional catalytic performance for the HER and
+OER with promising stability in acidic media which originates from its
+multi-fold structure benefits. Using EXAFS, XPS, EPR and HRTEM, we
+verify that RuO 2/PC heterointerfaces are formed with strong metal–
+support interaction to stabilize the RuO 2. Besides, rich O vacancies are
+generated on the tiny RuO 2 with the support of PC. The PC substrate and
+O vacancies can further help modulate the band gap structure of RuO 2,
+and tune the position of the d-band center position of Ru which is
+assumed to optimize the binding affinity between the active site and
+reacting species and promote the electrocatalytic performance of RuO 2
+crystallites. The molten salt method is simple and versatile for various
+carbon supports of rich porous texture. The excellent performance of the
+obtained RuO 2/PC catalyst for full acidic water splitting together with its
+low-cost preparation gives it great potential for commercial applications.
+Materials
+Horizons
+COMMUNICATION
+Published on 05 August 2023
+Licence and permissions
+
+--- page 2 ---
+4590 |  Mater. Horiz., 2023, 10, 4589–4596 This journal is © The Royal Society of Chemistry 2023
+catalysts showed satisfactory performances in terms of both the
+HER and OER.6,7 Sluggish reaction kinetics and harsh corrosive
+acidic conditions are the main obstacles for efficient and stable
+water electrolysis. 8,9 Therefore, there is an urgent need to
+develop bifunctional electrocatalysts with relatively low cost,
+high activity and acid resistance for the promotion of both
+oxygen evolution and hydrogen evolution reactions. 8–10
+As a cheaper alternative to Pt and Ir, Ru-based materials
+have been investigated as electrocatalysts for the HER and OER
+due to their excellent corrosion resistance and theoretically
+high intrinsic activity.11–13 Indeed, RuO2 was reported to show a
+higher catalytic activity for the OER than IrO 2.13,14 Nevertheless,
+Ru-based electrocatalysts still suffer from dissolution when
+exposed to strongly acidic electrolytes, leading to structural
+instability and inferior catalytic performance. Besides, the
+active sites are often buried below the surface, resulting in
+low active site exposure and low mass activity for catalysis.
+To solve these problems, strategies including nanostructuring,
+dispersion of catalyst nanoparticles on conductive supports,
+shape or heterophase engineering have been developed. 15–20
+For example, Wang et al. reported single site Pt-doped RuO 2
+hollow nanospheres with interstitial carbon as high performance
+electrocatalysts for acidic overall water splitting. In addition to the
+nanostructure design of RuO2, it was observed that the involve-
+ment of carbon can not only improve the catalytic performance
+but also significantly improve the structural stability of the
+catalyst in acidic electrolytes.21 Besides, forming heterostructures
+by, for example, amorphous/crystalline heterophase engineering
+is also reported to be a promising approach to boost the electro-
+catalytic performance through electronic modulation.17 The formed
+heterojunction with strong interfacial coupling is assumed to be
+able to modulate the local electronic environment and promote
+the kinetics of charge transfer of the active centers. 18 Therefore,
+the preparation of a Ru-based catalyst with abundant active sites
+that are sufficiently exposed and efficiently utilized through a
+facile nanostructuring and heterophase engineering method is
+highly in demand but still rarely reported.
+Herein, we report a facile bottom-up synthesis method to
+prepare ruthenium dioxide nanoparticles that are supported on
+porous carbon (RuO 2/PC). Due to the assistance of porous
+carbon, the aggregation of RuO 2 during pyrolysis can be well
+prevented, resulting in the formation of tiny RuO 2 crystallites.
+Besides, the porous carbon can also be used as a conductive
+substrate to anchor RuO2 nanoparticles, promoting electron/mass
+transport.21 More interestingly, heterostructure interfaces help
+regulate the electronic structure and increase the intrinsic catalytic
+activity of RuO2. The as-prepared RuO2/PC catalyst exhibits a high
+electrochemical surface area and active site density as compared to
+RuO2 NPs without PC support. When used as an OER and HER
+electrocatalyst in acidic solution, RuO2/PC exhibits superior cataly-
+tic activity than commercial RuO 2 catalysts for the OER and
+comparable good electrolytic properties to Pt/C for the HER. When
+a monolithic water splitting device is assembled using RuO2/PC as
+a bifunctional electrocatalyst, it shows a much lower overpotential
+(326 mV) at 10 mA cm /C02 compared to the device with Pt/C and
+RuO2 (400 mV) as the cathode and anode catalysts, respectively.
+Results and discussion
+Fig. 1 shows the synthesis process of the RuO 2/PC-y catalyst.
+A porous carbon material PC was synthesized by mixing PAM
+and NaNO 3 in a certain proportion and annealing at 700 1C.
+The porous texture of PC was characterized using the nitrogen
+sorption method. The measured BET surface area reached
+689.9 m 2 g/C01.
+Pore size distribution analysis shows the presence of hier-
+archical pores (Fig. S1, ESI †) with micropores and mesopores
+centered at 0.5 nm and 3.6 nm, respectively. The molten salts
+NaNO3 and RuCl3/C1xH2O heated at 350 1C were added into PC in
+sequence (Fig. 1). The carbon support with high surface area
+uptakes molten salts RuCl 3 and NaNO3, with its tortuous pores
+serving as a confinement chamber for the reaction RuCl 3 (s) +
+3NaNO3 (s) + C (s) - RuO2 (s)+ 3NaCl (s) + 3NO 2 (g) + CO (g)
+upon heating, and restricting the growth of RuO 2 crystallites.
+Then the porous carbon supported RuO 2 NPs catalyst,
+i.e., RuO 2/PC-y (where y represents the mass feeding ratio of
+PC to RuCl 3/C1xH2O) was obtained after washing with deionized
+water several times and freeze-drying. RuO 2 NPs without PC
+support were also synthesized for comparison.
+The fine structure of the catalyst was first observed by
+electron microscopy (SEM) and transmission electron micro-
+scopy (TEM). The SEM image in Fig. S2 (ESI †) shows that the
+pure RuO 2 NPs are stacked and agglomerated together. This is
+also evidenced by the TEM images as shown in Fig. S3 (ESI †).
+In comparison, the RuO 2/PC-0.4 sample displays relatively
+uniform distribution of tiny RuO 2 crystallites on the carbon
+support (Fig. 2a, b and Fig. S4, ESI †). The uniform and fine
+dispersion of RuO 2 nanoparticles is attributed to the existence
+of the porous carbon with a high surface area which works as
+an anchoring platform during the formation process of RuO 2
+NPs. High-resolution TEM (HRTEM) images (Fig. 2c) show
+discernible lattice fringes of the embedded RuO 2 nanoparticles.
+The lattice spacings of 0.317 nm and 0.255 nm can correspond
+to the (110) and (101) planes of the RuO 2 lattice, respectively.
+Elemental mapping analysis (EDS) further reveals the coexis-
+tence and uniform distribution of C, N, O, and Ru elements in
+the catalyst (Fig. 2d–g). This structure of catalyst with evenly
+distributed RuO 2 nanoparticles embedded in the porous
+carbon matrix further assures the catalytic role of the active
+Fig. 1 Schematic diagram of the synthesis process of RuO 2/PC-y.
+Communication Materials Horizons
+
+--- page 3 ---
+This journal is © The Royal Society of Chemistry 2023 Mater. Horiz., 2023, 10, 4589–4596 |  4591
+sites to effectively function during oxygen reactions. The X-ray
+diffraction (XRD) patterns shown in Fig. 3a indicate that all the
+as-prepared catalysts exhibited characteristic peaks of RuO 2
+nanocrystals (PDF#70-2662) implying the successful generation
+of RuO 2 in the RuO 2/PC-y catalysts. Scherrer formula was
+further used to estimate the crystallite size of the as-prepared
+samples based on the XRD patterns. As summarized in Table S1
+(ESI†), all the samples exhibit nanosized grain dimensions
+below 5 nm, indicating the superiority of the molten salt
+method to fabricate RuO 2 nanoparticles compared to the con-
+ventional impregnation method based on aqueous solution
+which usually leads to the formation larger RuO 2 crystallites
+above 10 nm. 22,23 Note that the main product RuO 2/PC-0.4
+displays a crystallite size of B3.4 nm. The tiny crystallite sizes
+of RuO 2 are expected to help achieve efficient electrocatalytic
+properties due to their highly exposed surfaces and distributed
+anchoring on the porous carbon matrix.
+According to the ICP-OES results, the content of Ru in RuO 2/
+PC-1, RuO2/PC-0.4 and RuO2/PC-0.25 is estimated to be 8.4 wt%,
+6.4 wt% and 4.4 wt% respectively (Table S2, ESI †). To detect the
+surface composition and chemical state of the as-synthesized
+catalysts, X-ray photoelectron spectroscopy (XPS) analysis was
+carried out. As shown in Fig. 3b, the XPS survey results show
+the presence of C ( B280.6, 284.4 eV), N ( B400.4 eV), O
+(B530.1 eV), and Ru ( B280.3, 284.3, 463.0, 485.0 eV) elements
+in the as-synthesized RuO 2/PC samples. The specific surface
+area (SSA), porosity and distribution (PSD) of the synthesized
+catalysts were analyzed using an automated specific surface
+and porosity analyzer (Fig. 3c, d and Table S3, ESI †). The
+BET surface areas were calculated to be 689.9 m 2 g/C01 (PC),
+194.3 m 2 g/C01 (RuO2/PC-1), 178.8 m 2 g/C01 (RuO2/PC-0.4) and
+167.5 m 2 g/C01 (RuO2/PC-0.25). The RuO 2/PC catalysts exhibited
+type IV isotherms and H3 hysteresis loops. At lower P/P0,
+the adsorption of N 2 increased dramatically, indicating the
+presence of micropores in all catalysts. At higher P/P0, the
+adsorption of N 2 increased with a hysteresis loop appearing,
+Fig. 2 The morphology characterization of RuO 2/PC-0.4: (a) and (b) TEM image and (c) HRTEM image. (d)–(g) The corresponding EDS mapping of
+RuO2/PC-0.4.
+Fig. 3 (a) XRD patterns, (b) XPS survey spectra, (c) N 2 adsorption–
+desorption isotherms and (d) pore size distribution curves (the inset shows
+the size distribution of micropores) of RuO 2/PC-y samples.
+Materials Horizons Communication
+
+--- page 4 ---
+4592 |  Mater. Horiz., 2023, 10, 4589–4596 This journal is © The Royal Society of Chemistry 2023
+indicating the presence of some mesopores and macropores
+in the samples (Fig. 3c). The pore size distribution curves of
+mesopores and macropores were obtained by Horvath–Kawazoe
+(H-K) and Barrett–Joyner–Halenda (BJH) methods, respectively.
+A micropore center appears to emerge near about 0.5 nm and a
+mesopore center appears at around 3.6 nm (Fig. 3d). The average
+pore sizes of the catalysts were estimated to be B3.55 nm (PC),
+B9.11 nm (RuO 2/PC-1), B9.94 nm (RuO 2/PC-0.4), and
+B15.67 nm (RuO 2/PC-0.25), respectively (Table S3, ESI †). The
+hierarchical porous structure and large SSA are expected to
+provide more edges and defects, which help expose active
+center and facilitate the mass diffusion, thereby improving
+the electrocatalytic activity of RuO 2/PC catalysts. 1
+The electrocatalytic properties of the as-synthesized catalysts
+for the OER were then evaluated in acidic solution (0.5 M H2SO4)
+in a typical three-electrode electrochemical system with commer-
+cial RuO2 as the control. Obviously, the linear sweep voltammetry
+(LSV) polarization curve in Fig. 4a indicates that RuO2/PC-0.4 has
+a stronger catalytic activity fo r the OER. At a current density of
+10 mA cm /C02, it exhibits an overpotential of 181 mV, which is
+lower than that of RuO 2 NPs (256 mV), RuO 2/ P C - 1( 2 3 3m V )a n d
+RuO2/PC-0.25 (340 mV) and much lower than that of commercial
+RuO2 (343 mV). Fig. 4b shows the Tafel plots calculated from the
+LSV data. The Tafel slope of RuO 2/PC-0.4 is calculated to be
+85.19 mV dec/C01, which is much smaller than that of commercial
+RuO2 (170.41 mV dec/C01), RuO2 NPs (145.73 mV dec/C01), RuO2/PC-1
+(135.53 mV dec /C01)a n dR u O2/PC-0.25 (182.44 mV dec /C01). The
+small Tafel slope suggests that RuO 2/PC has a better electro-
+catalytic performance which provides faster reaction kinetics
+towards the OER. Electrochemical impedance spectroscopy (EIS)
+was performed to explore the electrode kinetics (Fig. 4c). The
+results show that RuO 2/PC-0.4 has the smallest charge transfer
+resistance (Rct)o f2 . 1 2O compared to the control samples RuO 2
+NPS (2.60 O), RuO 2/PC-1 (3.39 O), RuO 2/PC-0.25 (13.46 O)a n d
+commercial RuO2 (24.63 O), respectively (Table S4, ESI†), indicat-
+ing its fastest electron transfer ability. Besides, the observed
+h i g h e rs l o p eo ft h ec u r v ei nt h el o wf r e q u e n c yr e g i o nf o rR u O2/
+PC-0.4 compared to other catalysts further implies that it experi-
+enced a faster mass diﬀusion process.
+CV curves were collected at diﬀerent sweep speeds as shown
+in Fig. S5(a–e) (ESI† ). The electrochemically active surface area
+(ECSA) was then calculated through linear fitting of the average
+variance of the anode and cathode current at varied scan rates
+on the CV curves at 0.95 V ( vs. RHE). The double-layer capaci-
+tance ( Cdl), which is commonly used to estimate the electro-
+chemical surface area (ECSA), is shown in Fig. 4d. The Cdl value
+of RuO 2/PC-0.4 is estimated to be 24.80 mF cm /C02, which is
+much larger than that of commercial RuO 2 (3.87 mF cm /C02),
+RuO2 NPs (16.27 mF cm /C02), RuO2/C-1(9.01 mF cm/C02) and RuO2/
+PC-0.25(1.92 mF cm /C02). This large Cdl value reflects that RuO 2/
+PC-0.4 has a higher active surface area than other catalysts, and
+the improved ECSA compared with the pure RuO 2 NPs reveals
+that the support of PC can effectively increase the number of
+active sites and accelerates the catalytic process of the OER. The
+LSV curves of RuO 2 NPS, RuO 2/PC-1, RuO 2/PC-0.4, RuO 2/
+PC-0.25 and RuO 2 catalysts were then normalized by their
+respective ECSA results as shown in Fig. S5(f) (ESI† ). Apparently,
+as compared to RuO 2, the PC-supported RuO2/PC not only exhi-
+bits excellent catalytic performance, but also exhibits the highest
+intrinsic catalytic activity for t he OER. Specifically, the excellent
+OER performance of RuO 2/PC can be rationally explained by its
+high intrinsic catalytic activi ty (minimum Tafel slope), large
+number of catalytically active sites (maximum ECSA), and fast
+charge transfer capability (minimum Rct). Stability is another
+important indicator to evalua te whether the catalyst has the
+potential for practical application. Therefore, in addition to the
+catalytic activity, the electrochemical stability of RuO2/PC-0.4 for
+the OER was determined by chronoamperometry.
+As shown in Fig. 4e, at a current density of 10 mA cm /C02,
+RuO2/PC-0.4 exhibits good acid resistance within 24 h, while
+commercial RuO2 shows poor stability under acidic conditions.
+Moreover, we further conducted HRTEM and XPS measure-
+ments for the RuO 2/PC-0.4 catalyst after the OER reaction for
+24 h. As shown in Fig. S6a (ESI† ), RuO 2 lattice fringes and
+heterojunction interfaces of RuO 2/PC are still clearly observed
+after electrocatalysis. There was no amorphous phase observed
+on the surface of RuO 2 crystallites implying that the catalyst
+retains its structure after the reaction. Fig. S6b (ESI †) shows the
+recorded high-resolution Ru 3p 3/2 spectra. The valence state of
+Fig. 4 (a) OER polarization curves in 0.5 M H 2SO4. (b) Tafel plots obtained
+from the OER polarization curves in (a); (c) electrochemical impedance
+spectroscopy; (d) double-layer capacitances ( Cdl); (e) chronopotentio-
+metry test of the RuO 2/PC-0.4 at 10 mA cm /C02, the inset shows the
+chronopotentiometry test of commercial RuO 2 at 10 mA cm /C02; (f) com-
+parison of the OER catalytic performance between RuO 2/PC-0.4 and
+other noble metal doped catalysts under acidic conditions. 24–33
+Communication Materials Horizons
+
+--- page 5 ---
+This journal is © The Royal Society of Chemistry 2023 Mater. Horiz., 2023, 10, 4589–4596 |  4593
+Ru shows negligible change after the reaction. Fig. S6c (ESI †)
+shows the Fourier transform extended X-ray absorption fine
+structure (EXAFS) spectra at the Ru K-edge. The first peak at
+B1.6 Å is contributed by the first shell Ru–O coordination,
+while the second peak at B3.0 Å is contributed by the second
+shell Ru–(O)–Ru coordination. RuO 2NPS shares a similar
+EXAFS profile to commercial RuO 2 due to its large crystallites.
+By contrast, the EXAFS spectra of RuO 2/PC-0.4 has weaker
+intensity at the first and second peak, due to the presence of
+more surface Ru atoms with unsaturated coordination and
+oxygen vacancies in much smaller RuO 2 crystallites. The EXAFS
+spectra of RuO 2/PC-0.4 after the reaction show a slightly higher
+intensity at the first peak, which is probably caused by the
+change of surface adsorbates on the surface of RuO 2 crystallites
+after the OER. Indeed, according to the O1s XPS spectra shown
+in Fig. S6e (ESI †), the intensity ratios of H 2O and OH /C0 in RuO2/
+PC-0.4 before the OER increase from 2.9% and 16.3% to 8.6%
+and 29.2% respectively after the OER (Table S7, ESI †), indicat-
+ing more adsorption of H 2O and hydroxides on the surface of
+the catalyst during the OER reaction. 34,35 The other EXAFS
+peaks at high shell coordination are nearly identical to those
+for fresh samples, suggesting the crystalline structure of RuO 2/
+PC-0.4 has little change after the OER. The above results prove
+the structure stability of RuO 2/PC-0.4 for the acidic OER.
+Note that RuO 2/PC-0.4 reaches a leading level of catalytic
+activity under acidic conditions among the recently reported
+catalysts for the OER (Table S5, ESI †). Fig. 4f further shows that
+RuO2/PC-0.4 also keeps its superiority in catalytic performance
+as compared to those recently reported catalysts based on
+noble metals for the OER under acidic conditions. 13,24–33 These
+results suggest that RuO 2/PC-0.4 can be used as an efficient
+catalyst for the OER reaction under acidic conditions.
+In addition to the excellent OER activity, RuO 2/PC-0.4 also
+exhibits good catalytic performance for the HER in the same
+acidic electrolyte. As indicated from LSV curves in Fig. 5a,
+RuO2/PC-1 and RuO 2/PC-0.25 show an overpotential of 92.9
+and 124.7 mV at 10 mA cm /C02, respectively, while RuO 2/PC-0.4
+only requires an overpotential of 47.5 mV, which is close to the
+overpotential of commercial Pt/C (14.9 mV) and much lower
+than that of RuO 2 NPs (91.6 mV), indicating the decent catalytic
+properties of the as-synthesized RuO 2/PC catalysts for the HER.
+Meanwhile, as shown in Fig. 5b, the Tafel slope of RuO 2/PC-0.4
+is about 80.64 mV dec /C01, lower than that of RuO 2 NPS
+(155.79 mV dec /C01), RuO 2/PC-1 (115.32 mV dec /C01) and RuO 2/
+PC-0.25 (151.78 mV dec /C01). This also demonstrates the more
+favourable kinetics of the RuO 2/PC-0.4 electrode compared with
+RuO2 NPs without PC during the HER process. Similarly, CV
+curves were measured at diﬀerent sweep speeds (Fig. S7a–e,
+ESI†). The electrochemically active surface area (ECSA) was
+then calculated through linear fitting of the average variance
+of the anode and cathode current at varied scan rates on the CV
+curves at 0.15 V ( vs. RHE). The Cdl value of different catalyst
+materials is shown in Fig. 5c; the Cdl value of RuO 2/PC-0.4 is
+estimated to be 16.70 F cm /C02, higher than the other two
+catalysts, i.e. RuO2/C-1(15.15 F cm /C02) and RuO 2/PC-0.25
+(5.81 F cm /C02), indicating its higher active surface area which
+is favourable for the catalytic process. The electrochemical
+impedance spectra (EIS) of the HER catalytic process are further
+shown in Fig. 5d, and the fitted data results are given in
+Table S6 (ESI†). The charge transfer resistance ( Rct) is calculated
+to be 31.82 O (RuO2/PC-1), 30.05 O (RuO2/PC-0.4), 29.86 O
+(RuO2/PC-0.25) and 45.33 O (RuO2 NPS), respectively. Based
+on the above-mentioned characteristics of the as-synthesized
+catalysts, the better catalytic performance of RuO 2/PC-0.4 dur-
+ing the HER process compared to that of RuO 2/PC-1 and RuO 2/
+PC-0.25 may be attributed to its more appropriate mass ratio of
+RuO2 to PC which allow a highest extent of active site exposure
+and the fastest mass/electron transfer rate. Besides, the stability
+of the RuO2/PC-0.4 catalyst for HER activities was also detected.
+As shown in Fig. S7f (ESI †), the catalyst was able to operate
+stably for 24 h at a current density of 10 mA cm 2, indicating its
+good HER operation stability.
+To gain a deeper understanding of the mechanism of
+the promoted electrocatalytic performance of RuO 2/PC as com-
+pared to that of RuO 2 NPs, we carefully analysed the high-
+resolution TEM images and XPS spectra of the catalysts.
+As shown in Fig. 6a, the HRTEM image shows clear lattice
+fringes of RuO 2 which were tightly connected to amorphous
+carbon with boundaries marked by the dashed lines. The
+adjacent structure of RuO 2 lattice atoms to the carbon phase
+was expected to be conducive to the electrocatalytic behaviour
+of RuO 2. To further determine the influence of the rich inter-
+face on the electronic properties of RuO 2, we investigated
+the high-resolution spectrum of Ru 3p in RuO 2 NPs and the
+as-synthesized RuO 2/PC catalysts (Fig. 6b). Interestingly, it is
+observed that the Ru 3P 3/2 in RuO 2/PC shows a peak shift of
+B0.4 eV as compared to that of RuO 2 NPs without carbon
+support, implying an electron regulation function of PC on Ru in
+RuO2/PC. This result suggests the formation of heterointerfaces
+Fig. 5 (a) HER polarization curves in 0.5 M H 2SO4. Note: The polarization
+curve of RuO 2/PC-1 overlapped with that of RuO 2NPS. (b) Tafel plots
+obtained from the HER polarization curves in (a). (c) double-layer capaci-
+tances (C dl). (d) Electrochemical impedance spectroscopy. (Inset: the
+equivalent circuits used to fit the data.)
+Materials Horizons Communication
+
+--- page 6 ---
+4594 |  Mater. Horiz., 2023, 10, 4589–4596 This journal is © The Royal Society of Chemistry 2023
+with strong electronic interaction between carbon and Ru. 36
+To estimate how the heterointerfaces regulates the electronic
+structure, theoretical calculation was further performed. As shown
+in Fig. S8 (ESI †), we constructed a simple crystalline structure
+model with two atomic layers of RuO 2(110) supported by gra-
+phene, which was used as an approximation for the RuO2 crystal-
+lites supported by carbon. In the presence of graphene, the
+d-band center of the Ru atom is shifted as compared to the
+pristine RuO2(110) (Fig. S8, ESI †), which proves the change of
+electronic structure of RuO 2 induced by the heterointerface.
+We also calculated the oxyge n vacancy formation energy ( E-O).
+The energy required to remove one oxygen atom from the
+RuO2(110) is 5.54 eV, which is larger than that for RuO 2(110)
+supported by graphene (4.23 eV) (Fig. S9, ESI†). This explains the
+presence of rich oxygen vacancies in the tiny RuO 2 crystallites
+supported by carbon. The modulation of the electron structure of
+Ru by PC can accelerate the electron transport and help increase
+the catalytic activity of RuO 2/PC.36,37 Besides, the strong metal–
+support (RuO2–PC) interaction can further stabilize the RuO2 and
+promote the mass transfer process which also facilitate the
+catalytic performance of RuO2/PC as compared to RuO 2.20
+In addition to Ru 3p, the high-resolution O 1s XPS spectra of
+RuO2 NPs and RuO 2/PC (Fig. S10 and Table S7, ESI †) further
+give clues for the boosted catalytic performance of PC sup-
+ported RuO 2. The four peaks at around B530.6, 532.0, 533.2
+and 534.5 eV correspond to lattice oxygen (O latt), oxygen vacan-
+cies (O vac), surface-adsorbed hydroxyl and adsorbed water,
+respectively.8,24,36 Note that the O vac-dominated oxygen species
+in RuO 2/PC-y catalysts, i.e. RuO2/PC-1 (32.2%), RuO 2/PC-0.4
+(46.5%) and RuO 2/PC-0.25 (44.7%), are higher than those in
+RuO2 NPS (28.4%) (Fig. 6c and Fig. S10, Table S7, ESI †),
+inferring that the support of porous carbon and oxidation
+process tend to produce more oxygen vacancies in the
+catalysts.13,36 In addition to XPS, electron paramagnetic reso-
+nance (EPR) tests which help probe the presence of O vacancies
+in the catalysts were also conducted. As shown in Fig. 6d,
+representative EPR signals at a g-value of 2.001 are observed,
+revealing the existence of O vacancies that can trap the electron
+to absorb the resonances. 37 To estimate how the O vacancies
+regulate the d-band center of Ru, we have performed theoretical
+calculation for carbon-supported RuO 2 without or with O
+vacancies as shown in Fig.S8b and S9b (ESI† ). The d-band
+center of the Ru atom was found to be shifted from B/C03.43/
+/C03.15 eV to B/C03.01 eV before and after removing one oxygen
+atom from the RuO 2 (110). This result implies that the presence
+of oxygen vacancies can modulate the band gap structure
+of RuO 2, and tune the d-band center position of Ru, which is
+assumed to optimize the binding aﬃnity between the active site
+and reacting species and promote the electrocatalytic perfor-
+mance of RuO 2 crystallites.38–41
+Based on its excellent catalytic activity for the OER and HER
+in 0.5 M H 2SO4 aqueous solution, we further tested its perfor-
+mance for the overall water splitting process using RuO 2/PC-0.4
+as the anode and cathode in a two-electrode system. In particular,
+here we use DV (DV = VZHER + VZOER) to evaluate the full perfor-
+mance of the bifunctional catalysts for the HER and OER.
+A ss h o w ni nF i g .7 a ,t h eDV value of RuO 2/PC-0.4 is calculated
+t ob e1 . 4 5 8V @ 1 0m Ac m/C02, lower than that of the RuO 2/PC-1
+(1.557 V), RuO 2/PC-0.25 (1.694 V), RuO 2 NPS (1.578 V) and the
+combination of RuO2 and Pt/C (1.588 V). Fig. 7b further shows
+that the assembled RuO2/PC-0.4||RuO2/PC-0.4 system exhibits an
+ERHE of 1.556 and 1.798 V at 10 mA cm /C02 and 50 mA cm /C02,
+respectively, better than that of commercial Pt/C||RuO 2
+(1.630 V@10 mA cm /C02, 1.892V@50 mA cm /C02). Based on this
+excellent catalytic performance, the electrolyzer with RuO 2/PC-
+0.4 on both electrodes in 0.5 M H 2SO4 can be easily driven by AA
+batteries with a nominal voltage of 1.5 V as shown in Fig. 7c.
+From the enlarged photo view, the bubbles of H 2 and O2 can be
+Fig. 6 (a) HRTEM image of RuO 2/PC-0.4. (b) XPS scans of Ru 3p 3/2 in
+RuO2 NPs and RuO 2/PC-0.4. (c) Comparison of the ratio of O vac/Olatt in
+the as-synthesized RuO 2 catalysts. (d) EPR spectra of RuO 2/PC-0.4 and
+RuO2 NPs.
+Fig. 7 (a) Combined polarization curves of the HER and OER. (b) Overall
+water splitting performance of RuO 2/PC-0.4 catalysts in 0.5 M H 2SO4,
+(c) the optical photograph of the overall water splitting powered by an AA
+battery with a nominal voltage of 1.5 V for RuO 2/PC-0.4 electrodes in
+0.5 M H 2SO4 aqueous solutions.
+Communication Materials Horizons
+
+--- page 7 ---
+This journal is © The Royal Society of Chemistry 2023 Mater. Horiz., 2023, 10, 4589–4596 |  4595
+observed from the cathode and anode, respectively, indicating
+the good practical potential of the RuO 2/PC-0.4 catalysts.
+Based on the above characterization results, the enhanced
+catalytic activity and stability of the as-prepared RuO 2/PC-0.4
+catalyst under acidic conditions can be mainly attributed to
+the following aspects. First, the fine dispersion of tiny RuO 2
+crystallites on the PC gives rise to a rich electrochemically active
+surface. Second, the porous carbon support with hierarchical
+porous network and high surface area facilitates mass transport
+and exposure of active sites. Third, strong metal–support
+(RuO2-carbon) interaction stabilizes the RuO 2 and modulates
+the electronic structure of Ru to achieve high and stable
+catalytic performances. Fourth, the presence of oxygen vacan-
+cies adjusts the bandgap structure of RuO 2, and optimizes the
+binding affinity of reacting species, thereby further promoting
+the activity of RuO 2.
+Conclusions
+In summary, evenly-distributed RuO 2 nanocrystals were suc-
+cessfully prepared on a porous carbon support through a facile
+molten salt method. The nanoscale size of RuO 2 particles first
+oﬀers them more possibility to contact the reactants during the
+OER and HER. The porous carbon then provides a conductive
+platform for RuO 2 NPs to facilitate the electron transportation
+and mass transfer process. It can also help oﬀer more electro-
+chemical surface area and therefore abundant exposed active
+sites for catalysis. Due to the support of PC, the acid resistance
+and the structural stability of the RuO 2/PC catalyst is further
+improved. The formed rich heterointerface of the carbon phase
+and the RuO 2 lattices is also believed to promote the electro-
+catalytic performance and stability of RuO 2 NPs. Consequently,
+a low overpotential of 181 mV is observed to achieve a current
+density of 10 mA cm /C02 for the OER with the RuO 2/PC catalyst,
+much lower than that of commercial RuO 2 catalysts. For the
+HER, it exhibits an overpotential of 47.5 mV at 10 mA cm /C02,
+which is comparable to that of Pt/C catalysts. Moreover, during
+the overall water splitting test, the electrolyzer with the RuO 2/
+PC-0.4||RuO2/PC-0.4 catalyst exhibits a much lower overpoten-
+tial (326 mV) at 10 mA cm /C02 compared to the device with a
+commercial Pt/C||RuO 2 catalyst (400 mV). The former electro-
+lyzer can easily be driven by AA batteries with a nominal voltage
+of 1.5 V, implying its great potential for practical application.
+Conflicts of interest
+There are no conflicts to declare.
+Acknowledgements
+The National Natural Science Foundation of China (52073170,
+22279078), the Shanghai Municipal Education Commission
+(Innovation Program (2019-01-07-00-09-E00021)) and the Inno-
+vative Research Team of High-level Local Universities in Shanghai
+a r ea c k n o w l e d g e df o rt h ef i n a n c ial support. EXAFS studies were
+carried out with the BL14W1 beamline at the Shanghai Syn-
+chrotron Radiation Facility. X.L. acknowledges financial support
+from the Fundamental Research Funds for the Central Univer-
+sities, the DHU Distinguished Young Professor Program, and the
+Development Fund for Shanghai Talents.
+References
+1 Z. H. Zhu, B. Yu, W. Sun, S. Chen, Y. Wang, X. Li and
+L. P. Lv, J. Power Sources, 2022, 542, 231583.
+2 H. Wang, W. Zou, C. Liu, Y. Sun, Y. Xu, W. Sun and Y. Wang,
+Batteries Supercaps , 2023, e202200434.
+3 J. Q. Zhang, X. Shang, H. Ren, J. Q. Chi, H. Fu, B. Dong,
+C. G. Liu and Y. M. Chai, Adv. Mater. , 2019, 31, 1905107.
+4 Z. Wu, Z. Wang and F. Geng, ACS Appl. Mater. Interfaces ,
+2018, 10, 8585.
+5 Y. Pi, Q. Shao, P. Wang, J. Guo and X. Huang, Adv. Funct.
+Mater., 2017, 27, 1700886.
+6 H. X. Zhong, J. Wang, Q. Zhang, F. Meng, D. Bao, T. Liu,
+X. Y. Yang, Z. W. Chang, J. M. Yan and X. B. Zhang,
+Adv. Sustainable Syst. , 2017, 1, 1700020.
+7 T. He, Y. Peng, Q. X. Li, J. E. Lu and Q. M. Liu, ACS Appl.
+Mater. Interfaces , 2019, 11, 46912.
+8 Y. Zhao, M. Luo, S. Chu, M. Peng, B. Liu, Q. Wu, P. Liu,
+F. M. F. D. Groot and Y. Tan, Nano Energy, 2019, 59, 146.
+9 T. Reier, H. N. Nong, D. Teschner, R. Schlo¨gl and P. Strasser,
+Adv. Energy Mater. , 2017, 7, 1601275.
+10 Z. Cai, X. Bu, P. Wang, J. C. Ho, J. Yang and X. Wang,
+J. Mater. Chem. A , 2019, 7, 5069.
+11 J. Mahmood, F. Li, S. M. Jung, M. S. Okyay, I. Ahmad,
+S. J. Kim, N. Park, H. Y. Jeong and J. B. Baek, Nat.
+Nanotechnol., 2017, 12, 441.
+12 J. Su, Y. Yang, G. Xia, J. Chen, P. Jiang and Q. Chen, Nat.
+Commun., 2017, 8, 14969.
+13 R. R. Rao, M. J. Kolb, L. Giordano, A. F. Pedersen,
+Y. Katayama, J. Hwang, A. Mehta, H. You, J. R. Lunger,
+H. Zhou, N. B. Halck, T. Vegge, I. Chorkendorﬀ, I. E. L.
+Stephens and Y. Shao-Horn, Nat. Catal. , 2020, 3, 516.
+14 K. A. Stoerzinger, R. R. Rao, X. R. Wang, W. T. Hong,
+C. M. Rouleau and Y. Shao-Horn, Chem, 2017, 2, 668.
+15 X. Liang, L. Shi, R. Cao, G. Wan, W. S. Yan, H. Chen,
+Y. P. Liu and X. X. Zou, Adv. Mater. , 2020, 32, 2001430.
+16 J. Kibsgaard, C. F. Dickens, I. Chorkendorﬀ, J. K. Norskov
+and T. F. Jaramillo, Science, 2017, 355, 6321.
+17 H. Deng, H. Jiang, K. Wang, Z. Wang, B. Wang, Z. Zhou and
+J. Li, Nanotechnol. Rev. , 2022, 11, 3165.
+18 Z. Wang, Q. Zhou, Y. Zhu, Y. Du, W. Yang, Y. Chen, Y. Li and
+S. Wang, Nanomaterials, 2022, 12, 2200.
+19 D. Q. Song, H. Z. Guo, K. Huang, H. Y. Zhang, J. Chen,
+L. Wang, C. Lian and Y. Wang, Mater. Today, 2022, 54, 42.
+20 Z. H. Zhu, P. Liu, P. Du, B. Yu, X. Li, Y. Wang and L. P. Lv,
+Ind. Eng. Chem. Res., 2023, 62, 169.
+21 J. Wang, H. Yang, F. Li, L. G. Li, J. B. Wu, S. H. Liu, T. Cheng,
+Y. Xu, Q. Shao and X. Q. Huang, Sci. Adv., 2022, 8, eabl9271.
+22 R. Ge, L. Li, J. Su, Y. Lin, Z. Tian and L. Chen, Adv. Energy
+Mater., 2019, 9, 1901313.
+Materials Horizons Communication
+
+--- page 8 ---
+4596 |  Mater. Horiz., 2023, 10, 4589–4596 This journal is © The Royal Society of Chemistry 2023
+23 M. Y. Chung and C. T. Lo, Electrochim. Acta , 2020, 364,
+137324.
+24 Z. H. Fan, J. Jiang, L. H. Ai, Z. P. Shao and S. M. Liu,
+ACS Appl. Mater. Interfaces , 2019, 11, 47894.
+25 Y. C. Pi, Q. Shao, P. T. Wang, J. Guo and X. Q. Huang,
+Adv. Funct. Mater. , 2017, 27, 1700886.
+26 L. H. Fu, G. Z. Cheng and W. Luo, J. Mater. Chem. A , 2017,
+5, 24836.
+27 N. Liu, K. B. Yin, C. H. Si, T. Y. Kou, Y. Zhang, W. S. Ma and
+Z. H. Zhang, J. Mater. Chem. A , 2020, 8, 6245.
+28 J. Zhang, Z. L. Chen, C. Liu, J. Zhao, S. L. Liu, D. W. Rao,
+A. M. Nie, Y. N. Chen, Y. D. Deng and W. B. Hu, Sci. China
+Mater., 2020, 63, 249.
+29 X. C. Sun, F. Liu, X. Chen, C. C. Li, J. Yu and M. Pan,
+Electrochim. Acta , 2019, 307, 206.
+30 M. Ledendecker, S. Geiger, K. Hengge, J. Lim, S. Cherevko,
+A. M. Mingers, D. Go ¨hl, G. V. Fortunato1, D. Jalalpoor,
+F. Schu¨th, C. Scheu and K. J. Mayrhofer, Nano Res., 2019,
+12, 2275.
+31 C. Lin, J. L. Li and X. Li, Nat. Catal. , 2021, 4, 1012.
+32 H. Liu, Z. Wang and M. Li, Sci. China Mater. , 2021, 64, 1653.
+33 X. Y. Peng, S. Z. Zhao, Y. Y. Mi, L. L. Han, X. J. Liu, D. F. Qi,
+J. Q. Sun, Y. F. Liu, H. H. Bao, L. C. Zhuo, H. L. Xin, J. Luo
+and X. M. Sun, Small, 2020, 16, 2002888.
+34 Y. Wang, Y. Jiao, H. Yan, G. Yang, C. Tian, A. Wu, Y. Liu and
+H. Fu, Angew. Chem., Int. Ed. , 2022, 61, e202116233.
+35 G. Huang, M. Hu, X. Xu, A. A. Alothman, M. S. S. Mushab,
+S. Ma, P. K. Shen, J. Zhu and Y. Yamauchi, Small Struct. ,
+2023, 4, 2200235.
+36 G. N. Li, K. T. Zheng, W. S. Li, Y. C. He and C. J. Xu,
+ACS Appl. Mater. Interfaces , 2020, 12, 51437–51447.
+37 K. Ye, K. Li, Y. Lu, Z. Guo, N. Ni, H. Liu, Y. Huang, H. Ji and
+P. Wang, TrAC, Trends Anal. Chem. , 2019, 116, 102–108.
+38 L. Zhang, H. Jiang, H. Liu, M. G. Kim, D. Yang, S. Liu, X. Liu
+and J. Cho, Angew. Chem., Int. Ed. , 2021, 60, 18821–18829.
+39 X. Wang, X. Wan, X. Qin, C. Chen, X. Qian, Y. Guo, Q. Xu,
+W. B. Cai, H. Yang and K. Jiang, ACS Catal. , 2022, 12,
+9437–9445.
+40
+Y. Wang, R. Yang, Y. Ding, B. Zhang, H. Li, B. Bai, M. Li,
+Y. Cui, J. Xiao and Z. S. Wu, Nat. Commun. , 2023, 14, 1412.
+41 Y. Wu, R. Yao, Q. Zhao, J. Li and G. Liu, Chem. Eng. J. , 2022,
+439, 135699.
+Communication Materials Horizons

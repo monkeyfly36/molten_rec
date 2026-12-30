@@ -1,0 +1,685 @@
+
+--- page 1 ---
+Oxygen vacancy-rich iridium oxide with enhanced site accessibility for 
+efficient oxygen evolution
+Yue Hou a,b, Pengbo Wang a,b, Jing Ni a,b, Yuqing Cheng a,b, Ming Yang a,b,  
+Xinyi Li a,b, Meiling Xiao a,b,c,*, Changpeng Liu a,b,c,*,  
+Wei Xing a,b,c,*
+a Hydrogen Energy Industry Institute of Jilin Province, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences, Changchun, 130022, Jilin, China
+b School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, Anhui, China
+c CIAC - HKUST Joint Laboratory for Hydrogen Energy, Changchun, 130022, Jilin, China
+ARTICLE INFO
+Keywords:
+Proton exchange membrane water electrolysis
+Oxygen evolution reaction
+Iridium oxide catalyst
+ABSTRACT
+Developing highly active iridium oxide catalysts with reduced iridium loading is critical for the commercial 
+application of proton exchange membrane water electrolysis (PEMWE). Here, we develop an oxygen vacancy- 
+rich iridium oxide catalyst (U-IrOx) with enhanced site density and intrinsic activity using a facile urea- 
+assisted Adams fusion method. Pyrolysis of urea effectively reduces catalyst particle size, suppresses crystalli-
+zation, and generates abundant vacancies, resulting in a high specific surface area (324 vs 151 m2 g-1 for contrast 
+IrOx) and enriched oxygen vacancy. This unique structure facilitates synergistic enhancement of active site 
+accessibility and lattice oxygen participation. Consequently, U-IrOx demonstrates outstanding OER activity, 
+achieving an overpotential of 251 mV at 10 mA cm-2, 67 mV lower than IrOx. It also exhibits a low cell voltage of 
+1.746 V at 2 A cm-2 and long-term stability (2.52 μV h-1 over 2000 h at 2 A cm-2) in single-cell PEMWE, markedly 
+superior to IrOx (1.820 V, 383 μV h-1). This work presents a new strategy for simultaneously enhancing the active 
+site density and intrinsic activity of iridium oxide electrocatalysts.
+1. Introduction
+Water electrolysis represents a key technology for converting elec-
+trical energy into hydrogen, enabling efficient storage and utilization of 
+intermittent renewable sources (such as wind energy, solar energy, etc.) 
+[1]. Among available electrolysis technologies, proton exchange mem-
+brane water electrolysis (PEMWE) is the most promising 
+electric-hydrogen conversion pathway owing to its high energy effi-
+ciency, exceptional hydrogen purity, compact system structure, and 
+excellent dynamic response compatibility with intermittent renewable 
+energy sources [2,3]. Nevertheless, the anode oxygen evolution reaction 
+(OER) involving four-electron transfer suffers from sluggish kinetics, 
+leading to high anode overpotentials that dominates the overall PEMWE 
+efficiency [4]. Moreover, the harsh anodic conditions characterized by 
+high oxidation potential and strongly acidic media restrict the choice of 
+suitable anode catalyst to iridium oxide (IrO2) [5]. Given iridium's 
+scarcity and high cost, enhancing the OER activity of iridium oxide 
+catalysts while minimizing iridium loading is critical for large-scale 
+application of PEMWE.
+The OER activity can be enhanced by increasing the density of active 
+sites and/or their intrinsic activity. Common strategies to maximize 
+active site exposure include reducing the catalyst particle size [6,7], 
+enhancing dispersion on high-surface-area supports [8,9], constructing 
+porous structures [10,11], and increasing specific surface area of the 
+catalyst. Equally important is improving the intrinsic activity through 
+rational catalyst design guided by a fundamental understanding of the 
+underlying reaction mechanism. Conventional rutile-type IrO2, charac-
+terized by its rigid [IrO6] octahedral framework, typically follows the 
+adsorbate evolution mechanism (AEM). This pathway is constrained by 
+scaling relations between oxygen-containing intermediates, imposing a 
+theoretical overpotential limit of approximately 370 mV [12–14]. In 
+contrast, the lattice oxygen mechanism (LOM) can circumvent this 
+limitation by involving lattice oxygen in the reaction pathway, thereby 
+offering a promising route to substantially enhance intrinsic catalytic 
+activity.
+The introduction of oxygen vacancies (OV) into iridium-based oxide 
+* Corresponding authors.
+E-mail addresses: mlxiao@ciac.ac.cn (M. Xiao), liuchp@ciac.ac.cn (C. Liu), xingwei@ciac.ac.cn (W. Xing). 
+Contents lists available at ScienceDirect
+Electrochimica Acta
+journal homepage: www.journals.elsevier.com/electrochimica-acta
+https://doi.org/10.1016/j.electacta.2026.148526
+Received 30 December 2025; Received in revised form 21 February 2026; Accepted 23 February 2026  
+Electrochimica Acta 558 (2026) 148526 
+Available online 24 February 2026 
+0013-4686/© 2026 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies. 
+
+--- page 2 ---
+catalysts [15–17] has been established as an effective strategy to acti-
+vate the LOM, thereby significantly enhancing the intrinsic activity of 
+the oxygen evolution reaction. Conventional synthetic approaches for 
+introducing OV primarily involve two routes: inducing lattice strain and 
+modulating the electron density of Ir sites through doping metal cations 
+with low electronegativity and large radius [15], or creating defects via 
+leaching of metal cations using acidic or electrochemical treatments [16,
+17]. However, the complex synthesis procedures or harsh conditions 
+involved in many reported methods hinder their scalability and practical 
+application. Therefore, the development of a simple and efficient strat-
+egy that simultaneously enhances the number of accessible active sites 
+and intrinsic activity remains a critical challenge and is essential for the 
+large-scale production of high-performance, low-iridium OER catalysts.
+In this work, we synthesized an oxygen vacancy-rich iridium oxide 
+catalyst (designated as U-IrOx) featuring a high specific surface area via 
+a facile urea-assisted Adams fusion method. This method achieves syn-
+ergistic enhancement of both active site density and intrinsic activity. 
+Urea-derived gases effectively suppress particle agglomeration and 
+promote a porous architecture, thereby increasing accessible active 
+sites. The resulting ultra-high specific surface area and enlarged elec-
+trochemical active surface area collectively corroborate this increase. 
+Simultaneously, the reductive atmosphere partially reduces Ir species, 
+lowering their valence and introducing oxygen vacancies (OV) to 
+maintain charge neutrality. In situ differential electrochemical mass 
+spectrometry (DEMS) and surface-enhanced Raman spectroscopy 
+(SERS) further evidence heightened lattice oxygen participation of ox-
+ygen vacancy-rich U-IrOx during OER, confirming the LOM pathway. 
+The U-IrOx catalyst exhibits outstanding OER performance with an 
+overpotential of 251 mV at 10 mA cm-2 (100 mV lower than commercial 
+IrO2) and high stability (< 40 μV h-1 over 500 h). As a PEMWE anode, it 
+achieves 1.746 V at 2 A cm-2 and sustains operation for over 2000 h with 
+minimal decay (< 3 μV h-1). This work provides a novel strategy for 
+concurrently augmenting active site density and intrinsic activity in 
+electrocatalysts.
+2. Experimental section
+2.1. Materials
+All reagents were obtained from commercial suppliers and without 
+further purification. Potassium hexachloroiridate (K2IrCl6, ≥99.99 %) 
+was purchased from Fangyuan Technology Co., Ltd. Urea (CO(NH2)2, 
+≥99.0 %) and Water-18O (H218O, 97 at % 18O) were purchased from 
+Aladdin. Sodium nitrate (NaNO3, ≥99.0 %) and sulfuric acid (H2SO4, 
+95–98 %) were purchased from Xilong Scientific Co., Ltd. Tetramethy-
+lammonium chloride (C4H12NCl, ≥98.0 %) was purchased from 
+Shanghai Macklin Biochemical Co., Ltd. Nafion® perfluorinated resin 
+solution (5 wt %) and the Nafion® 115 membrane were purchased from 
+DuPont Co. The commercial Pt/C (40 wt % Pt) catalyst was purchased 
+from Johnson Matthey Company. Titanium felt was purchased from 
+Bekaert New Materials. The carbon paper was obtained from Engineered 
+Fibers Technology, LLC. Ultrapure water (ρ ≥18.25 MΩ cm-1) was used 
+throughout all experiments.
+2.2. Synthesis method
+The primary sample labeled U-IrOx, was prepared via a urea-assisted 
+Adams method. In a typical procedure, 125.7 mg of K2IrCl6, 1 g of 
+NaNO3, and 78 mg of urea were thoroughly ground together to form a 
+homogeneous mixture. This mixture was then transferred to a muffle 
+furnace and heated in air to 450 ◦C at a rate of 5 ◦C/min, followed by a 
+two-hour dwell time at the target temperature. Thereafter, the mixture 
+was allowed to cool naturally to room temperature. The resulting 
+product was washed with deionized water to remove soluble impurities, 
+including NaNO3, NaCl, and KCl. After filtration, the sample dried in an 
+oven at 55 ◦C to obtain the final catalyst powder. The preparation of the 
+contrast sample labeled IrOx followed a similar procedure but in the 
+absence of urea.
+2.3. Material characterization
+The phase structures of U-IrOx and IrOx were determined by X-ray 
+diffraction (XRD) patterns using a D8 ADVANCE diffractormeter with a 
+Cu Kα radiation (λ = 0.154 nm). Data were collected over a 2θ range 
+from 20◦ to 80◦ Morphological analysis was conducted via transmission 
+electron microscopy (TEM, Tecnai G2 F20), coupled with energy 
+dispersive spectroscopy (EDS) for elemental mapping and composition 
+analysis. The specific surface area and pore size distribution were 
+determined from N2 adsorption-desorption isotherms measured on an 
+Autosorb-iQ-MP-C system. Furthermore, X-ray photoelectron spectros-
+copy (XPS) was performed on a Thermo Fisher Scientific K-Alpha 
+spectrometer to probe the surface electronic structure. Additionally, O 
+K-edge X-ray absorption spectroscopy (XAS) measurements were carried 
+out at the BL02B02 soft X-ray spectroscopy beamline of Shanghai Syn-
+chrotron Radiation Facility (SSRF).
+2.4. Electrochemical measurements
+The electrocatalytic OER performance was evaluated using a stan-
+dard three-electrode system in 0.5 M H2SO4 electrolyte maintained at 30 
+◦C. A 3 mm diameter glassy carbon electrode (GCE) coated with the as- 
+prepared catalyst served as the working electrode. A carbon rod and a 
+Hg/Hg2SO4 electrode (filled with saturated K2SO4 solution) were used 
+as counter and reference electrode, respectively. The catalysts (5 mg) 
+were dispersed in a mixture of 450 μL ethanol and 50 μL Nafion® so-
+lution (5 wt %). After ultrasonication, 3.6 μL homogeneous ink was 
+dropped onto the carbon glassy electrode. Prior to electrochemical 
+measurements, the catalyst was electrochemically activated via cyclic 
+voltammetry (CV) to eliminate surface contaminants and stabilize the 
+electrochemical interface. The OER activity was measured by linear 
+sweep voltammetry (LSV) at a scan rate of 5 mV/s. Electrochemical 
+impedance spectroscopy (EIS) was performed at 1.45 V vs. RHE over a 
+frequency range of 0.1 Hz to 10 kHz. The electrochemical active surface 
+area (ECSA) was estimated from the double-layer capacitance (Cdl), 
+which was derived from CV measurements conducted at scan rates 
+ranging from 2 to 10 mV s-1 within the non-faradaic potential window 
+(0.99–1.09 V vs. RHE). Additionally, chronopotentiometry (CP) tests at 
+10 mA cm-2, accelerated degradation tests (ADTs) via cyclic voltam-
+metry (CV) in the potential range of 1.0–1.6 V vs. RHE at 50 mV s-1, and 
+chronoamperometry (CA) tests at 1.5, 1.6, and 1.7 V vs. RHE were 
+conducted on carbon paper. pH-dependent experiments were performed 
+in H2SO4 solutions at pH 0.2, 0.4, and 0.8. The effect of tetramethy-
+lammonium (TMA) ions on the OER activities was evaluated in 0.1 M 
+TMA+/0.5 M H2SO4.
+2.5. In situ experiments
+To directly probe the participation of lattice oxygen in the OER 
+process, we conducted in situ differential electrochemical mass spec-
+trometry (DEMS) combined with 18O isotopic labeling. The catalyst was 
+first isotopically labeled with 18O by holding the potential static at a 
+current density of 10 mA cm-2 for 600 s in a 18O-enriched 0.5 M H2SO4 
+electrolyte. Subsequent DEMS measurements were performed in a 
+natural-abundance (16O) 0.5 M H2SO4 electrolyte to monitor the release 
+of labeled oxygen species. To further monitor dynamic changes in the Ir- 
+O bonding environment under operational conditions, the in situ surface- 
+enhanced Raman spectroscopy (SERS) was performed using a HORIBA 
+HR Evolution Raman spectrometer equipped with a commercially 
+available electrochemical cell. Raman spectra were collected within the 
+range of 300–1100 cm-1 at sequentially applied potentials from open- 
+circuit voltage (OCV) to 1.2 V, 1.4 V, 1.6 V, 1.8 V, and 2.0 V (vs. RHE).
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+2 
+
+--- page 3 ---
+2.6. Electrochemical measurements in PEM single-cell electrolyzer
+U-IrOx, IrOx and commercial IrO2 (0.63 mgIr cm-2) were used as 
+anode catalysts, while commercial Pt/C (40 wt %, 0.2 mgPt cm-2) served 
+as the cathode catalysts to fabricate the membrane electrode assembly 
+(MEA). The catalyst ink was prepared by dispersing the catalysts powder 
+in a mixture of isopropanol, deionized water, and Nafion® solution (5 wt 
+%) in a certain ratio. After ultrasonicated for 1 h, a homogeneous ink 
+was obtained. The anode and cathode inks were separately sprayed onto 
+polytetrafluoroethylene (PTFE) sheets. Subsequently, the PTFE- 
+supported Pt/C layer, a Nafion® 115 membrane, and the PTFE- 
+supported U-IrOx or IrOx layer were hot-pressed together at 135 ◦C 
+under a pressure of 2 ton for 3 min. After that, the PTFEs were peeled off 
+carefully to obtain the catalyst-coated membrane (CCM), which was 
+preserved in deionized water for further use. For performance evalua-
+tion, a PEMWE single cell was assembled using Pt-coated Ti felt as the 
+anode porous transport layer (PTL) and bare Ti felt as the cathode PTL. 
+The assembly torque was set to 3.8 N m. The active area of the electrode 
+was 4 cm2. The cell operated at 80 ◦C, with deionized water supplied 
+through peristaltic pump circulation with a flow rate of 25 mL min-1. 
+Polarization curves were recorded to evaluate catalytic performance, 
+and the stability was assessed via CP tests conducted at a current density 
+of 2 A cm-2.
+3. Results and disscusion
+3.1. Physical characterization
+TEM characterization reveals distinct morphological differences be-
+tween the catalysts. U-IrOx forms uniformly distributed nanoparticles 
+with homogeneous size distribution (Fig. 1a, d), exhibiting an average 
+particle size of 1.57 nm (Fig. S1b, S2b). In contrast, the IrOx sample 
+displays agglomerated rod-like and granular structures (Fig. S1d) with 
+an average size of 3.95 nm (Fig. S2d). This significant size reduction in 
+U-IrOx is attributed to gas evolution during urea pyrolysis [18], which 
+effectively suppresses particle aggregation and growth. EDS-mapping 
+images of U-IrOx (Fig. 1c, e, f) show that Ir and O elements are uni-
+formly distributed. Selected area electron diffraction (SAED) analysis of 
+U-IrOx (Fig. 1b) demonstrates evident broadening and blurring of the 
+diffraction rings, indicative of low crystallinity. This is further corrob-
+orated by X-ray diffraction (XRD) pattern in Fig. 1g, where U-IrOx ex-
+hibits a low crystallinity structure, while the IrOx displays well-defined 
+peaks consistent with the rutile IrO2. These results collectively demon-
+strate that urea introduction inhibits crystal growth and promotes 
+amorphous phase formation, which is known to exhibit high OER ac-
+tivity [19]. To further elucidate the urea pyrolysis process and the 
+thermal effect on catalyst structure, we synthesized urea-containing 
+samples at pyrolysis temperatures ranging from 350 ◦C to 550 ◦C. 
+TEM analysis (Fig. S1) clearly shows progressive alterations in particle 
+morphology and size distribution across this temperature range. 
+Fig. 1. (a) (d) TEM image of U-IrOx; (b) SEAD image of U-IrOx; (c) (e) (f) EDS-mapping images of U-IrOx; (g) XRD patterns of U-IrOx and IrOx; (h) N2 adsorption- 
+desorption isotherms of U-IrOx and IrOx; (i) BJH pore volume and pore size distribution of U-IrOx and IrOx.
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+3 
+
+--- page 4 ---
+Increasing pyrolysis temperature induces significant particle aggrega-
+tion and crystallinity enhancement (Fig. S2, S3a). XRD characterization 
+demonstrates that samples pyrolyzed below 450 ◦C maintain low crys-
+tallinity, whereas those treated at 500 ◦C exhibit well-defined rutile IrO2 
+diffraction features. As illustrated in Figure S3b, the red line of the 
+Thermogravimetry analysis (TGA) reveals continuous gas release during 
+urea decomposition, which is nearly complete at 450 ◦C. At 500 ◦C, with 
+urea fully depleted, thermal effects dominate, resulting in significant 
+particle sintering, growth, and crystallization. Both particle size statis-
+tics measured from TEM and the XRD patterns of samples prepared at 
+different pyrolysis temperatures consistently confirm that the intro-
+duction of urea can effectively suppress the overgrowth and crystalli-
+zation of nanoparticles. The low crystallinity and small particle size 
+promote the exposure of active sites, which contributes to the improved 
+OER activity.
+Inspired by reduced particle size and highly porous architecture, we 
+investigated the specific surface area and pore structure via N2 adsorp-
+tion–desorption measurements. The synthesized U-IrOx catalyst exhibits 
+a notably enhanced specific surface area (324 m2 g-1), which is 2.41 
+times higher than that of IrOx (151 m2 g-1). This significant enhancement 
+originates from the combined effects of minimized particle size and 
+highly porous framework, consistent with the abundant interparticle 
+mesopores observed in TEM images (Fig. 1a). Moreover, N2 adsorp-
+tion–desorption isotherms and Barrett–Joyner–Halenda (BJH) pore size 
+distribution confirm the presence of irregular mesopores with a diam-
+eter of up to 3.5 nm. (Fig. 1h, i). Assuming that the two catalysts are 
+spherical particles, the equivalent particle diameters derived from spe-
+cific surface area measurements are 1.58 nm for U-IrOx and 3.40 nm for 
+IrOx. These values align closely with the particle size statistics obtained 
+from TEM.
+Subsequently, the surface electronic structures of the catalysts were 
+investigated using XPS (Fig. 2a, b). Deconvolution of the Ir 4f spectra 
+(Fig. 2a) reveals that both U-IrOx and IrOx exhibit mixed valence states 
+of Ir(III) and Ir(IV), with Ir(IV) being the dominant species. Quantitative 
+analysis indicates a significantly higher proportion of Ir(III) in U-IrOx 
+(48.11 %) compared to the contrast IrOx (33.38 %). This increase in the 
+surface concentration of Ir(III) is particularly relevant as this valence 
+state is widely reported to be associated with higher catalytic activity for 
+the oxygen evolution reaction [20–23]. The observed increase in the 
+proportion of trivalent iridium can be attributed to two contributing 
+factors. First, thermal decomposition of K2IrCl6 during pyrolysis may 
+directly generate Ir(III) species via the reaction: K2IrCl6 → IrCl3 + Cl2 +
+2KCl. The alkaline environment provided by urea and its pyrolysis 
+product (NH3) favors this transformation. Supporting this hypothesis, 
+the differential scanning calorimetry (DSC) profile of the precursor 
+system (K2IrCl6 + NaNO3) for the contrast IrOx catalyst exhibits an 
+exothermic peak at 290 ◦C (Fig. S3c). This thermal event aligns with the 
+reported oxidation temperature of trivalent iridium in an analogous 
+(IrCl3 + NaNO3) system [10], indicating the presence of IrCl3 prior to 
+290 ◦C. Second, reducing gases (e.g., NH3, HNCO) generated from urea 
+pyrolysis [18], facilitate the reduction of higher-valence iridium species, 
+thereby promoting the formation of Ir(III).
+The O 1 s XPS spectra were deconvoluted into four characteristic 
+peaks [17] (Fig. 2b): lattice oxygen (OL) at 529.8 eV, oxygen vacancies 
+(OV) at 531.1 eV, adsorbed hydroxyl groups (OOH) at 532.2 eV, and 
+water (OH2O) at 533.2 eV, respectively. Quantitative analysis reveals 
+that U-IrOx exhibits a significantly higher oxygen vacancy concentration 
+(42.79 %) compared to IrOx (34.69 %). Complementary O K-edge XAS 
+spectra (Fig. 2c) provides further electronic structure insight. In the O 
+K-edge XAS spectra (Fig. 2c), peaks A, B, and C correspond to electron 
+transitions into hybridized Ir-O orbitals: specifically, O 2p orbitals hy-
+bridized with Ir t2g (peak A), Ir eg (peak B), and Ir s (peak C) orbitals 
+[24]. The intensity ratio of peaks A/B serves as a sensitive indicator of 
+oxygen vacancy concentration. The decreased A/B ratio in U-IrOx sig-
+nifies a higher concentration of oxygen vacancies, consistent with the 
+XPS quantification. Furthermore, peak B is related to lattice oxygen [25,
+26], and the lower binding energy of peak B of U-IrOx suggests a weaker 
+Ir-O bond.
+3.2. OER performance in acid electrolyte
+The OER activity of the catalyst was evaluated by LSV. The U-IrOx 
+catalyst exhibits excellent OER activity, with an overpotential as low as 
+251 mV at a current density of 10 mA cm-2 (Fig. 3a), which is 67 mV 
+lower than that of the contrast IrOx catalyst (318 mV) and 100 mV lower 
+than that of commercial IrO2 (351 mV). Besides, the mass activity of U- 
+IrOx (Fig. S4a) reaches 121 A gIr-1 at 1.53 V, representing an 8.64-times 
+enhancement over the contrast sample (14 A gIr-1). The kinetic analysis 
+further reveals a lower Tafel slope for U-IrOx (58.4 mV/dec, Fig. 3b) 
+compared to IrOx (87.1 mV/dec), indicating more favorable reaction 
+kinetics on U-IrOx. This finding is further supported by EIS, which shows 
+reduced charge-transfer resistance for U-IrOx relative to IrOx (Fig. 3c). 
+To elucidate the difference in intrinsic activity between the catalysts, the 
+ECSA was calculated by the electrochemical double-layer capacitance 
+(Cdl) measurements (Fig. S5). The ECSA of U-IrOx was estimated to be 
+158.74 cm2, which is 1.88 times larger than that of the contrast IrOx 
+(84.37 cm2). This trend is consistent with the increase in specific surface 
+area reported previously. The expanded ECSA indicates a greater pop-
+ulation of accessible active sites in U-IrOx. Then, OER activity was 
+normalized by the ECSA (Fig. S4b). U-IrOx exhibits a specific activity of 
+23.65 μA cm-2 at an overpotential (η) of 300 mV, substantially exceeding 
+the value for the contrast IrOx catalyst (5.33 μA cm-2). This result con-
+firms an enhancement in intrinsic catalytic activity. Therefore, the su-
+perior OER performance of U-IrOx can be attributed to the synergistic 
+factors: an increased number of active sites resulting from its reduced 
+particle size, and a concurrently improved intrinsic activity per site.
+In addition to activity, stability is also a critical factor when evalu-
+ating the performance of a catalyst. The stability of U-IrOx and the 
+contrast IrOx was evaluated by CP tests at a constant current density of 
+10 mA cm-2 (Fig. 3e) and ADTs based CV (Fig. S6a, b). U-IrOx 
+Fig. 2. (a) Ir 4f XPS spectra of U-IrOx and IrOx; (b) O 1 s XPS spectra of U-IrOx and IrOx; (c) O K-edge XAS spectra of U-IrOx and IrOx.
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+4 
+
+--- page 5 ---
+demonstrates exceptional operational stability, maintaining stable 
+operation for 500 h with a minimal potential decay of only 20 mV, 
+corresponding to a negligible degradation rate of 40 μV h-1. In contrast, 
+IrOx exhibited a potential decay of 50 mV after only 100 h. After 10,000 
+CV cycles, the overpotential at 10 mA cm-2 increased by just 27 mV for 
+U-IrOx, compared to 53 mV for IrOx (Fig. S6c). These results unequiv-
+ocally demonstrate the superior durability of the U-IrOx catalyst. Addi-
+tionally, CA tests were conducted on the U-IrOx catalyst at 1.5, 1.6, and 
+1.7 V vs. RHE for 10 h each (Fig. S7a). XRD patterns (Fig. S7b) indicate 
+that the catalyst maintained a well-defined crystalline phase even at 
+elevated potentials. Following CA testing, the catalyst underwent 
+reconstruction, resulting in an increased ECSA (Fig. S7c). Notably, a 
+relatively high ECSA was retained even at 1.7 V. XPS spectra (Fig. S7d) 
+revealed an initial increase in the Ir oxidation state upon potential 
+application, which stabilized from 1.6 V onwards, indicating that the 
+reconstruction at lower potentials yields a more stable structure.
+3.3. Origin of the enhanced OER activity for U-IrOx
+Comprehensive physical characterization and electrochemical eval-
+uation confirm that U-IrOx possesses a higher concentration of oxygen 
+vacancies and superior OER activity. As established in prior studies, 
+Fig. 3. OER performance: (a) LSV curves normalized to electrode area; (b) Tafel plots; (c) Nyquist curves recorded at 1.45 V and the frequency range from 0.1 Hz to 
+10 kHz; (d) Electrochemical double layer capacitance and ECSA in illustration; (e) Chronopotentiometry tests at a constant current density of 10 mA cm  2.
+Fig. 4. (a) (d) Extrapolation method to determine the LOM percentage of the OER process for IrOx and U-IrOx samples; (b) (e) DEMS signals of 32O2 (16O-16O) and 
+34O2 (16O-18O) from the reaction products for 18O-labeled IrOx and U-IrOx, respectively, in H216O aqueous sulfuric acid electrolyte; Operando surface-enhanced Raman 
+spectroscopy of (c) IrOx and (f) U-IrOx, where OCV means an open-circuit voltage.
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+5 
+
+--- page 6 ---
+oxygen vacancies can activate the lattice oxygen mechanism (LOM), 
+thereby enhancing OER performance [15–17]. To directly probe lattice 
+oxygen participation in the OER process, we employed in situ DEMS 
+experiments. Both U-IrOx and IrOx exhibit signals at m/z=32 and 
+m/z=34, corresponding to the evolution of 32O₂ (16O-16O) and 34O2 
+(16O-18O), respectively. The significantly more intense 34O2 signal 
+observed for U-IrOx (Fig. 4a, d) indicates substantially greater involve-
+ment of lattice oxygen in the OER process. The extent of lattice oxygen 
+participation was further quantified by extrapolation (Fig. 4b, e). The 
+calculated lattice oxygen participation degree for U-IrOx is 6.51 %, 
+which is 11.22 times higher than that of the contrast IrOx (0.58 %). 
+Given the natural occurrence of 18O isotope in water is ~ 0.2 % [27], it is 
+evident that the IrOx tends to follow the AEM path. These DEMS results 
+demonstrate that the enhanced intrinsic activity of U-IrOx originates 
+from the increased participation of the LOM, facilitated by its higher 
+oxygen vacancy concentration.
+To gain further insights into the origin of the high OER activity of U- 
+IrOx, in situ SERS was employed. As depicted in Fig. 4c and 4f, both U- 
+IrOx and IrOx exhibit broadly similar spectral profiles across the 
+measured potential range. The Raman peaks observed for the contrast 
+IrOx sample at 449 cm-1, 558 cm-1, and 722 cm-1 are consistent with Ir-O- 
+Ir stretching vibrations characteristic of crystalline rutile IrO2, as re-
+ported in the literature [28,29], while the peak at 368 cm-1 is attributed 
+to the Ir-OH bending mode [30]. Notably, the Raman shifts of IrOx 
+remain invariant under applied potential, indicative of its stable, rigid 
+rutile structure. In contrast, U-IrOx exhibits a substantial red shift of the 
+Ir-O stretching vibration, which appears predominantly at 522 cm-1 and 
+is assigned to the Ir3+-O vibration mode [31]. This observation aligns 
+with the earlier XPS results indicating a higher proportion of trivalent 
+iridium in U-IrOx, and further corroborates the weakened Ir-O bonding 
+indicated by O K-edge XAS spectra. Upon applying potentials above 1.6 
+V vs. RHE, U-IrOx demonstrates a pronounced blue shift in its Raman 
+features. With increasing oxidation potential, iridium is progressively 
+oxidized to higher valence states, intensifying the high-valence Ir-O vi-
+bration signal near 600 cm-1 [30]. The Ir-O bond shrinks and the degree 
+of covalency increases, promotes lattice oxygen activation and partici-
+pation in the OER, thereby accounting for the superior electrocatalytic 
+activity of U-IrOx relative to the contrast catalyst.
+To further confirm the enhanced contribution of the LOM, pH- 
+dependent experiments and the effects of tetramethylammonium 
+(TMA) ions on the OER activity of the U-IrOx were investigated. pH 
+dependent electrochemical response is widely used to infer the rela-
+tionship between the reaction pathway and the degree of lattice oxygen 
+participation [32,33]. As shown in Fig. S8a, U-IrOx exhibited a more 
+pronounced pH dependence on current density than IrOx, indicating 
+greater involvement of lattice oxygen in the catalytic process. TMA⁺ is 
+known to quench *OO intermediates, a characteristic intermediate in 
+the LOM pathway [34,35]. Upon the introduction of TMA+, the OER 
+activity of U-IrOx decreased markedly (Fig. S8b), confirming the 
+participation of the LOM pathway.
+In situ DEMS, SERS analyses and relevant electrochemical experi-
+ments confirm that the improved intrinsic OER activity of U-IrOx orig-
+inates from its oxygen vacancy-induced lattice oxygen reactivity, which 
+effectively activates the LOM pathway.
+Fig. 5. (a) A diagrammatic sketch of a PEWME single-cell; (b) Polarization curves of the PEMWE with different anode catalysts at 80 ◦C; (c) Comparison of PEMWE 
+performance for various reported electrocatalysts; (d) Stability test of PEMWE with IrOx and U-IrOx at 2 A cm-2 and at 80 ◦C.
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+6 
+
+--- page 7 ---
+3.4. Application in PEMWE device
+To assess the practical applicability of the catalysts, we evaluated 
+catalytic activity at 80 ◦C in PEMWE through steady-state polarization 
+curves (Fig. 5b). U-IrOx demonstrates significantly superior performance 
+compared to IrOx and commercial IrO2. With an iridium loading of 0.63 
+mgIr cm-2, the cell voltage is as low as 1.746 V to deliver the current 
+density of 2 A cm-2, outperforming the commercial IrO2 (1.816 V at 2 A 
+cm-2, Fig. S9) and those of most previously reported OER catalysts under 
+identical conditions [11,36–47] (Fig. 5c). Furthermore, U-IrOx exhibits 
+exceptional operational stability in PEMWE (Fig. 5d). After continuous 
+operation for over 2000 h at 2 A cm-2, the voltage increased at a 
+negligible rate of 2.52 μV h-1. The combined high activity and excep-
+tional durability of U-IrOx underscore its strong potential for practical 
+PEMWE applications. The performance of U-IrOx meets and exceeds the 
+2022 U.S. Department of Energy (DOE) technical targets for PEMWE 
+[48], which specify a cell voltage of 1.9 V at 2 A cm-2 with a total 
+platinum group metal (PGM) loading of 3 mg cm-2, while achieving a 70 
+% reduction in total PGM loading (Pt: 0.2 mg cm-2, Ir: 0.63 mg cm-2). 
+Furthermore, at 3 A cm-2, U-IrOx delivered a cell voltage of 1.874 V, 
+already surpassing the 2025 DOE target (1.9 V at 3 A cm-2), although the 
+PGM loading remains above the 2025 goal of 0.5 mg cm-2. The 2026 
+DOE target further aims for 1.8 V at 3 A cm-2, indicating that continued 
+catalyst development is necessary. Future efforts may focus on doping or 
+developing supported U-IrOx catalysts to enhance mass activity and 
+enable high-performance PEMWE operation with ultralow iridium 
+loadings.
+4. Conclusions
+In summary, we successfully synthesized a high-performance iridium 
+oxide catalyst (U-IrOx) via a facile urea-assisted Adams fusion strategy. 
+The particle agglomeration could be suppressed in a reducing atmo-
+sphere during the urea treatment, thus inhibiting the crystal growth and 
+yielding a high specific surface area (324 m2 g-1). Meanwhile, the pro-
+portion of Ir3+ species and oxygen vacancy concentration are elevated, 
+which further enhances lattice oxygen activity. The optimized U-IrOx 
+catalyst exhibits outstanding OER performance, achieving an over-
+potential of only 251 mV at 10 mA cm-2 and showing a mass activity 
+8.36 times higher than the contrast sample at 1.53 V vs. RHE. It also 
+demonstrates excellent stability, showing negligible degradation after 
+500 h of continuous operation at 10 mA cm-2. In situ DEMS and SERS 
+analyses confirm that the enhanced activity is unequivocally attributed 
+to this improved lattice oxygen reactivity driven by oxygen vacancies. 
+Moreover, U-IrOx exhibits outstanding performance in PEMWE. With an 
+anode iridium loading of 0.63 mgIr cm-2, the cell voltage is as low as 
+1.746 V at 2 A cm-2, and the system maintains stable operation for over 
+2000 h with a degradation rate of only 2.52 μV h-1. These results un-
+derscore the significant practical potential of U-IrOx for PEMWE 
+applications.
+CRediT authorship contribution statement
+Yue Hou: Writing – review & editing, Writing – original draft, 
+Visualization, Validation, Methodology, Investigation, Formal analysis, 
+Data curation, Conceptualization. Pengbo Wang: Writing – review & 
+editing, Writing – original draft, Methodology, Investigation. Jing Ni: 
+Writing – review & editing, Methodology, Formal analysis. Yuqing 
+Cheng: Writing – review & editing, Formal analysis. Ming Yang: 
+Writing – review & editing, Formal analysis. Xinyi Li: Writing – review 
+& editing, Formal analysis. Meiling Xiao: Writing – review & editing, 
+Supervision, Resources, Project administration, Methodology, Funding 
+acquisition. Changpeng Liu: Writing – review & editing, Supervision, 
+Resources, Project administration, Funding acquisition, Conceptualiza-
+tion. Wei Xing: Resources, Project administration, Funding acquisition.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgments
+This work was supported by the Strategic Priority Research Program 
+of the Chinese Academy of Sciences (XDA 0400301), the National Nat-
+ural Science Foundation of China (No. 22232004), and the Jilin Prov-
+ince Science and Technology Development Program (No. 
+YDZJ202401323ZYTS). We thank the Shanghai Synchrotron Radiation 
+Facility of BL02B02 (https://cstr.cn/31124.02.SSRF.BL02B02) for the 
+assistance on Soft X-ray Spectroscopy measurements. We also thank the 
+support from Jilin Provincial Science and Technology Innovation Center 
+of Hydrogen Energy and Jilin Province Key Laboratory of Low Carbon 
+Chemistry Power.
+Supplementary materials
+Supplementary material associated with this article can be found, in 
+the online version, at doi:10.1016/j.electacta.2026.148526.
+Data availability
+Data will be made available on request.
+References
+[1] M. Nasser, T.F. Megahed, S. Ookawara, H. Hassan, A review of water electrolysis- 
+based systems for hydrogen production using hybrid/solar/wind energy systems, 
+Environ. Sci. Pollut. Res. Int. 29 (2022) 86994–87018, https://doi.org/10.1007/ 
+s11356-022-23323-y.
+[2] Y. Wang, et al., The multi-scenario projection of cost reduction in hydrogen 
+production by proton exchange membrane (PEM) water electrolysis in the near 
+future (2020–2060) of China, Fuel 354 (2023) 129409, https://doi.org/10.1016/j. 
+fuel.2023.129409.
+[3] C.-Z. Yuan, et al., Designing and regulating catalysts for enhanced oxygen 
+evolution in acid electrolytes, Carbon Neutral. 2 (2023) 467–493, https://doi.org/ 
+10.1002/cnl2.77.
+[4] Y. Yu, et al., Iridium-based electrocatalysts for acidic oxygen evolution reaction, 
+J. Energy Chem. 103 (2025) 200–224, https://doi.org/10.1016/j. 
+jechem.2024.11.033.
+[5] C. Wang, L. Feng, Recent advances and perspectives of Ir-based anode catalysts in 
+PEM water electrolysis, Energy Adv. 3 (2024) 14–29, https://doi.org/10.1039/ 
+D3YA00492A.
+[6] X. Shi, H. Zhu, J. Du, L. Cao, X. Wang, H.-P. Liang, Directed assembly of ultrasmall 
+nitrogen coordinated Ir nanoparticles for enhanced electrocatalysis, Electrochim. 
+Acta 370 (2021) 137710, https://doi.org/10.1016/j.electacta.2020.137710.
+[7] D. Abbott, et al., Iridium oxide for the oxygen evolution reaction: correlation 
+between particle size, morphology and the surface hydroxo layer from Operando 
+XAS, Chem. Mater. 28 (2016) 6591–6604, https://doi.org/10.1021/acs. 
+chemmater.6b02625.
+[8] X. Duan, et al., Boosting the efficiency of IrOx nanoparticles with micron-flower 
+Nb4N5 support for oxygen evolution reaction in polymer electrolyte membrane 
+water electrolyzer, Electrochim. Acta 470 (2023) 143271, https://doi.org/ 
+10.1016/j.electacta.2023.143271.
+[9] L. Moriau, et al., Effect of the morphology of the high-surface-area support on the 
+performance of the oxygen-evolution reaction for iridium nanoparticles, ACS Catal. 
+11 (2021) 670–681, https://doi.org/10.1021/acscatal.0c04741.
+[10] Y. Li, et al., Universal synthesis of amorphous metal oxide nanomeshes, Small 20 
+(2024) 2401162, https://doi.org/10.1002/smll.202401162.
+[11] Z. Xie, et al., Honeycomb-structured IrOx foam platelets as the building block of 
+anode catalyst layer in PEM water electrolyzer, Angew. Chem. Int. Ed. 64 (2025) 
+e202415032, https://doi.org/10.1002/anie.202415032.
+[12] J. Gao, et al., Breaking long-range order in iridium oxide by alkali ion for efficient 
+water oxidation, J. Am. Chem. Soc. 141 (2019) 3014–3023, https://doi.org/ 
+10.1021/jacs.8b11456.
+[13] J. Ni, et al., Development of noble metal-free electrocatalysts towards acidic water 
+oxidation: from fundamental understanding to state-of-the-art catalysts, eScience 5 
+(2025) 100295, https://doi.org/10.1016/j.esci.2024.100295.
+[14] J. Xu, et al., IrOx⋅H2O with lattice water assisted oxygen exchange for high- 
+performance proton exchange membrane water electrolyzers, Sci. Adv. 9 (2023) 
+eadh1718, https://doi.org/10.1126/sciadv.adh1718.
+[15] Y. Wang, Y. Qin, R. Wen, L. Wang, M. Dou, F. Wang, High-performance low- 
+iridium catalyst for water oxidation: breaking long-ranged order of IrO2 by 
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+7 
+
+--- page 8 ---
+neodymium doping, Small 20 (2024) 2401964, https://doi.org/10.1002/ 
+smll.202401964.
+[16] N. Zhang, et al., Local oxygen vacancy-mediated oxygen exchange for active and 
+durable acidic water oxidation, Angew. Chem. Int. Ed. 64 (2025) e202503246, 
+https://doi.org/10.1002/anie.202503246.
+[17] X. Tan, et al., Electrochemical etching switches electrocatalytic oxygen evolution 
+pathway of IrOx/Y2O3 from adsorbate evolution mechanism to lattice-oxygen- 
+mediated mechanism, Small 19 (2023) 2303249, https://doi.org/10.1002/ 
+smll.202303249.
+[18] P.M. Schaber, Thermal decomposition (pyrolysis) of urea in an open reaction 
+vessel, Thermochim. Acta 424 (2004) 131–142, https://doi.org/10.1016/j. 
+tca.2004.05.018.
+[19] W. Li, et al., A highly dispersed amorphous iridium nanoclusters electrocatalyst 
+synthesized at a quasi-room temperature for efficient oxygen evolution reaction, 
+Electrochim. Acta 473 (2024) 143458, https://doi.org/10.1016/j. 
+electacta.2023.143458.
+[20] C. Sp¨ori, et al., Experimental activity descriptors for iridium-based catalysts for the 
+electrochemical oxygen evolution reaction (OER), ACS. Catal. 9 (2019) 
+6653–6663, https://doi.org/10.1021/acscatal.9b00648.
+[21] F. Claudel, et al., Degradation mechanisms of oxygen evolution reaction 
+electrocatalysts: a combined identical-location transmission electron microscopy 
+and X-ray photoelectron spectroscopy study, ACS. Catal. 9 (2019) 4688–4698, 
+https://doi.org/10.1021/acscatal.9b00280.
+[22] E.-J. Kim, et al., Stabilizing role of Mo in TiO2-MoOx supported Ir catalyst toward 
+oxygen evolution reaction, Appl. Catal. B 280 (2021) 119433, https://doi.org/ 
+10.1016/j.apcatb.2020.119433.
+[23] M.D. Obradovi´c, B.D. Balanˇc, U.ˇC. Laˇcnjevac, S.L. Gojkovi´c, Electrochemically 
+deposited iridium-oxide: estimation of intrinsic activity and stability in oxygen 
+evolution in acid solution, J. Electroanal. Chem. 881 (2021) 114944, https://doi. 
+org/10.1016/j.jelechem.2020.114944.
+[24] F. Frati, M.O.J.Y. Hunault, F.M.F. de Groot, Oxygen K-edge X-ray absorption 
+spectra, Chem. Rev. 120 (2020) 4056–4110, https://doi.org/10.1021/acs. 
+chemrev.9b00439.
+[25] Y. Wang, et al., Unraveling oxygen vacancy site mechanism of Rh-doped RuO2 
+catalyst for long-lasting acidic water oxidation, Nat. Commun. 14 (2023) 1412, 
+https://doi.org/10.1038/s41467-023-37008-8.
+[26] J. Wu, et al., Regulating Ir  O covalency to boost acidic oxygen evolution reaction, 
+Small 20 (2024) 2308419, https://doi.org/10.1002/smll.202308419.
+[27] Z. Shi, et al., Confined Ir single sites with triggered lattice oxygen redox: toward 
+boosted and sustained water oxidation catalysis, Joule 5 (2021) 2164–2176, 
+https://doi.org/10.1016/j.joule.2021.05.018.
+[28] Zoran, et al., Probing the structure of a water-oxidizing anodic iridium oxide 
+catalyst using raman spectroscopy, ACS Catal. 6 (2016) 8098–8105, https://doi. 
+org/10.1021/acscatal.6b02343.
+[29] Z. Pavlovic, C. Ranjan, M. van Gastel, R. Schl¨ogl, The active site for the water 
+oxidising anodic iridium oxide probed through in situ Raman spectroscopy, Chem. 
+Commun. 53 (2017) 12414–12417, https://doi.org/10.1039/C7CC05669A.
+[30] Z. Li, et al., KIr4O8 nanowires with rich hydroxyl promote oxygen evolution 
+reaction in proton exchange membrane water electrolyzer, Adv. Mater. 36 (2024) 
+e2402643, https://doi.org/10.1002/adma.202402643.
+[31] Cyriac, et al., Reactive electrophilic OI- species evidenced in high-performance 
+iridium oxohydroxide water oxidation electrocatalysts, ChemSusChem 10 (2017) 
+4786–4798, https://doi.org/10.1002/cssc.201701291.
+[32] T. Zhang, et al., High-entropy alloy enables multi-path electron synergism and 
+lattice oxygen activation for enhanced oxygen evolution activity, Nat. Commun. 16 
+(2025) 3327, https://doi.org/10.1038/s41467-025-58648-y.
+[33] Y. Yang, et al., Metal-oxygen octahedra regulation of iridium-based perovskites for 
+efficient and durable acidic water oxidation, Adv. Funct. Mater. 35 (2025) 
+2506467, https://doi.org/10.1002/adfm.202506467.
+[34] Z. Niu, et al., Robust Ru-VO2 bifunctional catalysts for all-pH overall water 
+splitting, Adv. Mater. 36 (2024) 2310690, https://doi.org/10.1002/ 
+adma.202310690.
+[35] L. Yao, et al., Sub-2 nm IrRuNiMoCo high-entropy alloy with iridium-rich medium- 
+entropy oxide shell to boost acidic oxygen evolution, Adv. Mater. 36 (2024) 
+2314049, https://doi.org/10.1002/adma.202314049.
+[36] C. Wei, et al., Dynamic template reconstruction induced mesoporous iridium 
+catalysts for high-current-density PEMWE, Joule 9 (2025), https://doi.org/ 
+10.1016/j.joule.2025.102058.
+[37] D. Wang, et al., Ir-O-Mn embedded in porous nanosheets enhances charge transfer 
+in low-iridium PEM electrolyzers, Nat. Commun. 16 (2025) 181, https://doi.org/ 
+10.1038/s41467-024-54646-8.
+[38] C. Yang, et al., Sulfur-doped IrO2 enable pathway switch to lattice oxygen 
+mechanism with enhanced stability for low iridium PEM water electrolysis, Adv. 
+Mater. 37 (2025) 2507560, https://doi.org/10.1002/adma.202507560.
+[39] H.-S. Oh, H.N. Nong, T. Reier, M. Gliech, P. Strasser, Oxide-supported Ir 
+nanodendrites with high activity and durability for the oxygen evolution reaction 
+in acid PEM water electrolyzers, Chem. Sci. 6 (2015) 3321–3328, https://doi.org/ 
+10.1039/C5SC00518C.
+[40] F. Hegge, et al., Efficient and stable low iridium loaded anodes for PEM water 
+electrolysis made possible by nanofiber interlayers, ACS. Appl. Energy Mater. 3 
+(2020) 8276–8284, https://doi.org/10.1021/acsaem.0c00735.
+[41] K. Sun, et al., Highly efficient and durable anode catalyst layer constructed with 
+deformable hollow IrOx nanospheres in low-iridium PEM water electrolyzer, 
+Angew. Chem. Int. Ed. 64 (2025) e202504531, https://doi.org/10.1002/ 
+anie.202504531.
+[42] Y. Wang, et al., Nano-metal diborides-supported anode catalyst with strongly 
+coupled TaOx/IrO2 catalytic layer for low-iridium-loading proton exchange 
+membrane electrolyzer, Nat. Commun. 14 (2023) 5119, https://doi.org/10.1038/ 
+s41467-023-40912-8.
+[43] C. Yang, et al., Surface hydroxylation engineering to boost oxygen evolution 
+reaction on IrO2/TiO2 for PEM water electrolyzer, Appl. Catal. B 358 (2024) 
+124462, https://doi.org/10.1016/j.apcatb.2024.124462.
+[44] G. Jiang, et al., Low-loading and highly stable membrane electrode based on an 
+Ir@WOxNR ordered array for PEM water electrolysis, ACS Appl. Mater. Interfaces. 
+13 (2021) 15073–15082, https://doi.org/10.1021/acsami.0c20791.
+[45] J. Islam, et al., Enhancing the activity and durability of iridium electrocatalyst 
+supported on boron carbide by tuning the chemical state of iridium for oxygen 
+evolution reaction, J. Power Sources 512 (2021) 230506, https://doi.org/ 
+10.1016/j.jpowsour.2021.230506.
+[46] J.Y. Choi, J.G. Kim, H.J. Lee, C. Pak, Advanced iridium catalysts on multi-porous 
+tantalum oxide supports for efficient proton exchange membrane water 
+electrolysis, Int. J. Hydrog. Energy 97 (2025) 57–65, https://doi.org/10.1016/j. 
+ijhydene.2024.11.405.
+[47] T.B.N. Huynh, et al., Ir–Ru electrocatalysts embedded in N-doped carbon matrix for 
+proton exchange membrane water electrolysis, Adv. Funct. Mater. 33 (2023) 
+2301999, https://doi.org/10.1002/adfm.202301999.
+[48] Office of Hydrogen and Fuel Cell Technologies, Technical Targets for Proton 
+Exchange Membrane Electrolysis, Department of Energy, 2026. https://www.ene 
+rgy.gov/eere/fuelcells/technical-targets-proton-exchange-membrane-electrolysis.
+Y. Hou et al.                                                                                                                                                                                                                                     Electrochimica Acta 558 (2026) 148526 
+8 

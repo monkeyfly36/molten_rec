@@ -1,0 +1,40 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "IrO2",
+    "DOI": "10.1016/j.apcatb.2014.09.005",
+    "Journal": "Applied Catalysis B: Environmental",
+    "Publication_date": 2015,
+    "Application": "OER",
+    "Base_precursor": "[\"IrCl4·xH2O\",null]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"NaNO3\",null]]",
+    "Temperature": 500,
+    "Time": 30,
+    "Product": "IrOx",
+    "Is_pure": "true",
+    "condition": "{\"Platform\": \"PEMWE\", \"Electrolyte\": \"Pure_Water\", \"Temp_C\": 90}",
+    "Overpotential": "[[2100,1800]]",
+    "Stability": "null"
+  },
+  {
+    "uid": "TMP-2",
+    "Structure": "Ir0.7Ru0.3O2",
+    "DOI": "10.1016/j.apcatb.2014.09.005",
+    "Journal": "Applied Catalysis B: Environmental",
+    "Publication_date": 2015,
+    "Application": "OER",
+    "Base_precursor": "[\"IrCl4·xH2O\",null]",
+    "Dopant_precursor": "[[\"RuCl3·xH2O\",null]]",
+    "Elements": "[\"Ru\"]",
+    "Salt": "[[\"NaNO3\",null]]",
+    "Temperature": 500,
+    "Time": 30,
+    "Product": "Ir0.7Ru0.3Ox",
+    "Is_pure": "true",
+    "condition": "{\"Platform\": \"PEMWE\", \"Electrolyte\": \"Pure_Water\", \"Temp_C\": 90}",
+    "Overpotential": "[[2600,1800],[3200,1850]]",
+    "Stability": "null"
+  }
+]

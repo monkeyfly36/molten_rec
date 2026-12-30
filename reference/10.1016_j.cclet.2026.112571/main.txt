@@ -1,0 +1,449 @@
+
+--- page 1 ---
+Chinese Chemical Letters 38 (2027) 112571 
+Contents lists available at ScienceDirect 
+Chinese Chemical Letters 
+journal homepage: www.elsevier.com/locate/cclet 
+Hybrid amorphous/crystalline IrO2 via lutetium doping for enhanced 
+acidic oxygen evolution reaction 
+Hangxing Ren a , b , c , ∗, Xianming Yuan b , c , Xueze Wang b , c , Yinghua Gu c , Donghui Feng b , 
+Yuguang Zhang b , c ,X u a n Yang d , Chenfei Xu d , Xiaoyang Wang d , ∗, Wenjiang Ding a , ∗
+a Center of Hydrogen Science, School of Materials Science and Engineering, Shanghai Jiao Tong University, Shanghai 200240, China 
+b Puriﬁcation Equipment Research Institute of CSSC, Handan 056027, China 
+c PERIC Hydrogen Technologies Co., Ltd., Handan 0560 0 0, China 
+d State Key Laboratory of Precious Metal Functional Materials, School of Materials Science and Engineering, Tianjin University, Tianjin 300350, China 
+a r t i c l e i n f o 
+Article history: 
+Received 7 January 2026 
+Revised 26 February 2026 
+Accepted 2 March 2026 
+Available online 3 March 2026 
+Keywords: 
+Lutetium doping 
+Iridium dioxide 
+Partial amorphization 
+Electronic structure 
+Oxygen evolution reaction 
+a b s t r a c t 
+Developing highly eﬃcient and stable iridium (Ir)-based catalysts is crucial for advancing proton exchange 
+membrane water electrolysis (PEMWE). Herein, we synthesized a lutetium (Lu) incorporated IrOx catalyst 
+(Lu-IrOx ) by incorporating Lu into the IrOx lattice via the Adams fusion method combined with high- 
+temperature thermal shock, effectively disrupting its long-range ordered structure. The resulting Lu-IrOx 
+catalyst features a hybrid amorphous/crystalline domain that enriches surface oxygen vacancies and opti- 
+mizes the electronic structure of Ir sites. This structural engineering endows the catalyst with outstanding 
+oxygen evolution reaction (OER) performance in acidic electrolyte, achieving a low overpotential of 228 
+mV at 10 mA/cm2 and maintaining stable operation for over 90 h at 200 mA/cm2 . When assembled in 
+a PEMWE cell, Lu-IrOx enabled sustained hydrogen production at 1 A/cm2 at only 1.72 V for over 300 h. 
+This work provides an effective doping strategy to enhance the catalytic eﬃciency and durability of IrO2 
+for renewable energy conversion. 
+© 2026 Published by Elsevier B.V. on behalf of Chinese Chemical Society and Institute of Materia 
+Medica, Chinese Academy of Medical Sciences. 
+Proton exchange membrane water electrolyzer (PEMWE) tech- 
+nology exhibits high current density and electrolysis eﬃciency, fa- 
+cilitating the production of high-purity, high-pressure hydrogen 
+[ 1 , 2 ]. Its exceptional start-up response to ﬂuctuating electricity is 
+making it an increasingly important focus for the development and 
+application of renewable energy [ 3 ]. In PEMWE, the anodic oxy- 
+gen evolution reaction (OER) with sluggish kinetics directly inﬂu- 
+ences the energy conversion eﬃciency and economic viability of 
+hydrogen production [ 4 ]. The advancement of OER catalysts is of 
+considerable scientiﬁc and practical signiﬁcance for the progress of 
+PEMWE technology and the low-carbon transformation of the en- 
+ergy landscape. 
+However, transition metal-based catalysts, with the exception of 
+iridium (Ir), generally encounter challenges related to activity de- 
+cay and structural degradation in the harsh acidic and oxidative 
+environment at the anode [ 5 , 6 ]. At present, IrO2 remains the pre- 
+dominant choice for OER catalysts in commercial PEMWE [ 7 ]. Un- 
+fortunately, the limited intrinsic activity of commercial IrO2 cat- 
+∗ Corresponding authors. 
+E-mail addresses: renhx92@163.com (H. Ren), xywang53@tju.edu.cn (X. Wang), 
+wjding@sjtu.edu.cn (W. Ding) . 
+alysts necessitates a high Ir loading (2-4 mgIr /cm2 ) in membrane 
+electrode assemblies (MEAs), which greatly hinders the large-scale 
+implementation of PEMWE [ 8 , 9 ]. Therefore, it is imperative to en- 
+hance the catalytic performance of IrO2 while minimizing Ir usage 
+in MEAs. 
+To overcome the limitations of IrO2 , various strategies have 
+been explored to enhance its catalytic performance and reduce Ir 
+loading [ 10–12 ]. Among these strategies, heteroatom doping has 
+emerged as an effective approach to tune the morphology, elec- 
+tronic structure, and adsorption free energies of oxygen interme- 
+diates in IrO2 , thereby enhancing its intrinsic OER activity and 
+durability [ 13 , 14 ]. A wide range of dopants, including metal ele- 
+ments such as copper (Cu) [ 15 ], manganese (Mn) [ 16 ], and stron- 
+tium (Sr) [ 17 ], have been employed to introduce modiﬁcations into 
+the physicochemical properties of IrO2 . While most of these pre- 
+viously reported doped IrO2 catalysts demonstrate enhanced OER 
+activity, their durability in highly corrosive acidic media often re- 
+mains unsatisfactory, particularly at high current densities. Among 
+various potential dopants, rare-earth elements have garnered con- 
+siderable attention for modulating the electronic structures and 
+surface properties of metal oxide catalysts, owing to their distinc- 
+tive electronic conﬁgurations and strong oxygen aﬃnity [ 18 ]. As 
+https://doi.org/10.1016/j.cclet.2026.112571 
+1001-8417/© 2026 Published by Elsevier B.V. on behalf of Chinese Chemical Society and Institute of Materia Medica, Chinese Academy of Medical Sciences. 
+
+--- page 2 ---
+H. Ren, X. Yuan, X. Wang et al. Chinese Chemical Letters 38 (2027) 1 12571
+Fig. 1. Morphology and structural characterization of catalysts. (a) XRD patterns and (b) Raman spectra of Lu-IrOx and B-IrO2 . (c) SEM image of Lu-IrOx . (d) TEM image of 
+Lu-IrOx . (e, f) HRTEM images of regions A and B in (d), respectively. (g) STEM image and corresponding EDX elemental mappings of (h) Ir, (i) Lu and (j) O. 
+the smallest heavy rare-earth element, lutetium (Lu) possesses a 
+high charge density and stable oxidation state—intrinsic proper- 
+ties that are theoretically conducive to optimizing the coordina- 
+tion environment of active sites. Nevertheless, Lu-doped catalysts 
+remain underexplored, and the interplay between Lu doping, struc- 
+tural evolution, and catalytic behavior is still not well understood, 
+necessitating further investigation. 
+Herein, we employed the high-temperature thermal shock 
+(HTS) combined with the conventional Adams fusion method, suc- 
+cessfully synthesizing a Lu-doped Lu0.04 Ir0.96 O2 catalyst (Lu-IrOx ) 
+for acidic OER, which demonstrates superior catalytic activity and 
+durability. The incorporation of Lu effectively suppresses the crys- 
+tallization process of IrO2 , resulting in the coexistence of amor- 
+phous IrOx nanoparticles and crystalline IrO2 nanorods in Lu- 
+IrOx . Structural characterizations reveal that the Lu-induced partial 
+amorphization not only modulates the electronic structure and co- 
+ordination environment of Ir sites, but also introduces a high con- 
+centration of surface oxygen vacancies. Speciﬁcally, Lu-IrOx affords 
+a low overpotential of 228 mV to reach 10 mA/cm2 and maintains 
+stable operation for over 90 h at a high current density of 200 
+mA/cm2 . When integrated into a PEMWE cell, Lu-IrOx continues to 
+exhibit excellent performance, achieving a cell voltage of 1.72 V at 
+1 A/cm2 and stable operation for over 300 h. This work provides a 
+valuable strategy for developing high-performance OER electrocat- 
+alysts toward green hydrogen production. 
+The Lu-doped IrOx catalyst was synthesized using a modiﬁed 
+Adams fusion method. A mixture containing hexachloroiridium 
+acid hydrate, sodium nitrate and lutetium nitrate was calcined at 
+550 °C via HTS. For comparison, an undoped IrO2 sample (denoted 
+as B-IrO2 ) was prepared following the same procedure without the 
+addition of lutetium nitrate. The crystal structures of IrO2 before 
+and after doping were preliminarily characterized through X-ray 
+diffraction (XRD). As illustrated in Fig. 1 a, the XRD pattern of B- 
+IrO2 exhibited clear and strong characteristic peaks that can be 
+well indexed to the standard PDF card (PDF #88-0288), suggest- 
+ing that B-IrO2 adopts a rutile phase. In contrast, the diffraction 
+peaks of Lu-IrOx were broadened or even partially disappeared, 
+which markedly differs from the behavior observed in undoped 
+IrO2 . Based on the Scherrer formula [ 19 , 20 ], the average particle 
+size of Lu-IrOx is calculated as 2.56 nm, smaller than that of B- 
+IrO2 (3.67 nm). On the other hand, the intensities of diffraction 
+peaks are signiﬁcantly decreased after Lu doping, which can be 
+ascribed to the decrease in crystallinity of IrO2 . This evolution in 
+crystallinity due to doping is further corroborated by Raman spec- 
+troscopy ( Fig. 1 b). Both B-IrO2 and Lu-IrOx display two similar and 
+characteristic peaks in their Raman spectra at shifts of approxi- 
+mately 540 and 720 cm-1 , corresponding to the Ir-O vibrations of 
+the Eg , B2g and A1g modes [ 21 ], respectively. The intensity of the 
+Raman peaks in Lu-IrOx is signiﬁcantly weaker than that in B-IrO2 , 
+which also indicates a decrease in crystallinity that is consistent 
+with the XRD results [ 22 ]. Moreover, the vibration peaks in Lu-IrOx 
+exhibit a clear negative shift compared to those in B-IrO2 , which 
+was attributed to the Lu-O stretching vibrations, thus indicating 
+the successful doping of Lu into IrO2 . 
+The inﬂuence of doping on the morphology of IrO2 was ﬁrst 
+investigated using scanning electron microscopy (SEM). The SEM 
+images ( Fig. 1 c and Fig. S1 in Supporting information) reveal no 
+signiﬁcant difference in the apparent morphology between Lu- 
+IrOx and B-IrO2 , with both samples consisting primarily of ag- 
+glomerated nanoparticles. This similarity suggests that Lu dop- 
+ing does not drastically alter the micro-scale architectures under 
+the same synthesis method. However, transmission electron mi- 
+croscopy (TEM) is further required to uncover potential differences 
+in their nanoscale crystalline structure. As shown in Fig. S2 (Sup- 
+porting information), the undoped B-IrO2 exhibits well-deﬁned 
+nanorod morphology, characteristic of crystalline rutile IrO2 . In 
+stark contrast, the Lu-IrOx displays a fundamentally different mor- 
+phology ( Fig. 1 d), composed predominantly of irregular nanopar- 
+2
+
+--- page 3 ---
+H. Ren, X. Yuan, X. Wang et al. Chinese Chemical Letters 38 (2027) 1 12571
+Fig. 2. Atomic and local electronic structure characterizations of catalysts. (a) High-resolution Ir 4f spectra and (b) corresponding compositions of Ir valence states of Lu-IrOx 
+and B-IrO2 . (c) High-resolution O 1s spectra of Lu-IrOx and B-IrO2 . (d) Normalized Ir L3 edge XANES spectra of Lu-IrOx and B-IrO2 . (e) The estimated Ir valence state in 
+Lu-IrOx with B-IrO2 (Ir4 + ) and Ir foil (Ir0 ) as references. (f) Fourier-transformed EXAFS spectra of Lu-IrOx and B-IrO2 . The wavelet-transformed proﬁles of the k3 -weighted 
+EXAFS at the Ir L3 edge of (g) Ir foil, (h) Lu-IrOx , and (i) B-IrO2 . 
+ticles with sizes of several nanometers, alongside a minor frac- 
+tion of residual nanorods. High-resolution TEM (HRTEM) image re- 
+veals clear lattice fringes of 0.32 nm in the nanorod, correspond- 
+ing to the (110) crystal facets of rutile IrO2 ( Fig. 1 e). Notably, these 
+nanoparticles show no discernible lattice fringes ( Fig. 1 f), conﬁrm- 
+ing the structural disorder. This distinct transition from ordered 
+nanorods to irregular nanoparticles clearly demonstrates that the 
+incorporation of Lu effectively suppresses the directional growth 
+and crystallization process of IrO2 , promoting the formation of 
+amorphous phases. Energy-dispersive X-ray (EDX) spectrum analy- 
+sis conﬁrms the presence and uniform distribution of Ir, Lu, and O 
+elements throughout the Lu-IrOx with the Lu/Ir molar ratio of 4 % 
+( Figs. 1 g-j and Fig. S3 in Supporting information). These TEM ob- 
+servations are highly consistent with the reduced crystallinity re- 
+vealed by XRD patterns and Raman spectra, collectively conﬁrming 
+the signiﬁcant amorphization effect triggered by Lu doping, which 
+contributes to a higher density of active sites and enhanced elec- 
+trocatalytic performance. 
+X-ray photoelectron spectroscopy (XPS) was conducted to gain 
+insight into the electronic structure and chemical states of the cat- 
+alysts. The XPS survey spectrum of Lu-IrOx conﬁrms the presence 
+of Lu, which is absent in B-IrO2 , thereby further validating the 
+successful doping (Fig. S4 in Supporting information). The high- 
+resolution Ir 4f spectra of Lu-IrOx can be deconvoluted into two 
+sets of doublets, attributed to the peaks of Ir4 + and Ir3 + oxidation 
+states, respectively, along with two satellite peaks ( Fig. 2 a) [ 23 , 24 ]. 
+In contrast, B-IrO2 presents only the ﬁtted peaks corresponding to 
+Ir4 + species and a satellite peak. The content of Ir3 + in Lu-IrOx 
+reaches up to 57.65 % ( Fig. 2 b), signiﬁcantly higher than that in 
+B-IrO2 , which can be ascribed to the amorphization induced by 
+Lu doping. Previous studies suggest that Ir3 + species can weaken 
+the adsorption of OER intermediates on Ir reactive sites [ 25 , 26 ]. 
+Therefore, the elevated concentration of Ir3 + species in Lu-IrOx is 
+conducive to facilitating the OER kinetics, contributing to its en- 
+hanced catalytic activity. Compared with the undoped B-IrO2 , the 
+binding energy of Ir 4f spectrum in Lu-IrOx was found to be nega- 
+tively shifted by 0.38 eV, indicating a strong electronic interaction 
+between Ir and Lu [ 27 ]. As shown in Fig. 2 c, the O 1s spectra of 
+both samples were ﬁtted with three distinct components: The lat- 
+tice oxygen at 529.9 eV, the oxygen vacancy at 531.3 eV, and the 
+oxygen in adsorbed water species at 533.4 eV [ 28 , 29 ]. Based on 
+the peak areas from the ﬁtting, the relative concentration of oxy- 
+gen vacancies in Lu-IrOx is calculated to be 68.15 %, which substan- 
+tially exceeds the value of 31.64 % observed in B-IrO2 . This increase 
+is consistent with the reduced Ir valence state and is reported to 
+be favorable for enhancing OER activity [ 30 ]. 
+The X-ray absorption near edge structure (XANES) and extended 
+X-ray absorption ﬁne structure (EXAFS) at the Ir L3 edge were per- 
+formed to further evaluate the oxidation state and local coordi- 
+nation environment of Ir sites. Fig. 2 d compared the Ir L3 edge 
+XANES spectra of Lu-IrOx , B-IrO2 , and an Ir foil. It can be seen that 
+the white line peak intensity of Lu-IrOx is noticeably lower than 
+that of B-IrO2 , indicating a lower average Ir oxidation state in the 
+former, which aligns with the XPS results. The valence states of 
+Ir in Lu-IrOx was estimated to be + 3.16 based on the integrated 
+area of white line peak ( Fig. 2 e and Fig. S5 in Supporting infor- 
+mation) [ 31 ]. The lowered average Ir oxidation state in Lu–IrOx is 
+crucial for enhancing the OER activity. As widely reported, a mod- 
+erate decrease in the Ir valence state can weaken the adsorption 
+strength of oxygenated intermediates on Ir sites, thereby optimiz- 
+ing the overall energetics of the OER pathway [ 17 , 22 ]. Moreover, 
+the increased proportion of Ir3 + is closely correlated with the for- 
+mation of oxygen vacancies, which not only provide additional ac- 
+tive sites but also facilitate proton–coupled electron transfer dur- 
+ing the reaction [ 32 ]. Furthermore, the EXAFS spectra of Ir L3 edge 
+were obtained by Fourier transformation to probe the local atomic 
+3
+
+--- page 4 ---
+H. Ren, X. Yuan, X. Wang et al. Chinese Chemical Letters 38 (2027) 1 12571
+Fig. 3. Acidic OER performance characterization of catalysts. (a) LSV curves with iR compensation, (b) overpotentials at 10 and 100 mA/cm2 , (c) calculated mass activities 
+(@1.5 VRHE ), (d) EIS Nyquist plots, (e) Tafel slopes, (f) Cdl plots, (g) chronopotentiometry curves at a constant current density of 200 mA/cm2 , and (h) radar diagram of some 
+major OER performance metrics of Lu-IrOx , B-IrO2 , and C-IrO2 . 
+structure of Ir. The spectra in Fig. 2 f are plotted without phase cor- 
+rection. Both Lu-IrOx and B-IrO2 show similar spectral shapes with 
+a dominant peak at the radial distance of approximately 1.62 ˚A, 
+which corresponds to the ﬁrst Ir-O scattering path in the [IrO6 ] 
+octahedron unit [ 33 ]. It is noteworthy that the intensity of this 
+peak is slightly weaker for Lu-IrOx , suggesting a lower coordination 
+number. Further EXAFS ﬁtting results conﬁrm that the Ir-O coordi- 
+nation number in Lu-IrOx is 5.5, lower than the value of 6.0 ob- 
+served for B-IrO2 (Table S1 in Supporting information), indicating 
+that Lu doping effectively modulates the local coordination struc- 
+ture of Ir. Finally, the Ir L3 edge wavelet transform of Lu-IrOx , B- 
+IrO2 , and an Ir foil was performed to further support the Ir-O co- 
+ordination changes in Lu-IrOx ( Figs. 3 g-i). Collectively, these XAS 
+results demonstrate that Lu-IrOx possesses a lower Ir oxidation 
+state and a more defective local coordination environment, which 
+contribute synergistically to the enhanced electrocatalytic perfor- 
+mance. 
+The signiﬁcance of the Lu doping on the OER performance was 
+veriﬁed by conducting electrochemical measurements using a typ- 
+ical three-electrode system in 0.5 mol/L H2 SO4 solution. The B-IrO2 
+and commercially available IrO2 (labeled as C-IrO2 ) samples were 
+used as references to illustrate the advantages of Lu-IrOx catalyst in 
+the OER process. As presented in Fig. 3 a, the linear sweep voltam- 
+metry (LSV) polarization curves reveal that the Lu-IrOx catalyst af- 
+fords signiﬁcantly enhanced OER activity (228 mV overpotential for 
+10 mA/cm2 current density) compared to B-IrO2 and commercial 
+C-IrO2 . Fig. 3 b presents the speciﬁc overpotential values of all cat- 
+alysts measured at different current densities, allowing for a sys- 
+tematic performance comparison. At 100 mA/cm2 , Lu-IrOx achieves 
+an overpotential of 288 mV, outperforming B-IrO2 and C-IrO2 by 
+70 and 180 mV, respectively. This pronounced enhancement un- 
+derscores the critical role of Lu doping in boosting the OER ac- 
+tivity of IrO2 . Tafel plots ( Fig. 3 c) show that the Lu-IrOx displays 
+a reduced Tafel slope of 50.73 mV/dec compared with both B-IrO2 
+(61.16 mV/dec) and C-IrO2 (79.12 mV/dec), which indicates faster 
+OER reaction kinetics. Meanwhile, the electrochemical impedance 
+spectroscopy (EIS) was also employed to investigate the charge 
+transfer kinetics at the electrode/electrolyte reaction interface. The 
+obtained EIS results were ﬁtted based on the equivalent circuit 
+( Fig. 3 d). The Lu-IrOx demonstrates the smallest resistance ( Rct ), 
+indicating the fastest charge transfer rate among the samples. 
+Moreover, Lu doping has a meaningful impact on the intrin- 
+sic activity of catalyst. The mass activity (MA) of Lu-IrOx was cal- 
+culated to be 225.68 mA/mgIr , which is approximately 15 and 
+27 times of undoped B-IrO2 and commercial C-IrO2 , respectively 
+( Fig. 3 e). The electrochemical surface area (ECSA) is estimated us- 
+ing the double-layer capacitance ( Cdl ) obtained through the simple 
+cyclic voltammetry under various scanning rates (Fig. S6 in Sup- 
+porting information). The Cdl of Lu-IrOx is 98.42 mF/cm2 , which 
+is much larger than those of B-IrO2 (34.46 mF/cm2 ) and C-IrO2 
+(19.77 mF/cm2 ), indicating a larger ECSA and enhanced electrocat- 
+alytic performance ( Fig. 3 f). Compared with B-IrO2 and C-IrO2 , the 
+signiﬁcantly higher values of MA and ECSA for Lu-IrOx catalyst 
+fully indicate its highest intrinsic activity, which can be attributed 
+to the maximized number of accessible Ir active sites by the amor- 
+phization of IrO2 nanoparticles. 
+Beyond activity, stability constitutes another critical metric for 
+assessing catalyst performance. The operational durability of the 
+as-synthesized Lu-IrOx , alongside undoped B-IrO2 and commercial 
+C-IrO2 , was examined under a constant applied current density 
+by monitoring the potential evolution over time. Lu-IrOx demon- 
+strates excellent catalytic stability, maintaining high performance 
+at a high current density of 200 mA/cm2 for 90 h without signiﬁ- 
+cant degradation ( Fig. 3 g). This performance is notably superior to 
+4
+
+--- page 5 ---
+H. Ren, X. Yuan, X. Wang et al. Chinese Chemical Letters 38 (2027) 1 12571
+Fig. 4. PEMWE cell performance. (a) Cross-sectional SEM image of MEA. (b) Polar- 
+ization curves of the PEMWE devices with Lu-IrOx and C-IrO2 as anode catalysts at 
+60 °C. (c) Chronopotentiometry curve of the Lu-IrOx -based PEMWE operated at 1.0 
+A/cm2 . 
+that of B-IrO2 and C-IrO2 , which experience a rapid activity decay 
+at 200 mA/cm2 only for 5 and 3 h, respectively. To further investi- 
+gate the structural stability of Lu-IrOx under acidic OER conditions, 
+we performed TEM characterization on the post-stability-test sam- 
+ples. As shown in Fig. S7 (Supporting information), Lu-IrOx largely 
+retained its original morphology without signiﬁcant structural col- 
+lapse or aggregation, indicating superior structural integrity in the 
+harsh electrochemical environment. Further EDX elemental analy- 
+sis revealed that the Lu/Ir molar ratio decreased to approximately 
+3.5 %, suggesting slight dissolution of Lu during the reaction. It is 
+noteworthy that Lu doping plays a critical role in optimizing the 
+stability of Lu-IrOx , which is responsible for the sustained cat- 
+alytic performance despite slight Lu dissolution. First, the strong 
+electronic interaction between Lu and Ir reinforces the Ir-O bonds 
+and stabilizes neighboring Ir sites, thereby effectively suppressing 
+the dissolution of Ir during electrocatalysis [ 34 ]. Second, Lu dop- 
+ing promotes the formation of a hybrid amorphous/crystalline ar- 
+chitecture, in which the crystalline IrO2 nanorods serve as a ro- 
+bust structural scaffold to prevent catalyst aggregation and col- 
+lapse over extended operation. Even with minor Lu loss, this well–
+established hybrid framework remains largely intact, ensuring con- 
+tinuous exposure of active sites and sustained catalytic activity. A 
+comprehensive comparison of critical OER performance metrics in 
+Fig. 3 h (overpotential@10 mA/cm2 , Tafel slope, mass activity, ECSA, 
+and stability) leaves no doubt regarding the superior and balanced 
+performance of Lu-IrOx compared to both B-IrO2 and C-IrO2 . The 
+OER performance of Lu-IrOx benchmarks favorably against other 
+Ir-based catalysts reported in recent literatures (Fig. S8 and Table 
+S2 in Supporting information), highlighting its competitive activity. 
+This integrated excellence underscores the great potential of Lu- 
+IrOx for practical PEMWE applications. 
+Given the remarkable activity and stability of Lu-IrOx in the 
+three-electrode system, a PEMWE was assembled to validate its 
+potential for practical application. The membrane electrode assem- 
+bly (MEA) was fabricated by spraying commercial Pt/C as the cath- 
+ode catalyst and Lu-IrOx as the anode catalyst onto opposite sides 
+of a Naﬁon 115 membrane. For comparison, an MEA using commer- 
+cial C-IrO2 as the anode catalyst was also prepared under identi- 
+cal conditions. The cross-sectional SEM image of the MEA ( Fig. 4 a) 
+presents uniform catalyst layers on both sides of the membrane, 
+with Pt/C and Lu-IrOx agglomerates exhibiting thicknesses of ap- 
+proximately 8 and 5 μm, respectively. The PEMWE cell was then 
+assembled by integrating the MEA with two titanium felts as the 
+gas diffusion layer under suitable pressure. 
+The polarization curves of the PEMWE cells, measured at 60 °C 
+with ultrapure water feed, are presented in Fig. 4 b. Notably, the Lu- 
+IrOx -based PEMWE exhibits a cell voltage of only 1.72 V to achieve 
+a current density of 1 A/cm2 , which is 90 mV lower than that 
+of the C-IrO2 -based counterpart under the same operating condi- 
+tions. This result clearly demonstrates the performance advantage 
+of Lu-IrOx under realistic electrolysis conditions. Furthermore, for 
+practical applications, the operational stability of a catalyst is often 
+as critical as its initial activity. The long-term stability of the Lu- 
+IrOx -based PEMWE cell was therefore evaluated by chronopoten- 
+tiometry at a constant current density of 1 A/cm2 . Impressively, as 
+shown in Fig. 4 c, no signiﬁcant performance degradation was ob- 
+served over a continuous 300 h test, underscoring its exceptional 
+catalytic durability in an operating PEMWE device. These results 
+highlight the strong potential of Lu-IrOx for practical and sustain- 
+able hydrogen production. 
+In summary, we successfully synthesized a Lu-IrOx catalyst via 
+a high-temperature thermal shock strategy combined with the 
+Adams fusion. Systematic characterizations revealed that Lu dop- 
+ing effectively induced the partial amorphization of IrO2 , forming 
+a hybrid structure comprising amorphous nanoparticles and crys- 
+talline nanorods. This structural modiﬁcation optimizes the elec- 
+tronic properties of Ir, promotes formation of oxygen vacancy and 
+Ir3 + species, and enhances the suﬃcient exposure of the number 
+of active sites. Consequently, Lu-IrOx exhibits outstanding OER per- 
+formance in acidic media, achieving a low overpotential of 228 mV 
+at 10 mA/cm2 and remarkable stability over 90 h at 200 mA/cm2 
+current density. When integrated into a PEMWE cell, it achieves 
+1 A/cm2 at a cell voltage of 1.72 V and maintains stable operation 
+for 300 h, demonstrating its great potential for practical PEMWE- 
+based hydrogen production. This work presents a viable strategy 
+for engineering high-performance Ir-based catalysts for acidic OER. 
+CRediT authorship contribution statement 
+Hangxing Ren: Writing – original draft, Methodology, Data cu- 
+ration. Xianming Yuan: Writing –r e v i e w & editing, Project admin- 
+istration. Xueze Wang: Resources, Conceptualization. Yinghua Gu: 
+Formal analysis, Data curation. Donghui Feng: Resources, Method- 
+ology. Yuguang Zhang: Project administration, Formal analysis. 
+Xuan Yang: Formal analysis, Data curation. Chenfei Xu: Methodol- 
+ogy, Formal analysis. Xiaoyang Wang: Writing –r e v i e w & editing, 
+Supervision. Wenjiang Ding: Supervision, Resources, Conceptual- 
+ization. 
+Declaration of competing interest 
+The authors declare that they have no known competing ﬁnan- 
+cial interests or personal relationships that could have appeared to 
+inﬂuence the work reported in this paper. 
+Acknowledgment 
+This work was supported by the Handan Municipal Science and 
+Technology Research and Development Program (No. 2211211090 ). 
+Supplementary materials 
+Supplementary material associated with this article can be 
+found, in the online version, at doi:10.1016/j.cclet.2026.112571 . 
+5
+
+--- page 6 ---
+H. Ren, X. Yuan, X. Wang et al. Chinese Chemical Letters 38 (2027) 1 12571
+References 
+[1] L. An, C. Wei, M. Lu, et al., Adv. Mater. 33 (2021) 2006328 . 
+[2] Z.Y. Wu, F.Y. Chen, B. Li, et al., Nat. Mater. 22 (2023) 100–108 . 
+[3] R.T. Liu, Z.L. Xu, F.M. Li, et al., Chem. Soc. Rev. 52 (2023) 5652 . 
+[4] Y. Zhang, T. Liu, J. Yu, et al., Chin. Chem. Lett. 36 (2025) 110275 . 
+[5] Y. Du, J. Liu, J. Chen, et al., Adv. Energy Mater. 15 (2025) 2404113 . 
+[6] Q. Wu, R. Zhou, Z. Yao, et al., Chin. Chem. Lett. 35 (2024) 109416 . 
+[7] L. Chong, J. Wen, E. Song, et al., Adv. Energy Mater. 13 (2023) 2302306 . 
+[8] J. Xu, H. Jin, Teng Lu, et al., Sci. Adv. 9 (2023) 1718 . 
+[9] J. Ge, X. Wang, H. Tian, et al., Chin. Chem. Lett. 36 (2025) 109906 . 
+[10] H. Wang, X. Li, G. Zhang, et al., Small 21 (2025) 2410407 . 
+[11] P. Zhang, S. Hong, N. Song, et al., Chin. Chem. Lett. 35 (2024) 109073 . 
+[12] X. Chu, L. Wang, J. Li, et al., Chin. Chem. Lett. 35 (2024) 109105 . 
+[13] X. Chen, W. Li, N. Song, et al., Chem. Eng. J. 440 (2022) 135851 . 
+[14] X. Li, J. Wang, H. Xue, et al., Adv. Funct. Mater. 35 (2025) 2503360 . 
+[15] W. Sun, Y. Song, X.Q. Gong, et al., Chem. Sci. 6 (2015) 4993 . 
+[16] H. Gao, C. Song, R. Chen, et al., Chem. Eng. Sci. 302 (2025) 120912 . 
+[17] Z. Lu, W. Zhang, C. Zhu, et al., Angew. Chem. Int. Ed. 64 (2025) e202418456 . 
+[18] B. Zhou, X. Liu, L. Li, et al., Chem. Eng. J. 521 (2025) 166886 . 
+[19] D.V. Lam, V.T. Nguyen, E. Roh, et al., Part. Part. Syst. Charact. 38 (2021) 
+2100119 . 
+[20] X. Wang, Z. Luo, B. Cui, et al., Nano Res. 18 (2025) 94907056 . 
+[21] C. Ma, W. Sun, W.Q. Zaman, et al., ACS Appl. Mater. Interfaces 12 (2020) 
+34980–34989 . 
+[22] J. Gao, C.Q. Xu, S.F. Hung, et al., J. Am. Chem. Soc. 141 (2019) 3014–3023 . 
+[23] Z. Dong, C. Zhou, W. Chen, et al., Adv. Funct. Mater. 34 (2024) 2400809 . 
+[24] J. Cheng, J. Yang, S. Kitano, et al., ACS Catal. 9 (2019) 6974–6986 . 
+[25] Y. Wang, Y. Qin, R. Wen, et al., Small 20 (2024) 2401964 . 
+[26] F. Hu, P. Huang, X. Feng, et al., Mater. Horiz. 12 (2025) 630 . 
+[27] J. Ke, W. Zhu, Y. Ji, et al., Angew. Chem. Int. Ed. 64 (2025) e202422740 . 
+[28] L. Wang, X. Han, B. Xiong, et al., Chin. Chem. Lett. 36 (2025) 111437 . 
+[29] X. Wang, Z. Fu, Z. Luo, et al., Chinese J. Catal. 74 (2025) 425–437 . 
+[30] W. Zhu, M. Ma, D. Gao, et al., Angew. Chem. Int. Ed. 64 (2025) e202423353 . 
+[31] Q. Wang, C.Q. Xu, W. Liu, et al., Nat. Commun. 11 (2020) 4246 . 
+[32] X. Zou, P. Guo, Y. Zhang, F. Gao, P. Xu, Chin. Chem. Lett. 37 (2026) 111659 . 
+[33] C. Yang, Y. Zhu, F. Zhang, et al., Adv. Mater. 37 (2025) 2507560 . 
+[34] M. Liu, X. Zhong, X. Chen, et al., Adv. Mater. 37 (2025) 2501179 . 
+6

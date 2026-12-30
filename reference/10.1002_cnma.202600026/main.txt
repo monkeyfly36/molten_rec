@@ -1,0 +1,1043 @@
+
+--- page 1 ---
+ChemNanoMat 
+RESEARCH ARTICLE 
+IrO2 Supported on TiC and Ti2AlC for Improved Oxygen 
+Evolution Reaction Performances for Proton Exchange 
+Membrane Water Electrolyzer 
+Simoné Karels | Franschke Anrid Soudens | Deep  Lata Singh | Vladimir Linkov | Sivakumar Pasupathi 
+Chemical Science Department, University of the Western Cape, HySA Systems, Cape Town, South Africa 
+Correspondence: Simoné Karels (3651381@myuwc.ac.za) 
+Received: 4 February 2026 | Accepted: 17 February 2026 
+Keywords: catalysis | iridium | oxygen evolution reaction | titanium aluminium carbide | titanium carbide 
+ABSTRACT 
+Generating a cost-effective precious-metal catalyst is essential for achieving low-cost, large-scale green hydrogen production. 
+Since the majority of the overpotential in the proton exchange membrane water electrolyzer arises during the oxygen evolution 
+reaction (OER), the remarkable performance of the IrO2 makes it an ideal anodic catalyst. Herein, a simple, straightforward 
+method was used to prepare an IrO2-loaded transition-metal carbide-supported catalyst. The IrO2 nanoparticles were loaded 
+on TiC (IrxTC1-x) and Ti2AlC (IrxTAC1-x) at 20 to 80 wt% IrO2 loadings, using the modified Adams fusion method. A diameter 
+of 2 nm was obtained to exhibit improved OER performance in 0.5 M H2SO4 compared with commercial IrO2. The catalysts 
+showed a uniform distribution of IrO2 nanoparticles on the supports. Overpotentials of 260 and 250 mV were obtained 
+for Ir80TC20 and Ir80TAC20 at 10 mA cm−2. The prepared Ir80TC20 and Ir80TAC20 showed good OER activity, delivering 
+−2 −210 mA cm at 1.47 and 1.46 V versus RHE, respectively. The catalysts exhibited OER stability at 10 mA cm for 73 and 
+58 h, respectively, for Ir80TC20 and Ir80TAC20. The precursor solution proved significant recyclability, and the study demonstrated 
+a new approach to rapidly design low-cost, high-performance anodic catalysts for overall OER performance. 
+1 | Introduction 
+Hydrogen (H2) as an energy carrier is a promising solution to the 
+clean energy transition with the aid of water electrolysis (WE), 
+2H2O (l) → 2H2 (g) + O2 (g), along with a renewable energy 
+supply in the form of sunlight and wind [1, 2]. H2 can act as 
+an energy carrier for electrical generation during the unavailabil-
+ity of renewable energy [3, 4]. However, for meaningful H2 gen-
+eration, a potential of 1.45 V versus RHE (V) or higher is required 
+in the proton exchange membrane water electrolyzer (PEMWE). 
+During the process, a catalyst is used to lower the applied over-
+potential to conduct the anodic oxygen evolution reaction (OER) 
+[5]. Therefore, improvement in the OER catalyst will gain 
+the most efficiency [6]. Today, the H2 production cost is 
+3.7 Euro/Kg and may reduce to 2 Euro/Kg by 2040 [7]. 
+The WE’s harsh acidic conditions require expensive and scarce 
+platinum group metals (PGM) as catalysts for the production of 
+H2 [8]. PGMs are one of the rarest elements in the periodic table, 
+and about 80% of the world’s PGM resources are found in South 
+Africa [9]. Iridium oxide (IrO2) is the highest-performing catalyst, 
+exhibiting increased activity and stability in acidic conditions 
+[6, 10]. However, the high cost associated with PGM has led 
+researchers to investigate alternative strategies to lower the cat-
+alyst costs. One technique to reduce the loading of the proton 
+exchange membrane (PEM) is to support the PGM with less 
+expensive, more abundant materials. The supported material 
+may enhance the catalytic performance through its elemental 
+active surface area [10] while increasing the scattering of the 
+active catalytic material [11]. 
+This is an open access article under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs License, which permits use and distribution in any 
+medium, provided the original work is properly cited, the use is non-commercial and no modifications or adaptations are made. 
+© 2026 The Author(s). ChemNanoMat published by Wiley-VCH GmbH. 
+ChemNanoMat, 2026; 12:e202600026 1o f1 3 
+https://doi.org/10.1002/cnma.202600026 
+
+
+--- page 2 ---
+Many transition metal carbides (TMC) can retain structure and anodic 
+oxidation under acidic OER testing, unlike those found for carbon-
+based supports [12, 13]. IrO2 supported on TMC can decrease the cata-
+lyst skeletal density, allowing the layer quality to be more easily con-
+trolled since the layers are thicker. TMC possesses unique physical 
+properties that can be utilized in different fundamental studies and 
+technical applications [14–16]. TMCs have increased electronic con-
+ductivity, are poison-resistant, highly mechanically stable, and are 
+durable in acidic media [17]. Extensive research has been conducted 
+on carbide application [17], both as a catalyst [11, 18] and catalyst sup-
+port [17, 19]. Carbides as catalyst support offer a great cost reduction by 
+decreasing the PGM loading [16,17,20]. Different approaches are used 
+to integrate the iridium (Ir) and the support. This includes doping the 
+catalyst with the supported material [16], which will be the approach 
+used in the study. 
+Ma et al. [21] deposited Ir on nanosized TiC (TC) support. The Ir/TC 
+catalyst for OER was prepared using chemical deposition and reduc-
+tion, followed by ultrasonic dispersion, and tested in an alkaline 
+medium. The Ir/TC catalyst shows improved catalytic activity com-
+pared to unsupported Ir. Kus et al. synthesized an Ir film on a TC-based 
+substrate using magnetron sputtering [22]. Various parameters were 
+controlled, including the ionomer content of the TC support, the total 
+TC support loading on the PEM, and the Ir catalyst loading on the TC 
+support. Remarkable PEMWE performances were achieved with 
+35 nm of Ir at 1.74 V and 1 A cm−2, using TC as the support material. 
+Elezovic et al. deposited two types of IrO2 films on the Ti2AlC (TAC) 
+support: The anodic electrodeposited IrO2 film and the IrO2 film syn-
+thesized using the cyclic thin-layer electrodeposited method [23]. The 
+OER was studied for both IrO2 films, with both decreasing due to IrO2 
+dissolution at the OER potentials. However, the IrO2 films show insuf-
+ficient stability. Kutyla et al. studied the HER performance of electro-
+deposited Ru–CO alloy on TAC samples in both alkaline and acidic 
+solutions [24]. The Ru-Co@TAC sample outperformed many of the 
+Ru–Co samples of the HER catalyst. 
+TC and TAC are known to have favorable features as supports for 
+OER in acidic media. Typically, the TMC production utilizes reac-
+tive gases and high temperatures, up to 950°C [14]. This may hinder 
+the commercialization of the TMC-supported catalyst due to chal-
+lenges with the material’s scalability during preparation. Chagas 
+et al. demonstrated a different approach to the synthesis of metal 
+carbonitride by heat treating the precursor at 150°C for 12 h, then 
+under helium conditions, further treated at 400°C for 4 h and finally 
+heating the sample for 2 h in helium at 450°C–900°C [25]. 
+Complementing these advances in support materials, IrO2 shows 
+good stability, with minimal Ir dissolution even in harsh oxidizing 
+environments. When integrated with conductive and stable TMC 
+supports, the IrO2 performance can be enhanced, thereby advanc-
+ing efficient and cost-effective H2 production [26]. 
+In this study,  the modified  Adams fusion method,  a convenient  
+approach,  is used to synthesize  nanostructured  IrO2 supported  
+on TMC for the OER. The investigation  aims to prepare  high-
+p e r f o r m i n g c a t a l y s t su s i n gas y nthesis  technique  that avoids  
+harsh conditions.  It involves  varying the precursor-to-support  
+ratio and comparing  the performance  with that of the commer -
+cially  available  IrO2 catalyst.  The IrxTC1-x and IrxTAC1-x 
+(x = 0.2–0.8) catalysts  were physically  characterized,  and their 
+OER performances  were investigated  ex situ. The TMC supports  
+for IrO2 were tested  in 0.5 M H2SO4.I m p r o v e dO E R p e r f o r m a n-
+ces were observed  for IrO2 on the TMCs due to the incorporation  
+of supports  and their improved  distribution  as anode catalysts.  
+2 | Results and Discussion 
+The crystalline and compositional properties of the catalyst are studied 
+by X-ray diffraction (XRD) analysis. In Figure 1,t h e I rxTC1-x and 
+IrxTAC1-x catalyst peaks were assigned using the JCPDS standard files 
+of IrO2 (JCPDS card no. 15-0870) [27], TC (JCPDS card no. 65-8808) 
+[28], and TAC (JCPDS card no. 29-0095) [29]. The XRD patterns show 
+the characteristic diffraction peak at 34°, attributing to the IrO2(101) 
+facet for both IrO2 supported on TC and TAC. In Figure 1a,t h e I r O2 on 
+the TC support is in the tetragonal phase, with a trend pattern consis-
+tent with the findings of Ma et al. [21, 30]T h e T C s u p p o r t h a s a  
+face-centered cubic structure with characteristic peaks at 36°, 42°, 
+60°, 72°, and 76° corresponding to the TC(101), TC(200), TC(220), 
+TC(311), and TC(222) facets, respectively. In Figure 1b, the rutile 
+IrO2, indicated by the IrO2(110) facet at 28°, supported by TAC, 
+shows diffraction patterns similar to those seen by Siracusano et al. 
+[31] The TAC support has a hexagonal structure with sharp peaks 
+at 39°, 53°, 61°, 72°, and 74° that matches with the TAC(103), 
+TAC(107), TAC(109), TAC(113), and TAC(114) facets, respectively. 
+FIGURE 1 | XRD analysis of (a) IrxTC1-x and (b) IrxTAC1-x compared with commercial IrO2. 
+2o f1 3 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 3 ---
+0.9λ t = (1)β cos θ 
+The XRD patterns correspond to various IrO2 loadings on the 
+TMC supports. The characteristic peaks broaden with increasing 
+IrO2 loading, indicating smaller crystallite sizes. The average 
+crystallite size of IrO2 on the TMC supports was determined from 
+the IrO2 characteristic diffraction peak using the Debye-Scherrer 
+equation, in Equation (1)[ 32]. 
+where t is the crystallite size, λ is the x-ray wavelength, β is the 
+full width, and θ is the peak position. In Table 1, the 80 wt% IrO2 
+loading shows a decrease in crystallite size, with Ir80TC20 and 
+TABLE 1 | Particle sizes of IrxTC1-x and IrxTAC1-x compared to 
+commercial IrO2. 
+XRD 
+crystallite/ 
+particle 
+sizes, nm 
+TEM particle 
+sizes, nm 
+— 
+Sample 
+name 
+BET surface 
+area, m2/g 
+Ir20TC80 5.11 47.13 
+Ir40TC60 2.18 4.22 109.05 
+Ir60TC40 2.11 2.53 154.37 
+Ir80TC20 2.0 2.51 
+— 
+204.39 
+Ir20TAC80 3.86 36.79 
+Ir40TAC60 3.73 3.52 80.29 
+Ir60TAC40 2.68 3.36 273.91 
+Ir80TAC20 2.31 3.11 368.07 
+Commercial 14.19 12.31 25.11 
+IrO2 
+Ir80TAC20 having crystallite sizes of about 2 and 3 nm, respec-
+tively. Increased crystal defects are formed with smaller crystal-
+lite sizes, which ultimately increases the active surface area 
+whilst decreasing the catalyst overpotential [21]. Commercial 
+IrO2 and catalysts with lower IrO2 loading have shown a steep 
+increase in crystallite size. The increased sizes may be due to 
+the formation of agglomerates, which are produced during the 
+synthesis process either from insufficient mixing of the precursor 
+and support or during the calcination step. The availability of 
+IrO2 nucleation sites for crystal production is also dependent 
+on the loading [32]. Increased IrO2 loading leads to more nucle-
+ation sites, while decreased loading results in fewer available 
+nucleation sites caused by a lower driving force for nucleation 
+development [33]. Additionally, at 34° the IrO2 and TAC support 
+peaks overlapped, which may be due to both materials having 
+diffraction peaks at very close 2θ angles. Similar XRD pattern fea-
+tures with characteristic lattice planes can be seen at 34° for 
+Karimi et al. [34] Crystalline IrO2 nanoparticles were successfully 
+synthesized on the TMC supports, and the peak broadening sug-
+gests that increased IrO2 loading favors increased dispersion on 
+the supports, ultimately affecting the catalyst OER performance. 
+High resolution scanning electron microscopy (HRSEM) imaging 
+was used to study the dispersion of IrO2 loading on the TC and 
+TAC supports at 2 μm magnification. In Figure 2a,b, the different 
+surface brightness indicates the even dispersion of the 80 wt% 
+IrO2 loading on the TMC supports, while an irregular sample 
+dispersion was observed by Ma et al. [21] In comparison, the 
+20–60 wt% IrO2 loading and commercial IrO2 are exhibited in 
+Figure S1. The HRSEM results correlate with the crystallographic 
+and bonding information from the XRD analysis, confirming the 
+phase composition and metal-support interactions of the IrO2-sup-
+ported catalysts. 
+The energy-dispersive X-ray (EDX) spectra confirm the elemental 
+composition and the successful integration of IrO2 on the TMC 
+FIGURE 2 | (a,b) HRSEM analysis and (c,d) EDX spectra of 80 wt% IrO2 loading on TMC supports. 
+ChemNanoMat, 2026 3o f1 3 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 4 ---
+supports. The Ir80TC20 catalyst in Figure 2c shows signals for Ir, 
+Ti, O, C, and Na. The Ir;Ti atomic ratio was measured at 61:9, 
+confirming the significant presence of Ir as compared with Ti. 
+This configuration is important since Ti enhances the catalyst’s 
+electronic conductivity while lowering the Ir loading without 
+compromising its activity [35, 36]. The Ir:O weight ratio is 
+roughly 3:1, slightly unconventional from the 1:2 stoichiometry 
+of IrO2, which may be due to either a decreased EDX sensitivity 
+to light elements or as a result of the catalyst’s presence in the 
+atmosphere [37]. The stoichiometry of TC is 1:1, indicating min-
+imal oxidation or degradation of the support during deposition. 
+Although NaCl is often used during synthesis or as part of pre-
+cursor salts, several studies show that residual chloride or salt 
+does not necessarily degrade OER performance. For example, 
+Jin et al. reported that RuO2-Cl with chloride residues had 
+improved stability and activity than chloride-free RuO2 under 
+acidic OER [38]. The Ir80TAC20 catalyst, as shown in Figure 2d, 
+exhibits an Ir:Ti:Al atomic ratio of 80:1:0.1, confirming the depo-
+sition of Ir on the TAC support, which aligns with the nominal 
+80 wt% loading target. A similar, unconventional observation is 
+seen for the Ir80TAC20 catalyst, with an Ir:O ratio of 8:1. The the-
+oretical atomic ratio of Ti:Al:C is 2:1:1, and the deviation may be 
+due to the sample’s geometry or EDX sensitivity limits. The low 
+Al concentration in the TAC support is below the instrument’s 
+detection limit ( 1 wt%), suggesting that its presence is in trace 
+amounts (<1%) and resulting from IrCl3 corrosion during the 
+synthesis step [39], which is insufficient to produce a visible 
+peak [37, 40]. The catalyst composition is compared with the 
+commercial IrO2 and summarized in Table 2. The 20–60 wt% 
+TABLE 2 | EDX data of IrxTC1-x and IrxTAC1-x compared with 
+commercial IrO2. 
+C, 
+wt% 
+O, 
+wt% 
+Ir, 
+wt% 
+Ti, 
+wt% 
+Al, 
+wt% 
+— 
+Sample name 
+Ir20TC80 8.95 35.93 5.06 46.66 
+Ir40TC60 10.37 33.73 13.77 38.72 — 
+Ir60TC40 9.40 25.55 25.54 36.68 — 
+Ir80TC20 8.01 18.32 61.74 9.30 — 
+Ir20TAC80 9.79 29.74 7.98 39.54 12.50 
+Ir40TAC60 5.64 17.63 40.65 28.07 6.62 
+Ir60TAC40 5.87 18.29 57.75 13.48 3.16 
+Ir80TAC20 6.95 10.54 80.08 1.04 0.08 
+Commercial IrO2 4.01 17.01 78.99 — — 
+IrO2 loadings and commercial IrO2 EDX spectra are shown in 
+Figure S2. 
+The high-resolution scanning transmission electron microscopy-
+Annular dark field (STEM-ADF) imaging was used to study the 
+dispersion of 80 wt% IrO2 loading on the TMC supports. The sur-
+face coverage and nanoscale features were captured using imag-
+ing at a 100 nm scale. In STEM-ADF, Z-contrast images are 
+generated by using the atomic number (Z) to determine the 
+image brightness. Furthermore, heavier elements like Ir (Z = 77) 
+appear noticeably brighter than C (Z = 6), O (Z = 8), Al (Z = 13), 
+and Ti (Z = 22), thereby distinguishing IrO2 from the TMC sup-
+ports. Figure 3 confirms the even dispersion of IrO2 across the 
+TMC supports, which appears as bright spots. This enhances 
+the active surface area and increases the strong metal–support 
+interaction, as compared with TiONx−3h-Ir [41], g-C3N4/TiO2-6/ 
+Pt [42], and CoFeLDH-Pt [43]. However, the IrO2-TMC compo-
+site’s binary structure causes blurring at support edges and 
+thicker sections due to changes in electron scattering and ADF 
+contrast [44]. The STEM-ADF analysis for lower IrO2 loadings 
+and commercial IrO2 is shown in Figure S3. 
+High-resolution transmission electron microscopy (HRTEM) at 
+5 nm resolution was used to study the morphology and sizes 
+of IrO2 supported on TMC. In Figure 4a, the HRTEM imaging 
+of Ir80TC20 catalyst revealed uniformly distributed spherical-
+shaped IrO2 nanoparticles. The particle size ranges between 
+2 and 5 nm and is summarized in Table 1. For Ir80TAC20,i n  
+Figure 4b, a combination of spherical and rod-shaped particles 
+is consistently dispersed. The spherical IrO2 nanoparticle sizes 
+are similar to those seen on the TC support, while the rod-like 
+particles have a width of 5 nm and lengths of 30–35 nm. The 
+varied particle shapes may be due to improved nucleation and 
+interfacial bonding generated by the TAC-support surface. The 
+increased particle surface area availability from the different cat-
+alyst shapes may further enhance the OER rate by increasing the 
+interaction between the reactant and catalyst sites [23, 30, 45]. 
+Selected-area electron diffraction (SAED) analysis was used to 
+study the phase composition and crystallinity of IrO2 on TMC 
+supports. Figure 4c shows the evenly distributed Ir80TC20 as dem-
+onstrated by the diffraction ring intensity and sharpness. In con-
+trast, the sharply distinct spots of Ir80TAC20 in Figure 4d suggest 
+its evenly distributed polycrystalline nanoparticles [30, 46, 47]. 
+The HRTEM images and SAED patterns of the lower IrO2 load-
+ing and commercial IrO2, shown in Figures S4 and S5, reveal par-
+ticle agglomeration, as noted in the XRD analysis. The 
+characteristics of both TMC-supported catalysts confirm the 
+effective dispersion of the crystalline IrO2 on the supports. 
+FIGURE 3 | STEM-ADF analysis at 100 nm magnification of (a) Ir80TC20 and (b) Ir80TAC20 catalysts. 
+4o f1 3 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 5 ---
+FIGURE 4 | (a,b) HRTEM analysis and (c,d) SAED analysis of 80 wt% IrO2 loading on TMC supports. 
+The nitrogen adsorption–desorption isotherm was used to esti-
+mate the specific surface area of the IrO2 catalyst on the TMC sup-
+ports at 77 K. The particle size-dependent area and charge-reduced 
+area are used to determine the brunauer-emmett-teller (BET) sur-
+face area as a function of average particle diameters. An increase 
+in BET surface area is observed with increasing IrO2 loading on 
+the support, as shown in Table 1. At increased loading, the IrO2 
+may scatter as ultrafine nanoparticles over the TMC support. This 
+increases the total outer surface area accessible for N2 adsorption, 
+which further increases the number of available active sites, sug-
+gesting the BET surface area dependence on the IrO2 loading [35]. 
+IrxTAC1-x showed better results than IrxTC1-x, with Ir80TAC20 hav-
+ing the highest BET surface area of 368 m2 g−1. The surface area of 
+IrO2 on TMC supports is higher than that of the commercial IrO2 
+[48]. Varying support (TiONx) surface areas, nanotube wall thick-
+nesses and lengths, and anodization time affected surface area 
+characterization [41]. The decreased surface area of catalysts with 
+lower loading and commercial IrO2 is due to agglomeration caused 
+by larger IrO2 particle sizes, as indicated by the XRD analysis. The 
+BET surface area difference between the commercial IrO2 and 
+IrO2 catalysts on the TMC-supported catalyst highlights the impor-
+tance of adding supports to achieve the desired OER catalysis. 
+The redox reactions of the catalysts on the glassy carbon (GC) 
+working electrode exhibit characteristic redox loops, resulting 
+in cyclic voltammograms (CV) in an acidic medium. The results 
+were obtained at a potential scan rate of 20 mV s−1 in a potential 
+window of 0–1.4 V. For IrxTC1-x in Figure 5a, the overall “duck-
+shaped” graphs may suggest multiple redox processes. At the ini-
+tial potential (0 V), a flat area is observed for IrxTC1-x, indicating 
+little to no faradaic electron transfer. The TC support is electro-
+chemically inert in the potential range, and a similar lower initial 
+current density of Ir supported on TC is observed in the study by 
+Ma et al. [21] During the anodic sweep, sharp peaks are observed 
+for the catalysts. The first peak shows the oxidation Ir(III)/Ir(IV) 
+redox couple between 0.75 and 1.0 V. A second peak, between 
+1.2 and 1.4 V, indicates the oxidation Ir(IV)/Ir(V) redox couple. 
+FIGURE 5 | Comparative CV analysis of (a) IrxTC1-x and (b) IrxTAC1-x compared to the commercial IrO2 in 0.5 M H2SO4 at 20 mV s−1. 
+ChemNanoMat, 2026 5o f1 3 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 6 ---
+For the cathodic sweep, the current changes polarity, and the 
+reverse scan is seen [23]. For IrxTAC1-x in Figure 5b, an addi-
+tional prepeak is observed at 0.35 V. The peak may be due to the 
+formal potential distribution, the coupled ion-electron transfer 
+mass transfer change in the catalyst layer in response to the pos-
+sible change, or the relation within the latter [49]. Furthermore, 
+the prepeak origin is unclear, and it usually forms when cycling 
+the pure Ir in an acidic medium, with some authors describing it 
+as the anion adsorption, while others assume it is the Ir oxidation 
+[23]. During the anodic scan, the first Ir oxidation is exhibited 
+between 0.75 and 0.95 V, while the second Ir oxidation is 
+observed between 1.0 and 1.1 V. A high degree of symmetry is 
+seen for the anodic and cathodic parts of the voltammograms, 
+indicating no influence of the adsorption processes [33]. 
+Between 0.5 and 1.0 V, an anodic peak for the commercial IrO2 
+can be seen, which may be due to a pre-oxidation step, a minor 
+faradaic reaction, or the oxidation of the adsorbed species. This 
+cannot be seen for the IrO2 on TMC supports, eliminating the 
+possibility of solvent oxidation or capacitive behavior [50]. The 
+anodic Ir oxidation peaks of the commercial IrO2 are observed 
+between 1.2 and 1.4 V, and between 0.3 and 0.5 V, respectively. 
+The results demonstrate the impact the TMC had on the catalyst’s 
+chemical state and the electronic structure. The redox couple val-
+ues are summarized in Table S1. 
+Linear sweep voltammetry (LSV) was used to investigate catalytic 
+OER activity, with measurements recorded at a scan rate of 
+2m V s−1 between 1.0 and 1.8 V, without iR compensation. 
+The catalyst’s OER activity performance with iR compensation 
+is shown in Figure S6. The catalysts’ OER onset potentials were 
+obtained from the curves (Figure 6a,b), where the required 
+energy for the H2O phase transition occurs, and the overpotential 
+was obtained at 10 mA cm−2 [51]. According to Table S2, the 
+onset potential decreases with increased IrO2 loading, with 
+Ir80TC20 and Ir80TAC20 determined to be 1.47 and 1.46 V, respec-
+tively. While the overpotential of the 80% IrO2 loadings is about 
+250 mV dec−1, highlighting the increased precursor-support 
+interaction, it improved the specific surface area of the catalysts 
+[52, 53]. From the XRD patterns, the smaller crystallites of the 
+80 wt% IrO2 loading improve the active surface area, which is 
+essential to decrease the catalyst’s overpotentials. The decreased 
+OER activity of 60 wt% and 40 wt% IrO2 loadings is hindered by 
+the drastically lower number of possible active sites [32]. 
+Generally, studies show that at higher potentials, metal carbides 
+are converted to metal oxides. Therefore, the lower values in cur-
+rent density in the LSV graph of Ir20TC80 at 1.7 V is due to the 
+formation of the TiO2 [54]. To further study the OER activity of 
+the IrO2 on TMC supports (in the kinetic region), the Tafel slopes 
+are obtained, as seen in Figure 6c,d. Based on Table S2, the Tafel 
+slope values decrease with increased IrO2 loading, with Ir80 
+TAC20 exhibiting the smallest Tafel slope, i.e., 47.5 mV dec−1. 
+Tafel slopes with smaller values are obtained from a more effi-
+cient applied voltage, whilst discharging a lower overpotential to 
+achieve the given current density, suggesting a lower resistance 
+and higher conductivity [12, 55, 56]. The supported catalysts’ 
+mass activities were obtained at 1.6 V. Ir80TAC20 had the highest 
+mass activity of 168.09 A g−1, compared with the commercial 
+IrO2, which has a mass activity of 15.56 A g−1, and are summa-
+rized in Table S2. Improved mass activities are seen for IrO2 
+supported on TMC, compared to IrO2 supported on TiO2, as dem-
+onstrated by Zargarian et al. [57]. 
+Electrochemical impedance spectroscopy (EIS) was performed 
+over a frequency range of 100 kHz to 0.1 Hz at the selected 
+DC potential with an AC amplitude of 5 mV. The Randles circuit 
+was used to fit the impedance spectra to extract the double-layer 
+capacitance, solution resistance, charge-transfer resistance (Rct), 
+and the diffusion-related Warburg elements. Figure 6e,f shows a 
+notably lower Rct for both 80 wt% IrO2 loading of 9.3 Ω. This 
+indicates a higher electrical conductivity, which facilitates fast 
+electron transfer and enhances water oxidation activity. The 
+catalyst’s electrical conductivity is mainly obtained from the IrO2 
+component since pure IrO2 is more conductive than the TMC 
+supports [58]. Therefore, a continuous electronic network forms 
+over TMC-supported catalysts with lower IrO2 loadings. Both the 
+20 wt% IrO2 loading emitted a Rct of 11.3 Ω and are summarized 
+in Table S3. 
+Chronoamperometry (CA) analysis was used to study the 
+catalyst’s stability, and a constant potential relevant to the OER 
+was applied for the initial performance evaluation. At the corre-
+sponding potentials (1.6–1.9 V), the current was recorded at 
+t = 1 s. In Figure 7a at the 20 wt% IrO2 loading, the Ir20TAC80 
+exhibited increased current with a change in potentials, while 
+Ir20TC80 had values below 20 mA cm−2. At 40 wt% and 60 wt% 
+IrO2 loading, both supported TMC catalysts exhibited improved 
+performances, as shown in Figure 7b,c. Similar improved OER 
+stability features can be seen for Ngo et al. when comparing 
+the optimized catalyst [59]. In Figure 7d, 80 wt% IrO2 catalysts 
+supported on TC and TAC exhibit similar performance with an 
+increased current as the potential increases. Pichaikaran et al. 
+suggested it might be due to the enhanced electrochemical reac-
+tion rate [60]. This reduces IrO2 detachment and agglomeration 
+during extended operations. Furthermore, optimal loading of 
+80 wt% IrO2 results in a significant balance between OER activity 
+and stability, as summarized in Table S4. The highest IrO2 load-
+ing delivers the best performance by providing more active sites 
+for OER, thereby enhancing reaction kinetics and improving 
+electrochemical activity. However, this improvement peaks at 
+an optimal loading threshold, beyond which performance may 
+decline due to limited catalyst connectivity and mass transport 
+issues [57, 61]. The improved performance at different potential 
+values makes IrO2 on TMC a promising candidate for OER 
+applications. 
+The chronopotentiometry (CP) was performed to assess the oper-
+ational stability of IrO2 on TMC supports under OER conditions. 
+A constant current of 10 mA cm−2 was applied while recording 
+the change in potential over time. In Figure 8, the 80 wt% IrO2 
+loading showed higher OER stability, as compared to the com-
+mercial IrO2. This is due to their greater electrochemical degrada-
+tion resistance, as indicated by the continuous and denser IrO2 
+network, and increasing available active sites for the OER [62]. 
+Ir80TC20 exhibits the highest stability of 73 h, while Ir80TAC20 
+was stable for 58 h, as summarized in Table S2. Recent reports 
+in the literature demonstrate comparable stability trends with 
+80 h for IrO2/MnO2 [63], and 72 h for IrOx/Titania nanotubes 
+[64]. The 20 wt% IrO2 loading showed lower OER stability, in 
+Figure S7, when compared with the commercial IrO2. The low 
+catalysts’ OER performances could be attributed to their lower 
+active surface areas, as confirmed by the BET surface area results 
+[65]. Puthiyapura et al. [32] suggest that the leading cause of the 
+notable performance and stability differences between the 80 wt% 
+IrO2 loading and lower IrO2 loadings is the variations in their 
+6o f1 3 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 7 ---
+FIGURE 6 | (a,b) Comparative LSV analysis at 2 mV s−1 without iR compensation, (c,d) Tafel slopes obtained from polarization curves, and (e,f ) EIS 
+analysis at a frequency range of 100 kHz to 0.1 Hz of IrO2 loading on TMC supports compared with commercial IrO2 in 0.5 M H2SO4. 
+physical properties, particularly their BET surface area, which is 
+adversely affected by IrO2 dispersion. The increased IrO2 loading 
+intensified the interaction between IrO2 and the TMC supports, 
+through the charge transfer at the interface, while stabilizing 
+the catalyst [13]. The results highlight the importance of precursor 
+optimization for delivering superior OER performance. 
+The improved performance of the catalyst with support is caused 
+by the significantly lower charge-transfer resistance and enhanced 
+electronic transport compared with commercial IrO2. This allows 
+for a more accessible catalytic surface and more efficient electron 
+transport [66, 67]. In the well-characterized Ir80TC20 and Ir80TAC20 
+systems, LSV analysis shows the overpotential at 10 mA cm−2 for 
+Ir80TAC20 is ~1.6 times that of commercial IrO2, while the Tafel 
+slope is ~2 times that of the commercial IrO2. At the same time, 
+the CP graphs indicate that the OER stability at 10 mA cm−2 for 
+Ir80TC20 is ~16-fold higher than for commercial IrO2.T h i sd e m o n-
+strates a significant improvement in active site utilization and 
+charge transfer, attributed to the conductive TMC support and 
+the finer dispersion of 2–5 nm Ir nanoparticles on TMC. TAC exhib-
+its metal-like electrical conductivity (bulk resistivity ~ 0.460 μΩ·m, 
+corresponding to ~ 2.2 × 106 S·m−1), with a continuous density of 
+states at the Fermi level dominated by Ti d-orbitals, which facili-
+tates effective electron conduction, rendering them potential sup-
+port materials for highly conductive, corrosion-resistant catalytic 
+interfaces [68, 69]. Commercial IrO2 typically demonstrates 
+decreased effective electronic conductivity in nanoparticulate form. 
+ChemNanoMat, 2026 7o f1 3 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 8 ---
+FIGURE 7 | Comparative CA analysis of IrO2 on TMC supports at loadings (a) 20:80, (b) 40:60, (c) 60:40, and (d) 80:20 compared with commercial 
+IrO2 in 0.5 M H2SO4. 
+FIGURE 8 | Comparative CP analysis of (a) Ir80TC20 and (b) Ir80TAC20 catalysts compared with commercial IrO2 in 0.5 M H2SO4 at 10 mA cm−2. 
+Supported configurations that incorporate conductive supports, 
+such as TMC, enhance the dispersion of Ir nanoparticles. These fac-
+tors collectively contribute to an increased OER current density and 
+reduced overpotentials compared to unsupported IrO2 catalysts 
+[12, 70]. 
+operation. Afte r prolonged polarization, the LSV curves revealed 
+minimal shifts in overpotential and onset potentials, suggesting 
+that the supported catalysts retained most of their intrinsic activity. 
+The increased IrO2 loading promotes stronger bimetallic interac-
+tion between IrO2 and the TMC supports. This interaction results 
+from charge transfer at the interface [13] and increases the intrin-
+sic activity of the active species [71]. The post-XRD diffraction 
+The post-LSV a nalysis of the 80 wt% IrO2 loadings, in Figure 9a,b, 
+provides significant insight into its OER stability during extensive 
+8o f1 3 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 9 ---
+FIGURE 9 | (a,b) Comparative post-LSV curves in 0.5 M H2SO4 at 2 mVs−1, and (c,d) post-XRD patterns of 80 wt% IrO2 loading on TC and TAC 
+supports, respectively. 
+pattern (Figure 9c)o f I r80TC20 shows features similar to those 
+reported by Kumar et al. [72] for the JCPDS standard file of 
+TiO2 (JCPDS card no. 21-1276) [73], indicating surface oxidation. 
+The peak broadening at 25° is also seen for Ir80TAC20, indicating 
+the presence of TiO2, while the crystalline IrO2 phase remains 
+intact at 34°. This shows the phase transformation, or particle sin-
+tering, during the applied electrochemical conditions [74]. 
+Post-stability HRSEM images in Figure S8a,b shows that the cata-
+lyst maintains strong structural integrity, with the overall mor-
+phology well conserved throughout electrochemical testing and 
+no visible particle agglomeration or separation from the support. 
+The particle sizes for Ir80TC20 and Ir80TAC20 were 3.28 nm and 
+4.66 nm, respectively. Similar results are observed for Ir/CNT@ 
+TiO2, with most of the Ir nanoparticles well preserved during 
+post-analysis [75]. Correspondingly, post-stability EDX spectra, 
+in Figure S8c, of the Ir80TC20 catalyst show that the Ir content 
+remains essentially unchanged after the OER operation, and the 
+absence of the Ti signal suggests IrO2 surface coverage and/or the 
+development of a thin oxidized layer. The IrTiO solid experienced 
+Ti leaching and atomic rearrangement through the OER, resulting 
+in the development of a porous and core-shell-like structure with 
+an IrO2-rich shell [76]. Similarly, for Ir80TAC20, the Ir atomic per-
+centage is well maintained, with an increase in O. TAC rapidly 
+develops a mixed Al2O3/TiO2 surface layer upon oxidation due 
+to Al’s favorable outward diffusion. This excellent passivation bar-
+rier prevents additional Ti/Al oxidation and dissolution. Thus, 
+reducing observable leaching during prolonged operation [77]. 
+Overall, the consistent Ir content in both catalysts indicates little 
+PGM dissolution and enhanced compositional stability through-
+out electrochemical testing. 
+3 | Conclusion 
+In this study, IrO2 supported on TMC was successfully synthesized 
+using the modified Adams fusion method for the anodic OER. The 
+effects of IrO2 loading on the TC and TAC supports were investi-
+gated to reduce the high cost associated with the PEMWE catalyst. 
+The physical and electrochemical characterization demonstrated 
+the impact of the supports on the catalyst’s dispersion, morphol-
+ogy, and OER performances. The effect of the supports on the IrO2 
+was closely related, whereas the different loadings on the supports 
+influenced the catalyst’s performance. At 80% IrO2 loading, the 
+IrO2 on TMC supports yielded improved performance compared 
+to the commercial benchmark IrO2. Specifically, IrxTC1-x had 
+improved OER stability, while IrxTAC1-x had the highest OER 
+activity. At 20% IrO2 loading, decreased performance was observed. 
+From the XRD analysis, the catalysts’ crystallite peaks broadened 
+with increased IrO2 loading. The Ir80TC20 nanoparticles were 
+spherical-shaped, while Ir80TAC20 contained a combination of 
+spherical and rod-shaped nanoparticles. The results demonstrate 
+that support selection is critical for catalyst design, as it reduces 
+the required catalyst loading and improves OER performance, ulti-
+mately lowering the high costs associated with PEMWE and other 
+important electrochemical technology systems. 
+ChemNanoMat, 2026 9o f1 3 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 10 ---
+4 | Methodology 
+4.1 | Materials 
+Titanium carbide powder (TiC, Merck, 99%), titanium aluminum 
+carbide powder (Ti2AlC, Merck, 99%), isopropyl alcohol ((CH3)2 
+CHOH, KIMIX, 99%), hexachloroiridic acid (H2IrCl6 ·6H2O, SA 
+Precious Metals, 99.9%), sodium nitrate (NaNO3, Merck, 99%), 
+deionized water (H2O, MilliQ), 5 wt% Nafion binder (DuPont, 
+99%), alumina polish (BAS Inc., 99%), and commercial iridium 
+oxide (IrO2, Alfa Aesar, 99%) were used in the study. All chem-
+icals were commercially purchased and used without additional 
+purification. 
+4.2 | Synthesis of Catalysts IrxTC1-x and IrxTAC1-x 
+The modified Adams fusion method was used to prepare the 
+IrxTC1-x and IrxTAC1-x catalysts with x = 0.2–0.8 (Scheme 1). The 
+calculated TC/TAC support quantity was well dispersed in 15 mL 
+of isopropanol (IPA) [78]. The H2IrCl6 ·6H2O precursor was dis-
+persed in 15 mL of IPA and added dropwise to the TMC support. 
+The TMC support and Ir precursor are not only soluble in water 
+but also in alcohols such as IPA, allowing their effective dissolu-
+tion in an alcoholic medium [79]. The mixture was stirred at 
+200 rpm for 3 h, and then 20 g NaNO3 was added and allowed 
+to mix overnight. The solution was then slowly evaporated on 
+a hot plate for 0.5 h at 80°C and further dried in the oven at 
+85°C for 15 min. Using a tubular furnace, the sample was cal-
+cined in an inert atmosphere (N2 gas) for 2 h at 350°C and 
+allowed to cool to room temperature. During filtration, approxi-
+mately 3 L of deionized (DI) water was used to remove NaCl 
+formed from the catalyst. The sample was then dried at 85°C for 
+2 h in an oven and stored for later use. The reactions that occur 
+during the experiment are shown in Equations (2) and 3 [80]: 
+H2IrCl6 + 6NaNO3 → 6NaCl + IrðNO3Þ4 + 2HNO3 (2) 
+IrðNO3Þ4 → 4NO2 + O2 + IrO2 (3) 
+4.3 | Working Electrode Preparation 
+For the electrochemical analyses, a Metrohm rotating disc elec-
+trode (RDE) setup was used, including a GC electrode with a 
+0.1963 cm2 area. Before use, the GC was cleaned with 0.05 μL 
+Alumina paste, polished, and dried. The catalyst ink was pre-
+pared by ultrasonically dispersing 16 mg of TMC-supported 
+IrO2 catalyst, 100 μL of 5 wt% Nafion solution, 410 μL of IPA, 
+and 1540 μL of DI water for 10–15 min. IPA exhibits lower polar-
+ity and surface tension than water, which enhances the catalyst 
+mixing and promotes faster ink drying. Its rapid evaporation 
+reduces agglomeration, resulting in a more uniform application 
+[81]. About 15 μL catalyst ink was dropped onto the GC electrode 
+using a micropipette and left to dry overnight in ambient condi-
+tions. The catalyst loading was calculated to be 0.45 mg cm−2. 
+4.4 | Physical Characterization 
+XRD was performed with the Rigaku Miniflex diffractometer 
+using Cu K radiation (λ = 1.5406 Å) operating at 40 kV and 
+15 mA. For HRSEM analysis, the Merlin FEG SEM Zeiss micros-
+copy was used at a beam condition of 3 kV and 100 nA IProbe. 
+EDX analysis was collected using the Merlin FEG SEM Zeiss 
+microscopy at an accelerating voltage of 20 kV and 1.9 nA 
+IProbe. STEM-ADF imaging used the Merlin FE-SEM procedure 
+with 3 kV accelerating voltage and 250 pA probe current. HRTEM 
+analysis was obtained using FEI/Tecnai T20 operating at 200 kV. 
+BET surface area analysis was performed using the Micromeritics 
+3 Flex surface characterization analyzer. 
+4.5 | Electrochemical Characterization 
+The ex situ electrochemical studies were conducted in a three-
+electrode system at ambient conditions using an Autolab 
+potentiostat PGSTAT302N (Metrohm). The electrochemical cell 
+temperature was maintained using a circulating water bath 
+(FMH instruments). A 0.5 M H2SO4(aq) electrolyte, a working elec-
+trode (described above), a Pt foil (1 cm2 area) counter electrode 
+(Metrohm) with five times the size of the working electrode, 
+SCHEME 1 | Modified Adams fusion method for the synthesis of IrxTC1-x and IrxTAC1-x catalysts. 
+10 of 13 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 11 ---
+and a Ag/AgCl (3 M KCl) reference electrode (Metrohm) were 
+employed. The electrolyte was purged with N2 gas for 15 min. 
+Before the analyses, the electrode activation was run using CV 
+cycling at a scan rate of 20 mV s−1 between the potential window 
+of 0–1.4 V for ≥50 cycles. The LSV was scanned at 2 mV s−1 
+between 1.0 and 1.8 V. The EIS was tested at a frequency range 
+of 100 kHz to 0.1 Hz at the selected DC potential with an AC 
+amplitude of 5 mV, while the CA and CP analyses were studied 
+using a RDE speed of 1600 rpm. 
+Author Contributions 
+Simoné Karels: conceptualization (lead), investigation (lead), method-
+ology (lead), visualization (lead), writing – original draft (lead), writing – 
+review and editing (lead). Franschke Anrid Soudens: writing – review 
+and editing (supporting). Deep Lata Singh: conceptualization (equal), 
+methodology (equal), supervision (supporting),writing – review and edit-
+ing (supporting). Vladimir Linkov: project administration (supporting), 
+supervision (supporting). Sivakumar Pasupathi: conceptualization 
+(supporting), project administration (lead), resources (lead), supervision 
+(supporting), writing – review and editing (supporting). 
+Acknowledgments 
+This work was funded by the Energy & Water Sector Education Training 
+Authority (EWSETA) bursary programme and by the Department of 
+Science Technology and Innovation (DSTI)/South African National 
+Energy Development Institute (SANEDI). 
+Funding 
+This work was supported by the Department of Science Technology and 
+Innovation (DSTI)/South African National Energy Development Institute 
+(SANEDI), Energy & Water Sector Education Training Authority 
+(EWSETA) burary programme. 
+Conflicts of Interest 
+The authors declare no conflicts of interest. 
+Data Availability Statement 
+The data that support the findings of this study are available from the 
+corresponding author upon reasonable request. 
+References 
+1. H. Ishaq and I. Dincer, “Comparative Assessment of Renewable Energy-
+Based Hydrogen Production Methods,” Renewable & Sustainable Energy 
+Reviews 135 (2021): 110192, https://doi.org/10.1016/j.rser.2020.110192. 
+2. Y. Li and S. C. E. Tsang, DOI: Elsevier Ltd., 2020, 10.1016/ 
+j.mtsust.2020.100032. 
+3. A. Nemmour, A. Inayat, I. Janajreh, and C. Ghenai, “Green Hydrogen-
+Based E-Fuels (E-Methane, E-Methanol, E-Ammonia) to Support Clean 
+Energy Transition: A Literature Review,” International Journal of 
+Hydrogen Energy 48 (2023): 29011–29033. 
+4. J. J. Pati˜ “Renewable Energyno, C. Velásquez, E. Ramirez, et al., 
+Sources for Green Hydrogen Generation in Colombia and Applicable 
+Case of Studies,” Energies 16 (2023): 7809, https://doi.org/10.3390/ 
+en16237809. 
+5. L. M. Salonen, D. Y. Petrovykh, and Y. V. Kolen’ko, “Sustainable 
+Catalysts for Water Electrolysis: Selected Strategies for Reduction and 
+Replacement of Platinum-Group Metals,” Materials Today Sustainability 
+11–12 (2021): 100060, https://doi.org/10.1016/j.mtsust.2021.100060. 
+6. J. Kibsgaard and I. Chorkendorff, “Considerations for the scaling-up of 
+water splitting catalysts,” Nature Energy 4 (2019): 430–433, https://doi. 
+org/10.1038/s41560-019-0407-1. 
+7. T. Terlouw, C. Bauer, R. McKenna, and M. Mazzotti, “Large-Scale 
+Hydrogen Production via Water Electrolysis: A Techno-Economic and 
+Environmental Assessment,” Energy & Environmental Science 15 (2022): 
+3583–3602. 
+8. M. Clapp, C. M. Zalitis, and M. Ryan, “Perspectives on Current and 
+Future Iridium Demand and Iridium Oxide Catalysts for PEM Water 
+Electrolysis,” Catalysis Today 420 (2023): 114140. 
+9. A. E. Hughes, N. Haque, S. A. Northey, and S. Giddey, “Platinum group 
+metals: A review of resources, production and usage with a focus on 
+catalysts,” Resources 10, no. 9 (2021): 93, http://dx.doi.org/10.3390/ 
+resources10090093. 
+10. M. Ledendecker, S. Geiger, K. Hengge, et al., “Towards Maximized 
+Utilization of Iridium for the Acidic Oxygen Evolution Reaction,” 
+Nano Research 12 (2019): 2275–2280. 
+11. N. S. Dwarica, P. S. Rice, J. T. Groh, et al., “Hydrogen Adsorption, 
+Reactivity, and Catalysis on Colloidal Iron Carbide Nanoparticles,” 
+ACS Catalysis 15, no. 8 (2025): 6115–6129. 
+12. L. Moriau, M. Smiljani ´ c, A. Lonˇ “Supportedcar, and N. Hodnik, 
+Iridium-Based Oxygen Evolution Reaction Electrocatalysts - Recent 
+Developments,” ChemCatChem 14 (2022): e202200586, https://doi.org/ 
+10.1002/cctc.202200586. 
+13. J. Islam, S. K. Kim, P. T. Thien, et al., “Enhancing the Activity and 
+Durability of Iridium Electrocatalyst Supported on Boron Carbide by 
+Tuning the Chemical State of Iridium for Oxygen Evolution Reaction,” 
+Journal of Power Sources 512 (2021): 230506. 
+14. L. K. McLeod, G. H. Spikes, C. M. Zalitis, et al., “Nanostructured 
+Niobium and Titanium Carbonitrides as Electrocatalyst Supports,” 
+ACS Applied Nano Materials 7 (2024): 10120–10129. 
+15. M. G. di V. Cuppari and S. F. Santos, “Physical Properties of the NbC 
+Carbide,“ Metals 6 (2016): 250, https://doi.org/10.3390/met6100250. 
+16. F. Karimi and B. A. Peppley, “Metal Carbide and Oxide Supports for 
+Iridium-Based Oxygen Evolution Reaction Electrocatalysts for Polymer-
+Electrolyte-Membrane Water Electrolysis,” Electrochimica Acta 246 
+(2017): 654–670. 
+17. Y. Liu, T. G. Kelly, J. G. Chen, and W. E. Mustain, “Electrocatalytic 
+Activity and Stability of Supported Platinum and Platinum–Ruthenium 
+Catalysts for the Oxygen Reduction Reaction in Acidic Media,” ACS 
+Catalysis 3 (2013): 1392–1400, http://dx.doi.org/10.1021/cs4001249. 
+18. Z. Zeng, Z. Li, L. Kang, et al., “A Monodisperse ε 0-(CoxFe1-x)2.2C 
+Bimetallic Carbide Catalyst for Direct Conversion of Syngas to Higher 
+Alcohols,” ACS Catalysis 12 (2022): 6016–6028. 
+19. O. Lori, S. Gonen, O. Kapon, and L. Elbaz, “Durable Tungsten Carbide 
+Support for Pt-Based Fuel Cells Cathodes,” ACS Applied Materials & 
+Interfaces 13 (2021): 8315–8323. 
+20. N. Czaplicka, A. Rogala, and I. Wysocka, “Metal (Mo, W, Ti) Carbide 
+Catalysts: Synthesis and Application as Alternative Catalysts for Dry 
+Reforming of Hydrocarbons—a Review,” International Journal of 
+Molecular Sciences 22, no. 22 (2021): 12337, http://dx.doi.org/10.3390/ 
+ijms222212337. 
+21. L. Ma, S. Sui, and Y. Zhai, “Preparation and Characterization of 
+Ir/TiC Catalyst for Oxygen Evolution,” Journal of Power Sources 177 
+(2008): 470–477. 
+22. P. Kúš, A. Ostroverkh, K. Ševˇcíková, et al., “Magnetron Sputtered Ir 
+Thin Film on TiC-Based Support Sublayer as Low-Loading Anode 
+Catalyst for Proton Exchange Membrane Water Electrolysis,” 
+International Journal of Hydrogen Energy 41 (2016): 15124–15132. 
+23. N. R. Elezovi ´ c, P. Zabinski, U. Laˇ ´cnjevac, M. N. K. Pajic, and 
+V. D. Jovi ´ c, “Electrochemical Deposition and Characterization of 
+ChemNanoMat, 2026 11 of 13 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 12 ---
+Iridium Oxide Films on Ti2AlC Support for Oxygen Evolution Reaction,” 
+Journal of Solid State Electrochemistry 25 (2021): 351–363. 
+24. D. Kutyła, M. N. Krstaji ´ c Paji ´ c, U. Laˇ M. Marzec,cnjevac, M. 
+N. R. c, and P. nski, “Ru–Co Alloy CoatingsElezovi ´ Żabi ´ 
+Electrodeposited on a MAX Phase Substrate as Efficient Catalysts for 
+the Hydrogen Evolution Reaction,” International Journal of Hydrogen 
+Energy 56 (2024): 28–40. 
+25. C. A. Chagas, R. Pfeifer, A. B. Rocha, and V. Teixeira da Silva, 
+“Synthesis of Niobium Carbonitride by Thermal Decomposition of 
+Guanidine Oxaloniobate and Its Application to the Hydrodesulfurization 
+of Dibenzothiophene,” Topics in Catalysis 55 (2012): 910–921. 
+26. K. Schweinar, B. Gault, I. Mouton, and O. Kasian, “Lattice Oxygen 
+Exchange in Rutile IrO2during the Oxygen Evolution Reaction,” The 
+Journal of Physical Chemistry Letters 11 (2020): 5008–5014. 
+27. J. C. Cruz, A. R. Hernández, M. Guerra, and A. U. Chávez, 
+““Electrochemical Evaluation of a Ir-Ru Binary Oxide for Oxygen 
+Evolution Reaction,” International Journal of Electrochemical Science 7 
+(2012): 7866–7876. 
+28. Y. Chen, Y. Deng, H. Zhang, L. Wang, and J. Ma, “A Novel and Simple 
+Route to Synthesis Nanocrystalline Titanium Carbide via the Reaction of 
+Titanium Dioxide and Different Carbon Source,” Materials Sciences and 
+Applications 2, no. 11 (2011): 1622–1626. 
+29. Y. Liu, Y. Li, F. Li, Y. Liu, X. Yuan, and L. Zhang, “Electrochimica 
+Acta Conversion of Ti2 AlC to C-K2Ti4 O9 via a KOH Assisted 
+Hydrothermal Treatment and Its Application in Lithium-Ion Battery 
+Anodes,” Electrochimica Acta 295 (2019): 599–604. 
+30. S. Cho, K. Patil, S. Y. Lee, et al., “Tailored IrO2@ZIF-67 
+Nanocomposites for Efficient Oxygen Evolution Reaction: Insights into 
+Catalyst Design and Performance Enhancement,” International 
+Journal of Hydrogen Energy 92 (2024): 434–442. 
+31. S. Siracusano, V. Baglio, S. A. Grigoriev, L. Merlo, V. N. Fateev, and 
+A. S. Aricò, “The Influence of Iridium Chemical Oxidation State on the 
+Performance and Durability of Oxygen Evolution Catalysts in PEM 
+Electrolysis,” Journal of Power Sources 366 (2017): 105–114. 
+32. V. K. Puthiyapura, S. Pasupathi, H. Su, X. Liu, B. Pollet, and K. Scott, 
+“Investigation of Supported IrO2 as Electrocatalyst for the Oxygen 
+Evolution Reaction in Proton Exchange Membrane Water Electrolyser,” 
+International Journal of Hydrogen Energy 39 (2014): 1905–1913. 
+33. J. Polonský, I. M. Petrushina, E. Christensen, et al., “Tantalum 
+Carbide as a Novel Support Material for Anode Electrocatalysts in 
+Polymer Electrolyte Membrane Water Electrolysers,” International 
+Journal of Hydrogen Energy 37 (2012): 2173–2181. 
+34. H. Karimi, A. Ghasemi, and M. Hadi, “Microstructure and Oxidation 
+Behaviour of TiAl(Nb)/Ti2AlC Composites Fabricated by Mechanical 
+Alloying and Hot Pressing,” Bulletin of Materials Science 39 (2016): 
+1263–1272. 
+35. E. Antolini, “Structural Parameters of Supported Fuel Cell Catalysts: 
+The Effect of Particle Size, Inter-Particle Distance and Metal Loading on 
+Catalytic Activity and Fuel Cell Performance,” Applied Catalysis B: 
+Environmental 181 (2016): 298–313. 
+36. J. Islam, B. S. Yoon, P. T. Thien, C. H. Ko, and S. K. Kim, “Enhancing 
+Oxygen Evolution Reaction Performance in PEM Water Electrolyzers 
+through Support Pore Structure Optimization,” Catalysis Today 425 
+(2024): 114349. 
+37. D. E. Newbury and N. W. M. Ritchie, “Performing Elemental 
+Microanalysis with High Accuracy and High Precision by Scanning Electron 
+Microscopy/Silicon Drift Detector Energy-Dispersive X-Ray Spectrometry 
+(SEM/SDD-EDS,” Journal of Materials Science 50 (2015): 493–518. 
+38. J. Chen, M. Qi, Y. Yang, et al., “Chloride Residues in RuO2 Catalysts 
+Enhance Its Stability and Efficiency for Acidic Oxygen Evolution 
+Reaction,” Angewandte Chemie International Edition 64 (2025): 
+e202420860, https://doi.org/10.1002/anie.202420860. 
+39. P. Thaveemas, V. Phouthavong, T. Hagio, D. Dechtrirat, and 
+R. Ichino, “Ti3 AlC2 MAX Phase : A Surprising Candidate Material 
+for Highly Selective and Efficient Gold Recovery from Strong Acid 
+Solutions,” Separation and Purification Technology 343 (2024): 127113. 
+40. M. Naguib, O. Mashtalir, J. Carle, et al., “Two-Dimensional Transition 
+Metal Carbides,” ACS Nano 6 (2012): 1322–1331. 
+41. L. Moriau, M. Bele, Ž. Marinko, et al., “Effect of the Morphology of the 
+High-Surface-Area Support on the Performance of the Oxygen-Evolution 
+Reaction for Iridium Nanoparticles,” ACS Catalysis 11 (2021): 670–681. 
+42. Q. Wang, X. Huo, J. Wang, et al., “Constructing g-C3N4/TiO2/Pt Using 
+Natural Titanium Mines for Efficient Photocatalytic Water Splitting to 
+Produce Hydrogen,” International Journal of Hydrogen Energy 160 
+(2025), 150643, https://doi.org/10.1016/j.ijhydene.2025.150643. 
+43. Y. Xu, J. Cheng, L. Ding, et al., “In-Situ Anchoring of Pt Single Atoms 
+on CoFeLDH for Efficient Alkaline Hydrogen Evolution Reaction,” 
+International Journal of Hydrogen Energy 71 (2024): 617–624. 
+44. P. na, J. Marqueses-rodriguez, J. A.Aniceto-oca˜ Perez-omil, 
+J. J. Calvino, C. E. Castillo, and M. Lopez-haro, “Direct Quantitative 
+Assessment of Single- Atom Metal Sites Supported on Powder 
+Catalysts,” Communications Materials 5 (2024): 1–11. 
+45. I. Ro, J. Resasco, and P. Christopher, “Approaches for Understanding 
+and Controlling Interfacial Effects in Oxide-Supported Metal Catalysts,” 
+ACS Catalysis 8 (2018): 7368–7387. 
+46. K. Zhang, W. Mai, J. Li, H. Wang, G. Li, and W. Hu, “Highly Scattered 
+Ir Oxides on TiN as an Efficient Oxygen Evolution Reaction 
+Electrocatalyst in Acidic Media,” Journal of Materials Science 55 
+(2020): 3507–3520. 
+47. S. S. Karade, R. Sharma, S. Gyergyek, P. Morgen, and S. M. Andersen, 
+“IrO2/Ir Composite Nanoparticles (IrO2@Ir) Supported on TiNxOy 
+Coated TiN: Efficient and Robust Oxygen Evolution Reaction Catalyst 
+for Water Electrolysis,” ChemCatChem 15 (2023): e202201470, https:// 
+doi.org/10.1002/cctc.202201470. 
+48. Y. Liu, C. Wang, Y. Lei, F. Liu, B. Tian, and J. Wang, “Investigation of 
+High-Performance IrO2 Electrocatalysts Prepared by Adams Method,” 
+International Journal of Hydrogen Energy 43 (2018): 19460–19467. 
+49. C. Felix, B. J. Bladergroen, V. Linkov, B. G. Pollet, and S. Pasupathi, 
+“Ex-Situ Electrochemical Characterization of IrO2 Synthesized by a 
+Modified Adams Fusion Method for the Oxygen Evolution Reaction,” 
+Catalysts 9 (2019): 318, https://doi.org/10.3390/catal9040318. 
+50. M. J. S. Farias, G. A. Camara, and J. M. Feliu, “Understanding the CO 
+Preoxidation and the Intrinsic Catalytic Activity of Step Sites in Stepped 
+Pt Surfaces in Acidic Medium,” The Journal of Physical Chemistry C 119 
+(2015): 20272–20282. 
+51. G. R. Zhang, L. L. Shen, P. Schmatz, K. Krois, and B. J. M. Etzold, 
+“Cathodic Activated Stainless Steel Mesh as a Highly Active 
+Electrocatalyst for the Oxygen Evolution Reaction with Self-Healing 
+Possibility,” Journal of Energy Chemistry 49 (2020): 153–160. 
+52. S. Zou, M. S. Burke, M. G. Kast, J. Fan, N. Danilovic, and 
+S. W. Boettcher, “Fe (Oxy)hydroxide Oxygen Evolution Reaction 
+Electrocatalysis: Intrinsic Activity and the Roles of Electrical 
+Conductivity, Substrate, and Dissolution,” Chemistry of Materials 27 
+(2015): 8011–8020. 
+53. H. Karami Chamgordani, M. Mohammadi Taghiabadi, and H. Gharibi, 
+“Titanium-Based-Supported Pt Nanoparticles as Highly Stable Cathode 
+Catalyst for Low Pt-Loading Proton Exchange Membrane Fuel Cell,” 
+International Journal of Hydrogen Energy 88 (2024): 120–131. 
+54. M. Messner, D. J. Walczyk, B. G. Palazzo, et al., “Electrochemical 
+Oxidation Of Metal Carbides In Aqueous Solutions,” Journal of The 
+Electrochemical Society 165, no. 4 (2018): H3107–H3114, https://doi. 
+org/10.1149/2.0171804jes. 
+55. L. Ma, Q. Gao, W. Tian, et al., “A Large-Sized Reduced Graphene 
+Oxide with Low Charge-Transfer Resistance as a High-Performance 
+12 of 13 ChemNanoMat, 2026 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 13 ---
+Electrode for a Nonflammable High-Temperature Stable Ionic-Liquid-
+Based Supercapacitor,” ChemSusChem 11 (2018): 4026–4032. 
+56. R. S. Chen, A. Korotcov, Y. S. Huang, and D. S. Tsai, “One-
+Dimensional Conductive IrO2nanocrystals,” Nanotechnology 17 (2006): 
+R67–R87, https://doi.org/10.1088/0957-4484/17/9/R01. 
+57. S. Zargarian, C. Roiron, G. Ferro, and P. Atanassov, “Iridium Oxide 
+Network on Non-Conductive TiO2 Support as a Catalyst for Oxygen 
+Evolution Reaction” ChemElectroChem 12 (2025): e202400625, https:// 
+doi.org/10.1002/celc.202400625. 
+58. V. K. Puthiyapura, M. Mamlouk, S. Pasupathi, B. G. Pollet, and 
+K. Scott, “Physical and Electrochemical Evaluation of ATO Supported 
+IrO2 Catalyst for Proton Exchange Membrane Water Electrolyser,” 
+Journal of Power Sources 269 (2014): 451–460. 
+59. T. H. Nga Ngo, J. D. Riches, J. Love, and A. P. O’Mullane, “Enhancing 
+the Activity and Stability of IrO2 for the Oxygen Evolution Reaction over 
+a Wide pH Range Using Electrodeposited BaO2,” ChemElectroChem 12 
+(2025): e202400611. 
+60. S. Pichaikaran, S. Kotteswaran, M. K. Francis, et al., “IrO2/Co3O4 
+Supported Mesoporous SBA-16: An Efficient Electro-Catalyst for 
+Oxygen Evolution Reaction,” Molecular Catalysis 547 (2023): 113383. 
+61. C. Rozain, E. Mayousse, N. Guillet, and P. Millet, “Influence of 
+Iridium Oxide Loadings on the Performance of PEM Water 
+Electrolysis Cells: Part I-Pure IrO2-Based Anodes,” Applied Catalysis 
+B: Environmental 182 (2016): 153–160. 
+62. S. Zhang, X. Z. Yuan, J. N. C. Hin, H. Wang, K. A. Friedrich, and 
+M. Schulze, “A Review of Platinum-Based Catalyst Layer Degradation 
+in Proton Exchange Membrane Fuel Cells,” Journal of Power Sources 
+194 (2009): 588–600. 
+63. F. Wang, J. Sui, Z. Wang, et al., “Journal of Colloid and Interface 
+Science IrO2/ MnO2 Metal Oxide-Support Interaction Enables Robust 
+Acidic Water Oxidation,” Journal of Colloid and Interface Science 
+683 (2025): 160–169. 
+64. A. Touni, E. Mitrousi, P. Carvalho, et al., “IrO2 -Decorated Titania 
+Nanotubes as Oxygen Evolution Anodes,” Molecules 30 (2025): 2921. 
+65. C. Baik, S. W. Lee, and C. Pak, “Glycine-Induced Ultrahigh-Surface-
+Area IrO2@IrOx Catalyst with Balanced Activity and Stability for 
+Efficient Water Splitting,” Electrochimica Acta 390 (2021): 138885. 
+66. Y. Liu, T. G. Kelly, J. G. Chen, and W. E. Mustain, “Metal Carbides 
+as Alternative Electrocatalyst Supports,” ACS Catalysis 3, no. 6 (2013): 
+1184–1194. 
+67. C. Wang, F. Lan, Z. He, et al., “Iridium-Based Catalysts for Solid 
+Polymer Electrolyte Electrocatalytic Water Splitting,“ ChemSusChem 
+12, (2019): 1576–1590, https://doi.org/10.1002/cssc.201802873. 
+68. M. Chemistry, “Applications of MAX phases and MXenes as cata-
+lysts,“ Journal of Materials Chemistry A 9, no. 35 (2021): 19589–19612, 
+https://doi.org/10.1039/x0xx00000x. 
+69. J. Gertzen, P. Levecque, T. Rampai, and T. Van Heerden, “DFT Study of 
+MAX Phase Surfaces for Electrocatalyst Support Materials in Hydrogen 
+Fuel Cells,” Journal of Physical Chemistry 125, no. 4 (2021): 1–12. 
+70. J. Hoffman, Z. S. H. S. Rajan, D. Susac, M. C. Matoetoe, and 
+R. Mohamed, “Influence of Support Physicochemical Properties on 
+the Oxygen Evolution Reaction Performance of ITO-Supported IrOx 
+Nanoparticles,” Journal of The Electrochemical Society 170, no. 8 
+(2023): 084509. 
+71. X. Zheng, M. Qin, S. Ma, et al., “Strong Oxide-Support Interaction over 
+IrO2/ V2 O5 for Efficient pH-Universal Water Splitting,” Advanced 
+Science 9, no. 22 (2022): 2104636. 
+72. K. A. Kumar, K. Subalakshmi, and J. Senthilselvan, “Effect of Mixed 
+Valence State of Titanium on Reduced Recombination for Natural Dye-
+Sensitized Solar Cell Applications,” Journal of Solid State Electrochemistry 
+20, no. 7 (2016): 1921–1932. 
+73. T. F. Mastropietro, F. Mastropietro, F. Scarpelli, N. Godbert, and 
+N. Godbert, “Mesoporous TiO Thin Films: State of the Art,“ Titanium 
+Dioxide-Material for a Sustainable Environment 508 (2018): 135–142, 
+https://doi.org/10.5772/intechopen.74244. 
+74. P. Nayak, R. Xie, R. G. Palgrave, and R. G. Compton, “Electro-
+Oxidation of Titanium Carbide Nanoparticles in Aqueous Acid Creates 
+TiC@TiO2 Core-Shell Structures,” ChemElectroChem 8, no. 5 (2021): 
+911–917. 
+75. E. J. Kim, K. Kim, J. Bak, K. Lee, and E. Cho, “Nanocomposite Support 
+for Improved Activity and Evolution Reaction,” Journal of Materials 
+Chemistry A 10, no. 44 (2022): 35943–35949. 
+76. Y. Lin, B. Wu, A. Chen, J. Su, and L. Chen, “ScienceDirect 
+Iridium-Titanium Oxides for Efficient Oxygen Evolution Reaction in 
+Acidic Media,” International Journal of Hydrogen Energy 48 (2022): 
+10368–10376. 
+77. G. Ma, A. Zhang, Z. Wang, et al., “Max Phase Coatings: Synthesis, 
+Protective Performance, and Functional Characteristics,” Materials 
+Horizons 12, no. 6 (2025): 1689–1710, https://doi.org/10.1039/d4mh01001a. 
+78. E. Rasten, G. Hagen, and R. Tunold, “Electrocatalysis in Water 
+Electrolysis with Solid Polymer Electrolyte,” Electrochimica Acta 48 
+(2003): 3945–3952. 
+79. M. Li, Y. B. Wang, X. Zhang, et al., “Surface Characteristics and 
+Electrochemical Corrosion Behavior of NiTi Alloy Coated with IrO.2,” 
+Materials Science and Engineering: C 33, no. 1 (2013): 15–20. 
+80. A. Marshall, B. Børresen, G. Hagen, M. Tsypkin, and R. Tunold, 
+“Preparation and Characterisation of Nanocrystalline IrxSn 1-xO2 
+Electrocatalytic Powders,” Materials Chemistry and Physics 94 (2005): 
+226–232. 
+81. Z. Xu, M. Li, G. Shen, et al., “Solvent Effects in the Preparation of 
+Catalysts Using Activated Carbon as a Carrier,” Nanomaterials 13 
+(2023): 1–10. 
+Supporting Information 
+Additional supporting information can be found online in the Supporting 
+Information section. Supporting information contains details of HRSEM, 
+EDX, STEM-ADF, HRTEM, SAED, and electrochemical characterization. 
+Supporting Fig. SS1: HRSEM analysis at 500 nm magnification of (a)-(c) 
+IrxTC1-x, (d)-(f ) IrxTAC1-x and (g) commercial IrO2. Supporting Fig. S2: 
+EDX spectra of (a)-(c) IrxTC1-x, (d)-(f ) IrxTAC1-x and (g) commercial IrO2. 
+Supporting Fig. S3: STEM-ADF analysis at 200 nm magnification of (a)-
+(c) IrxTC1-x, (d)-(f ) IrxTAC1-x and (g) commercial IrO2. Supporting Fig. 
+S4: HRTEM analysis at 20 nm magnification of (a)-(b) IrxTC1-x, (c)-(d) 
+IrxTAC1-x and (e) commercial IrO2. Supporting Fig. S5: SAED analysis 
+at 5 nm magnification of (a)-(b) IrxTC1-x, (c)-(d) IrxTAC1-x and (e) com-
+mercial IrO2. Supporting Fig. S6: (a)-(b) Comparative LSV analysis at 2 
+mV s-1 with iR compensation, and (c)-(d) Tafel slopes obtained from 
+polarization curves compared to commercial IrO2 in 0.5 M H2SO4. 
+Supporting Fig. S7: Comparative CP analysis of (a) IrxTC1-x and (b) 
+IrxTAC1-x catalysts compared to commercial IrO2 in 0.5 M H2SO4 at 
+10 mA cm-2. Supporting Figure S8: (a, b) Post-HRSEM analysis and 
+(c, d) Post-EDX spectra of 80 wt% IrO2 loading on TMC supports. 
+Supporting Table S1: The Ir(III)/Ir(IV) redox couples’ anodic/cathodic 
+peak potentials of the IrxTC1-x,I rxTAC1-x and commercial IrO2 catalysts. 
+Supporting Table S2: Electrochemical properties of IrxTC1-x,I rxTAC1-x, 
+and commercial IrO2 catalysts. Supporting Table S3: Charge transfer 
+resistance of IrxTC1-x and IrxTAC1-x catalysts. Supporting Table S4: 
+Catalyst stability at various potential differences. 
+ChemNanoMat, 2026 13 of 13 
+ 2199692x, 2026, 3, Downloaded from https://aces.onlinelibrary.wiley.com/doi/10.1002/cnma.202600026 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

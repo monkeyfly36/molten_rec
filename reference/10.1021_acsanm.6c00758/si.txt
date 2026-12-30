@@ -1,0 +1,293 @@
+
+--- page 1 ---
+S1
+Supporting Information
+Quenching-Controlled Interfacial Electronics 
+Switching the Oxygen Evolution Pathway in RuO2-
+CoWO4 Nanoscale reconstruction
+Eunji Lee1,2*†, Yeonsu Han1,2, Minseo Kim1,2, Xiaodong Shao1,2, Kim My Tran1,2, Umair Muhammad1,2, 
+Kainat Talat1,2, Changding Guo5, Ta Thi Thuy Nga4, Chung-Li Dong4, and Hyoyoung Lee,1,2,3*
+1Department of Chemistry, Sungkyunkwan University (SKKU), Suwon, 16419, Republic of Korea
+2National Institute of Climate and Environment (NICE), Sungkyunkwan University (SKKU), Suwon, 
+16419, Republic of Korea
+3Institute of Quantum Biophysics, Sungkyunkwan University (SKKU), 2066 Seoburo, Jangan-gu, 
+Suwon 16419, Korea
+4Department of Physics, Tamkang University, New Taipei City, Taiwan
+*Corresponding authors: hyoyoung@skku.edu
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 2 ---
+S2
+Figure S1. PXRD patterns of (a) WQ-RCWO and (b) FC-RCWO before and after the acidic 
+OER stability test. (c) Enlarged PXRD patterns of FC-RCWO highlighting (blue color) the 
+peak shifts after the stability test.
+Figure S2. Low magnification SEM images (a) WQ-RCWO, and (b) FC-RCWO. (c) Low and 
+(d) high magnification SEM images of CoWO4.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 3 ---
+S3
+Figure S3. EDS spectra of (a) WQ-RCWO (b) FC-RCWO (c) CoWO 4 obtained from SEM 
+image analysis.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 4 ---
+S4
+Figure S4. TEM images of (a) CoWO 4. HRTEM images of (b) CoWO 4. (c) SAED image of 
+CoWO4. 
+Figure S5. Morphological and compositional stability of the WQ-RCWO catalyst. HAADF-
+STEM images and corresponding EDS elemental mapping for (a) the pristine WQ-RCWO and 
+(b) the WQ-RCWO after the long-term stability test, demonstrating the preservation of 
+structural integrity and uniform elemental distribution.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 5 ---
+S5
+Figure S6. Morphological and compositional degradation of the FC-RCWO catalyst. HAADF-
+STEM images and corresponding EDS elemental mapping for (a) the pristine FC-RCWO and 
+(b) the FC-RCWO after the long-term acidic OER stability test. Note the significant loss of the 
+Ru signal in (b) along with particle coarsening, directly illustrating severe metal dissolution 
+and structural collapse driven by the lattice-oxygen-mediated (LOM) mechanism.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 6 ---
+S6
+Figure S7. EDS spectra of WQ-RCWO obtained from TEM image analysis.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 7 ---
+S7
+Figure S8. X-ray photoelectron spectroscopic (XPS) characterizations of WQ-RCWO, FC-
+RCWO, and CoWO4. As shown, the doping of RuO 2 leads to the appearance of Ru 3p peaks 
+in WQ-RCWO, and FC-RCWO.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 8 ---
+S8
+Figure S9. Comparative FT spectra in R-space at the (a) Ru K-edge for and (b) W L3-edge
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 9 ---
+S9
+Figure S10. Comparative O K-edge XANES analysis of CoWO 4, WQ-RCWO, FC-RCWO 
+and reference compounds.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 10 ---
+S10
+Figure S11. WT-EXAFS of Co K-edge of (a) WQ-RCWO, (b) FC-RCWO, (c) CoWO 4, (d) 
+Co foil (e) Co3O4, (f) CoO.  
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 11 ---
+S11
+Figure S12. WT-EXAFS of W L3-edge of (a) WQ-RCWO, (b) FC-RCWO, (c) CoWO4, (d) W 
+foil (e) WO3.  
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 12 ---
+S12
+Figure S13. WT-EXAFS of Ru K-edge of (a) WQ-RCWO, (b) FC-RCWO, (c) Ru foil (d) 
+RuO2.  
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 13 ---
+S13
+Figure S14. Long-term stability test of WQ-RCWO, FC-RCWO, and RuO 2 catalysts during 
+the OER process in 0.5 M H2SO4 at 10 mA cm-2.  
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 14 ---
+S14
+Figure S15. Chronopotentiometric stability test demonstrates the retained activity of WQ-
+RCWO at 100 mA/cm2.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 15 ---
+S15
+Figure S16. CVs for (a) WQ-RCWO, (b) FC-RCWO, (c) CoWO4, and (d) RuO2 with different 
+rates from 20 to 100 mVs-1 in the region of 0.8-0.9 V in 0.5 M H2SO4. 
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 16 ---
+S16
+Figure S17. Time-dependent Ru dissolution profiles of the FC-RCWO and WQ-RCWO 
+catalysts during continuous electrolysis for 10 hours. The electrocatalytic evaluation was 
+conducted in O2-saturated 0.5 M H2SO4 at 25 °C with a mass loading of 10 mgcm -2 under an 
+applied potential of 1.586 V vs RHE. Error bars indicate the standard errors calculated from 
+five independent measurements.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 17 ---
+S17
+Figure S18. Operando differential electrochemical mass spectrometry (DEMS) analysis 
+revealing distinct oxygen evolution pathways. Mass signals for 32O2, 34O2, and 36O2 isotopes 
+recorded over continuous potential cycles during the acidic OER process for (a) WQ-RCWO 
+and (b) FC-RCWO catalysts.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 18 ---
+S18
+Figure S19. Operando Raman spectra of CoWO 4 recorded under acidic OER conditions at 
+increasing applied potentials from open-circuit potential (OCP) to 1.70 V. The pronounced 
+band centered at -900 cm -1 is assigned to W–O vibrational modes, while the emergence and 
+progressive intensification of the feature at -1050–1080 cm -1 corresponds to Co–O–O–Co 
+species, indicative of lattice oxygen involvement during OER. The potential-dependent 
+evolution of the Co–O–O–Co signal reflects dynamic lattice oxygen activation at elevated 
+anodic potentials, providing direct spectroscopic evidence for a lattice oxygen–mediated 
+reaction pathway.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 19 ---
+S19
+Figure S20. (a) TDOS and (b) PDOS of RuO2.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 20 ---
+S20
+Figure S21. (a) TDOS and (b) PDOS of CoWO4.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 21 ---
+S21
+Figure S22. Optimized atomic models for the kinetically trapped WQ-RCWO interface (a) 
+Top and side views of the structural models used for DFT calculations. To accurately simulate 
+the water-quenching effect, the WQ-RCWO model explicitly incorporates compressive lattice 
+strain and specific interfacial oxygen vacancies, reflecting the experimentally observed 
+metastable state. Panels (b–d) correspond to the key OER intermediates (*OH, *O, and *OOH) 
+adsorbed at the active Ru–O–Co interface, respectively.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 22 ---
+S22
+Figure S23. Optimized atomic models for the thermodynamically relaxed FC-RCWO interface. 
+Top and side views of the fully relaxed structural models representing the stable heterostructure 
+formed during slow furnace cooling. The lattice was optimized without spatial constraints to 
+minimize interfacial energy. Panels (a) display the bare surface and (b-d) the optimized 
+configurations of the OER intermediates (*OH, *OO, and *OvOv).
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 23 ---
+S23
+Table S1. Crystallinity indices of WQ@RCWO, FC@RCWO and CoWO4 from calculation of 
+PXRD patterns.
+Table S2. Quantitative TEM-EDS elemental compositions (at. %) of the RCWO catalysts. Data 
+for WQ-RCWO (a) before and (b) after the long-term stability test, and FC-RCWO (c) before 
+and (d) after the stability test. The drastic decrease in the Ru atomic percentage for FC-RCWO 
+confirms severe metal dissolution, whereas WQ-RCWO exhibits remarkable compositional 
+stability.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 24 ---
+S24
+Catalysts
+Overpotntial
+@mA cm2
+(mV)
+Tafel 
+slope
+(mV dec-1)
+Stability 
+under 10 
+mA cm-2
+(@duratio
+n time)
+Electrolytes Reference
+WQ-RCWO 197@10 66 -@1000 h 0.5 M H2SO4 This 
+paper 
+Ru-
+RuO2@Co/CNF
+237@10 77.6 -@40 h 0.5 M H2SO4 (1)
+20KRu@CoWO4 230@10 64 -@165 h 0.5 M H2SO4 (2)
+Ru-Co3O4-x 198@10 104 -@220 h 0.5 M H2SO4 (3)
+RuO2 NPs/Co3O4 207@10 61 -@200 h 0.5 M H2SO4 (4)
+Ru3Mn1Ox-150 204@10 50 -@1000 h 0.5 M H2SO4 (5)
+RuCo/SNC 230@10 76.6 -@100 h 0.5 M H2SO4 (6)
+Tet-RuxCo3-xO4 240@10 108.6 -@200 h 0.5 M H2SO4 (7)
+MD-
+RuZrCoCrCeO2
+179@10 46.5 -@800 h 0.5 M H2SO4 (8)
+Ba/Co-RuO2 166@10 55 -@1500 h 0.5 M H2SO4 (9)
+CoSA/RuO2 206@10 47.9 -@800 h 0.5 M H2SO4 (10)
+CA-RuOx 194@10 53.1 -@400 h 0.5 M H2SO4 (11)
+Co2MnOx@Co3O
+4
+393@10 77.79 -@100 h 0.5 M H2SO4 (12)
+Co0.11Ru0.89O2-δ 169@10 63 -@50 h 0.5 M H2SO4 (13)
+Table S3. Comparison of the acidic OER performance (overpotential, Tafel kinetics, and long-
+term stability) of the WQ-RCWO catalyst with recently reported state-of-the-art Ru/Co-based 
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 25 ---
+S25
+electrocatalysts in 0.5 M H2SO4.
+(1) Zheng, N.; Yang, B.; Xie, J.; Hu, J.; Lu, Z.; Cao, Y. Ru-RuO2@ Co/CNF bifunctional catalysts 
+with enhanced HER and OER activity for efficient acidic and alkaline overall water splitting. 
+Chemical Engineering Journal 2026, 173158.
+(2) Shamraiz, U.; Raza, B.; Yasin, W.; Liao, Y.; Xu, X.; Lei, L.; Tao, Y.; Jing, S.; Wang, H. 
+Synergizing surface anchoring and hydroxylation of Ru-based electrocatalysts to balance 
+activity-stability paradox for acidic oxygen evolution reaction. Chemical Engineering Journal 
+2026, 174352.
+(3) Yao, T.; Fu, Q.; Wang, K.; Xu, Y.; Lin, L.; Ma, S.; Lei, B.; Wei, H.; Zhong, J.; Li, Y. Decoupling 
+the Effects of Ruthenium Sites and Oxygen Vacancies on the Mechanism Regulation of 
+Acidic Water Oxidation. ACS nano 2026, 20 (2), 2510-2522.
+(4) Rong, C.; Zhuang, H.; He, Q.; Sun, Q.; Wu, S.; Chen, J.; Han, Z.; Zhao, C. Uncoordinated 
+Single‐Site Ru Confined in Spinel Co3O4 Lattice for High‐Performance and Low‐Cost PEM 
+Water Electrolysis. Advanced Functional Materials 2026, 36 (16), e16742.
+(5) Liu, L.; Chen, J.; Li, A.; Kong, S.; Zhang, Y.; Qiao, Y.; Zhang, P.; Li, C.; Han, H. Harmonization 
+of acidic OER activity and stability of ruthenium-manganese oxide by optimization of 
+amorphous-crystalline heterostructure. Chinese Journal of Catalysis 2026, 82, 61–73.
+(6) Zhang, F.; Wang, Q.; Chen, Z.; Lu, S. Atomically dispersed Ru–Co pairs on hollow carbon 
+as robust catalysts for the acidic oxygen evolution reaction. Chemical Communications 
+2026, 62 (19), 5462–5466.
+(7) Wang, Y.; Zhang, Y.; Chen, S.; Fan, Y.; Peng, J.; Shifa, T. A.; Li, Y.; Vomiero, A.; Wang, F.; 
+Sun, X. Site-selective Ru doping in spinel Co3O4 unlocks dual-site synergy for acidic water 
+electrolysis. Catal 2026, 2 (1), 4.
+(8) Wu, Z.; Wang, L.; Kong, Y.; Zhang, Q.; Ling, S.; Chen, L.; Wang, W.; Luo, X.; Yang, L.; Du, 
+X. Acid‐Stable Ruthenium‐Based Solid Solution for Oxygen Evolution in Proton Exchange 
+Membrane Electrolyzers. Angewandte Chemie International Edition 2026, e22216.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 26 ---
+S26
+(9) Pei, Z.; Yang, J.; Zhao, J. W.; Luan, D.; Lou, X. W. Synergistic Co‐Doping of Barium and 
+Cobalt Enables Stable and Active RuO2 for Acidic Water Oxidation. Angewandte Chemie 
+2026, e21873.
+(10) Yu, Y.; Huang, G.; Fan, W.; Fan, Z.; Gao, H.; Wu, D.; Wang, T.; Li, J.; Shi, X.; Kang, Z. 
+Locking the Lattice Oxygen in Commercial RuO2 for High Stable Proton Exchange 
+Membrane Water Electrolysis. Advanced Functional Materials 2026, 36 (19), e23636.
+(11) Ke, Z.; Zhang, M.; Chen, X.; Xu, L.; Zhu, X.; Liu, D. Phase-heterogeneous RuOx overcomes 
+the activity-stability trade-off in acidic water oxidation. Journal of Colloid and Interface 
+Science 2026, 717, 140452.
+(12) Wan, X.; Wang, C.; Fang, R.; Chen, J.; Kong, Z.; Yan, X.; Hua, B. Surface Engineering 
+Modulation Unlocks Durable Acidic Oxygen Evolution Catalysis in Co3O4. ACS Catalysis 
+2026, 16(9), 8750-8762.
+(13) Tian, Y.; Wang, S.; Velasco, E.; Yang, Y.; Cao, L.; Zhang, L.; Li, X.; Lin, Y.; Zhang, Q.; Chen, 
+L. A Co-doped nanorod-like RuO2 electrocatalyst with abundant oxygen vacancies for 
+acidic water oxidation. Iscience 2020, 23 (1), 100756.
+Downloaded from pubs.​acs.​org/​aanmf6/​article-supplement/​5107758/​pdf/​an6c00758_si_001/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026

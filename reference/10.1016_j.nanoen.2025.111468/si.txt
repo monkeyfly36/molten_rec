@@ -1,0 +1,396 @@
+
+--- page 1 ---
+Supporting Information 
+Suppressing high-valent ruthenium oxidation by oxide pathway mechanism for 
+ultra-stable oxygen evolution 
+ 
+Jixiang Jiaoa, Hongyu Zhaoa, Ding Chena, Xuejie Caob, Xu Luoa, Haowen Wua, Linbo 
+Jianga, Jin Zhanga, Bingqing Tiana, Zhengkai Tuc,*, tzklq@hust.edu.cn, Weihao Zenga, 
+Fanjie Xiaa,*, xiafanjie123@whut.edu.cn, Shichun Mua,*, msc@whut.edu.cn 
+ 
+aState Key Laboratory of Advanced Technology for Materials Synthesis and Processing, 
+Wuhan University of Technology, Wuhan 430070, China 
+bCollege of Chemistry, Nankai University, Tianjin 300071, China. 
+cSchool of Energy and Power Engineering, Huazhong University of Science and 
+Technology, Wuhan, 430074, China  
+ 
+*Corresponding author. 
+ 
+
+--- page 2 ---
+Experimental Details 
+Materials and reagents. Potassium nitrate (KNO3) from Sinopharm Chemical 
+Reagents Co., Ltd., praseodymium nitrate  (Pr(NO3)3•6H2O) from Ron Reagent Co., 
+Ltd., and ruthenium chloride hydrate (RuCl3•xH2O) from Shanghai Kaiwei Chemical 
+Technology Co., Ltd  were purchased. Potassium hydroxide (KOH) and isopropyl 
+alcohol were purchased from Sinopharm  Chemical Reagent Co., Ltd.  Commercial 
+RuO2, Pt/C (20 wt%) and Nafion (5 wt%) were obtained from Sigma-Aldrich. All the 
+reagents are analytical grade and used without further treatment. Deionized (DI) water 
+was employed as solvent. 
+Synthesis of various RuO2 catalysts. All samples were obtained via one -pot molten 
+salt-assisted route. First, 0.5 mmol of RuCl 3•xH2O and 0.0375 mmol Pr(NO3)3•6H2O 
+were mixed with 2.5 g KNO 3 into a fine powder. Then mixture was added into a 
+corundum boat and heated for 1 h at 380 ℃ under air atmosphere. After cooling down 
+to room temperature, the reaction product was collected and washed with deionized 
+water to remove the residual impurities. Pr-RuO2 was obtained after vacuum drying. 
+Furthermore, we synthesized 5% Pr-RuO2, 10% Pr-RuO2 and P-RuO2 by controlling 
+the amount of Pr(NO3)3•6H2O incorporation to be 0.025 mmol, 0.05 mmol and 0 mmol 
+respectively. 
+Material characterization. X-ray diffraction (XRD) patterns were collected on a 
+Rigaku X-ray diffractometer equipped with a Cu Kα radiation source to obtain the 
+crystalline structure of all samples. The morphology and structure were characterized 
+by transmission electron microscopy (TEM, JEM-F200) and double spherical 
+aberration-corrected scanning transmission electron microscope (AC -STEM, Titan 
+Cubed Themis G2 300) . X-ray photoelectron spectroscopy (XPS) and synchrotron 
+radiation X-ray absorption spectroscopy (XAS) were carried out to reveal the electronic 
+structure and valence bond structure. 
+Electrochemical measurement. All electrochemical measurements were performed in 
+a conventional three -electrode system at room temperature using a CHI 660E 
+
+--- page 3 ---
+electrochemical analyzer (CHI Instruments, Shanghai, China). A graphite rod and 
+Hg/HgO were used as the counter electrode and the reference electrode, respectively.  
+The catalyst ink was prepared by dispersing 5 mg as-prepared sample into a mixture 
+(900 μL isopropyl alcohol, 100 μL water and 20 μL 5% Nafion solution) and ultrasonic 
+dispersion for 30 min. For comparison, 5 mg P-RuO2 and C-RuO2 was evenly dispersed 
+into the same mixture. Polarization data were obtained at a scan rate of 5 mV s-1. In this 
+work, all potentials measured against Hg/HgO were converted to the reversible 
+hydrogen electrode (RHE) scale using: E (potential, versus RHE) = E (versus 
+Hg/HgO) + 0.098V + 0.0591 × pH. All polarization curves were 90% iR-corrected. The 
+electrochemical impedance spectroscopy (EIS) was conducted at the corresponding 
+potentials of 10 mA cm-2 from LSV curves, with the frequency range of 0.01 Hz to 100 
+kHz. The electrochemical double layer capacitance (C dl) was determined with typical 
+cyclic voltammetry (CV) measurements at various scan rates (20, 40, 60, 80 and 100 
+mV s-1) in non-faradaic region. The durability was evaluated by accelerated degradation 
+measurements and constant current chronopotentiometry without iR-corrected. 
+Turnover frequency (TOF). The TOF (s-1) values were calculated with the following 
+equation: 
+TOF (s-1) = I/nmF 
+where I is current (A) during the linear sweep voltammetry (LSV) tests, F is the Faraday 
+constant (96485 C mol -1), m is the factor (m for hydrogen evolution and oxygen 
+evolution reactions are 2 and 4, respectively), n is the number of active sites (mol). 
+PEMWE tests. OER activities of Pr-RuO2 and C-RuO2 in practical applications were 
+evaluated in home -made AEMWE single cell, which consisted of anion -exchange 
+membrane (AEM), carbon paper coated with catalysts, gaskets and bipolar plates. First, 
+the electrolyte selected was the FAA-3-50 membrane (50 μm). The FAA -3-50 
+membrane required soaking in a 1 .0 M KOH solution at room temperature for more 
+than 24 hours before use. Next, the catalyst layers were prepared. The cathode catalyst 
+ink was prepared by mixing 35 mg Pt/C (40 wt%) powder, 300 mg of Nafion solution 
+(5 wt%), 2 mL of DI water and 8 mL of isopropanol and then sonicated for 60 min in 
+
+--- page 4 ---
+an ice bath. The anode catalyst ink was prepared by mixing 70 mg of Pr -RuO2 or C-
+RuO2 powder, 400 mg of Nafion solution (5 wt%), 2 mL of DI water and 8 mL of 
+isopropanol and then sonicated for 60 min in an ice bath. The catalyst inks were 
+transferred to carbon paper by spraying, forming catalyst layers. The anode 
+incorporated 2 mg cm-2 of Pr-RuO2 or C-RuO2, while the cathode contained 1 mg cm-2 
+of 40 wt% Pt/C. Finally, a torque wrench (8 N m) was used to assemble the bipolar 
+plates, gaskets, carbon paper coated with catalysts and AEM into a AEMWE single cell, 
+and relevant performance tests (polarization curves, time -dependent current density 
+curves) were conducted in the testing system (operating temperature of 60 °C, flow rate 
+of 30 mL min−1). 
+In-situ isotope-labeled DEMS measurements. Isotope-labeled DEMS measurements 
+were performed on a QAS 100 device (Linglu Instruments, Shanghai). The H218O (18O 
+abundance: 98%) was purchased from Wuhan Isotope Technology Co., Ltd. Hg/HgO 
+and Pt wire were used as reference electrode and counter electrode, respectively. The 
+porous polytetrafluoroethylene (PTFE) membrane supported samples were used as 
+working electrode, in which the porous PTFE membrane was provided by Linglu 
+Instruments, with a thickness of 60 μm, a pore size of 0.22 μm, and a porosity of 50%. 
+First, the samples were labeled with 18O-isotopes by CV activation for 30 cycles in the 
+0-0.8 V vs Hg/HgO potential window in 1.0 M KOH solutions with H218O, with a scan 
+rate of 20 mV/s. Subsequently, the 18O isotopelabeled samples were carefully rinsed 
+with H216O at least five times to remove the residual H218O. Then, LSV tests were 
+performed for the labeled catalysts in 1.0 M KOH containing H216O from 0-0.8 V vs 
+Hg/HgO, and the produced oxygen with different molecular weights during OER was 
+detected in real time by mass spectroscopy. The 16O18O/16O16O signal ratio was 
+quantified by the signal peak area ratio, in which the baseline was subtracted. The 
+atomic fraction of 18O can be quantified by the following formula:  
+18𝑎= 𝑄𝑀𝑆(16O18O)2[𝑄𝑀𝑆(16O18O)+𝑄𝑀𝑆(16O16O)] 
+where the Q refers to the integrated DEMS charge. 
+In situ ATR -SEIRAS measurement. In-situ attenuated total reflection surface 
+
+--- page 5 ---
+enhanced infrared absorption spectroscopy (ATR -SEIRAS) tests were conducted to 
+detect reaction intermediates. A Bruker INVENIO S Fourier-transform infrared (FTIR) 
+spectrometer equipped with a mercury cadmium telluride (MCT) detector cooled with 
+liquid nitrogen was utilized for the electrochemical ATR -SEIRAS measurements. A 
+homemade three-electrode electrochemical cell was employed for the measurements, 
+with a saturated Ag/AgCl reference electrode and a Pt wire counter electrode. Catalysts 
+sprayed onto CP served as the working electrode, directly placed on a fixed -angle Au 
+coated Si prism (60°). The Au thin layer was deposited using magnetron sputtering. 
+ATR-SEIRAS measurements comprised 48 scans with a spectral resolution of 16 cm-1 
+for each spectrum. The background spectrum of the working electrode was recorded 
+under open-circuit conditions, and the recorded spectra were processed using the OPUS 
+software. 
+In situ Raman spectra.  The in-situ Raman spectra were collected by a Raman 
+spectrometer (LabRAM Odyssey) with 532 nm excitation from an argon ion laser. Pr-
+RuO2 and P-RuO2 were used as working electrodes, with a Hg/HgO and a graphite rod 
+as reference and counter electrodes, respectively. During OER measurement in 1.0 M 
+KOH, the Raman spectra were collected at different potentials by chronoamperometry 
+test. 
+DFT calculations. The DFT calculations method performed in this work using Vienna 
+ab initio simulation package (VASP). Specifically, the kinetic energy with a cut -off 
+energy of 450 eV was set for each atom within RuO2 slabs. For electronic structure, k-
+point sampling with a (3 × 3 × 3) mesh within the Monkhorst-Pack scheme was utilized. 
+And during the optimization, we employed Gaussian smearing (ISMEAR = 0) with a 
+smearing width of 0.02 eV (SIGMA = 0.02). We modeled the valence electron in the 
+form of -H (ultrasoft test, 1s1), O (2s2, 2p4), Ru (4p6, 4d7, 5s1). The vacuum layer of 
+15 Å was applied to avoid lateral interactions. 
+ 
+
+--- page 6 ---
+Supplementary Figures and Tables 
+ 
+Figure S1. The polarization curves of different Pr element dopants. 
+
+
+--- page 7 ---
+ 
+Figure S2. TEM images of C-RuO2. 
+ 
+
+
+--- page 8 ---
+ 
+Figure S3. TEM images of P-RuO2. 
+ 
+
+
+--- page 9 ---
+ 
+Figure S4. TEM images of Pr-RuO2. 
+
+
+--- page 10 ---
+ 
+Figure S5. HAADF-STEM image and EELS analysis at the corresponding position of 
+Pr-RuO2.
+
+
+--- page 11 ---
+ 
+Figure S6. HAADF-STEM images of Pr-RuO2. 
+
+
+--- page 12 ---
+ 
+Figure S7. The high-resolution XPS of Pr 3d for Pr-RuO2. 
+ 
+
+
+--- page 13 ---
+ 
+Figure S8. XPS survey of Pr-RuO2. 
+ 
+
+
+--- page 14 ---
+ 
+Figure S9. The high-resolution K 2p XPS of Pr-RuO2.
+
+
+--- page 15 ---
+ 
+Figure S10. WT of the Pr L3-edge for (a) Pr6O11 and (b) Pr-RuO2.
+
+
+--- page 16 ---
+ 
+Figure S11. EIS Nyquist plots for Pr-RuO2, P-RuO2 and C-RuO2 (the inset is the fitted 
+equivalent circuit).
+
+
+--- page 17 ---
+ 
+Figure S12. OER polarization curves without iR-correction for Pr-RuO2, P-RuO2 and 
+C-RuO2.
+
+
+--- page 18 ---
+ 
+Figure S13. Bode phase plots of P-RuO2 at different potentials. 
+
+
+--- page 19 ---
+ 
+Figure S14. Phase peak angles vary with the changes of potentials for Pr-RuO2 and P-
+RuO2. 
+
+
+--- page 20 ---
+ 
+Figure S15. Cyclic voltammograms of (a) Pr-RuO2, (b) P-RuO2 and (c) C-RuO2 in the region of 
+0.924-1.124 VRHE at different scan rates. 
+
+
+--- page 21 ---
+ 
+Figure S16. Capacitive current at 1.024 VRHE against the scan rate and corresponding 
+Cdl values estimated through linear fitting.
+
+
+--- page 22 ---
+ 
+Figure S17. The mass activity of Pr-RuO2, P-RuO2 and C-RuO2 at 1.5 VRHE. 
+
+
+--- page 23 ---
+ 
+Figure S18. TOF of Pr-RuO2, P-RuO2 and C-RuO2.
+
+
+--- page 24 ---
+ 
+Figure S19. Pr-RuO2||Pt/C, P-RuO2||Pt/C and C -RuO2||Pt/C toward overall water 
+splitting.
+
+
+--- page 25 ---
+ 
+Figure S20. (a) XRD pattern and (b) XPS survey of Pr-RuO2 before and after OER 
+electrolysis in 1.0 M KOH. 
+ 
+
+
+--- page 26 ---
+ 
+Figure S21. TEM images of Pr-RuO2 after OER electrolysis in 1.0 M KOH. 
+ 
+
+
+--- page 27 ---
+ 
+Figure S22. Model of (a) RuO2 and (b) Pr-RuO2. 
+ 
+
+
+--- page 28 ---
+ 
+Figure S23. The polarization curves under different pH values of (a) Pr-RuO2 and (b) 
+P-RuO2. 
+
+
+--- page 29 ---
+ 
+Figure S24. ATR-SEIRAS analysis of P-RuO2. 
+
+
+--- page 30 ---
+Table S1. EXAFS fitting parameters at the Pr L-edge for Pr-RuO2 and Pr6O11. 
+Sample 
+Scattering 
+path 
+CN R (Å) σ2(Å2) ΔE0(eV) R factor 
+Pr-RuO2 
+Pr-O1 2.1±0.1 1.53±0.01 0.0056 4.7±1.0 
+0.0049 Pr-O2 2.3±0.1 2.43±0.01 0.0066 4.7±1.0 
+Pr-Pr 6.4±0.1 3.97±0.01 0.0075 4.7±1.0 
+Pr6O11 
+Pr-O1 3 1.59±0.01 0.0035 2.2±1.0 
+0.0032 Pr-O2 4 2.35±0.01 0.0042 2.2±1.0 
+Pr-Pr 8 3.91±0.01 0.0027 2.2±1.0 
+S02 is the amplitude reduction factor; CN is the coordination number; R is interatomic 
+distance (the bond length between central atoms and surrounding coordination atoms); 
+σ2 is Debye-Waller factor (a measure of thermal and static disorder in absorber-scatterer 
+distances); ∆E0 is edge-energy shift (the difference between the zero kinetic energy 
+value of the sample and that of the theoretical model). R factor is used to value the 
+goodness of the fitting. Error bounds that characterize the structural parameters 
+obtained by EXAFS spectroscopy were estimated as N ± 20%; R ± 1%; σ2 ± 20%. 
+ 
+
+--- page 31 ---
+Table S 2. Comparison of OER performance of Pr-RuO2 with recently reported 
+different catalysts at 10 mA cm-2 in alkaline media. 
+Catalysts Electrolyte 
+Overpotential 
+(mV) 
+Tafel slope 
+(mV dec-1) Reference 
+Pr-RuO2 1.0 M KOH 216 56.0 This work 
+Mn-RuO2 1.0 M KOH 220 59.7 [1] 
+IrSA/RuO2-850 1.0 M KOH 234 67.5 [2] 
+Ru-RuO2/C-300A 1.0 M KOH 240 74.1 [3] 
+Mn0.05Ru0.95O2 NFs 1.0 M KOH 236 56.4 [4] 
+IW-Co3O4-RuO2-HS 1.0 M KOH 250 55.4 [5] 
+D-RuO2/TiO2/TM 1.0 M KOH 295 46.6 [6] 
+RuO2-Ru/MoO2/CC 1.0 M KOH 231 58.3 [7] 
+Ru/RuO2-PRS 1.0 M KOH 288 68.67 [8] 
+10%P-RuO2 NFs 1.0 M KOH 250 59.9 [9] 
+Ru/ZnRuO2 1.0 M KOH 221 57.6 [10] 
+Ru/RuO2 NF 1.0 M KOH 237.4 78.98 [11] 
+Fe3O4/RuO2-C 1.0 M KOH 268 55 [12] 
+RuO2-Co3O4 1.0 M KOH 260 73 [13] 
+Ru@V-RuO2/C 1.0 M KOH 201 44.8 [14] 
+RuO2/CeO2 1.0 M KOH 350 74 [15] 
+NP-RuO2-450 1.0 M KOH 250 52.6 [16] 
+ 
+
+--- page 32 ---
+References: 
+[1] J. Cao, D. Zhang, B. Ren, P. Song, W. Xu, Mn incorporated RuO 2 nanocrystals as 
+an efficient and stable bifunctional electrocatalyst for oxygen evolution reaction and 
+hydrogen evolution reaction in acid and alkaline, Chin. Chem. Lett. 35 (2024) 109863. 
+https://doi.org/10.1016/j.cclet.2024.109863. 
+[2] Z. Tao, N. Lv, H. Zhao, X. Luo, Z. Li, J. Yu, L. Chen, X. Liu, S. Mu, Dual active 
+site-mediated Ir single-atom-doped RuO2 catalysts for highly efficient and stable water 
+splitting, Chem. Sci. 15 (2024) 16796-16803. https://doi.org/10.1039/D4SC04909H. 
+[3] D. Pan, B. Yu, J. Tressel, S. Yu, P. Saravanan, N. Sangoram, A. Ornelas-Perez, F. 
+Bridges, S. Chen, Rapid Synthesis of Carbon-Supported Ru-RuO₂ Heterostructures for 
+Efficient Electrochemical Water Splitting, Adv. Sci.  12 (2025) 2414534. 
+https://doi.org/10.1002/advs.202414534. 
+[4] W. Li, R. Liu, G. Yu, X. Chen, S. Yan, S. Ren, J. Chen, W. Chen, C. Wang, X. Lu, 
+Rationally Construction of Mn-Doped RuO2 Nanofibers for High-Activity and Stable 
+Alkaline Ampere-Level Current Density Overall Water Splitting, Small 20 (2024) 
+2307164. https://doi.org/10.1002/smll.202307164. 
+[5] Y. Gao, D. Zheng, Q. Li, W. Xiao, T. Ma, Y. Fu, Z. Wu, L. Wang, 3D Co3O4-RuO2 
+Hollow Spheres with Abundant Interfaces as Advanced Trifunctional Electrocatalyst 
+for Water-Splitting and Flexible Zn–Air Battery, Adv. Funct. Mater. 32 (2022) 2203206. 
+https://doi.org/10.1002/adfm.202203206. 
+[6] W. Li, H. Zhang, M. Hong, L. Zhang, X. Feng, M. Shi, W. Hu, S. Mu, Defective 
+RuO2/TiO2 nano-heterostructure advances hydrogen production by electrochemical 
+water splitting, Chem. Eng. J.  431 (2022) 134072. 
+https://doi.org/10.1016/j.cej.2021.134072. 
+[7] J.-L. Cai, J.-Y. Fan, X.-D. Zhang, X. Xie, W.-Y. Tian, X.-G. Zhang, J. Ding, Y.-S. 
+Liu, Construction of RuO 2-Ru/MoO2@carbon cloth bifunctional electrocatalyst for 
+efficient overall water splitting, Rare Met . 43 (2024) 5095 -5104. 
+https://doi.org/10.1007/s12598-024-02772-z. 
+[8] J. Hu, Y. Fu, P. Yang, L. Guo, S. Ye, X. Ren, C. He, Q. Zhang, J. Liu, The 
+
+--- page 33 ---
+construction of stable Ru/RuO 2 porous reticular heterostructure with highly efficient 
+electrocatalytic activity for oxygen evolution reaction, Mater. Charact. 177 (2021) 
+111201. https://doi.org/10.1016/j.matchar.2021.111201. 
+[9] L. Zhang, W. Li, S. Ren, W. Song, C. Wang, X. Lu, Manipulating d-Band Center of 
+Ru Sites in Branched RuO 2 Nanofibers Enables Significantly Enhanced Alkaline 
+Overall Water Splitting Performance, Adv. Energy Mater.  15 (2025) 2403136. 
+https://doi.org/10.1002/aenm.202403136. 
+[10] X. Zhang, Z. Su, D. Xiang, W. Xu, Q. Guo, Y. Fan, X. Kang, Y. Sheng, F. Zheng, 
+W. Chen, Interface and Electronic Structure Regulation of RuO 2 through Ru/RuO2 
+Heterointerface Construction and Zn Atom -Doping for High -Performance Overall 
+Water Splitting in Both Alkaline and Acidic Media, Adv. Funct. Mater. 34 (2024) 
+2409306. https://doi.org/10.1002/adfm.202409306. 
+[11] Y. Hou, Z. Qin, X. Han, Y. Liu, W. Zhang, X. Cao, Y. Cao, J. -P. Lang, H. Gu, 
+Thermal evaporation-driven fabrication of Ru/RuO2 nanoparticles onto nickel foam for 
+efficient overall water splitting, Nanoscale 16 (2024) 6662 -6668. 
+https://doi.org/10.1039/D3NR06204J. 
+[12] A. Shekhawat, R. Samanta, S. Barman, MOF -Derived Porous Fe 3O4/RuO2-C 
+Composite for Efficient Alkaline Overall Water Splitting, ACS Appl. Energy Mater. 5 
+(2022) 6059-6069. https://doi.org/10.1021/acsaem.2c00471. 
+[13] F. Ren, J. Xu, L. Feng, An effective bimetallic oxide catalyst of RuO 2-Co3O4 for 
+alkaline overall water splitting, Nano Res . 17 (2024) 3785 -3793. 
+https://doi.org/10.1007/s12274-023-6316-4. 
+[14] Y. Li, W. Wang, M. Cheng, Y. Feng, X. Han, Q. Qian, Y. Zhu, G. Zhang, Arming 
+Ru with Oxygen -Vacancy-Enriched RuO2 Sub-Nanometer Skin Activates Superior 
+Bifunctionality for pH -Universal Overall Water Splitting, Adv. Mater. 35 (2023) 
+2206351. https://doi.org/10.1002/adma.202206351. 
+[15] S.M. Galani, A. Mondal, D.N. Srivastava, A.B. Panda, Development of 
+RuO2/CeO2 heterostructure as an efficient OER electrocatalyst for alkaline water 
+splitting, Int. J. Hydrogen Energ.  45 (2020) 18635 -18644. 
+https://doi.org/10.1016/j.ijhydene.2019.08.026. 
+
+--- page 34 ---
+[16] N. Cong, Y. Han, L. Tan, C. Zhai, H. Chen, J. Han, H. Fang, X. Zhou, Y. Zhu, Z. 
+Ren, Nanoporous RuO 2 characterized by RuO(OH) 2 surface phase as an efficient 
+bifunctional catalyst for overall water splitting in alkaline solution, J. Electroanal. 
+Chem. 881 (2021) 114955. https://doi.org/10.1016/j.jelechem.2020.114955. 
+ 

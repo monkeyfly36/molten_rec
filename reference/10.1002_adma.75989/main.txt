@@ -1,0 +1,823 @@
+
+--- page 1 ---
+Advanced Materials 
+www.advmat.de
+RESEARCH ARTICLE
+High ‑Performance Proton Exchange Membrane Water 
+Electrolysis Enabled by λ‑MnO2 ‑Isostructural Iridium Oxide 
+Nanocatalysts 
+Hui Chen1 Rong He1 Mingcheng Zhang1 Wei An1 Xinyue Ni1 Xiyang Wang2 Muhan Na1 
+Yuanbo Yin1 Xiao Zhao3 Lan Yang4 Yuqi Liu3 Zhongfeng Wang3 Kun Qi5 Xiaoxin Zou1 , 6 , 7 
+1 State Key Laboratory of Inorganic Synthesis and Preparative Chemistry, College of Chemistry, Jilin University, Changchun, China 2 Key Laboratory for 
+Anisotropy and Texture of Materials (Ministry of Education), School of Materials Science and Engineering, Northeastern University, Shenyang, China 3 Key 
+Laboratory of Automobile Materials of MOE, School of Materials Science and Engineering, Jilin University, Changchun, China 4 Beijing Huairou Laboratory, 
+Beijing, China 5 State Key Laboratory of Catalysis, Dalian Institute of Chemical Physics, Chinese Academy of Sciences, Dalian, China 6 Changbaishan 
+Laboratory, Changchun, China 7 National Demonstration Center for Experimental Chemistry Education, Jilin University, Changchun, China 
+Correspondence: Mingcheng Zhang ( mczhang@jlu.edu.cn) Kun Qi ( kunqi@dicp.ac.cn) Xiaoxin Zou ( xxzou@jlu.edu.cn) 
+Received: 27 August 2026 Revised: 8 November 2026 Accepted: 27 November 2026 
+Keywords: iridium | lithium | oxygen evolution reaction | proton exchange membrane water electrolysis | spinel 
+ABSTRACT 
+Metastable catalyst phases offer a compelling route to overcome the activity limitations of their thermodynamically stable 
+counterparts, yet their intrinsic instability often raises critical concerns about long-term durability under operating conditions. 
+Here, we report the phase-selective synthesis of spinel-type lithium iridate nanocrystals via a low-temperature molten salt method, 
+and their subsequent chemical delithiation to yield a crystalline metastable phase that is isostructural with λ-MnO2 , denoted λ- 
+IrO2 . The material exposes (001) facets and features an atomic-scale zigzag stepped surface with sub- + 4 iridium sites, which 
+enables an order-of-magnitude higher intrinsic oxygen evolution reaction (OER) activity than that of the thermodynamically 
+stable and commercially employed rutile IrO2 and 77% lower Ir leaching during OER. When deployed as an anode catalyst in a 
+proton exchange membrane water electrolysis (PEMWE) device, the λ-IrO2 exhibits superior performance (1.0 A cm− 2 at 1.53 V 
+and 2.0 A cm− 2 at 1.63 V) compared to rutile IrO2 and other reported IrOx phases. It also enables stable operation for over 1500 h 
+at both 1 and 2 A cm− 2 with low voltage degradation rates. This work not only fills a significant synthetic gap in iridate chemistry 
+but also establishes a design strategy for creating metastable, high-performance oxide catalysts. 
+1 Introduction 
+Proton exchange membrane water electrolysis (PEMWE) has 
+emerged as a highly attractive technology for converting inter- 
+mittent renewable electricity into high-purity hydrogen [ 1, 2 ]. 
+This technology relies on anode catalysts that combine high 
+oxygen evolution reaction (OER) activity with exceptional dura- 
+bility under strongly acidic and oxidizing conditions. Rutile 
+IrO2 currently serves this role, yet its intrinsically moderate 
+OER activity necessitates high iridium loadings exceeding 1 mgIr 
+cm− 2 [ 3, 4 ]. Developing iridium oxide catalysts with enhanced 
+intrinsic activity is therefore critical to reducing Ir utilization 
+and advancing PEMWE toward practical, cost-effective hydrogen 
+production. In this regard, metastable IrO2 polymorphs offer 
+an attractive but largely unexplored opportunity, because their 
+unconventional atomic arrangements can provide new surface 
+geometries and electronic structures beyond those accessible in 
+the thermodynamically stable rutile phase [ 5, 6 ]. Nevertheless, 
+All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies. 
+©2026 Wiley-VCH GmbH 
+Advanced Materials , 2026; 0:e75989 
+https://doi.org/10.1002/adma.75989
+1of11
+
+
+--- page 2 ---
+the synthetic chemistry of metastable iridium oxides remains 
+underdeveloped, and the strong thermodynamic stability of 
+Ir ─O frameworks makes structurally well-defined metastable 
+polymorphs challenging to directly synthesize. 
+Recent efforts have attempted to access unconventional iridium 
+oxide structures by selectively extracting non-Ir cations from 
+crystalline iridate precursors. In most cases, however, the process 
+irreversibly collapses the parent structure (e.g., in perovskites), 
+yielding amorphous IrOx phases [ 7–10 ]. While such disordered 
+phases can exhibit high activity, the active participation of 
+lattice oxygen often compromises catalytic durability [ 11 ]. This 
+structural instability typically manifests as accelerated iridium 
+dissolution during operation and an inability to maintain high 
+performance under the demanding conditions of PEMWE, partic- 
+ularly at the ampere-level current densities required for practical 
+hydrogen production [ 12, 13 ]. Only in a few instances, such as 
+with open-framework, tunnel-type, or layered iridates, can this 
+extraction preserve the underlying framework [ 14–18 ]. Never- 
+theless, the resulting metastable phases often face two critical 
+issues. Some undergo further structural reconstruction during 
+catalysis, deviating from their initially designed architectures 
+[ 14 ], while others, even if structurally retained, fail to deliver 
+catalytic activity or stability superior to that of rutile IrO2 
+[ 16, 17 ]. These limitations highlight the need to explore new 
+metastable polymorphs and, more importantly, to demonstrate 
+that deliberate design and synthesis of such phases can indeed 
+translate into new levels of catalytic performance. 
+Herein, we pursue this direction by reporting the synthesis 
+of spinel-type lithium iridate (LiIr2 O4 ) nanocrystals via a low- 
+temperature molten salt method. Subsequent chemical delithia- 
+tion of this precursor yields a crystalline metastable phase that 
+is isostructural with λ-MnO2 , denoted λ-IrO2 , with exposed (001) 
+facets. This distinct IrO2 polymorph features an atomic-scale 
+zigzag stepped surface and sub- + 4 iridium sites, both of which 
+contribute to its high catalytic activity and structural stability. 
+The λ-IrO2 anode catalyst shows superior activity to all previ- 
+ouly reported iridium oxide phases and maintains outstanding 
+stability under PEMWE operating conditions, attaining a current 
+density of 2.0 A cm− 2 at 1.63 V and retaining this performance 
+for over 1500 h. Our work not only presents the first λ-phase IrO2 
+nanocatalysts but also demonstrates that the selective extraction 
+strategy offers a versatile route to metastable, high-performance 
+oxide catalysts for energy conversion technologies. 
+2 Results and Discussion 
+2.1 Synthesis of Spinel-Phase LiIr2 O4 
+To evaluate the thermodynamic feasibility of synthesizing the 
+spinel LiIr2 O4 , first-principles calculations were performed to 
+construct the Li–Ir–O ternary phase diagram based on forma- 
+tion energies (Figure 1a ). The diagram includes experimentally 
+reported Li–Ir–O phases, such as Li2 IrO3 and Li3 IrO4 , alongside 
+the spinel LiIr2 O4 proposed in this work. The spinel LiIr2 O4 
+exhibits a less negative formation energy (light-blue region, 
+− 0.85 eV atom− 1 ) than those of layered Li2 IrO3 and Li3 IrO4 
+( < − 1.40 eV atom− 1 ), making it the least thermodynamically stable 
+among these iridates. Additionally, the spinel LiIr2 O4 is located 
+within the phase field defined by Ir, IrO2 and layered Li2 IrO3 , with 
+an energy above the convex hull of 0.19 eV atom− 1 (Table S1 ). This 
+position indicates that during synthesis, it must compete with 
+the thermodynamically more stable layered Li2 IrO3 phase. Both 
+LiIr2 O4 and Li2 IrO3 are built from edge-sharing IrO6 octahedra 
+(Figure 1a ). Despite this shared local motif, their long-range struc- 
+tures are fundamentally different. The IrO6 octahedra in layered 
+Li2 IrO3 form a two-dimensional honeycomb-layered framework 
+with Li+ occupying both the interlayer and the host layer, 
+whereas in spinel LiIr2 O4 they connect into a three-dimensionally 
+interconnected network with Li+ occupying continuous channels 
+throughout the structure. These thermodynamic and structural 
+considerations collectively explain why spinel-type lithium iri- 
+dates are so challenging to synthesize, given their metastable 
+nature and the strong competition with the layered phase. Indeed, 
+the only previously reported example of any spinel-type iridate 
+was a thin film grown epitaxially on a LiNbO3 (0001) substrate via 
+pulsed laser deposition [ 19 ]. To date, free-standing lithium iridate 
+in the spinel phase has never been achieved in bulk or powder 
+form. 
+To address this synthetic challenge, we developed a low- 
+temperature molten salt-assisted synthesis strategy. As illustrated 
+in Figure 1b , LiNO3 serves a dual role as both the lithium 
+source and the molten salt medium, while K2 IrCl6 acts as the 
+reactive iridium precursor. With a low melting point ( ∼ 260◦C) 
+and a decomposition temperature above 600◦C, LiNO3 provides 
+a stable liquid reaction environment at 400–500◦C. This medium 
+enhances reactant dissolution and alleviates mass transport 
+limitations, thereby facilitating the formation of LiIr2 O4 under 
+kinetically controlled conditions. In contrast, conventional solid- 
+state synthesis of lithium iridates typically employs IrO2 and 
+high-melting-point lithium salts (e.g., LiCl and Li2 SO4 ; see their 
+melting points in Table S2 ) at temperatures exceeding 800◦C, 
+conditions that thermodynamically favor the formation of the 
+stable layered Li2 IrO3 phase [ 20–23 ]. 
+The successful synthesis of LiIr2 O4 hinges on the specific roles 
+of LiNO3 and K2 IrCl6 , as revealed by control experiments. When 
+LiNO3 was replaced with high-melting lithium sources such 
+as LiCl (605◦C) or Li2 SO4 (860◦C) under otherwise identical 
+low-temperature conditions (400–500◦C), the products were pre- 
+dominantly metallic Ir and/or IrO2 (Figure S1 ), with no lithium 
+iridates formed. This confirms that a liquid medium is essential 
+to enable the reaction at these temperatures. Furthermore, 
+replacing K2 IrCl6 with IrO2 led to only partial reaction within this 
+temperature window (Figure S2 ). Notably, even with the optimal 
+LiNO3 –K2 IrCl6 combination, elevating the reaction temperature 
+to 800–1000◦C led to the formation of the layered Li2 IrO3 
+phase instead of the target spinel (Figure 1c and Table S3 ), as 
+thermodynamic control took over. The experimental diffraction 
+pattern is in good agreement with the refined structural model 
+of layered Li2 IrO3 ( Rp = 5.79%, RBragg = 8.51%). These findings 
+demonstrate that the synergistic combination of low-melting 
+LiNO3 and reactive K2 IrCl6 at controlled low temperatures is 
+crucial for the kinetic stabilization of metastable spinel LiIr2 O4 . 
+The formation of phase-pure spinel LiIr2 O4 was verified by x-ray 
+diffraction (Figure 1c and Table S4 ). The experimental pattern 
+matches well with the refined structural model of spinel LiIr2 O4 
+( Rp = 2.06%, RBragg = 0.38%), establishing a cubic crystal system 
+2of11 AdvancedMaterials,2026
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 3 ---
+FIGURE 1 (a) Li ─Ir ─O ternary phase diagram and structural models for spinel LiIr2 O4 and layered Li2 IrO3 . (b) Schematic illustration of a 
+conventional solid-phase reaction leading to layered Li2 IrO3 , and a liquid-phase reaction reported in this work leading to spinel LiIr2 O4 . (c) XRD patterns 
+and Rietveld refinements of spinel LiIr2 O4 and layered Li2 IrO3 . 
+with space group Fd ̄3 m . Scanning electron microscopy (SEM) 
+and transmission electron microscopy (TEM) images reveal a 
+quasi-cubic morphology with a mean particle size of 37 nm 
+(Figures S3 and S4 ). High-resolution TEM and selected area 
+electron diffraction (SAED) show that individual nanocubes are 
+single-crystalline and expose (001) facets (Figure S5 ). A control 
+synthesis without citric acid yielded a broader particle-size distri- 
+bution of approximately 40–200 nm (Figure S6 ), suggesting that 
+citric acid may help improve particle-size uniformity, possibly 
+through its chelating effect during precursor preparation. These 
+results demonstrate that our molten salt method provides a 
+feasible pathway to phase-pure, nanocrystalline spinel LiIr2 O4 . 
+Notably, this strategy is generalizable and enables the synthesis 
+of other spinel oxides, including LiMn2 O4 and LiRu2 O4 (Figure S7 
+and Tables S5 and S6 ), the latter of which has not been previously 
+reported. 
+2.2 Synthesis of λ-IrO2 via Chemical Delithiation 
+The feasibility of transforming spinel LiIr2 O4 into a metastable 
+iridium oxide while preserving its spinel-derived Ir ─O frame- 
+work was then investigated through Li+ /H+ exchange (Figure 2a ). 
+A closely related structural precedent can be traced to 1981, 
+when spinel LiMn2 O4 was delithiated to form λ-MnO2 while 
+retaining the spinel-derived Mn ─O framework [ 24 ]. By analogy 
+with λ-MnO2 , we designate the spinel-derived iridium oxide 
+obtained through Li+ /H+ exchange as λ-IrO2 . The calculated 
+Gibbs free energy for the exchange is approximately − 0.6 eV 
+(Figure S8 ). This exergonic value indicates that Li+ in the 
+spinel framework can be spontaneously replaced by H+ in acid, 
+yielding a protonated iridium oxide that retains the parent 
+structure. 
+To validate this process experimentally, spinel LiIr2 O4 was treated 
+in 0.1 M HClO4 . The residual Li content in the product was below 
+the detection limit of inductively coupled plasma optical emission 
+spectrometry (ICP-OES), indicating essentially complete removal 
+of Li+ from spinel LiIr2 O4 . Rietveld refinement of its XRD 
+pattern (Figure 2b and Table S7 , Rp = 2.18%, RBragg = 6.28%) 
+confirms the preserved spinel structure while revealing subtle 
+lattice adjustments. The Li+ /H+ exchange induces anisotropic 
+lattice distortion and lowers the crystal symmetry. The a and b 
+parameters contract from 8.57 to 8.40 and 8.26 Å, respectively, 
+while the c parameter expands slightly to 8.68 Å. This distortion 
+is directly observed in the shift of the (111) diffraction peak 
+by approximately 0.7◦ to a higher angle. Furthermore, the 
+significant weakening of high-angle peaks ( > 20◦), particularly 
+the notable decrease in intensity of the (400) and (440) peaks 
+relative to the parent LiIr2 O4 , suggests partial structural disorder 
+and crystallographic plane disruption. This can be attributed to 
+the high areal density of Li+ on these crystallographic planes 
+(Figure S9 ), making them most susceptible to disruption during 
+ion exchange and the accompanying local rearrangement. SEM 
+and TEM characterizations confirm that λ-IrO2 retains the quasi- 
+cubic morphology of its LiIr2 O4 precursor (Figure 2c,d and 
+Figure S10 ), while the HRTEM image and the corresponding 
+FFT pattern reveal that the exposed facets correspond to the 
+(001) crystal facet (Figure 2e ). These results demonstrate that 
+crystalline λ-IrO2 has been successfully obtained through the 
+chemical delithiation of spinel LiIr2 O4 . 
+To resolve the local atomic arrangement, x-ray pair distribution 
+function (PDF) analysis was performed (Figure 2f ). The PDF 
+patterns of LiIr2 O4 can be well fitted with the crystal structure 
+of the spinel phase. Two characteristic peaks at ∼ 2.0 Åa n d 
+∼ 3.1 Å correspond to the Ir ─O bond within IrO6 octahedra and 
+AdvancedMaterials,2026 3of11
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 4 ---
+FIGURE 2 (a) Schematic illustration of Li extraction from spinel LiIr2 O4 in this work, where the robust three-dimensional Ir–O framework is 
+preserved, giving rise to a crystalline λ-IrO2 . (b) XRD patterns (including Rietveld refinement) of LiIr2 O4 and λ-IrO2 . (c) SEM image, (d) TEM image, 
+and (e) HRTEM image of λ-IrO2 . (f) PDF patterns and (g) Ir L3 -edge EXAFS spectra comparing the local coordination environments of LiIr2 O4 , λ-IrO2 , 
+and rutile IrO2 . Note that the Fourier transforms are not phase-shift corrected, so the actual bond lengths are longer than the apparent peak positions in 
+the EXAFS spectra. (h) Normalized Ir L3 -edge XANES spectra of LiIr2 O4 , λ-IrO2 , rutile IrO2 , IrCl3 , and Ir foil. The inset shows the relationship between 
+the first-derivative peak position and the formal oxidation state of Ir. 
+the Ir ─Ir distance across shared octahedral edges, respectively. 
+The PDF patterns of λ-IrO2 are nearly identical to those of 
+spinel LiIr2 O4 , but differ distinctly from those of rutile IrO2 
+(Figures S11 and S12 ), which contains both corner- and edge- 
+sharing linkages. Furthermore, comparison of the XRD and 
+PDF patterns before and after protonation (Figure 2b,f ) confirms 
+that the spinel framework is preserved during the Li+ /H+ ion- 
+exchange process, although λ-IrO2 exhibits slightly reduced 
+crystallinity relative to the pristine LiIr2 O4 . 
+The spinel-type structures of LiIr2 O4 and λ-IrO2 are further cor- 
+roborated by Ir L3 -edge extended x-ray absorption fine structure 
+(EXAFS) spectroscopy (Figure 2g and Table S8 ). The Fourier- 
+transformed EXAFS spectra of LiIr2 O4 and λ-IrO2 are nearly 
+identical, and both exhibit two Ir ─O scattering contributions at 
+1.6 and 3.1 Åand a prominent Ir ─Ir shell at ∼ 2.8 Å, characteristic 
+of edge-sharing connectivity of IrO6 octahedra. In contrast, 
+the rutile IrO2 exhibits additional scattering features arising 
+from its distinct local structure, including two Ir ─Ir distances 
+associated with both edge- and corner-sharing octahedra. These 
+results provide further evidence that the Li+ /H+ ion-exchange 
+process preserves the local spinel architecture of λ-IrO2 , with no 
+detectable transformation to the rutile phase. 
+The iridium valence states of LiIr2 O4 and λ-IrO2 were further 
+examined by x-ray absorption near-edge structure (XANES) 
+spectroscopy. The nearly identical Ir L3 -edge white-line positions 
+(Figure 2h ) indicate that the average Ir oxidation state remains 
+approximately + 3.6 after delithiation. With charge compensation 
+provided by proton incorporation, the composition of λ-IrO2 
+is therefore estimated to be H0.4 IrO2 . In addition, analysis of 
+the thermogravimetric-mass spectrometry (TG-MS, Figure S13 ), 
+4of11 AdvancedMaterials,2026
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 5 ---
+FIGURE 3 (a) Schematic diagram of the PEMWE cell assembly, illustrating the main components: current collector (CC), flow field plate (FFP), 
+porous transport layer (PTL), and end plate (EP). (b) Steady-state polarization curves of PEMWEs employing λ-IrO2 , rutile IrO2 , and layered IrO2 as 
+the anode catalysts. (c) Performance comparison of PEM electrolyzers at 3.0 A cm− 2 current density, featuring anode catalyst layers made from various 
+iridium-based materials. The numbers in the figure denote the corresponding reference numbers. (d) Breakdown of overpotentials at a current density 
+of 1 A cm− 2 for cells with λ-IrO2 , rutile IrO2 , and layered IrO2 anodes, showing ohmic overpotential ( ηohm ), kinetic overpotential ( ηkin ), and transport 
+overpotential ( ηtrans ) contributions. (e) Chronopotentiometry curves of PEMWEs using λ-IrO2 and rutile IrO2 anodes operated at 1 and 2 A cm− 2 current 
+densities. The step-like changes arise from interruptions for scheduled data collection and feed-water replenishment, followed by cell restarts. The data 
+in (b) and (d) represent mean values from three independent measurements, and the error bars indicate standard deviations. 
+complemented by an O 1s x-ray photoelectron spectroscopy 
+(XPS) spectrum (Figure S14 ), confirms the presence of abundant 
+hydroxyl groups in λ-IrO2 following the chemical delithiation. 
+2.3 Catalytic Performance in PEMWE Devices 
+To assess the electrolyzer performance, a 5 cm2 single-cell 
+PEMWE was constructed using λ-IrO2 as the anode catalyst and 
+40 wt% Pt/C as the cathode catalyst. Both catalysts were deposited 
+onto a DM6525 membrane (80 µm thick) via an ultrasonic spray 
+coating system to form the catalyst-coated membrane (CCM, 
+shown in Figure 3a and Figures S15 and S16 ). The resulting 
+CCM had an Ir loading of 0.45 mgIr cm− 2 on the anode side 
+and a Pt loading of 0.17 mgPt cm− 2 on the cathode side. For 
+comparison, rutile IrO2 and layered IrO2 (prepared by topotactic 
+transformation from Li2 IrO3 in 1 M HClO4 ) were also evaluated 
+as anode catalysts under identical conditions. At 80◦C, the cell 
+employing λ-IrO2 (Figure 3b ) delivers current densities of 1.0, 2.0, 
+and 3.0 A cm− 2 at respective voltages of 1.53, 1.63, and 1.72 V. This 
+performance is significantly superior to those of the cells based 
+on rutile IrO2 and layered IrO2 , which require voltages of 1.80 
+and 1.83 V, respectively, to achieve the same current density of 
+3.0 A cm− 2 . 
+The PEMWE performance of λ-IrO2 was further compared 
+with various iridium oxide catalysts reported in the literature 
+(Figure 3c and Table S9 ). These include rutile IrO2 [ 17, 25–
+30 ], layered IrO2 [ 15, 31–33 ], tunnel-type IrOx [ 17, 29, 33 ], and 
+amorphous IrOx [ 25, 26, 34–36 ], which were synthesized via 
+different methods and exhibited distinct morphologies. Rigorous 
+comparisons across studies are challenging because of differences 
+in membrane thickness, Ir loading, and MEA configuration. 
+Nevertheless, λ-IrO2 achieves a current density of 3.0 A cm− 2 at 
+1.72 V, delivering the best electrolyzer performance among the 
+iridium oxide catalysts included in this comparison. At the same 
+current density, reported rutile IrO2 catalysts typically require 
+voltages above 1.8 V, even when using thinner membranes such 
+as Nafion 212 (51 µm) [ 27, 28 ]. These results underscore the 
+exceptional activity of λ-IrO2 in practical PEMWE devices. 
+To understand the reasons behind the superior performance, the 
+total cell voltage of the λ-IrO2 -based electrolyzer was decomposed 
+into ohmic, kinetic, and mass transport contributions. This was 
+achieved by combining electrochemical impedance spectroscopy 
+with Tafel slope analysis (Figure S17 ) [ 37–39 ]. For reference, the 
+corresponding voltage losses for the cells based on rutile IrO2 and 
+layered IrO2 were also determined under the same conditions. 
+As shown in Figure 3d , the λ-IrO2 -based cell exhibits a much 
+AdvancedMaterials,2026 5of11
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 6 ---
+lower kinetic overpotential of 222 mV, which is more than 40 mV 
+less than those observed for rutile IrO2 (265 mV) and layered 
+IrO2 (266 mV). The reduction in kinetic overpotential is the main 
+reason for the overall decrease in overpotential in the λ-IrO2 cell, 
+whereas the ohmic and mass transport overpotentials show only 
+minor reductions. These findings clearly demonstrate that the 
+intrinsically enhanced catalytic activity of λ-IrO2 is the key factor 
+driving its superior performance in the electrolyzer. 
+In addition to its superior activity, the λ-IrO2 -based PEMWE 
+exhibits robust operational stability under industrially relevant 
+current densities (1–2 A cm− 2 , Figure 3e , Figure S18 , and 
+Table S10 ). During chronopotentiometric testing at 1 and 2 A 
+cm− 2 current densities, the cell operated stably for over 2000 and 
+1500 h, respectively. At 1 A cm− 2 , the voltage degradation rate 
+of the λ-IrO2 -based cell (14 µV h− 1 ) was slightly lower than that 
+of the rutile IrO2 -based cell (27 µV h− 1 ). However, at 2 A cm− 2 , 
+the λ-IrO2 -based cell exhibited a voltage degradation rate of only 
+20 µV h− 1 , nearly an order of magnitude lower than that of the 
+rutile IrO2 -based cell (263 µV h− 1 ). The combination of high 
+catalytic activity and excellent durability highlights λ-IrO2 as a 
+promising anode catalyst for PEMWEs. 
+2.4 Catalytic Mechanism Investigation for 
+Acidic OER 
+To decouple intrinsic catalytic behavior from architectural and 
+operational complexities at the electrolyzer level, OER perfor- 
+mance was assessed in a three-electrode configuration. λ-IrO2 
+exhibits an overpotential of 280 mV at a current density of 10 mA 
+cm− 2 (Figure S19 ), lower than those of rutile IrO2 (320 mV) and 
+layered IrO2 (310 mV). The electrochemical active surface area 
+(ECSA, Figures S20 and S21 ) of λ-IrO2 is comparable to that of 
+layered IrO2 but lower than that of rutile IrO2 nanoparticles, 
+indicating that the high activity of λ-IrO2 cannot be attributed 
+to a larger accessible surface area. After normalization by the 
+ECSA, the intrinsic activity follows the order of λ-IrO2 > layered 
+IrO2 > rutile IrO2 . Furthermore, λ-IrO2 shows approximately 
+77% lower Ir dissolution than rutile IrO2 during OER operation 
+(Figures S22 and S23 ). Post-catalysis characterization confirms 
+that the quasi-cubic morphology and spinel crystal structure are 
+well maintained (Figures S24–S26 andTable S11 ). Wesuggestthat  
+the extensive edge-sharing connectivity of the three-dimensional 
+Ir ─O framework contributes to the high structural stability of 
+λ-IrO2 . 
+To probe the evolution in the electronic and local coordination 
+structure during the OER, in situ x-ray absorption spectroscopy 
+(see details in Figure S27 ) was conducted. Upon sweeping the 
+potential from the open-circuit potential (OCP) to 1.83 V and 
+subsequently back to OCP, the Ir L3 -edge XANES spectra of λ- 
+IrO2 (Figure 4a,c and Table S12 ) show only a slight edge shift, 
+corresponding to an increase in the average Ir oxidation state 
+from + 3.6 at OCP to + 3.9 at 1.43 V, before the onset of OER. 
+During the OER potential range (1.43–1.83 V), the oxidation 
+state remains essentially constant, and it fully recovers upon 
+returning the potential to 1.23 V and OCP. This reversible behavior 
+indicates that λ-IrO2 stabilizes an average Ir oxidation state below 
++ 4 under reaction conditions, consistent with mitigation of Ir 
+over-oxidation in acidic OER. 
+The local coordination environment was further examined by in 
+situ EXAFS spectroscopy (Figure 4b,c , Figures S28 and S29 , and 
+Table S13 ). No obvious changes in either the Ir ─O coordination 
+number or the Ir ─O bond length are observed throughout the 
+reaction, pointing to the high structural integrity of λ-IrO2 under 
+operating conditions. The structural stability of λ-IrO2 during 
+the OER is further supported by in situ Raman spectroscopy. 
+Figure S30 shows two bands at around 470 and 620 cm− 1 , which 
+can be assigned to the γ and δ bands associated with Ir ─O 
+stretching vibrations coupled to O ─H bending vibrations. The 
+positions of the two characteristic Raman peaks of λ-IrO2 remain 
+unchanged across a wide range of potentials from OCP to 1.53 V 
+versus RHE. These results from in situ analyses demonstrate 
+the exceptional structural stability of λ-IrO2 under harsh OER 
+conditions. 
+To identify the key OER intermediates and gain insight 
+into the catalytic mechanism, in situ attenuated total reflec- 
+tion surface-enhanced infrared absorption spectroscopy (ATR- 
+SEIRAS, Figure S31 ) was employed. As shown in Figure 4d,e , the 
+in situ SEIRAS spectra for λ-IrO2 and rutile IrO2 were collected 
+across a potential range from OCP to 1.65 V versus RHE in O2 - 
+saturated 0.1 M HClO4 . For both catalysts, three distinct bands 
+can be clearly observed: a peak at ∼ 1235 cm− 1 attributed to the 
+*OOH intermediate, a band at ∼ 1600 cm− 1 corresponding to the 
+bending vibration of H ─O ─H (i.e., δ(HOH)), and a broad feature 
+centered at ∼ 3436 cm− 1 arising from the O ─H stretching mode 
+(i.e., ν(OH)) of interfacial water. Notably, the presence of *OOH 
+confirms the formation of this crucial intermediate, which is 
+widely recognized as the key species prior to O2 evolution in the 
+adsorbate evolution mechanism (AEM). Throughout the entire 
+potential window, no lattice-oxygen-related species are detected 
+for λ-IrO2 , suggesting that, similar to rutile IrO2 , λ-IrO2 proceeds 
+via the conventional AEM pathway. 
+To gain further insight into the OER mechanism, pH-dependent 
+electrochemical measurements were conducted. The activities 
+of both λ-IrO2 and rutile IrO2 show no dependence on pH 
+on the RHE scale (Figure S32 ), indicating that the reaction 
+kinetics involve a proton-coupled electron transfer (PCET) 
+process [ 40, 41 ]. This behavior implies that, similar to rutile IrO2 , 
+the catalytic cycle on λ-IrO2 proceeds through the sequential 
+transformation of surface-bound intermediates (*OH, *O, and 
+*OOH) at the Ir active sites. The pH-dependent measurements 
+and ATR-SEIRAS provide complementary kinetic and spectro- 
+scopic evidence that supports the AEM assignment. 
+Compared to rutile IrO2 , λ-IrO2 exhibits a significantly more 
+pronounced OH stretching signal in the 2800–3800 cm− 1 region 
+of the in situ SEIRAS spectra (Figure 4d,e ), suggesting higher 
+hydrophilicity at the Ir sites. Spectral deconvolution of the OH 
+stretching modes of interfacial water yields three distinct peaks 
+(Figure S33 ), which are attributed to four-coordinated hydrogen- 
+bonded water (4-HB-H2 O), two-coordinated hydrogen-bonded 
+water (2-HB-H2 O), and free water [ 42, 43 ]. As the applied 
+potential increases, the fraction of free water declines for both 
+λ-IrO2 and rutile IrO2 (Figure 4f ), confirming that free water 
+is the reactive species participating in the OER. Notably, λ-IrO2 
+maintains a substantially higher proportion of free water than 
+rutile IrO2 , suggesting that surface Ir ─OH species effectively 
+trap free water molecules. This free-water-rich local environment 
+6of11 AdvancedMaterials,2026
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 7 ---
+FIGURE 4 (a) Potential-dependent in situ Ir L3 -edge XANES spectra of λ-IrO2 . (b) Potential-dependent in situ FT-EXAFS spectra of λ-IrO2 . 
+(c) Evolution of the Ir oxidation state, Ir ─O coordination number, and Ir ─O bond length as a function of applied potential for λ-IrO2 . (d,e) In situ 
+ATR-SEIRAS spectra of λ-IrO2 and rutile IrO2 , respectively, recorded under stepwise potential increases from OCP to 1.65 V. (f) Comparison of the 
+relative proportions of free water on the surfaces of λ-IrO2 and rutile IrO2 at various applied potentials. (g) Schematic representation of the electrical 
+double layer at the λ-IrO2 /electrolyte interface, illustrating how a free-water-rich local environment promotes the AEM by providing an ample supply 
+of reactive water. 
+ensures a sufficient supply of reactive water during the AEM 
+(Figure 4g ) and reduces the energy barrier for water dissociation 
+at the catalyst–electrolyte interface, thereby promoting efficient 
+OER kinetics. 
+2.5 Theoretical Activity and Electronic Structure 
+Calculations 
+To gain deep insight into the surface structure and catalytic 
+activity of λ-IrO2 , density functional theory (DFT) calculations 
+were performed on its exposed (001) surface. First, the termi- 
+nation with the lowest calculated surface energy was adopted 
+as the clean-surface reference model for the subsequent cal- 
+culations (Table S14 and Figure S34 ). As shown in Figure 5a , 
+the surface IrO6 octahedra adopt a zigzag configuration through 
+edge sharing, with the step-edge Ir atoms serving as active sites 
+for the OER. The top view reveals that these Ir active sites 
+form one-dimensional chains along the [110] direction via edge- 
+sharing IrO6 octahedra. For comparison, surface models of rutile 
+IrO2 (110) and layered IrO2 (001) were also constructed. Unlike 
+λ-IrO2 (001), the rutile IrO2 (110) surface is dense and flat, featur- 
+ing alternating edge-sharing and corner-sharing IrO6 octahedra 
+(Figure 5b ). For the layered IrO2 (001) surface (Figure 5c ), two 
+types of edge sites (edge site 1 and edge site 2) along with an in- 
+plane site (site 3) were considered as potential active sites owing 
+to its structural anisotropy. 
+The adsorption Gibbs free energies of key oxygen-containing 
+intermediates (OH*, O*, and OOH*) were calculated for all three 
+surfaces along the AEM pathway [ 44, 45 ]. Theoretical overpo- 
+tentials were determined from the free energy of the potential- 
+determining step (PDS) at each Ir site (see computational details 
+in Figures S35 and S36 ). By correlating the theoretical overpo- 
+tentials with the adsorption free energy of O* ( ΔGO ), the activity 
+volcano plot was constructed. As shown in Figure 5d , the λ- 
+IrO2 (001) sites fall closest to the volcano peak, indicating an 
+optimal adsorption strength for oxygen intermediates. The Ir sites 
+on λ-IrO2 exhibit the lowest theoretical overpotential of 0.42 V, 
+significantly lower than those on rutile IrO2 (110) (0.60 V) and 
+the edge sites of layered IrO2 (001) (0.45 V for edge site 1; 0.46 V 
+for edge site 2), whereas the in-plane site of layered IrO2 is 
+markedly less active (0.69 V for site 3). The low apparent activity 
+of layered IrO2 can be attributed to the limited exposure of highly 
+active edge sites in bulk catalysts. In contrast, the λ-IrO2 (001) 
+surface exposes abundant active sites approaching the theoretical 
+limit for the OER, accounting for its superior intrinsic catalytic 
+activity. 
+AdvancedMaterials,2026 7of11
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 8 ---
+FIGURE 5 Surface structural models of (a) λ-IrO2 (001), (b) rutile IrO2 (110) and (c) layered IrO2 (001). (d) Volcano plot of theoretical overpotentials 
+as a function of the O* adsorption free energy for all considered active sites. (e) Gibbs free energy diagrams for the AEM on λ-IrO2 (001) and rutile 
+IrO2 (110) at U = 0 V. (f) Schematic illustration of the Ir d -band and O p-band for λ-IrO2 and rutile IrO2 . Charge density difference plots for O* adsorption 
+at the Ir active sites of (g) λ-IrO2 (001) and (h) rutile IrO2 (110). Bader charge transfer values are indicated. 
+The origin of this activity enhancement was further elucidated 
+by analyzing the free energy profile, using rutile IrO2 (110) 
+as a reference. As shown in Figure 5e , λ-IrO2 (001) exhibits 
+consistently weaker adsorption of all oxygen-containing interme- 
+diates (OH*, O*, and OOH*), reducing the potential-determining 
+free energy from 1.83 to 1.65 eV. To further incorporate the 
+influence of the electrochemical environment, additional pH- 
+field-coupled calculations were performed to evaluate the 
+effects of acidic pH and applied potential on the adsorption 
+thermodynamics [ 46–48 ]. Under the acidic conditions consid- 
+ered, λ-IrO2 (001) maintains weaker intermediate adsorption 
+across the oxygen evolution potential window (1.2–1.8 V versus 
+RHE) and consistently achieves lower theoretical overpotentials 
+(Figures S37–S39 ), which align with the superior current-density 
+performance observed at elevated applied voltages. 
+The electronic structural origin of this weakened adsorption 
+was investigated by computing the density of states (DOS) and 
+band centers for λ-IrO2 (001) and rutile IrO2 (110). As shown in 
+Figure 5f and Figure S40 , λ-IrO2 inherently possesses a lower 
+Ir d-band center and a higher O p-band center relative to rutile 
+IrO2 . This is an intrinsic electronic characteristic of this distinct 
+crystalline phase. This feature originates from the sub- + 4 average 
+oxidation state of Ir in λ-IrO2 . Specifically, the increased d- 
+electron occupancy intrinsically lowers the Ir d-band center, 
+while the diminished deep-level screening by oxygen correspond- 
+ingly raises the O p-band center. These shifts enhance Ir ─O 
+orbital overlap and covalency, thereby intrinsically weakening 
+the adsorption of oxygen-containing intermediates on the λ-IrO2 
+surface [ 49, 50 ]. 
+Charge-density-difference and Bader charge analyses provide 
+complementary evidence for the weaker bonding interactions on 
+λ-IrO2 . As shown in Figure 5g,h , O* adsorption on both surfaces 
+is accompanied by significant interfacial charge transfer. The net 
+electron transfer between λ-IrO2 and O* is only − 0.44 e− , less than 
+8of11 AdvancedMaterials,2026
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 9 ---
+the − 0.50 e− observed for rutile IrO2 , indicating weaker bonding 
+interactions between λ-IrO2 and the adsorbed intermediate. This 
+suppression is likely attributable to the open cavities beneath 
+the active sites. These structural features disrupt the electron 
+transfer channel between the adsorbed O* and the subsurface 
+framework, thereby inhibiting electron donation from surface 
+sites to O*. Taken together, the unique zigzag surface geometry 
+and intrinsic electronic structure of λ-IrO2 place the adsorption 
+of key intermediates in a more favorable thermodynamic regime, 
+establishing the theoretical basis for its exceptional intrinsic 
+activity. 
+3 Conclusion 
+In summary, we have reported the first synthesis of spinel 
+LiIr2 O4 nanocrystals and have demonstrated their chemical 
+delithiation into the λ-IrO2 phase. The resulting λ-IrO2 exposes 
+unique zigzag surfaces that have stabilized sub- + 4 iridium 
+sites, leading to high intrinsic activity and exceptional struc- 
+tural stability. The superior activity and stability have been 
+further validated at the electrolyzer level. This work establishes 
+a synthetic strategy for designing metastable oxide catalysts 
+through topotactic transformation, demonstrating that precise 
+control over crystal structure and surface faceting can effec- 
+tively bypass the activity-stability trade-off that has limited OER 
+electrocatalysts. 
+Supporting Information 
+Supporting Information is available from the Wiley Online 
+Library or from the author. 
+Author Contributions 
+Hui Chen : writing – original draft, writing –r e v i e w and editing, 
+investigation, formal analysis, methodology. Rong He : visualization, 
+investigation, validation, formal analysis. Mingcheng Zhang : visualiza- 
+tion, writing –original draft, formal analysis, methodology. Wei An : data 
+curation, methodology, investigation, validation, formal analysis. Xinyue 
+Ni : visualization. Xiyang Wang : validation, supervision. Muhan Na : 
+visualization, methodology, formal analysis. Yuanbo Yin : visualization, 
+methodology, formal analysis. Xiao Zhao : supervision. Lan Yang : visu- 
+alization, funding acquisition. Yuqi Liu : validation. Zhongfeng Wang : 
+validation. Kun Qi : supervision, formal analysis, visualization. Xiaoxin 
+Zou : supervision, writing –review and editing, resources. 
+Acknowledgements 
+This work was supported by the State Grid Headquarter Science and 
+Technology project (5419-202320652A-3-2-ZN) and Doctoral Research 
+Innovation and Capacity Enhancement Project of the Department of 
+Education of Jilin Province (JJKH20250069BS). We thank the staff of the 
+BL13SSW beamline ( https://cstr.cn/31124.02.SSRF.BL13SSW ) and BL17B 
+( https://cstr.cn/31129.02.NFPS.BL17B ) at the National Facility for Protein 
+Science in Shanghai (NFPS, https://cstr.cn/31129.02.NFPS ), Shanghai 
+Advanced Research Institute, Chinese Academy of Sciences, for their 
+technical support in XAFS data collection and analysis. 
+Conflicts of Interest 
+The authors declare no conflicts of interest. 
+Data Availability Statement 
+The data that support the findings of this study are available from the 
+corresponding author upon reasonable request. 
+References 
+1 . K. Zhang, L. Zhang, Z. Zhao, et al., “Electride-Stabilized Iridium 
+Nanoparticles With Subsurface Oxygen Confinement for Oxygen Evo- 
+lution Electrocatalysis,” Journal of the American Chemical Society 148 
+(2026): 8095–8106, https://doi.org/10.1021/jacs.5c12062 . 
+2 . Y. Gao, H. Yu, W. Wang, et al., “Roadmap Toward Next-Generation 
+Proton Exchange Membrane Water Electrolyzers,”Joule 10 (2026): 102337, 
+https://doi.org/10.1016/j.joule.2026.102337 . 
+3 . H. Chen, M. Na, and X. Zou, “Iridium-Based Anode Catalysts for Water 
+Electrolysis: From Fundamentals to Industrial Applications,”CCS Chem 
+7 (2025): 3259–3274. 
+4 . C. Minke, M. Suermann, B. Bensmann, and R. Hanke-Rauschenbach, 
+“Is Iridium Demand a Potential Bottleneck in the Realization of Large- 
+Scale PEM Water Electrolysis?,”International Journal of Hydrogen Energy 
+46 (2021): 23581–23590, https://doi.org/10.1016/j.ijhydene.2021.04.174 . 
+5 . F. Liao, K. Yin, Y. Ji, et al., “Iridium Oxide Nanoribbons With 
+Metastable Monoclinic Phase for Highly Efficient Electrocatalytic Oxygen 
+Evolution,” Nature Communications 14 (2023): 1248, https://doi.org/10. 
+1038/s41467- 023- 36833- 1 . 
+6 . J. Su, X. Huang, and Q. Shao, “Emerging Two Dimensional Metastable- 
+Phase Oxides: Insights and Prospects in Synthesis and Catalysis,”
+Angewandte Chemie International Edition 63 (2024): 202318028, https:// 
+doi.org/10.1002/anie.202318028 . 
+7 . L. C. Seitz, C. F. Dickens, K. Nishio, et al., “A Highly Active and Stable 
+IrOx /SrIrO3 Catalyst for the Oxygen Evolution Reaction,” Science 353 
+(2016): 1011–1014, https://doi.org/10.1126/science.aaf5050 . 
+8 . G. Wan, J. W. Freeland, J. Kloppenburg, et al., “Amorphization 
+Mechanism of SrIrO3 Electrocatalyst: How Oxygen Redox Initiates Ionic 
+Diffusion and Structural Reorganization,” Science Advances 7 (2021): 
+abc7323, https://doi.org/10.1126/sciadv.abc7323 . 
+9 . J. W. Zhao, K. Yue, Z. Pei, J. Yang, D. Luan, and X. W. Lou, “Highly 
+Active IrOx Formation on Strontium Manganite for Acidic Oxygen 
+Evolution,”Advanced Materials 38 (2026): 15749, https://doi.org/10.1002/ 
+adma.202515749 . 
+10 . M. Retuerto, L. Pascual, J. Torrero, et al., “Highly Active and Stable 
+OER Electrocatalysts Derived From Sr2 MIrO6 for Proton Exchange 
+Membrane Water Electrolyzers,”Nature Communications 13 (2022): 7935, 
+https://doi.org/10.1038/s41467-022- 35631- 5 . 
+11 . L. Wang, O. López-Estrada, S. Lu, et al., “Confinement Reconstruction 
+Unlocks Stable Ru Single Atom-Doped IrOx Anodes for Long-Term High- 
+Rate CO2 Electrolysis,”ACS Catalysis 16 (2026): 1176–1191, https://doi.org/ 
+10.1021/acscatal.5c06756 . 
+12 . M. Milosevic, A. P. Dam, M. Rogler, et al., “Experimental-Modeling 
+Framework to Unveil Iridium Degradation Pathways During Intermittent 
+Operation in PEMWE,”Joule 10 (2026): 102309, https://doi.org/10.1016/j. 
+joule.2025.102309 . 
+13 . Q. Wang, Y. Cheng, H. B. Tao, et al., “Long-Term Stability Challenges 
+and Opportunities in Acidic Oxygen Evolution Electrocatalysis,” Ange- 
+wandte Chemie International Edition 62 (2023): 202216645, https://doi.org/ 
+10.1002/anie.202216645 . 
+14 . L. Yang, L. Shi, H. Chen, et al., “A Highly Active, Long-Lived Oxy- 
+gen Evolution Electrocatalyst Derived From Open-Framework Iridates,”
+Advanced Materials 35 (2023): 2208539, https://doi.org/10.1002/adma. 
+202208539 . 
+15 . L. Wang, R. Du, Z. Zhao, et al., “Proton-Conducting, Vacancy-Rich 
+Hx IrOy Nanosheets for the Fabrication of Low-Ionomer-Dependent 
+Anode Catalyst Layer in PEM Water Electrolyzer,”Angewandte Chemie 
+International Edition 64 (2025): 202501744, https://doi.org/10.1002/anie. 
+202501744 . 
+AdvancedMaterials,2026 9of11
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 10 ---
+16 . L. Wang, R. Du, X. Liang, et al., “Optimizing Edge A ctive Sites 
+via Intrinsic In-Plane Iridium Deficiency in Layered Iridium Oxides 
+for Oxygen Evolution Electrocatalysis,” Advanced Materials 36 (2024): 
+2312608, https://doi.org/10.1002/adma.202312608 . 
+17 . M. Zhang, W. An, Q. Liu, et al., “Tunnel-Structured IrOx Unlocks 
+Catalytic Efficiency in Proton Exchange Membrane Water Electrolyzers,”
+Nature Communications 16 (2025): 7608, https://doi.org/10.1038/s41467- 
+025-62861-0 . 
+18 . D. Weber, L. M. Schoop, D. Wurmbrand, et al., “Trivalent Iridium 
+Oxides: Layered Triangular Lattice Iridate K0.75 Na0.25 IrO2 and Oxyhy- 
+droxide IrOOH,”Chemistry of Materials 29 (2017): 8338–8345, https://doi. 
+org/10.1021/acs.chemmater.7b02683 . 
+19 . H. Kuriyama, J. Matsuno, S. Niitaka, et al., “Epitaxially Stabilized 
+Iridium Spinel Oxide Without Cations in the Tetrahedral Site,” Applied 
+Physics Letters 96 (2010): 182103, https://doi.org/10.1063/1.3374449 . 
+20 . P. E. Pearce, A. J. Perez, G. Rousse, et al., “Evidence for Anionic 
+Redox Activity in a Tridimensional-Ordered Li-Rich Positive Electrode β- 
+Li2 IrO3 ,” Nature Materials 16 (2017): 580–586, https://doi.org/10.1038/ 
+nmat4864 . 
+21 . F. Gonell, G. Rousse, M. Odziomek, et al., “Nanostructured Layered 
+Lithium Iridates as Electrocatalysts for Improved Oxygen Evolution 
+Reaction,”ACS Applied Nano Materials 6 (2023): 2577–2584. 
+22 . R. Pandya, F. Dorchies, D. Romanin, et al., “Concurr ent Oxy gen 
+Evolution Reaction Pathways Revealed by High-Speed Compressive 
+Raman Imaging,” Nature Communications 15 (2024): 8362, https://doi. 
+org/10.1038/s41467-024-52536-7 . 
+23 . E. McCalla, A. M. Abakumov, M. Saubanère, et al., “Visualization 
+of O-O Peroxo-Like Dimers in High-Capacity Layered Oxides for Li-Ion 
+Batteries,” Science 350 (2015): 1516–1521, https://doi.org/10.1126/science. 
+aac8260 . 
+24 . J. C. Hunter, “Preparation of a New Crystal Form of Manganese 
+Dioxide: Λ-MnO2 ,” Journal of Solid State Chemistry 39 (1981): 142–147, 
+https://doi.org/10.1016/0022-4596(81)90323-6 . 
+25 . H. Chen, J. Li, K. Sun, et al., “Atomic-Mesoscale Synergy in 
+Amorphous Iridium Oxide Catalysts for Proton Exchange Membrane 
+Water Electrolysis,”Angewandte Chemie International Edition 65 (2026): 
+5206101. 
+26 . J. Lim, G. Kang, J. W. Lee, et al., “Amorphous Ir Atomic Clusters 
+Anchored on Crystalline IrO2 Nanoneedles for Proton Exchange Mem- 
+brane Water Oxidation,” Journal of Power Sources 524 (2022): 231069, 
+https://doi.org/10.1016/j.jpowsour.2022.231069 . 
+27 . S. Wang, Y. Shi, T. Shen, et al., “Strong Heteroatomic Bond-Induced 
+Confined Restructuring on Ir − Mn Intermetallics Enable Robust PEM 
+Water Electrolyzers,”Angewandte Chemie International Edition 64 (2025): 
+202420470, https://doi.org/10.1002/anie.202420470 . 
+28 . W. Shi, T. Shen, C. Xing, et al., “Ultrastable Supported Oxygen 
+Evolution Electrocatalyst Formed by Ripening-Induced Embedding,”
+Science 387 (2025): 791–796, https://doi.org/10.1126/science.adr3149 . 
+29 . D. Wang, H. Luo, F. Lin, et al., “Local Hollandite Phase Inducing 
+Oxygen Path Mechanism Enables Durable PEM Electrolysis,”Advanced 
+Materials (2026): e21163, https://doi.org/10.1002/adma.202521163 . 
+30 . D. Yang, C. Zhang, Y. Qin, et al., “Single-Faceted IrO2 Monolayer 
+Enabling High-Performing Proton Exchange Membrane Water Electrol- 
+ysis Beyond 10,000 h Stability at 1.5 A cm− 2 ,”Nature Communications 16 
+(2025): 7236, https://doi.org/10.1038/s41467-025-62665-2 . 
+31 . Z. Xie, X. Liang, Z. Kang, et al., “High-Porosity, Layered Iridium Oxide 
+as an Efficient, Durable Anode Catalyst for Water Splitting,”CCS Chem 7 
+(2025): 216–228. 
+32 . Z. Xie, H. Chen, X. Wang, et al., “Honeycomb-Structured IrOx 
+Foam Platelets as the Building Block of Anode Catalyst Layer in PEM 
+Water Electrolyzer,”Angewandte Chemie International Edition 64 (2025): 
+202415032, https://doi.org/10.1002/anie.202415032 . 
+33 . J. Kang, S. Möhle, X. Wang, et al., “Active and Stable Layered 
+Alkali Iridates Efficiently Catalyze Oxygen Electroevolution in Low-Ir 
+Proton-Exchange Membrane (PEM) Water Electrolyzers,”Journal of the 
+American Chemical Society 147 (2025): 45230–45239, https://doi.org/10. 
+1021/jacs.5c14847 . 
+34 . K. Sun, X. Liang, X. Wang, et al., “Highly Efficient and Durable 
+Anode Catalyst Layer Constructed With Deformable Hollow IrOx 
+Nanospheres in Low-Iridium PEM Water Electrolyzer,” Angewandte 
+Chemie International Edition 64 (2025): 202504531, https://doi.org/10. 
+1002/anie.202504531 . 
+35 . F. Hegge, F. Lombeck, E. Cruz Ortiz, et al., “Efficient and Stable Low 
+Iridium Loaded Anodes for PEM Water Electrolysis Made Possible by 
+Nanofiber Interlayers,”ACS Applied Energy Materials 3 (2020): 8276–8284, 
+https://doi.org/10.1021/acsaem.0c00735 . 
+36 . H. Y. Lin, W. J. Li, M. Y. Lin, et al., “Leaching-Induced Ti Trapping 
+Stabilizes Amorphous IrOx for Proton Exchange Membrane Water Elec- 
+trolysis,”Angewandte Chemie International Edition 64 (2025): 202504212, 
+https://doi.org/10.1002/anie.202504212 . 
+37 . T. Schuler, T. J. Schmidt, and F. N. Büchi, “Polymer Electrolyte 
+Water Electrolysis: Correlating Performance and Porous Transport Layer 
+Structure: Part II. Electrochemical Performance Analysis,”Journal of The 
+Electrochemical Society 166 (2019): F555–F565, https://doi.org/10.1149/2. 
+1241908jes . 
+38 . S. Dong, C. Zhang, Z. Yue, et al., “Overall Design of Anode With 
+Gradient Ordered Structure With Low Iridium Loading for Proton 
+Exchange Membrane Water Electrolysis,” Nano Letters 22 (2022): 9434–
+9440, https://doi.org/10.1021/acs.nanolett.2c03461 . 
+39 . S. Chatterjee, X. Peng, S. Intikhab, et al., “Nanoporous Iridium 
+Nanosheets for Polymer Electrolyte Membrane Electrolysis,” Advanced 
+Energy Materials 11 (2021): 2101438, https://doi.org/10.1002/aenm. 
+202101438 . 
+40 . L. Giordano, B. Han, M. Risch, et al., “pH Dependence of OER Activity 
+of Oxides: Current and Future Perspectives,”Catalysis Today 262 (2016): 
+2–10, https://doi.org/10.1016/j.cattod.2015.10.006 . 
+41 . M. Görlin, J. Ferreira de Araújo, H. Schmies, et al., “Tracking Catalyst 
+Redox States and Reaction Dynamics in Ni–Fe Oxyhydroxide Oxygen 
+Evolution Reaction Electrocatalysts: The Role of Catalyst Support and 
+Electrolyte pH,” Journal of the American Chemical Society 139 (2017): 
+2070–2082, https://doi.org/10.1021/jacs.6b12250 . 
+42 . Z. Wang, M. Wang, X. Li, et al., “Interfacial Trapping of Reactive 
+Water and Concurrent Stabilization of Lattice Oxygen for Efficient Acidic 
+Oxygen Evolution,”Nano Letters 25 (2025): 13267–13275, https://doi.org/ 
+10.1021/acs.nanolett.5c03287 . 
+43 . M. Wang, Z. Wang, X. Li, et al., “Unconventional High-Entropy Oxide 
+With Inner Metallic Coordination and Surface Medium-Entropy Metal- 
+OH for Durable PEM Water Electrolysis at 2 A cm− 2 ,”Advanced Materials 
+37 (2025): 11461, https://doi.org/10.1002/adma.202511461 . 
+44 . J. Rossmeisl, Z. W. Qu, H. Zhu, G. J. Kroes, and J. K. Nørskov, 
+“Electrolysis of Water on Oxide Surfaces,” Journal of Electroanalytical 
+Chemistry 607 (2007): 83–89, https://doi.org/10.1016/j.jelechem.2006.11. 
+008 . 
+45 . I. C. Man, H. Y. Su, F. Calle-Vallejo, et al., “Universality in Oxygen 
+Evolution Electrocatalysis on Oxide Surfaces,” Chemcatchem 3 (2011): 
+1159–1165, https://doi.org/10.1002/cctc.201000397 . 
+46 . S. R. Kelly, C. Kirk, K. Chan, and J. K. Nørskov, “Electric Field 
+Effects in Oxygen Reduction Kinetics: Rationalizing pH Dependence 
+at the Pt(111), Au(111), and Au(100) Electrodes,” Journal of Physical 
+Chemistry C 124 (2020): 14581–14591, https://doi.org/10.1021/acs.jpcc. 
+0c02127 . 
+47 . D. Zhang, F. She, J. Chen, L. Wei, and H. Li, “Why Do Weak- 
+Binding M–N–C Single-Atom Catalysts Possess Anomalously High Oxy- 
+gen Reduction Activity?,” Journal of the American Chemical Society 147 
+(2025): 6076–6086, https://doi.org/10.1021/jacs.4c16733 . 
+10of11 AdvancedMaterials,2026
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 11 ---
+48 . H. Li, S. Kelly, D. Guevarra, et al., “Analysis of the Limitations in the 
+Oxygen Reduction Activity of Transition Metal Oxide Surfaces,” Nature 
+Catalysis (2021): 463–468, https://doi.org/10.1038/s41929- 021- 00618- w. 
+49 . A. Grimaud, K. J. May, C. E. Carlton, et al., “Double Perovskites as 
+a Family of Highly Active Catalysts for Oxygen Evolution in Alkaline 
+Solution,”Nature Communications 4 (2013): 2439, https://doi.org/10.1038/ 
+ncomms3439 . 
+50 . J. Suntivich, K. J. May, H. A. Gasteiger, J. B. Goodenough, and Y. Shao- 
+Horn, “A Perovskite Oxide Optimized for Oxygen Evolution Catalysis 
+From Molecular Orbital Principles,”Science 334 (2011): 1383–1385, https:// 
+doi.org/10.1126/science.1212858 . 
+Supporting Information 
+Additional supporting information can be found online in the Supporting 
+Information section. 
+Supporting File : adma75989-sup-0001-SuppMat.docx 
+AdvancedMaterials,2026 11of11
+ 15214095, 0, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

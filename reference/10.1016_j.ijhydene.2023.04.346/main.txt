@@ -1,0 +1,1555 @@
+
+--- page 1 ---
+A novel Ir eRu-based nanoparticle supported on
+ordered electrochemically synthesized TiO 2-
+nanotube as a highly active and stable oxygen
+evolution reaction catalyst for water splitting in
+acidic media
+Haideh Balali Dehkordi, Mohammad Zhiani 1,*
+Department of Chemistry, Isfahan University of Technology, Isfahan 84156- 83111, Iran
+highlights graphical abstract
+/C15 IrRuOx/TNT shows a twice vol-
+tammetric total charge more than
+unsupported IrRuO x.
+/C15 The substrate increases the OER
+activity of IrRuO x.
+/C15 TNTs support increases the activ-
+ity of IrRuO x more than TiO 2
+nanoparticles support.
+/C15 The stability of IrRuO x/TNT is
+comparable to IrO 2/TNT and is
+close to it.
+/C15 IrRuOx/TNT is more stable than
+commercially unsupported RuO 2.
+article info
+Article history:
+Received 27 February 2023
+Received in revised form
+23 April 2023
+Accepted 30 April 2023
+Available online 24 May 2023
+Keywords:
+Iridium oxide catalyst
+Iridium-ruthenium mix oxide
+catalyst
+abstract
+Herein Iridium-Ruthenium-based OER electrocatalysts (Ir: Ru 60:40 at%) supported on
+electrochemically synthesized TiO 2 nanotubes (IrRuO x/TNTs) at 80 wt% have been syn-
+thesized by the modiﬁed Adams fusion method. Physical and electrochemical character-
+ization of the catalysts is compared with IrRuO x, 80 wt% IrRuO x/TiO2 and commercial RuO2.
+The total charge and the average diameter of the unsupported IrRuO x are 1655.0 mC mg /C01
+and 4.98 nm, respectively. The total charge and the average diameter for the IrRuO x/TNT
+have been obtained at 3647.5 mC mg /C01 and 3.77 nm, respectively. IrRuO x/TNT shows a
+current density of 1000 mA mg /C01 at 1.604 V RHE and a Tafel slope of 68.9 mV dec /C01. Various
+methods, such as CV, CP, and CA, have been used to evaluate the stability of the catalysts.
+The results demonstrate that IrRuO x/TNT is a stable catalyst for use in harsh acidic OER
+environments and can exhibit good activity in a low noble metal loading.
+* Corresponding author . Department of Chemistry, Isfahan University of Technology, Isfahan 84156- 83111, Iran.
+E-mail address: m_zhiani@iut.ac.ir (M. Zhiani).
+1 Current Address: Department of Physical Chemistry, Tarbiat Modares University, Tehran, 14115-117, Iran.
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 48 (2023) 33042 e33061
+https://doi.org/10.1016/j.ijhydene.2023.04.346
+0360-3199/© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+Oxygen evolution reaction
+TiO2 nanotubes
+Water electrolysis
+© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+Introduction
+It has been known for more than 200 years that one of the
+easiest and cleanest ways to manufacture hydrogen and ox-
+ygen is through water electrolysis, also known as green
+hydrogen production [ 1e4]. People have started using
+renewable energy sources (RES) due to rising greenhouse gas
+emissions in recent decades, and water electrolysis technol-
+ogy has received much attention. Hydrogen created by water
+electrolysis is a viable and desirable alternative for storing
+signiﬁcant amounts of energy in the competition between
+various energy storage sources. PEMWE (proton exchange
+membrane water electrolysis) has a variety of advantages,
+including a compact design, high current densities
+(1e3Ac m /C02), dynamic current range, fast responses,
+increased energy efﬁciency (up to 95.1% relative to the ther-
+moneutral voltage), high hydrogen purity (99.99%), and using
+only pure water as feed [ 5,6]. PEMWE operates in an acidic
+environment, which, in contrast to an alkaline environment,
+can avoid the unfavourable production of carbonates as pol-
+lutants [7e10].
+In a PEM water electrolysis, liquid water molecules disso-
+ciate into their gaseous elemental components, molecular
+hydrogen and oxygen (Eq. (1)).
+H2OðlÞ / H2ðgÞþ ½ O2ðgÞ E/C23¼ 1:23 VRHE Eq. 1
+There are two half-cell reactions, which are as follows (Eq.
+(2) and Eq. (3)):
+Anode : H2OðlÞ / ½O2ðgÞþ 2Hþ þ 2e/C0 E/C23¼ 1:23 VRHE Eq. 2
+Cathode : 2
+Hþ þ 2e/C0 / H2ðgÞ E/C23¼ 0V RHE Eq. 3
+Equation (2) represents the oxygen evolution reaction
+(OER), while Equation (3) represents the hydrogen evolution
+reaction (HER). Under ideal conditions, 1 mol of water elec-
+trolyzes with a total energy of DHd
+/C14
+(H2O) kJ. Electricity ( DGd/C14 kJ)
+and heat (T DSd/C14 kJ) are two ways that this energy is provided.
+Thus a cell voltage of 1 E ¼ DGd/C14/(2F) ¼ 1.23 VRHE is needed to
+electrolyze water. To provide the heat required by the reac-
+tion, a further voltage term T DSd/C14 /(2F) ¼ 0.25 V RHE must be
+added to the thermodynamic voltage E. Accordingly, OER is
+carried out at a high potential even when the most effective
+catalysts are used [ 11e14]. Due to the acidic environment and
+high operating potential in the acidic OER, the most persistent
+elements of the periodic table, i.e., noble metals, must be used.
+According to the Volcano plot, iridium oxide and ruthenium
+oxide are the most effective OER electrocatalysts [ 15].
+Although RuO 2 is one of the most active electrocatalysts for
+the oxygen evolution reaction (OER), it dissolves rapidly under
+electrochemical environments. In addition, experimental
+research shows that metal oxides’ corrosion may enhance
+OER's catalytic activity due to forming a hydrous amorphous
+layer on the surface. It is currently unclear how these two
+processes (corrosion and OER activity) interact mechanisti-
+cally across metal-oxide catalysts or to what extent they are
+correlated [ 16e18]. Experiments have shown that many elec-
+trocatalysts, including Ru, Ir, and Pt, exhibit inverse relation-
+ships between their activity and stability, necessitating a
+practical compromise between the two properties [ 16,19e22].
+On the other hand, the Ru oxidation state increases, as
+shown by the Ru Pourbaix diagram, at low pH and the OER
+potential range. Ru loses its catalytic activity in higher
+oxidation states and dissolves in an acidic environment. RuO 2
+is, therefore, problematic in acidic medium despite having a
+very high activity according to the volcano plot due to stability
+issues. The approach of alloying Ru with more durable metals
+has been employed to solve this issue. In the Volcano plot, IrO2
+is the second-most active electrocatalyst after RuO 2. The
+Pourbaix diagram additionally demonstrates the high stability
+of this oxide in an acidic environment for the OER reaction
+potential range [ 23]. According to recent studies in the realm
+of electrocatalysts, the binding of atomic oxygen to the sur-
+face provides an appropriate descriptor for catalytic activity.
+Theoretical and experimental ﬁndings indicate that iridium
+oxide falls short of entirely satisfying this descriptor 's ideal
+criterion [ 24]. Here, alloying IrO 2 with RuO 2 can increase its
+efﬁciency as an electrocatalyst [ 25]. One of the most effective
+OER catalysts is a mixture of IrO 2 and RuO2 with a different Ir:
+Ru ratio (Ir xRu1-xO2)[ 26]. Due to the dissolution of the Ru
+component under operational conditions, Ir xRu1-xO2 stability
+is still a challenge [ 27].
+As already noted, experimental evidence demonstrates
+that producing amorphous nonstoichiometric oxide layers,
+such as RuO x and IrOx, through the electrochemical oxidation
+of metal catalysts or via metal-oxide dissolution improves
+OER performance, which diminishes as the interfacial area
+changes into stable RuO 2 and IrO 2 [28e30]. Consequently,
+higher OER activity would probably come from producing
+metastable species during electrochemical cycling. Recent
+thermodynamic studies of the OER at Ir surfaces have
+demonstrated that thin-oxide precursors formed at the onset
+of Ir surface oxidation should have superior OER activity than
+oxidized Ir surfaces and thick-oxide ﬁlms [ 31].
+Based on the closeness between the onsets of OER and
+dissolution, it was hypothesized experimentally that OER
+causes metal corrosion for a range of noble-metal catalysts,
+including Ru and Ir [ 32].
+Even when Ir is utilized as the catalyst, long-term opera-
+tion of water-splitting systems provides a considerable risk of
+electrode corrosion. In iridium-based catalysts, a hydrated
+IrOx layer forms on the anode 's surface under OER working
+conditions [33,34]. Due to highly reactive electrophilic oxygen
+acting as active sites for nucleophilic attacks from the water,
+international journal of hydrogen energy 48 (2023) 33042 e33061 33043
+
+--- page 3 ---
+this layer has displayed much OER activity experimentally.
+Although Ir-based materials are among the most efﬁcient
+catalysts for the oxygen evolution process (OER) in acidic en-
+vironments, their breakdown processes are poorly known.
+The published research proposes various corrosion processes
+for Ir-based catalysts [ 35,36].
+By examining the Pourbaix diagrams calculated from the
+ﬁrst principles, one may get a substantial amount of theoret-
+ical understanding of the chemistry of surfaces and the sta-
+bility of interfaces. However, thermodynamic reasoning may
+not always be sufﬁcient to predict the interfacial behaviour of
+a catalyst, making kinetic aspects essential for a compre-
+hensive description of the dissolving process [ 36].
+Zagalskaya and Alexandrov [ 35] utilized ﬁrst-principles
+simulations to investigate the dissolution of iridium at the
+(110) IrO2/water interface. According to their calculations, the
+surface-bound IrO 2OH species formed by iridium dissolution
+are thermodynamically stable over a large potential window,
+transforming into Ir VI (as IrO 3) at high anodic potentials and
+IrIII (as Ir(OH)3) at low anodic potentials. They showed that the
+surface is fully oxidized (O-terminal) at potentials over 1.5
+VSHE (the onset of OER), 50% protonated (OH-terminal) be-
+tween 1.1 and 2.5 V SHE, and completely hydroxylated (100%
+with terminal OH) at potentials above 1.2 V SHE. By replicating
+the degradation process of iridium oxide at lower potentials
+and with the O-terminus near the surface, they examined how
+lowering the electrode potential impacts the dissolving prod-
+ucts of iridium oxide. At intermediate potentials, they
+demonstrated that IrO 2OH, which was already present on the
+surface, persisted.
+According to their ﬁndings, the ﬁrst occurrence, the bond
+breaking, generates an intermediate structure containing
+iridium, forming new bonds with the oxygen atoms in the
+subsequent structural layer. Currently, the activation energy
+barrier corresponds to 1.7 eV. In the next step, the dissolving
+iridium is attacked by H 2O in solution, resulting in IrO 2OH on
+its surface. The last bond breaking between the dissolving
+iridium atoms and the surface oxygen atoms results in the
+separation of IrO 2OH and dissolution in the solution. The
+activation energy barriers needed are 0.2 and 0.35 eV for the
+following two steps. The observation that the total energy
+barrier for the dissolution of iridium in solution is 0.25 eV
+greater than the total energy barrier for the dissolution of
+ruthenium from (110) RuO 2 supports the improved stability of
+IrO2. It is essential to remark that the acquired dissolving
+energy barrier is relatively high since asperities on diverse
+surface locations should favour more effective dissolution.
+Nonetheless, for simpliﬁcation, their research focused
+entirely on planar (110) IrO 2 [37,38].
+Synthesis methods indicate various uses for noble metals
+in the realm of iridium- or ruthenium-based catalysts.
+Improved synthesis methods, the usage of catalyst substrates,
+and different nanostructures of catalysts or their substrate
+may all be used to increase mass activity. The most common
+method for synthesizing noble metal oxides is thermal syn-
+thesis, which commonly includes a step of high-temperature
+calcination [ 39]. The Adams fusion synthesis method was
+ﬁrst presented by RL Shriner and R Adams [ 40]. The simple
+Adams fusion method directly synthesizes metal oxides at the
+nanometer scale. This technique synthesizes highly active
+nano metal oxides with a large surface area. Using sodium
+nitrate and high temperatures, metal salts are melted. During
+the Adams fusion synthesis procedure, two gases, NO2 and O2,
+are produced as byproducts. Only sodium chloride is a solid
+byproduct, and it may be easily separated by washing the ﬁnal
+precipitate with water [ 41,42].
+To improve the outcomes of Adams fusion synthesis,
+extensive study has been done on optimizing the materials
+and parameters of this synthesis. The calcination tempera-
+ture, amount of NaNO 3 utilized, solvent, and various pre-
+cursors are variables that researchers consider to improve
+their results. One of the essential factors that signiﬁcantly
+inﬂuences the shape and size of synthesized particles is the
+calcination temperature [ 41]. Peak width in the XRD patterns
+is decreased when the synthesis temperature increases dur-
+ing calcination, implying the formation of larger crystals [ 43].
+The OER mass activity (A gox/C01) generally rises with decreasing
+particle size, or in other words, increasing surface area. In the
+calcination phase of catalyst synthesis, high temperatures
+transform the particles’ morphology from spherical to rod-
+shaped [44].
+The chemical composition of a catalyst affects its intrinsic
+activity, but other factors, such as a large surface area and
+appropriate physical properties, could also be crucial. To
+maximize its utility and improve the mechanical character-
+istics of the catalyst, a costly catalyst is dispersed over a
+substantial surface area of a suitable support. By depositing in
+the support’s micropores, an active phase that is widely
+dispersed in a system can often be stabilized. An appropriate
+interaction between the catalytically active phase and the
+support surface can provide an additional beneﬁt. This syn-
+ergism is evident when the catalytic activity reaches its
+maximum at a speciﬁc concentration and does not merely rise
+as a function of the concentration of the active phase at the
+support surface. The active phase’s dispersion is an important
+catalyst preparation characteristic. The ratio of the number of
+surface atoms in the active phase to the total number of sur-
+face atoms is referred to as dispersion. One of the main mo-
+tivations for using a support material is catalyst aggregation,
+especially regarding its nano-sized aspect [ 45]. However,
+agglomeration can still occur if the nano-sized catalyst is not
+ﬁrmly attached to the surface of the support [ 46]. Nother
+advantage of supported catalysts is that they may deliver
+excellent dispersion of the active site phase in the catalyst by
+focusing on surface area and porosity in relation to total
+catalyst loading. For obtaining highly dispersed and active
+catalysts, a large surface area produced by accessible pores is
+required [ 47]. The anode side of the PEMWE has highly cor-
+rosive conditions that limit the varieties of support materials
+used [48]. The most often used supports for OER catalysts are
+antimony-doped tin oxide (ATO), ﬂuorine-doped tin oxide
+(FTO), TiO2, doped TiO2, NbO2, TiN, TaC, and Ti metal. TiO2 and
+FTO have become more stable and promising [ 49e58]. When
+supported on a corrosion-resistant TiO 2 substrate, it has been
+shown that PEMWE precious metal catalysts can last longer
+and preserve their catalytic activity. Considering the mate-
+rial's synergistic and strengthening effects on Ru and Ir oxide-
+based catalysts, using TiO 2 substrates, especially their nano-
+tube structures, seems reasonable [ 59]. This characteristic is
+attributable to the TiO 2 support, which offers a substantial
+international journal of hydrogen energy 48 (2023) 33042 e3306133044
+
+--- page 4 ---
+physical surface area with numerous hydroxyl groups that
+may function as cocatalysts. RuO 2 and IrO2 demonstrate extra
+advantages when deposited on a TiO 2 nanotube substrate due
+to the following factors: a) Common boundaries increase in
+the three-phase areas of an electrode, liquid electrolyte, and
+produced gas. b) Greater porosity makes it simpler for O 2 to be
+released. c) Costs can be decreased by employing inexpensive
+substrates and possibly using a catalyst in low-loading
+amounts. d) The catalyst 's active surface area is increased,
+and the particle agglomeration is decreased by using the
+substrate [ 60e62]. However, titanium oxide 's signiﬁcantly
+lower electrical conductivity (typically 10 /C06 Sc m /C01) implies
+that it cannot be employed directly as a support in PEMWE
+[63,64]. Signiﬁcantly, when the structure and quantity ratio of
+TiO2 as a substrate to the catalyst is inappropriate, the weak
+electrical characteristics of the TiO 2 support severely
+constrain OER activity, particularly in low catalyst loading and
+the porous TiO 2 surface. Utilizing nanostructures enhances
+the electrical conductivity of TiO 2 [62]. Anatase and rutile are
+two crystal structures of titanium oxide. The anatase and
+rutile band gaps are reported at 3.2 eV and 3.0 eV, respectively.
+The band gap for amorphous and anatase TiO 2 nanotube
+samples is 3.2 eV. Due to quantum conﬁnement, several
+quantum-sized electronic phenomena, such as ballistic elec-
+tron transport and widening bond gaps, may occur in nano-
+tubes (nanotube walls). Multiple publications have
+investigated the solid-state electrical conductivity of anodic
+TiO2 nanotube layers, mainly due to annealing conditions and
+dopant effects. Tighineanu et al. performed conductivity tests
+with a four-point measurement and reported 10 /C04 Sc m/C01 for
+TNT conductivity. Therefore, there is a substantial difference
+between these two TiO 2 nanostructures on 10 2 Sc m/C01. It was
+said that it had some relation to quantum processes [ 65,66].
+Three developed techniques for synthesizing TiO 2-based
+nanotubes are assisted-template, hydrothermal treatment,
+and electrochemical anodic oxidation. Each synthesis process
+differs regarding the advantages and performance factors [67].
+Self-organization, simplicity of management, low cost and
+reproducibility are the advantages of TNT made using anod-
+izing process. Anodizing, thus, is among the most efﬁcient
+methods for producing TNT. Also, anodization is among the
+simplest, most inexpensive, and most straightforward tech-
+niques for producing highly ordered porous nanostructures
+[68,69]. Beer developed a thermochemical titanium coating for
+the ﬁrst time using a mixture of titanium oxide and ruthenium
+oxide. This coating produced a catalytic layer with high me-
+chanical and chemical stability in acidic and high electron
+conductivity environments and excellent electrocatalytic ac-
+tivity [ 15]. Through co-precipitation in an ethanol medium,
+Adichon et al. produced a high surface area and pure crys-
+talline combination of ruthenium oxide and iridium oxide,
+and they subsequently investigated the efﬁcacy of this
+mixture in the OER reaction [ 26]. They reported that
+Ir0.1Ru0.9O2, which has a surface area of 53.3 m 2 g/C01 and an
+average crystal size of 10.5 nm, has electrocatalytic properties
+comparable to pure ruthenium oxide. It was also reported that
+the Tafel slope and normalized current at 1.5 V RHE were 48 mV
+dec/C01 and 1.57 A C /C01, respectively. Genova-Koleva et al.’s
+research group synthesized and investigated a 50 wt% IrRuO x
+(with an Ir: Ru ratio of 60:40) on an Nb-doped titanium oxide
+nanotube [ 70]. It was discovered that combining Ru and uti-
+lizing the substrate increases efﬁciency by comparing this
+catalyst to IrO 2/Nb-TNT and the sample without substrate.
+They synthesized both the catalyst and TNT by hydrothermal
+method. Commercial TiO 2eP25 has been utilized by Septimo
+et al. to support IrRuOx nanoparticles (5 wt% Ir-40 wt% Ru) [49].
+According to their ﬁndings, at 1.52 V RHE in OER, this catalyst 's
+mass activity (85 mA mg IreRu/C01) is 1.4 times more than that of
+a mechanical mixture of IrO 2eRuO2 1:3 (54 mA mg Ir þ Ru)i n
+H2SO4 0.5 M. According to the results of the stability test by
+cyclic voltammetry method, this catalyst maintained 90% of
+its catalytic activity after 100 cycles of reaction.
+This study describes the synthesis and evaluation of 80 wt
+% IrRuO x (60:40, Ir: Ru) on titanium oxide nanotubes in
+0.5 M H 2SO4 for OER in water splitting. The synthesized sam-
+ples were characterized using XRD, TEM, and XPS. Their
+electrochemical performance in the oxygen evolution reac-
+tion was evaluated in a three-electrode cell utilizing CV, LSV,
+EIS, CA, and CP. The lattice parameters of IrRuO x crystallites
+were decreased by using TNTs as supports. Furthermore, the
+crystallite size increased in IrRuO x < IrRuOx/TiO2 < IrRuOx/
+TNT. Appropriate distribution of the catalyst particles on the
+substrate was seen in TEM images.
+Additionally, according to the histograms derived from the
+TEM pictures, the catalyst particles on the TNTs had an
+average diameter of 3 ± 0.9 nm. Compared to the unsupported
+catalyst (1655 mC mg /C01), the total charge obtained from the
+IrRuOx/TNT CV curve was 3647.5 mC mg /C01. This difference
+demonstrates that the TNT substrate exposed a more signiﬁ-
+cant proportion of catalyst particles to the reaction. According
+to the LSV test results, IrRuO x/TNT and IrRuO x each had a
+potential value of 1.604 V RHE and 1.687 V RHE at a current den-
+sity of 1000 mA mg /C01, respectively. Additionally, the onset
+potential and Tafel slope for IrRuO x/TNT were 1.387 V RHE and
+68.9 mV dec /C01, respectively. The quick dissolution of ruthe-
+nium in the harsh acidic OER environment makes utilizing it
+in catalyst structures challenging; hence stability testing is
+crucial. With several techniques, including CV, CP, and CA, the
+stability of the catalysts was thoroughly investigated. IrRuO x/
+TNT has demonstrated high activity and stability at low
+amounts of noble metal oxide.
+In contrast to other catalysts, IrRuO x/TNT possesses a high
+electrochemically active surface area, good stability, and a low
+onset potential, as shown in Fig. 1 . Catalyst stability is repre-
+sented in Fig. 1 by the cycles for the current (in 1.8 VRHE) to drop
+to half its value. IrRuO x/TNT is the most stable, and commer-
+cial RuO 2 is the most unstable catalyst in this comparison.
+Commercial RuO2 and IrRuOx/TNT have the highest total vol-
+tammetric charge, representing the electrochemically active
+surface area. The onset potential also indicates the catalyst
+activity; the lower this amount, the more active the catalyst.
+Experimental
+Synthesis
+Preparation of titanium nanotubes
+The titanium anodic oxidation method described in Ref. [ 69]
+was used to produce titanium nanotubes. Titanium sheets
+international journal of hydrogen energy 48 (2023) 33042 e33061 33045
+
+--- page 5 ---
+were ﬁrst washed in a distilled water bath (purity: 99.99%;
+thickness: 0.7 mm). The sheets were chemically etched before
+anodizing them by immersing them for 30 s in a 1:4:5 mixture
+of hydroﬂuoric acid, nitric acid, and distilled water. Titanium
+foil (0.7 /C2 10 /C2 30 mm) and platinum foil with a geometric area
+of about 12 cm 2 were used as the anode and cathode,
+respectively, during the anodization process in an electrolytic
+cell. The solution used for the anodization process contained
+98 ml ethylene glycol, 0.37 g ammonium ﬂuoride, and 2 ml
+distilled water. The electrolyte temperature and cathode-
+anode distances were also 20 mm and 25 /C14C, respectively.
+The anodizing process used a controlled DC power source
+with a constant potential of 60 V for 6 h. Finally, TNT nano-
+tubes were produced by annealing the prepared samples for
+2 h at 400 /C14C with a heating rate of 2 /C14C min. After cooling and
+leaving the furnace, the titanium nanotubes were scraped off
+the titanium foil using a scalpel.
+Catalysts synthesis
+The electrocatalysts were synthesized using a modiﬁed
+Adams’ fusion method. RuCl 3.xH2O (anhydrous, Sigma-
+Aldrich, 99.9% trace metal basis), IrCl 3.xH2O (anhydrous,
+Sigma-Aldrich, 99.9% trace metal basis), and TNT were used to
+produce 80 wt% of metal oxide on the substrate. TNT,
+RuCl3.xH2O, and IrCl 3.xH2O were added to isopropanol in the
+appropriate proportions (to reach a concentration of 7 e9 /C2
+10/C02 mol l /C01). The resulting solution was magnetically stirred
+for 2 h (until the salts were dissolved entirely), and then 10 g of
+NaNO3 was added. To evaporate the solvent, the prepared
+mixture was heated in an oven at 70 /C14C. The mixture was then
+placed in a programmable oven with an initial temperature of
+70 /C14C. The solid mixture was heated to 350 /C14C at a rate of 4 /C14C
+min/C01 and maintained at this temperature for 60 min. Over-
+night, the molten salt-oxide combination was slowly brought
+to room temperature. After that, the solid was centrifuged
+four times for 5 min each at 10,000 RPM to complete washing.
+The solid was subsequently air-dried all night at 90 /C14C. In a
+similar manner, but without adding substrate powder in the
+ﬁrst step, unsubstrated catalysts were also synthesized.
+Physical characterization
+The samples' transmission electron microscopy (TEM) images
+were taken using Philips-EM-208S, which operates at 100 kV.
+Powder X-ray diffraction (XRD) was used to characterize the
+crystal structure and average crystalline size of the catalysts.
+The employed X-ray diffraction spectrometer worked in the 2q
+range of 5 e80/C14 with a step size of 0.01 /C14 and a step time of 1 s
+with Cu Ka radiation (l ¼ 1.5406/C23A). The diffraction pattern was
+analyzed using HighScore Plus 2.2b (2.2.2) software program.
+According to the International Center for Diffraction Data
+(ICDD) cards in the PDF-2 database, the diffraction peaks were
+assigned. Using XRD data, Scherrer 's equation was used to
+derive the lattice parameters (from interplanar distances ac-
+cording to Bragg 's law) and the average crystallite size.
+Diffraction patterns were determined using the International
+Diffusion Data Center (ICDD) cards in the PDF-2 database. X-
+ray photoelectron spectroscopy (XPS) measurements were
+conducted using an X-ray BesTec XPS system (Germany) with
+an Mg K a X-ray source ( hn ¼ 1253.6 eV). Software version
+2.3.25 PR 1.0 of CasaXPS was used to analyze the corre-
+sponding XPS spectra. After performing a Shirley background
+correction, asymmetric and Gaussian-Lorentzian functions
+were used to constrain the FWHM of the peaks and ﬁtting peak
+positions and areas.
+Electrochemical characterization
+The measurements were carried out with a three-electrode
+setup consisting of an electrochemical workstation
+(SAMA500 potentiostat/galvanostat). 2 mg of catalyst was
+suspended in 0.18 ml of deionized water and 0.2 ml of iso-
+propyl alcohol (IPA) to prepare samples. Naﬁon ® per-
+ﬂuorinated resin solution (5 wt%, Sigma Aldrich) was added
+such that Naﬁon constituted 40 wt % of the solid content of the
+suspension. 5000 ppm catalyst ink was produced in this
+manner. The suspensions were sonicated for 30 min in an
+ultrasonic ice bath, after which 0.3 ml was taken by micropi-
+pette. The obtained ink was placed on a 2-mm-diameter
+Fig. 1 e Comparison of three parameters: Number of cycles to reach the current at 1.8 V RHE to half itself, total voltammetric
+charge and onset potential of the catalysts studied in this work.
+international journal of hydrogen energy 48 (2023) 33042 e3306133046
+
+--- page 6 ---
+glassy carbon plate with a polished surface. Using P320
+Matador sandpaper and alumina powder (0.3 mm in diameter),
+followed by ultrasonic in a 1:3 mixture of ultrapure water and
+methanol, the surface of the glassy carbon electrode was
+made smooth and mirror-like. The reference electrode was
+Ag/AgCl (3 M) (all potentials reported in this study are relative
+to the reversible hydrogen electrode (RHE)). The auxiliary
+electrode was a 1 cm 2 platinum plate. The electrolyte was a
+0.5 mol l /C01 H2SO4 aqueous solution (Honeywell). Using linear
+sweep voltammetry (LSV), the OER activity was evaluated by
+recording the anodic sweep between 1.20 and 1.85 V RHE at a
+scan rate of 3 mV s /C01. The electrochemically active surface
+area was investigated using cyclic voltammetry (CV) tests with
+a scan rate of 50 mV s /C01 in the potential range of 0.2 e1.4 VRHE.
+The Ivium potentiostat/galvanostat was used to perform EIS
+measurements in constant potential mode. Nyquist plots
+were recorded with an amplitude of 10 mV and a frequency
+range of 100 kHz to 0.1 Hz at 1.7 V RHE. All tests were conducted
+at ambient temperature and pressure. The durability and
+lifetime of the researched catalysts were investigated using
+techniques including cyclic voltammetry, chro-
+nopotentiometry, and chronoamperometry. The cyclic
+voltammetry technique was used in 0.5 M H 2SO4 at a scan rate
+of 50 mV s /C01 in a potential range of 1 e1.8 V RHE. In the chro-
+nopotentiometry technique, the potential was scanned over
+time at a current density of 10 mA cm /C02, and in the chro-
+noamperometry technique, the current was scanned overtime
+at 1.8 V RHE in 0.5 M H 2SO4.
+Results and discussion
+Fig. 2 depicts the XRD patterns of supported and unsupported
+IrRuOx. A tetragonal space group of rutile-type crystal lattice
+for catalysts is identiﬁed. According to this ﬁgure, TNT is a
+combination of rutile and anatase phases. Moreover, the
+relative intensity of the rutile peak (110) is higher than that of
+the anatase peak (101). The peak positions corresponding to
+the lattice plane (110) were at 28.01 /C14 for IrRuO x, 27.98 /C14 for
+IrRuOx/TiO2, and 28.09 /C14 for IrRuO x/TNT. In addition, the peak
+locations corresponding to the lattice plane (101) were at
+35.00/C14 for IrRuOx, 35.07/C14 for IrRuOx/TiO2 and 35.15/C14 for IrRuOx/
+TNT. In addition, the peak positions reveal that the value of 2
+Theta in lattice planes (110) and (101) for IrRuO x/TNT is
+Fig. 2 e XRD patterns of Ir eRu-based catalysts. Each peak is marked with a number. The corresponding planes to each
+number are signed in a speciﬁc colour for each substance at the ﬁgure 's bottom. (For interpretation of the references to
+colour in this ﬁgure legend, the reader is referred to the Web version of this article.)
+international journal of hydrogen energy 48 (2023) 33042 e33061 33047
+
+--- page 7 ---
+somewhat higher than that of others. The crystallite size (D)
+was determined using the Scherrer (Eq. (4)).
+D ¼ 0:9 lb1
+2
+cos q Eq. 4
+The mean crystallite sizes derived from Scherrer 's formula
+are shown in Table 1 . The calculated crystallite size for the
+sample IrRuO x/TNT is around 3.77 nm, corresponding to the
+particle size determined by TEM measurements ( Fig. 3 ). The
+presence of RuO 2 somewhat shifted the peaks of IrO 2 to 2
+Thetas higher. A shift to the right of the diffraction angle
+implies a decrease in crystal size [ 71]. This decrease relates to
+forming a solid solution with a slight lattice contraction due to
+the ionic radii of Ir 4þ and Ru 4þ, which are 0.0625 and
+0.0620 nm, respectively [ 72,73]. Thus, the crystalline size de-
+creases when ruthenium is added to the crystal lattice of
+iridium oxide. Utilizing TNTs as a substrate has also resulted
+in a slight reduction in crystalline size. The average crystal
+size of catalysts, as determined by Scherer’s equation for two
+prominent peaks (110) and (101), are shown in Table 1 . The
+calculated quantities show that the crystalline size of the
+unsupported catalysts is signiﬁcantly more than the sup-
+ported samples. This result may be due to the quicker nucle-
+ation in the active sites of the substrate, which is coupled with
+a lower energy barrier for IrRuO x nucleation. As a result,
+rather than crystal growth, the number of smaller crystals
+rises compared to the unsupported state [ 73].
+Fig. 3 shows TEM micrographs of IrRuO x with and without
+the substrate also TiO2 nanotubes. These images demonstrate
+that the catalyst particles are well dispersed on the substrate.
+Yellow circles were painted around spherical IrRuO x particles
+to identify them. Fig. 3 also illustrates the particle size distri-
+bution diagrams (histograms) associated with the TEM images
+of the catalyst. Examining these ﬁndings reveals that the TNT
+substrate affected the shape and size of IrRuO x particles.
+Fig. 4 compares the IrRuO x/TNT XPS spectra with that of
+IrO2/TNT. These ﬁgures depict the doublets that correspond to
+Ru 3d and C 1s (a, b), Ir 4f (c, d), and Ti 2p (e, f). Area related to
+Ru binding energy (BE) overlaps with the surface carbons,
+which were separated using the peak deconvolution method.
+The Ir 4f peaks of IrRuO x and IrO 2 were deconvoluted by two
+sets of asymmetric Ir 4f 7/2:4f5/2 spin/C0orbit doublets, which are
+centred at binding energies of 63.0/65.9 and 63.9/67.2 eV for
+IrRuOx/TNT and 61.9/64.9 and 63.15/65.86 eV for IrO 2/TNT
+(Fig. 4a and b). These doublets could be assigned to Ir(IV) and Ir
+(>IV) species, attributed to metallic iridium and hydrated
+iridium oxyhydroxide (often denoted as IrO y.nH2O), respec-
+tively [ 74]. The peak at BE of 69.0 eV for IrRuO x/TNT and
+68.4 eV for IrO 2/TNT may be described as a satellite peak [ 75].
+According to these values, it is concluded that Ir BEs in the
+presence of Ru have increased slightly ( Fig. 4a and b). Fig. 4 (c)
+shows the deconvoluted Ru 3d spectra (data points) of IrRuO x/
+TNT at energies of 281.9 and 285.7 eV, corresponding with the
+Ru 3d 5/2 and Ru 3d 3/2 states of Ru (IV) in RuO 2. It is assumed
+that the Ru 3d peaks consist of doublets with energies of 282.0/
+285.9 eV and 284.0/289.4 eV, consistent with anhydrous and
+hydrous RuO 2, respectively. According to the paper [ 70], the
+BEs of Ir 4f doublets of an IrRuO x black (un-substrated IrRuO x)
+prepared via the hydrothermal method were 62.5/65.5 and
+63.8/67.1 eV, and its Ru 3d doublets were 281.7/286.1 and 283.1/
+288.0 eV. Based on the comparison between BEs of IrRuOx/TNT
+and IrRuO x black, it can be concluded that using the TNT
+substrate has resulted in higher BEs for Ir 4f and Ru 3d in
+IrRuOx/TNT. Fig. 4 (e) and 4(f) show the Ti 2p peaks of TNT in
+IrRuOx/TNT and IrO 2/TNT, in BEs of 463.4/467.4 eV and 459.3/
+465.0 eV, respectively, corresponding to Ti 2p 1/2/Ti 2p 3/2. The
+spin-orbit splitting is 4 and 5.6 eV for IrRuO x/TNT and IrO 2/
+TNT, respectively (467.4 e463.4 ¼ 4 and 465.0 e459.4 ¼ 5.6),
+which are very consistent with the value of the Ti 4þ oxidation
+state in TiO2-based nanocomposites. As can be seen, the Ti 2p
+peaks in IrO 2/TNT are divided into two distinct peaks; how-
+ever, in IrRuO x/TNT, these peaks overlap. The peak at around
+465.0 eV in IrRuO x/TNT is ascribed to Ru 3p 3/2, whereas this
+peak is missing in IrO 2/TNT. It can also be seen that the
+binding energy of titanium in IrRuO x/TNT has moved up by
+about 3 eV due to a stronger electron transfer from TiO 2 to
+IrRuOx caused by the strong interaction between the metal
+oxid-support [74,76e79]. Since the IrRuOx loading on the TNTs
+is 80 wt%, the metal oxide support is in the presence of large
+amounts of active metal oxides. It can be seen that the dif-
+ference between the BEs of the TNT substrate and titanium
+oxide powder is greater than the difference between metal
+oxide BEs on the substrate and in black form.
+Table 2 shows the atomic percentages of the elements
+determined from the IrO 2/TNT XPS spectra.
+The voltammograms of noble metal oxides, such as IrO 2
+and RuO 2, include several well-deﬁned characteristic peaks.
+Since OH groups cover surface oxides in aqueous environ-
+ments, they play a role as Brønsted acids or proton donors in
+the potential region between OER and HER [ 80]. Thus, broad
+peaks result from the redox reaction of oxygen species
+absorbed from the solution and the redox reaction of Ir or Ru
+oxides in their solid state. Fig. 5 depicts cyclic voltammograms
+obtained between 0.2 and 1.4 V RHE. In this range, the needed
+voltage for the OER reaction is unavailable; hence no Faradaic
+current is produced. These voltammograms were taken with a
+scan rate of 50 mV s /C01. Commercial RuO 2, IrRuOx, and IrRuO x
+on TiO2 and TNT were compared in this study.
+Redox peaks of 0.7 e0.9 and 1.15 e1.35 VRHE in Table 3 arose
+from redox transitions Ru 3þ/Ru4þ,R u 4þ/Ru6þ and Ir 3þ/Ir4þ,
+Ir4þ/Ir6þ.
+Eq. (5) and Eq. (6) illustrate the generic form of these re-
+actions [81,82]:
+IrOxðOHÞy 4 IrOx/C0dðOHÞyþd þ dHþ þ de/C0 Eq. 5
+RuOxðOHÞy 4 RuOx/C0dðOHÞyþd þ dHþ þ de/C0 Eq. 6
+Table 1 e Obtained lattice parameters and average
+crystalline size of under-studied Ir eRu-based catalysts
+from XRD patterns.
+Catalysts Peak
+position (110)
+(degrees)
+Peak
+position (101)
+(degrees)
+Crystalline
+size (nm)
+IrRuOx 28.01 35.00 4.98
+IrRuOx/TiO2 27.98 35.07 4.64
+IrRuOx/TNT 28.09 35.15 3.77
+international journal of hydrogen energy 48 (2023) 33042 e3306133048
+
+--- page 8 ---
+Fig. 3 e TEM images and corresponding particle size distribution histogram of a) IrRuO x, b) IrRuOx/TiO2, c) IrRuOx/TNT and d)
+TiO2 nanotubes (TNTs). Catalyst nanoparticles are shown on the substrate using yellow stars in TEM images. (For
+interpretation of the references to colour in this ﬁgure legend, the reader is referred to the Web version of this article.)
+international journal of hydrogen energy 48 (2023) 33042 e33061 33049
+
+--- page 9 ---
+These redox transitions are known to be responsible for the
+catalytic performance of IrO 2 and IrRuO x since OER in these
+catalysts mostly follows the electrochemical oxide pathway
+[83]. It has been shown that the charges associated with the
+oxide area (about 0.4 e1.4 V) are directly proportional to the
+roughness and leaching of the electrode [ 84,85]. In addition, it
+is well known that RuO 2 and IrO2 exhibit a signiﬁcant relation
+of the voltammetric charge q * on the scan rate (v), which of-
+fers essential information about the electrode surface
+morphology. The dependency of q * on the scan rate might be
+attributed to less accessible surface areas excluded from the
+redox processes of Equations (1) and (2 ) as the scan rate rises.
+Consider that q * is separated into “external” and “internal”
+charges. In this situation, it is expected that, at high scan
+rates, only the oxide material on the outer surface participates
+in the charge transfer process. At low scan rates, the “inner”
+surface is simultaneously accessible. By sketching 1/q * vs n
+/C00.5 and q* vs /C00.5 and then extrapolating the linear sections,
+the values of q * at n ¼ 0 and n ¼ ∞ corresponding to the total
+voltammetric charge q *t and the outer charge q *o may be
+determined. It subtracts the outer charge from the total charge
+and yields the inner charge, q *i [26,86].
+Fig. 4 e High-resolution XPS spectral deconvolution of the (a) Ru 3d and C 1s, (c) Ir 4f and (e) Ti 2p spectra of IrRuO x/TNT, and
+(b) C 1s, (d) Ir 4f and (f) Ti 2p spectra of IrO 2/TNT.
+Table 2 e Atomic ratios measured by IrRuO x/TNT and
+IrO2/TNT XPS spectra.
+Element At%
+IrRuOx/TNT IrO 2/TNT
+Ir 4f 15.56 40.41
+Ru 3d 10.71 e
+Ti 2p 9.36 8.86
+O1 s 64.37 50.73
+international journal of hydrogen energy 48 (2023) 33042 e3306133050
+
+--- page 10 ---
+Based on Fig. 5 and the extracted values shown in Table 3,
+the electrochemically active surface increases as follows:
+IrRuOx = TNT > Comm: RuO2 > IrO2=TNT > IrRuOx=TiO2
+The activity of the catalysts was studied using linear sweep
+voltammetry in the potential range of 1.3 e1.9 VRHE, where the
+oxygen evolution process takes place completely ( Fig. 6 ). The
+applied scan rate was 3 mV s /C01. At a lower potential, the
+IrRuOx/TNT catalyst produced a current density of
+100 mA mg /C01, compared to IrRuO x and IrRuO x/TiO2. On the
+other hand, the OER onset potential was reduced for the
+IrRuOx/TNT catalyst due to the increased active surface area
+Fig. 5 e Cyclic voltammograms (CVs) in 0.50 M H 2SO4 for IrRuO x-based unsupported and supported catalysts registered
+under 50 mV s ¡1 and T ¼ 25 /C14C.
+Table 3 e Extracted results of the voltammograms of Fig. 5 include outer (qouter), inner (qinner), total anodic (qA) and cathodic
+(qC) charges of the IrRuO x catalysts.
+Catalyst q outer (mC) q inner (mC) q A (mC) q c (mC) q A/qC qouter/qtotal
+IrRuOx/TNT 0.325 4.052 1.614 1.633 0.988 0.074
+IrRuOx/TiO2 0.072 2.244 0.647 0.635 1.018 0.031
+IrRuOx 0.085 1.901 1.097 1.085 1.011 0.042
+Comm. RuO 2 1.759 10.582 9.637 9.655 0.972 0.142
+Fig. 6 e Comparison of LSV curves of IrRuO x catalysts in 0.5 M H 2SO4 with an scan rate of 3 mV s ¡1 on a glassy carbon
+electrode with a 2 mm diameter. Comparison of Tafel slopes obtained from LSV curves. The corresponding Tafel plots are
+given in the insets.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33051
+
+--- page 11 ---
+of IrRuOx on TiO2 nanotubes. The obtained values from Fig. 6
+and the Tafel slopes derived from the LSV curves are reported
+in Table 4 . The IrRuO x/TNT catalyst has a Tafel slope that is
+less than the others.
+On the other hand, equivalent performance based on high
+activity in a small amount of noble metal oxide
+(0.038 mg cm /C02), as per the literature ( Table 5 ), has not yet
+been reported in the OER catalyst ﬁeld.
+The results show that 80 wt% IrRuO x (60:40, Ir: Ru)/TNT
+(Electrochemical synthesized) may demonstrate good stability
+and high activity at a low loading amount of noble metals in
+line with our expectations for a stable catalyst for utilization
+in harsh acidic OER conditions.
+Depending on the electrode material, the OER mechanism
+in PEM water electrolysis may take several paths. The elec-
+trochemical oxide and oxide pathways on ruthenium and
+iridium oxide electrodes and the Krasilshchikov pathway are
+among the OER most thoroughly known researched reaction
+mechanism pathways. XPS spectra, EIS spectra, and Tafel
+plots are often used to determine the correct reaction mech-
+anism [15]. Oxygen is created on tetravalent IrO2 surface states
+through pentavalent IrO 2(OH) and hexavalent IrO 3 surface
+Table 4 e Electrode potentials E and Tafel slopes b
+calculated from Tafel plots of LSV curves shown in Fig. 6.
+Catalyst Ea tj 1000
+mA mg/C01(VRHE)
+Onset
+Potential (VRHE)
+b (mV.dec/C01)
+IrRuOx/TNT 1.604 1.387 68.9
+IrRuOx/TiO₂ 1.711 1.456 90.2
+IrRuOx 1.687 1.503 78.9
+Comm. RuO 2 1.523 1.374 48.3
+Table 5 e Reported results in potentials at current density 1 and 10 mA cm ¡2 for different IreRu-based catalysts taken from
+the literature and comparison with our work for the OER in 0.5 M H 2SO4 at 25 /C14C.
+Catalyst Oxide loading (mg cm ¡2) E @ 1 mA cm /C02 (VRHE)E @ 1 0 m A c m /C02 (VRHE) Ref.
+IrRuOx/TNT (Electrochemical) 0.038 1.359 1.50 This work
+IrRuOx/TNT (Hydrothermal) 0.035 1.467 1.55 [ 70]
+Ir0.6Ru0.4O2 particles 1.000 1.463 1.50 [ 26]
+IrRuOx powder 0.064 1.520 1.63 [ 87]
+RuIrCoOx powder 0.064 1.530 1.61 [ 87]
+RuO2 (20 wt%)/ATO 0.16 1.427 e [88]
+Ir0.5Ru0.5O2 (20 wt%)/ATO 0.16 1.461 e [88]
+Fig. 7 e Nyquist plots (series 1), Bode plots (series 2) and phase angle on frequency (series 3) for IrRuO x/TNT (series a),
+IrRuOx/TiO2 (series b), IrRuO x (series c) and commercial RuO 2 (series d) in 0.5 M H 2SO4 at the frequency of 100 kHz to 0.01Hz
+at the potential of 1.6 V RHE. Blue points: are experiment results, and red points: are calculated results from equivalent
+electrical circuits. (For interpretation of the references to color in this ﬁgure legend, the reader is referred to the Web version
+of this article.)
+international journal of hydrogen energy 48 (2023) 33042 e3306133052
+
+--- page 12 ---
+Table 6 e Extructer EIS parameters from the equivalent electrical circuits in Fig. 7.
+Catalysts IrRuO x/TNT IrRuO x/TiO2 IrRuOx Comm. RuO2
+Rohm 32.220 51.548 26.827 31.285
+Rct 35.949 82.573 45.374 30.420
+CPE 3.42 /C2 10/C03 2.66 /C2 10/C03 2.29 /C2 10/C03 4.15 /C2 10/C03
+n 0.906 0.805 0.838 0.902
+Fig. 8 e Cyclic voltammograms (CVs) recorded for durability evaluation of a) IrRuO x/TNT, c) IrRuO x/TiO2, e) IrRuO x and g)
+Commercial RuO2. Comparison LSV curves recorded after different CV steps for e) IrRuO x/TNT, f) IrRuO x/TiO2, g) IrRuO x and
+h) Commercial RuO 2.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33053
+
+--- page 13 ---
+states, according to the process suggested by Kotz et al. [ 17].
+Sanchez et al. have investigated iridium oxide nanoparticles
+similarly [ 89]. This discovery demonstrates, using the link
+between photon energy and penetration depth, that the hy-
+droxide layer existed only on the surface of the oxides. They
+theorized that the OER reaction takes place in the presence of
+a pentavalent (Ir(V)) hydroperoxy OOH * intermediate because
+the O1s XPS spectrum of oxygen revealed that at low potential
+(O1s binding energy of 531 eV), mainly hydroxide and a small
+amount of water were observed on the surface (O1s binding
+energy of 533.1 eV). On active oxide electrodes in acidic
+liquids, the following process (Eq. (7)e(10)), known as the
+electrochemical oxidation path, is often considered the oxy-
+gen evolution mechanism:
+S þ H2 O % S /C0 OHads þ Hþ þ e/C0 Eq. 7
+S /C0 OHads % S /C0 O þ Hþ þ e/C0 Eq. 8
+2 S /C0 OHads % S /C0 O þ S þ H2O Eq. 9
+2S /C0 O / 2S þ O2ðgÞ Eq. 10
+Where S represents the active sites on the oxide surface, it
+is said that the Tafel slope values may be correlated to the rds
+(rate determination step). When rds is the ﬁrst step in electron
+transfer, the Tafel slope is 120 mV dec /C01; however, when Eq.
+(8) is rds, the slope is 40 mV dec/C01. When Eq. (9) and Eq. (10) are
+the rds, their respective Tafel slopes are 30 mV dec /C01 and
+15 mV dec /C01, respectively. For a Tafel slope with IrRuO x/TNT
+of 48.3 mV dec /C01, Eq. (7) seems more likely to be rds [ 62,87,90].
+Electrochemical impedance spectroscopy (EIS) measure-
+ments were carried out on the prepared samples to under-
+stand the activity of the catalyst and its interactions with the
+substrate. Fig. 7 shows Nyquist plots, and Fig. 7 and S8 show
+the Bode and Bode phase plots of catalysts at 1.6 V RHE in the
+frequency range of 100 kHz to 0.1 Hz with 0.01 V in amplitude
+in a 0.5 M H 2SO4 solution. By evaluating the plot of Bode
+modulus vs frequency ( Fig. S7 ) at higher frequencies, where
+the ohmic resistance (R ohm) dominates the impedance, the
+plots of the various samples overlap and demonstrate that the
+ohmic resistance is almost similar for all samples. As the
+frequency decreases, all curves exhibit similar behaviour and
+Table 7 e Using LSV curves to investigate the stability of
+catalysts after a particular number of successive cycles.
+Catalysts Current
+in 1.7 V RHE (mA)
+Number of
+repeated cycles
+IrRuOx/TNT 3600 1
+1800 400
+1000 1000
+400 2000
+0 2400
+IrRuOx/TiO2 2500 1
+2200 400
+550 1000
+0 2000
+IrRuOx 2800 1
+2400 400
+1000 1000
+0 2000
+Comm.RuO2 4000 1
+0 400
+Fig. 9 e The comparison of durability by CV curves of a) IrRuO x/TNT and b) IrO 2/TNT c) Chronopotentiogram in 0.5 M H 2SO4
+at 10 mA cm ¡2 and d) chronoamperogram in 0.5 M H 2SO4 at 1.8 V of supported and non-supported IrO 2.
+international journal of hydrogen energy 48 (2023) 33042 e3306133054
+
+--- page 14 ---
+continue to overlap. Only at values below 1 Hz is a slight dif-
+ference in the modulus, which may be seen more clearly in the
+Nyquist plots, where an arc due to charge transfer at the
+electrode-electrolyte interface occurs at lower frequencies.
+Due to the higher active surface areas of IrRuO x/TNT, the
+diameter of the Nyquist diagram 's arc represents the imped-
+ance of the reaction at the electrode-electrolyte interfaces is
+small. Under this potential, the amount of the occurring re-
+actions is signiﬁcant, and valuable information about the
+resistance behaviour of the sample may be obtained. Based on
+Fig. 7 , the Nyquist plot for all three catalysts consists of a
+single arc, the Bode plot has a single stage, and the Bode-phase
+diagram also has a single peak; hence the optimal equivalent
+circuit consists of a single arc presents the extracted param-
+eters derived from this equivalent circuit. A wide variety of
+Bode graphs with a linear trend at low frequencies may be
+identiﬁed by a negative slope equal to one. According to the-
+ory, the straight line crossing with the y-axis indicates the
+double-layer capacitance (1/Cdl) value.
+In IrRuO x/TNT, the elevated C dl indicates a substantial
+abundance of active sites on the electrode surface. Table 6
+provides the exact values of C dl extracted from the equiva-
+lent circuit. According to the semi-logarithmic plots of angular
+phase shift against frequency ( Fig. 7 ), a peak appears in low-
+frequency regions, which is attributable to the capacitance
+of the double layer (C dl) on the catalyst surface. Also, the full
+width at half maximum (FWHM) of the peak in the bode phase
+plot ( Fig. 7 ) is related to the surface geometries of the elec-
+trode/electrolyte interface. Therefore, for IrRuO x/TNT with a
+rougher interface, FWHM expands and shifts to high-
+frequency regions [ 33,91].
+Due to the presence of hydronium ions, the PEM environ-
+ment is acidic, and the OER process also occurs at high po-
+tentials. Due to these conditions, the PEM environment is
+corrosive. For this reason, the stability of the catalyst in such an
+environment is crucial. In this study, the durability and life-
+time of the researched catalysts have been investigated using
+various methods. Utilized techniques include cyclic voltam-
+metry, chronopotentiometry, and chronoamperometry. The
+cyclic voltammetry technique was used in 0.5 M H 2SO4 at a
+scan rate of 50 mV s/C01 in a potential range of 1e1.8 VRHE. Within
+that case, the criteria is the number of cycles required to
+decrease the initial current of 1.8 V RHE by half. The greater the
+number of CV cycles necessary to bring the current to half its
+initial value at a given potential, the better the catalyst's ability
+to retain activity. LSV curves were collected during the cyclic
+voltammetry test after several successive cycles (400 cycles,
+1000 cycles, etc.) to compare the catalysts.
+Fig. 8 a and e depict the CVs and comparative LSVs of
+IrRuOx/TNT after various cycles, respectively. Fig. 8 (b, f), (c, g)
+and (d, h) also illustrate the CVs and LSVs of IrRuO x/TiO2,
+IrRuOx and commercial RuO 2, respectively.
+Based on the data in Table 7, IrRuOx/TNT was chosen as the
+most durable catalyst among those investigated. This selec-
+tion was made because more CV cycles are required for the
+starting current to reach half its value at 1.8 V RHE.
+In Fig. 9 a and b, a comparison between this catalyst and
+IrO2/TNT reveal that IrRuO x/TNT has comparable stability to
+IrO2/TNT.
+For IrO 2/TNT, 1420 cycles are required to decrease the
+initial current of 1.8 V RHE by half, whereas, for IrRuO x/TNT,
+1670 cycles are needed. The chronopotentiometry technique
+Table 8 e Number of cycles in Cyclic Voltammetry test to reach the current at 1.8 V to half.
+Techniques IrRuOx/TNT IrRuO x/TiO2 IrRuOx Comm.RuO2
+Cyclic Voltammetry (Number of cycles to reach the current at 1.8 V to half itself) 1670 1300 1200 200
+Chronopotentiometry (The length of time the catalyst handles the current density of 10 mA cm /C02) 8000 s ee e
+Chronoamperometry (The length of time the catalyst handles the voltage of 1.8 V) 12,000 s 8000 s 1500 s 1000 s
+Fig. 10 e XRD analysis done on IrRuO x/TNT before (Fresh) and after 1500 voltammetric cycles.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33055
+
+--- page 15 ---
+was employed to assess the stability of the catalyst. For this
+purpose, the potential was scanned over time at a current
+density of 10 mA cm /C02. Fig. 9 c shows the chro-
+nopotentiometry curves of two catalysts, IrRuO x/TNT and
+IrO2/TNT; it is evident that IrO 2/TNT is the more stable cata-
+lyst. Fig. 9 d, which illustrates the chronoamperometric curves
+of the catalysts, reveals that IrRuO x/TNT is comparable to
+IrO2/TNT in terms of stability.
+Therefore, based on this exhaustive evaluation of the
+stability of IrRuO x/TNT, it can be concluded that, although
+the combination of IrO 2 and RuO 2 d o e sn o tr e s u l ti nam o r e
+stable catalyst, the observed results in this analysis meet
+our expectations for a highly active catalyst with adequate
+stability.
+Table 8 summarizes the quantitative values extracted from
+Fig. 9.
+Following the stability test, XRD analysis was conducted to
+investigate catalyst behaviour and structural alterations
+under acidic operating conditions. XRD analysis was done on
+IrRuOx/TNT before the stability test using the cyclic voltam-
+metry technique and after 1500 cycles. In Fig. 9 , the obtained
+diffraction patterns were compared. As can be seen in Fig. 10,
+the positions of the peaks in both patterns are identical; only
+the intensities of some peaks changed after the stability test.
+TNT substrate peak position and intensity have not changed,
+as can be observed. The most obvious change is the decrease
+in intensity of the main peak 110, which is related to IrO 2 and
+RuO2, after the stability test. This decrease in the intensity of
+Table 9 e The results of chronopotentiometry and chronoamperometry analyses done on the catalysts utilized in the
+oxygen evolution reaction in water electrolysis.
+Method: Chronopotentiometry
+Catalyst Current or Current density Electrolyte Test duration (s) Ref.
+IrRuOx/TNT 10 mA cm /C02 0.5 M H 2SO4 8000 This work
+IrO2/TNT 10 mA cm /C02 0.5 M H 2SO4 9200 This work
+IrO2/Ti 5 mA cm /C02 0.5 M H 2SO4 4000 [ 93]
+IrO2/sTNTA 5 mA cm /C02 0.5 M H 2SO4 5000 [ 93]
+(NiFe)S2 pyrite mesocrystals 10 mA cm /C02 1 M KOH 3600 [ 94]
+IrO2 10 mA cm /C02 1 M KOH 3600 [ 94]
+IrO2/GDL 10 mA mg Ir/C01 0.1 M HClO 4 3600 [ 95]
+RuO2 200 mA cm /C02 0.5 M H 2SO4 3600 [ 96]
+IrO2 200 mA cm /C02 0.5 M H 2SO4 3600 [ 96]
+RuO2 @ IrO 2 200 mA cm /C02 0.5 M H 2SO4 3600 [ 96]
+ECPT-Co@C 10 mA cm /C02 1.0 M KOH 7000 [ 97]
+ECPT-Co@C 20 mA cm /C02 1.0 M KOH 6000 [ 97]
+IrO2 10 mA cm /C02 1.0 M KOH <4000 [ 97]
+IrO2 20 mA cm /C02 1.0 M KOH <1000 [ 97]
+TiN/IrO2 10 mA cm /C02 0.5 M H 2SO4 4800 [ 98]
+IrO2 10 mA cm /C02 0.5 M H 2SO4 8400 [ 98]
+Tie(70%) IrO 2/(30%) Ta 2O5 19 mA cm /C02 100 g L /C01 H2SO4 7200 [ 99]
+Ru0.6Ti0.4O2 2Ac m /C02 3MH 2SO4 6600 [ 100]
+Ir0.1Ru0.5Ti0.4O2 2Ac m /C02 3MH 2SO4 9000 [ 100]
+Ir0.2Ru0.4Ti0.4O2 2Ac m /C02 3MH 2SO4 22,000 [ 100]
+Ir0.3Ru0.3Ti0.4O2 2Ac m /C02 3MH 2SO4 30,000 [ 100]
+IrO2/CNT 10 mA cm /C02 0.1 M H 2SO4 10,800 [ 101]
+IrO2/Ti 10 mA cm /C02 0.1 M HClO 4 13,200 [ 102]
+IrO2eB-rGO 10 mA cm /C02 0.5 M H 2SO4 13,200 [ 103]
+FePx/C 10 mA cm /C02 1 M KOH 18,000 [ 104]
+Ir/C 10 mA cm /C02 1 M KOH 18,000 [ 104]
+Method: Chronoamperometry
+Catalyst Potential (V RHE) Electrolyte Test duration (s) Ref.
+IrRuOx/TNT 1.80 V 0.5 M H 2SO4 12,000 This work
+IrO2/TNT 1.80 V 0.5 M H 2SO4 12,000 This work
+IrRuOx/TiO2 1.80 V 0.5 M H 2SO4 8000 This work
+IrRuOx 1.80 V 0.5 M H 2SO4 <1500 This work
+Comm.RuO2 1.80 V 0.5 M H 2SO4 <1000 This work
+IrO2 1.62 V 1.0 M KOH <2000 [ 97]
+Co@C 1.62 V 1.0 M KOH <10,000 [ 97]
+TiN/IrO2 1.60 V 0.5 M H 2SO4 6000 [ 98]
+IrO2 1.60 V 0.5 M H 2SO4 15,000 [ 98]
+IrO2 1.80 V 0.5 M H 2SO4 1800 [ 105]
+Commercial IrO 2 1.80 V 0.5 M H 2SO4 <1000 [ 105]
+IrO2/Nb0.05Ti0.95O2 1.60 V 0.5 M H 2SO4 12,000 [ 33]
+IrO2 1.60 V 0.5 M H 2SO4 <2000 [ 33]
+SbeSnO2/IrO2 (50 wt%) 1.60 V 0.5 M H 2SO4 14,000 [ 106]
+IrO2 1.60 V 0.5 M H 2SO4 <3000 [ 106]
+international journal of hydrogen energy 48 (2023) 33042 e3306133056
+
+--- page 16 ---
+the main peak shows the dissolution of ruthenium and
+iridium oxides. Geiger et al. investigated the dissolving pro-
+cess theoretically via simulation [ 92]. Based on their results,
+the oxidation of Ru dissolves as an aqueous RuO 4 complex
+following its initial condition of 6-coordination by structural
+oxygen atoms. The three structural Ru eO bonds are broken
+simultaneously in the initial dissolution phase, with an acti-
+vation barrier of 1.34 eV. A bond is established between the
+dissolving Ru ion and a neighbouring bridging oxygen atom.
+When the next Ru eO bond breaks and an H 2O molecule from
+the solution approaches the dissolving Ru, an OH group 's
+0.25 eV activation barrier is created. The subsequent step in-
+cludes the breakdown of one more bond between Ru, and the
+surface O. The formed OH group, is then protonated during
+the process, followed by the attachment of H 2O from the so-
+lution. The latter phase leads to OH 's creation and Ru 's
+dissolution. Simulations have also shown that, for this
+chemical step, dissolving Ru may instead scavenge the other
+neighbouring structural oxygen atom to compensate for the
+broken Ru eO bond described above. This explains the exper-
+imentally observed loss of lattice oxygen during dissolution
+[92], which may further promote Ru dissolution due to the
+formation of temporary oxygen vacancies. After some time,
+more H2O from the solution collides with the dissolving Ru ion
+to form the second OH group, which is required for the sub-
+sequent dissolution phase. The activation barriers for these
+last two steps are 0.09 eV and 0.20 eV, respectively. The for-
+mation of the OOH intermediate, with a Gibbs free energy of
+1.72 eV, is the potential- and rate-determining step for OER at
+the pure RuO 2 (110) surface.
+Table 9 compares the results of the current study with
+those of other studies that employed chronopotentiometry
+and chronoamperometry to investigate the catalysts used in
+the oxygen evolution process during water electrolysis. A
+conclusion that can be drawn from this comparison is that
+IrRuOx/TNT is resistant to the OER.
+Conclusion
+Considering the importance of hydrogen in renewable energy,
+ﬁnding a high-efﬁciency and durable catalyst for water elec-
+trolysis with a proton exchange membrane is essential as an
+effective technique. In this study, we have presented an
+iridium-ruthenium catalyst on a TiO 2 nanotube substrate for
+the oxygen evolution reaction in PEMWE. In a combination of
+IrO2 and RuO2 as IrRuOx, the ratio of Ir to Ru was 60:40. Using
+the modiﬁed Adams fusion method using electrochemically
+produced TNTs, 80 wt% catalysts were synthesized. The syn-
+thesized samples were characterized using XRD, TEM, and
+XPS and electrochemically evaluated for oxygen evolution
+reaction in a three-electrode cell with CV, LSV, EIS, CA, and CP.
+The lattice parameters of IrRuO x crystallites decreased when
+TNTs were used as supports. In addition, the crystallite size
+increased in the order of IrRuO x < IrRuOx/TiO2 < IrRuOx/TNT.
+TEM images at 50 nm resolution revealed a uniform distribu-
+tion of catalyst particles over the substrate.
+Moreover, according to the Particle distribution histograms
+derived from the TEM images, the average diameter of the
+catalyst particles on the TNTs was 3.77 nm. The total charge
+obtained from IrRuO x/TNT CV curve was equal to
+3647.5 mC mg /C01, while it was 1655.0 mC mg /C01 for the unsup-
+ported catalyst. This discrepancy demonstrates that the TNT
+substrate has made accessible many catalyst particles for the
+process. The electrochemical activity of the catalysts was
+evaluated in 0.5 M sulfuric acid using a glassy carbon with a
+diameter of 2 mm as a working electrode. The LSV test results
+showed that the potential amount at a current density of
+1000 mA mg /C01 was 1.604 V RHE for IrRuO x/TNT and 1.687 V RHE
+for IrRuOx. In addition, the onset potential of IrRuO x/TNT was
+1.387 V RHE, whereas IrRuO x was 1.503 V RHE. IrRuO x/TNT
+exhibited a Tafel slope of 68.9 mV dec /C01 based on the LSV
+curve. Since employing ruthenium as a catalyst poses a difﬁ-
+culty owing to its rapid dissolution in the harsh OER envi-
+ronment, the stability of the catalysts was exhaustively
+examined using CV, CP, and CA techniques. The ﬁndings show
+that this catalyst satisﬁes our expectations for a stable cata-
+lyst for application in severe acidic OER conditions and dem-
+onstrates strong stability in addition to the high activity at a
+low noble metal loading. The IrRuO x/TNT catalyst could be
+appropriate for proton exchange membrane water electrolysis
+due to its facile synthesis method, high activity, and stability.
+Declaration of competing interest
+The authors declare that they have no known competing
+ﬁnancial interests or personal relationships that could have
+appeared to inﬂuence the work reported in this paper.
+Acknowledgement
+This work was carried out in the fuel cell and electrolyzer
+laboratory of Isfahan University of Technology (IUT). The au-
+thors gratefully acknowledge the ﬁnancial support of Iran
+National Science Foundation (INSF) [project No. 99016003].
+and Iran Nanotechnology Initiative Council.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.ijhydene.2023.04.346.
+references
+[1] Mitov M, Chorbadzhiyska E, Rashkov R, Hubenova Y. Novel
+nanostructured electrocatalysts for hydrogen evolution
+reaction in neutral and weak acidic solutions. Int J
+Hydrogen Energy 2012;37(21):16522 e6. https://doi.org/
+10.1016/j.ijhydene.2012.02.102.
+[2] Dincer I. Green methods for hydrogen production. Int J
+Hydrogen Energy 2012;37(2):1954 e71. https://doi.org/
+10.1016/j.ijhydene.2011.03.173.
+[3] van Putten R, Wissink T, Swinkels T, Pidko EA. Fuelling the
+hydrogen economy: scale-up of an integrated formic acid-to-
+power system. Int J Hydrogen Energy 2019;44(53):28533 e41.
+https://doi.org/10.1016/j.ijhydene.2019.01.153.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33057
+
+--- page 17 ---
+[4] Anwar S, Khan F, Zhang Y, Djire A. Recent development in
+electrocatalysts for hydrogen production through water
+electrolysis. Int J Hydrogen Energy 2021;46(63):32284 e317.
+https://doi.org/10.1016/j.ijhydene.2021.06.191.
+[5] Millet P, et al. PEM water electrolyzers: from electrocatalysis
+to stack development. Int J Hydrogen Energy 2010;35(10):
+5043e52. https://doi.org/10.1016/j.ijhydene.2009.09.015.
+[6] Skulimowska A, et al. Proton exchange membrane water
+electrolysis with short-side-chain Aquivion ® membrane
+and IrO2 anode catalyst. Int J Hydrogen Energy 2014;39(12):
+6307e16. https://doi.org/10.1016/j.ijhydene.2014.02.082.
+[7] Xiao K, Wei JX, Han WK, Liu ZQ. Bimetallic sulﬁde interfaces:
+promoting destabilization of water molecules for overall
+water splitting. J Power Sources 2021;487(December 2020):
+229408. https://doi.org/10.1016/j.jpowsour.2020.229408.
+[8] Kamali S, Zhiani M, Tavakol H. Synergism effect of ﬁrst row
+transition metals in experimental and theoretical activity of
+NiM/rGO alloys at hydrogen evolution reaction in alkaline
+electrolyzer. Renew Energy 2020;154:1122 e31. https://
+doi.org/10.1016/j.renene.2020.03.031.
+[9] Zhiani M, Jalili F, Kamali S. In situ cathode polarization
+measurement in alkaline anion exchange membrane water
+electrolyzer equipped with a PdNiFeCo/C-Ceria hydrogen
+evolution electrocatalyst. Int J Hydrogen Energy 2017;42(43):
+26563e74. https://doi.org/10.1016/j.ijhydene.2017.09.038.
+[10] Jalili F, Zhiani M, Kamali S. Preparation and evaluation of a
+new hybrid support based on exfoliation of graphite by ball
+milling for Ni nanoparticles in hydrogen evolution reaction.
+Int J Hydrogen Energy 2018:21187 e95. https://doi.org/
+10.1016/j.ijhydene.2018.09.202.
+[11] Song S, Zhang H, Ma X, Shao Z, Baker RT, Yi B.
+Electrochemical investigation of electrocatalysts for the
+oxygen evolution reaction in PEM water electrolyzers. Int J
+Hydrogen Energy 2008;33(19):4955 e61. https://doi.org/
+10.1016/j.ijhydene.2008.06.039.
+[12] Hu L, Hu Y, Liu R, Mao Y, Jie MS, Balogun T, Tong Y. Co-
+based MOF-derived Co/CoN/Co2P ternary composite
+embedded in N- and P-doped carbon as bifunctional
+nanocatalysts for efﬁcient overall water splitting. Int J
+Hydrogen Energy 2019;44(23):11402 e10. https://doi.org/
+10.1016/j.ijhydene.2019.03.157.
+[13] Wang Y, Zhang Z, Mao Y, Wang X. Two-dimensional
+nonlayered materials for electrocatalysis. Energy Environ
+Sci 2020;13(11):3993 e4016. https://doi.org/10.1039/
+d0ee01714k.
+[14] Yan G, et al. Nanoparticle-Decorated ultrathin La2O3
+nanosheets as an efﬁcient electrocatalysis for oxygen
+evolution reactions. Nano-Micro Lett 2020;12(1):1 e12.
+https://doi.org/10.1007/s40820-020-0387-5.
+[15] Patel P, Ayers K. Electrolysis for hydrogen production
+2019;44(9). https://doi.org/10.1557/mrs.2019.210.
+[16] Cherevko S, Zeradjanin AR, Topalov AA, Kulyk N,
+Katsounaros I, Mayrhofer KJJ. Dissolution of noble metals
+during oxygen evolution in acidic media. ChemCatChem
+2014;6(8):2219e23. https://doi.org/10.1002/cctc.201402194.
+[17] Kotz R, Stucki S. Stabilization of RuO2 by IrO2 for anodic
+oxygen evolution in acid media. Electrochim Acta 1986;
+31(10):1311e6. https://doi.org/10.1016/0013-4686(86)80153-0.
+[18] Shi Z, Wang X, Ge J, Liu C, Xing W. Fundamental
+understanding of the acidic oxygen evolution reaction:
+mechanism study and state-of-the-art catalysts. Nanoscale
+2020;12(25):13249e75. https://doi.org/10.1039/d0nr02410d.
+[19] Cherevko S, et al. Oxygen and hydrogen evolution reactions
+on Ru, RuO2, Ir, and IrO2 thin ﬁlm electrodes in acidic and
+alkaline electrolytes: a comparative study on activity and
+stability. Catal Today 2016;262:170 e80. https://doi.org/
+10.1016/j.cattod.2015.08.014.
+[20] Stamenkovic VR, Strmcnik D, Lopes PP, Markovic NM.
+Energy and fuels from electrochemical interfaces. Nat
+Mater 2016;16(1):57 e69. https://doi.org/10.1038/nmat4738.
+[21] Reier T, Oezaslan M, Strasser P. Electrocatalytic oxygen
+evolution reaction (OER) on Ru, Ir, and pt catalysts: a
+comparative study of nanoparticles and bulk materials. ACS
+Catal 2012;2(8):1765 e72. https://doi.org/10.1021/cs3003098.
+[22] Danilovic N, et al. Activity-stability trends for the oxygen
+evolution reaction on monometallic oxides in acidic
+environments. J Phys Chem Lett 2014;5(14):2474 e8. https://
+doi.org/10.1021/jz501061n.
+[23] Pourbaix M. Electrochemical corrosion of metallic
+biomaterials. Biomaterials 1984;5(3):122 e34. https://doi.org/
+10.1016/0142-9612(84)90046-2.
+[24] Eftekhari A. Tuning the electrocatalysts for oxygen
+evolution reaction. Mater Today Energy 2017;5:37 e57.
+https://doi.org/10.1016/j.mtener.2017.05.002.
+[25] Felix C, Maiyalagan T, Pasupathi S, Bladergroen B, Linkov V.
+Synthesis, characterization and evaluation of IrO2 based
+binary metal oxide electrocatalysts fo oxygen evolution
+reaction. Int J Electrochem Sci 2012;7(12):12064 e77.
+[26] Audichon T, et al. Electroactivity of RuO2-IrO2 mixed
+nanocatalysts toward the oxygen evolution reaction in a
+water electrolyzer supplied by a solar proﬁle. Int J Hydrogen
+Energy 2014;39(30):16785 e96. https://doi.org/10.1016/
+j.ijhydene.2014.07.170.
+[27] Mayousse E, Maillard F, Fouda-Onana F, Sicardy O, Guillet N.
+Synthesis and characterization of electrocatalysts for the
+oxygen evolution in PEM water electrolysis. Int J Hydrogen
+Energy 2011;36(17):10474 e81. https://doi.org/10.1016/
+j.ijhydene.2011.05.139.
+[28] Tsuji E, Imanishi A, Fukui KI, Nakato Y. Electrocatalytic
+activity of amorphous RuO2 electrode for oxygen evolution
+in an aqueous solution. Electrochim Acta
+2011;56(5):2009e16. https://doi.org/10.1016/
+j.electacta.2010.11.062.
+[29] Willinger E, Massue C, Schl €ogl R, Willinger MG. Identifying
+key structural features of IrOx water splitting catalysts. J
+Am Chem Soc 2017;139(34):12093 e101. https://doi.org/
+10.1021/jacs.7b07079.
+[30] Li T, et al. Atomic-scale insights into surface species of
+electrocatalysts in three dimensions. Nat. Catal.
+2018;1(4):300e5. https://doi.org/10.1038/s41929-018-0043-3.
+[31] Klyukin K, Zagalskaya A, Alexandrov V. Ab initio
+thermodynamics of iridium surface oxidation and oxygen
+evolution reaction. J Phys Chem C 2018;122(51):29350 e8.
+https://doi.org/10.1021/acs.jpcc.8b09868.
+[32] Cherevko S, Reier T, Zeradjanin AR, Pawolek Z, Strasser P,
+Mayrhofer KJJ. Stability of nanostructured iridium oxide
+electrocatalysts during oxygen evolution reaction in acidic
+environment. Electrochem Commun 2014;48:81 e5. https://
+doi.org/10.1016/j.elecom.2014.08.027.
+[33] Hu W, Chen S, Xia Q. IrO2/Nb-TiO2 electrocatalyst for
+oxygen evolution reaction in acidic medium. Int J Hydrogen
+Energy 2014;39(13):6967 e76. https://doi.org/10.1016/
+j.ijhydene.2014.02.114.
+[34] Minke C, Suermann M, Bensmann B, Hanke-
+Rauschenbach R. Is iridium demand a potential bottleneck in
+the realization of large-scale PEM water electrolysis? Int J
+Hydrogen Energy 2021;46(46):23581 e90. https://doi.org/
+10.1016/j.ijhydene.2021.04.174.
+[35] Zagalskaya A, Alexandrov V. Mechanistic study of IrO2
+dissolution during the electrocatalytic oxygen evolution
+reaction. J Phys Chem Lett 2020;11(7):2695 e700. https://
+doi.org/10.1021/acs.jpclett.0c00335.
+[36] Toma FM, et al. Mechanistic insights into chemical and
+photochemical transformations of bismuth vanadate
+international journal of hydrogen energy 48 (2023) 33042 e3306133058
+
+--- page 18 ---
+photoanodes. Nat. Commun. 2016. https://doi.org/10.1038/
+ncomms12012.
+[37] A. O. Kasian, J. Grote, and S. Geiger, “Chemie”, https://doi.
+org/10.1002/anie.201709652.
+[38] Pearce PE, et al. Revealing the reactivity of the iridium
+trioxide intermediate for the oxygen evolution reaction in
+acidic media. Chem Mater 2019;31(15):5845 e55. https://
+doi.org/10.1021/acs.chemmater.9b01976.
+[39] Carmo M, Fritz DL, Mergel J, Stolten D. A comprehensive
+review on PEM water electrolysis. Int J Hydrogen Energy
+2013;38(12):4901e34. https://doi.org/10.1016/
+j.ijhydene.2013.01.151.
+[40] Marshall A, Borresen B, Hagen G, Tsypkin M, Tunold R.
+Preparation and characterization of nanocrystalline IrxSn
+1-xO2 electrocatalytic powders. Mater Chem Phys
+2005;94(2e3):226e32. https://doi.org/10.1016/
+j.matchemphys.2005.04.039.
+[41] Liu Y, Wang C, Lei Y, Liu F, Tian B, Wang J. Investigation of
+high-performance IrO2 electrocatalysts prepared by Adams
+method. Int J Hydrogen Energy 2018;43(42):19460 e7. https://
+doi.org/10.1016/j.ijhydene.2018.08.196.
+[42] Cheng J, Zhang H, Ma H, Zhong H, Zou Y. Preparation of
+Ir0.4Ru0.6MoxOy for oxygen evolution by modiﬁed Adams '
+fusion method. Int J Hydrogen Energy 2009;34(16):6609 e13.
+https://doi.org/10.1016/j.ijhydene.2009.06.061.
+[43] Gaber A, Abdel- Rahim MA, Abdel-Latief AY, Abdel-
+Salam MN. Inﬂuence of calcination temperature on the
+structure and porosity of nanocrystalline SnO2 synthesized
+by a conventional precipitation method. Int J Electrochem
+Sci 2014;9(1):81 e95.
+[44] Abbott DF, et al. Iridium oxide for the oxygen evolution
+reaction: correlation between particle size, morphology,
+and the surface hydroxo layer from operando XAS. Chem
+Mater 2016;28(18):6591 e604. https://doi.org/10.1021/
+acs.chemmater.6b02625.
+[45] Zhang W, Qi J, Liu K, Cao R. A nickel-based integrated
+electrode from an autologous growth strategy for highly
+efﬁcient water oxidation. Adv Energy Mater 2016;6(12):1 e6.
+https://doi.org/10.1002/aenm.201502489.
+[46] Shi Y, Zhou Y, Lou Y, Chen Z, Xiong H, Zhu Y. Homogeneity
+of supported single-atom active sites boosting the selective
+catalytic transformations. Adv Sci 2022;9(24):1 e40. https://
+doi.org/10.1002/advs.202201520.
+[47] Yin H, Xia H, Zhao S, Li K, Zhang J, Mu S. Atomic level
+dispersed metal enitrogenecarbon catalyst toward oxygen
+reduction reaction: synthesis strategies and chemical
+environmental regulation. Energy Environ. Mater.
+2021;4(1):5e18. https://doi.org/10.1002/eem2.12085.
+[48] Islam J, et al. Enhancing the activity and durability of
+iridium electrocatalyst supported on boron carbide by
+tuning the chemical state of iridium for oxygen evolution
+reaction. J Power Sources 2021;512:230506. https://doi.org/
+10.1016/j.jpowsour.2021.230506.
+[49] Martı´nez-Septimo A, Valenzuela MA, Del Angel P, Gonzalez-
+Huerta R de G. IrRuOx/TiO2 a stable electrocatalyst for the
+oxygen evolution reaction in acidic media. Int J Hydrogen
+Energy 2021;46(51):25918 e28. https://doi.org/10.1016/
+j.ijhydene.2021.04.040.
+[50] Bernt M, Siebel A, Gasteiger HA. Analysis of voltage losses in
+PEM water electrolyzers with low platinum group metal
+loadings. J Electrochem Soc 2018;165(5):F305 e14. https://
+doi.org/10.1149/2.0641805jes.
+[51] Karimi F, Peppley BA. Metal carbide and oxide supports for
+iridium-based oxygen evolution reaction electrocatalysts
+for polymer-electrolyte-membrane water electrolysis.
+Electrochim Acta 2017;246:654 e70. https://doi.org/10.1016/
+j.electacta.2017.06.048.
+[52] Kasian O, et al. On the origin of the improved ruthenium
+stability in RuO 2 eIrO 2 mixed oxides. J Electrochem Soc
+2016;163(11):F3099e104. https://doi.org/10.1149/2.0131611jes.
+[53] Liu G, Xu J, Wang Y, Wang X. An oxygen evolution catalyst
+on an antimony doped tin oxide nanowire structured
+support for proton exchange membrane liquid water
+electrolysis. J Mater Chem 2015;3(41):20791 e800. https://
+doi.org/10.1039/c5ta02942b.
+[54] Rozain C, Mayousse E, Guillet N, Millet P. Inﬂuence of
+iridium oxide loadings on the performance of PEM water
+electrolysis cells: Part I-Pure IrO2-based anodes. Appl Catal
+B Environ 2016;182:153 e60. https://doi.org/10.1016/
+j.apcatb.2015.09.013.
+[55] Saveleva VA, et al. Insight into the mechanisms of high
+activity and stability of iridium supported on
+antimony-doped tin oxide aerogel for anodes of proton
+exchange membrane water electrolyzers. ACS Catal 2020;
+10(4):2508e16. https://doi.org/10.1021/acscatal.9b04449.
+[56] Siracusano S, Baglio V, Grigoriev SA, Merlo L, Fateev VN,
+Aric/C18o AS. The inﬂuence of iridium chemical oxidation state
+on the performance and durability of oxygen evolution
+catalysts in PEM electrolysis. J Power Sources
+2017;366:105e14. https://doi.org/10.1016/
+j.jpowsour.2017.09.020.
+[57] Su H, Linkov V, Bladergroen BJ. 1 noble metal loadings for
+hydrogen production from solid polymer electrolyte water
+electrolysis. Int J Hydrogen Energy 2013;38(23):9601 e8.
+https://doi.org/10.1016/j.ijhydene.2013.05.099.
+[58] Wang L, et al. Highly active anode electrocatalysts derived
+from electrochemical leaching of Ru from metallic
+Ir0.7Ru0.3 for proton exchange membrane electrolyzers.
+Nano Energy 2017;34:385 e91. https://doi.org/10.1016/
+j.nanoen.2017.02.045.
+[59] Fang M, Dong G, Wei R, Ho JC. Hierarchical nanostructures:
+design for sustainable water splitting. Adv Energy Mater
+2017;7(23):1e25. https://doi.org/10.1002/aenm.201700559.
+[60] Juntgen H. Activated carbon as catalyst support. A review of
+new research results. Fuel 1986;65(10):1436 e46. https://
+doi.org/10.1016/0016-2361(86)90120-1.
+[61] Julkapli NM, Bagheri S. Graphene supported heterogeneous
+catalysts: an overview. Int J Hydrogen Energy 2015;
+40(2):948e79. https://doi.org/10.1016/j.ijhydene.2014.10.129.
+[62] Hao C, Lv H, Mi C, Song Y, Ma J. Investigation of mesoporous
+niobium-doped TiO2 as an oxygen evolution catalyst
+support in an SPE water electrolyzer. ACS Sustainable Chem
+Eng 2016;4(3):746 e56. https://doi.org/10.1021/
+acssuschemeng.5b00531.
+[63] Lv H, et al. Oxygen-deﬁcient Ti 0.9 Nb 0.1 O 2-x as an
+efﬁcient anodic catalyst support for PEM water electrolyzer.
+ChemCatChem 2019;11(10):2511 e9. https://doi.org/10.1002/
+cctc.201900090.
+[64] Sushko ML, Rosso KM, Liu J. Mechanism of Li þ/electron
+conductivity in rutile and anatase TiO2 nanoparticles. J
+Phys Chem C 2010;114(47):20277 e83. https://doi.org/
+10.1021/jp107982c.
+[65] Beranek R, et al. Enhancement and limits of the
+photoelectrochemical response from anodic TiO2
+nanotubes. Appl Phys Lett 2005;87(24):1 e3. https://doi.org/
+10.1063/1.2140085.
+[66] Bersani D, Lottici PP, Ding XZ. Phonon conﬁnement
+effects in the Raman scattering by TiO2 nanocrystals.
+Appl Phys Lett 1998;72(1):73 e5. https://doi.org/10.1063/
+1.120648.
+[67] Huang JY, Zhang KQ, Lai YK. Fabrication, modiﬁcation, and
+emerging applications of TiO2 nanotube arrays by
+electrochemical synthesis: a review. Int J Photoenergy
+2013;2013. https://doi.org/10.1155/2013/761971.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33059
+
+--- page 19 ---
+[68] Wawrzyniak J, et al. Spectacular oxygen evolution reaction
+enhancement through laser processing of the nickel-
+decorated titania nanotubes. Adv Mater Interfac
+2021;8(1):1e6. https://doi.org/10.1002/admi.202001420.
+[69] Momeni MM, Motalebian M. Chromium-doped titanium
+oxide nanotubes grown via one-step anodization for
+efﬁcient photocathodic protection of stainless steel. Surf
+Coating Technol 2021;420(January):127304. https://doi.org/
+10.1016/j.surfcoat.2021.127304.
+[70] V Genova-koleva R, et al. Supporting IrO 2 and IrRuO x
+nanoparticles on TiO 2 and Nb-doped TiO 2 nanotubes as
+electrocatalysts for the oxygen evolution reaction34; 2019.
+p. 227 e39.
+[71] Zhou Y, et al. Electrocatalysis enhancement of a, b-PbO2
+nanocrystals induced via rare earth Er(III) doping strategy:
+principle, degradation application and electrocatalytic
+mechanism. Electrochim Acta 2020;333(Iii):135535. https://
+doi.org/10.1016/j.electacta.2019.135535.
+[72] Cheng J, Zhang H, Chen G, Zhang Y. Study of IrxRu1-xO2
+oxides as anodic electrocatalysts for solid polymer
+electrolyte water electrolysis. Electrochim Acta
+2009;54(26):6250e6. https://doi.org/10.1016/
+j.electacta.2009.05.090.
+[73] Hartman P, Chan HK. Application of the periodic bond chain
+(PBC) theory and attachment energy consideration to derive
+the crystal morphology of hexamethylmelamine. Pharm.
+Res. An Off. J. Am. Assoc. Pharm. Sci. 1993;10(7):1052 e8.
+https://doi.org/10.1023/A:1018927109487.
+[74] Preda L, et al. Enhanced activity for methanol oxidation of
+platinum particles supported on iridium oxide modiﬁed
+boron-doped diamond powder. Chemelectrochem
+2017;4(8):1908e15. https://doi.org/10.1002/celc.201700155.
+[75] Atanasoska L, Atanasoski R, Trasatti S. XPS and AES study of
+mixed layers of RuO2 and IrO2. Vacuum 1990;40(1 e2):91e4.
+https://doi.org/10.1016/0042-207X(90)90127-K.
+[76] da Silva GC, Perini N, Ticianelli EA. Effect of temperature on
+the activities and stabilities of hydrothermally prepared
+IrOx nanocatalyst layers for the oxygen evolution reaction,
+vol. 218. Elsevier B.V.; 2017. https://doi.org/10.1016/
+j.apcatb.2017.06.044.
+[77] de la Fuente JLG, Perez-Alonso FJ, Martinez-Huerta MV,
+Pena MA, Fierro JLG, Rojas S. Identiﬁcation of Ru phases in
+PtRu based electrocatalysts and relevance in the methanol
+electrooxidation reaction. Catal Today 2009;143(1 e2):69e75.
+https://doi.org/10.1016/j.cattod.2008.10.052.
+[78] Liu Y, et al. Niobium-doped titania nanoparticles: synthesis
+and assembly into mesoporous ﬁlms and electrical
+conductivity. ACS Nano 2010;4(9):5373 e81. https://doi.org/
+10.1021/nn100785j.
+[79] Mazur P, Polonsky ´ J, Paidar M, Bouzek K. Non-conductive
+TiO 2 as the anode catalyst support for PEM water
+electrolysis. Int J Hydrogen Energy 2012;37(17):12081 e8.
+https://doi.org/10.1016/j.ijhydene.2012.05.129.
+[80] Ding L, et al. The vital role of surface Br €onsted acid/base
+sites for the photocatalytic formation of free $OH radicals.
+Appl Catal B Environ 2020;266(November 2019):118634.
+https://doi.org/10.1016/j.apcatb.2020.118634.
+[81] Kuznetsova E, Petrykin V, Sunde S, Krtil P. Selectivity of
+nanocrystalline IrO2-based catalysts in parallel chlorine
+and oxygen evolution. Electrocatalysis 2015;6(2):198 e210.
+https://doi.org/10.1007/s12678-014-0233-y.
+[82] Labou D, Slavcheva E, Schnakenberg U, Neophytides S.
+Performance of laboratory polymer electrolyte membrane
+hydrogen generator with sputtered iridium oxide anode. J
+Power Sources 2008;185(2):1073 e8. https://doi.org/10.1016/
+j.jpowsour.2008.08.013.
+[83] Hao C, et al. Investigation of V-doped TiO2 as an anodic
+catalyst support for SPE water electrolysis. Int J Hydrogen
+Energy 2017;42(15):9384 e95. https://doi.org/10.1016/
+j.ijhydene.2017.02.131.
+[84] Karimi Shervedani R, Lasia A. Evaluation of the surface
+roughness of microporous Ni-Zn-P electrodes by in situ
+methods. J Appl Electrochem 1999;29(8):979 e86. https://
+doi.org/10.1023/A:1003577631897.
+[85] Han WB, et al. Directly sputtered nickel electrodes for
+alkaline water electrolysis. Electrochim Acta
+2021;386:138458. https://doi.org/10.1016/
+j.electacta.2021.138458.
+[86] Berthold MR, Wiswedel B, Patterson DE. Neighborgram
+clustering interactive exploration of cluster neighborhoods.
+Proc. - IEEE Int. Conf. Data Mining, ICDM 2002:581 e4.
+https://doi.org/10.1109/icdm.2002.1184004.
+[87] Marti DC. Performance of a PEM electrolyzer using RuIrCoO
+x electrocatalysts for the oxygen evolution electrode. 2012.
+p. 1 e7. https://doi.org/10.1016/j.ijhydene.2012.12.071.
+[88] Marshall AT, Haverkamp RG. Electrochimica Acta
+Electrocatalytic activity of IrO 2 e RuO 2 supported on Sb-
+doped SnO 2 nanoparticles55; 2010. p. 1978 e84. https://
+doi.org/10.1016/j.electacta.2009.11.018.
+[89] Sanchezcasalongue HG, Ng ML, Kaya S, Friebel D,
+Ogasawara H, Nilsson A. InSitu observation of surface
+species on iridium oxide nanoparticles during the oxygen
+evolution reaction. Angew Chem Int Ed 2014;53(28):7169 e72.
+https://doi.org/10.1002/anie.201402311.
+[90] Siracusano S, Baglio V, D 'Urso C, Antonucci V, Arico AS.
+Preparation and characterization of titanium suboxides as
+conductive supports of IrO2 electrocatalysts for application
+in SPE electrolyzers. Electrochim Acta 2009;54(26):6292 e9.
+https://doi.org/10.1016/j.electacta.2009.05.094.
+[91] Morais E, OModhrain C, Thampi KR, Sullivan JA. RuO2/TiO2
+photocatalysts prepared via a hydrothermal route:
+inﬂuence of the presence of TiO2 on the reactivity of RuO2
+in the artiﬁcial photosynthesis reaction. J Catal
+2021;401:288e96. https://doi.org/10.1016/j.jcat.2021.08.007.
+[92] Geiger S, et al. The stability number as a metric for
+electrocatalyst stability benchmarking. Nat. Catal.
+2018;1(7):508e15. https://doi.org/10.1038/s41929-018-0085-6.
+[93] Shi Y, et al. Fabrication of IrO2 decorated vertical aligned self-
+doped TiO2 nanotube arrays for oxygen evolution in water
+electrolysis. Int J Hydrogen Energy 2018;43(19):9133 e43.
+https://doi.org/10.1016/j.ijhydene.2018.03.214.
+[94] Ni B, et al. The formation of (NiFe)S2 pyrite mesocrystals as
+efﬁcient pre-catalysts for water oxidation. Chem Sci
+2018;9(10):2762e7. https://doi.org/10.1039/c7sc05452a.
+[95] Schroder J, et al. The gas diffusion electrode setup as
+straightforward testing device for proton exchange
+membrane water electrolyzer catalysts. JACS Au
+2021;1(3):247e51. https://doi.org/10.1021/jacsau.1c00015.
+[96] Ma Z, et al. Reaction mechanism for oxygen evolution on
+RuO2, IrO2, and RuO2@IrO2 core-shell nanocatalysts. J
+Electroanal Chem 2018;819:296 e305. https://doi.org/
+10.1016/j.jelechem.2017.10.062.
+[97] Xiao Q, et al. A high-performance electrocatalyst for oxygen
+evolution reactions based on electrochemical post-
+treatment of ultrathin carbon layer coated cobalt
+nanoparticles. Chem Commun 2014;50(86):13019 e22.
+https://doi.org/10.1039/c4cc05953k.
+[98] Zhang K, Mai W, Li J, Wang H, Li G, Hu W. Highly scattered Ir
+oxides on TiN as an efﬁcient oxygen evolution reaction
+electrocatalyst in acidic media. J Mater Sci
+2020;55(8):3507e20. https://doi.org/10.1007/s10853-019-
+04201-4.
+[99] Msindo ZS, Sibanda V, Potgieter JH. Electrochemical and
+physical characterization of lead-based anodes in
+comparison to Ti-(70%) IrO2/(30%) Ta2O5 dimensionally
+stable anodes for use in copper electrowinning. J Appl
+international journal of hydrogen energy 48 (2023) 33042 e3306133060
+
+--- page 20 ---
+Electrochem 2010;40(3):691 e9. https://doi.org/10.1007/
+s10800-009-0044-7.
+[100] Moradi F, Dehghanian C. Addition of IrO2 to RuO2 þTiO2
+coated anodes and its effect on electrochemical
+performance of anodes in acid media. Prog. Nat. Sci. Mater.
+Int. 2014;24(2):134 e41. https://doi.org/10.1016/
+j.pnsc.2014.03.008.
+[101] Badam R, Hara M, Huang HH, Yoshimura M. Synthesis and
+electrochemical analysis of novel IrO2 nanoparticle catalysts
+supported on carbon nanotube for oxygen evolution
+reaction. Int J Hydrogen Energy 2018;43(39):18095 e104.
+https://doi.org/10.1016/j.ijhydene.2018.08.034.
+[102] Park YJ, et al. Electrodeposition of high-surface-area IrO2
+ﬁlms on Ti felt as an efﬁcient catalyst for the oxygen
+evolution reaction. Front Chem 2020;8(October):1 e9.
+https://doi.org/10.3389/fchem.2020.593272.
+[103] Joshi P, Huang HH, Yadav R, Hara M, Yoshimura M. Boron-
+doped graphene as electrocatalytic support for iridium
+oxide for oxygen evolution reaction. Catal Sci Technol
+2020;10(19):6599e610. https://doi.org/10.1039/d0cy00919a.
+[104] Li R, Qin Y, Tong X. Synthesis of iron phosphide nanoclusters
+by an electroless plating method for enhanced oxygen
+evolution reaction. J Electron Mater 2021;50(6):3071 e7.
+https://doi.org/10.1007/s11664-021-08835-6.
+[105] Felix C, Maiyalagan T, Pasupathi S, Bladergroen B,
+Linkov V. Synthesis and optimization of IrO2
+electrocatalysts by Adams fusion method for solid
+polymer electrolyte electrolysers. Micro Nanosyst
+2012;4(3):186e91. https://doi.org/10.2174/
+1876402911204030186.
+[106] Tong J, Liu Y, Peng Q, Hu W, Wu Q. An efﬁcient Sb-SnO2-
+supported IrO2 electrocatalyst for the oxygen evolution
+reaction in acidic medium. J Mater Sci 2017;52(23):13427 e43.
+https://doi.org/10.1007/s10853-017-1447-1.
+international journal of hydrogen energy 48 (2023) 33042 e33061 33061

@@ -1,0 +1,1319 @@
+
+--- page 1 ---
+RESEARCH
+Journal of the Australian Ceramic Society
+https://doi.org/10.1007/s41779-026-01462-6
+Green-synthesized oxide supports for enhanced IrO2 anode catalysts 
+in proton exchange membrane water electrolysis
+Nuran Şen1 · Abdurrahman Akdag2 · Ömer Şahin3 · Orhan Baytar4 · Arzu Ekinci5
+Received: 24 August 2026 / Revised: 5 November 2026 / Accepted: 24 November 2026
+© Australian Ceramic Society 2026
+ Arzu Ekinci
+aekinci@siirt.edu.tr
+Nuran Şen
+nuransen@gmail.com
+Abdurrahman Akdag
+aakdag@harran.edu.tr
+Ömer Şahin
+omersahin@itü.edu.tr
+Orhan Baytar
+baytarorhan@siirt.edu.tr
+1 Department of physics, Institute of science, Siirt University, 
+Siirt, Turkey
+2 V ocational School of Health Services, Harran University, 
+Sanliurfa, Turkey
+3 Department of Chemical Engineering, Faculty of Chemical 
+and Metallurgical Engineering, İstanbul Technical University, 
+İstanbul, Turkey
+4 Department of Chemical Engineering, Faculty of 
+Engineering, Siirt University, Siirt, Turkey
+5 Faculty of Health Sciences, Department of Occupational 
+Health and Safety, Siirt University, Siirt, Turkey
+Abstract
+The development of efficient oxygen evolution reaction (OER) electrocatalysts with reduced Ir utilization is essential for 
+improving proton exchange membrane (PEM) water electrolysis. In this study, green-synthesized La 2O3 and CeO 2 oxide 
+supports were combined with IrO₂ via the Adams fusion method to prepare supported anode catalysts, and the influence 
+of the oxide support on catalyst structure and electrochemical performance was systematically investigated. The La 2O3-
+supported catalyst exhibited a smaller average crystallite size (4.28  nm) than the CeO 2-supported catalyst (10.46  nm), 
+indicating distinct structural characteristics depending on the oxide support. At a constant cell voltage of 1.6  V , the current 
+density of IrO 2–La2O3 increased from 470 to 1080  mA cm− 2 as the operating temperature increased from 20 to 50  °C, 
+whereas IrO2–CeO2 exhibited current densities of 110–430  mA cm− 2 over the same temperature range. At 70  °C and a 
+current density of 1 A cm− 2, IrO2–La2O3 required a cell voltage of only 1.30  V , compared with 2.05 V for IrO2–CeO2 and 
+2.46 V for unsupported IrO2. The performance advantage of the La2O3-supported catalyst became increasingly pronounced 
+at elevated operating temperatures. These results demonstrate that the nature of the oxide support strongly influences the 
+electrochemical performance of IrO 2 and identify green-synthesized La 2O3 as a promising support for improving IrO 2 
+utilization and reducing the cell-voltage requirement of PEM water electrolysis anodes.
+
+--- page 2 ---
+1 3
+Journal of the Australian Ceramic Society
+Graphical Abstract
+Keywords PEM water electrolysis  · IrO2 · La2O3 · CeO2 · Oxygen evolution reaction  · Oxide support effect
+Introduction
+Climate change, environmental pollution, and the rapid 
+depletion of fossil fuel reserves have made the development 
+of sustainable energy technologies more critical than ever 
+before [1]. The decarbonization of global energy systems and 
+the achievement of net-zero emission targets by 2050 neces-
+sitate the effective utilization of renewable energy resources 
+and the large-scale deployment of the hydrogen economy. 
+In this context, hydrogen has emerged as one of the most 
+promising energy carriers owing to its high energy density, 
+environmentally benign combustion products, and compat -
+ibility with multiple energy sectors [1–3]. Water electrolysis 
+technologies powered by renewable energy sources are con-
+sidered among the most promising approaches for carbon-
+neutral hydrogen production. Among these technologies, 
+proton exchange membrane (PEM) water electrolysis has 
+attracted significant attention due to its ability to produce 
+high-purity hydrogen, operate at high current densities, and 
+rapidly respond to fluctuating power inputs from renewable 
+energy sources [4].
+PEM water electrolysis is widely recognized as a key 
+technology for green hydrogen production because of its 
+compact system design, high operational efficiency, fast 
+dynamic response, and capability to operate at elevated 
+current densities [ 5, 6]. A PEM water electrolysis consists 
+of a proton-conducting membrane, electrocatalyst layers 
+where the oxygen evolution reaction (OER) and hydrogen 
+evolution reaction (HER) occur at the anode and cathode, 
+respectively, and supporting multilayer components that 
+facilitate efficient mass and charge transport [ 6–8]. How -
+ever, the overall cell voltage is determined by the combined 
+contributions of the thermodynamic potential, activation 
+overpotentials, ohmic losses, and mass transport limitations. 
+Among these factors, the anodic OER represents the major 
+kinetic bottleneck owing to its sluggish four-electron trans-
+fer mechanism, making it the dominant source of energy 
+losses and significantly affecting the overall efficiency of 
+PEM water electrolysis. The OER proceeds through a com-
+plex multistep mechanism involving the transfer of four 
+electrons and four protons, including the formation and 
+transformation of adsorbed intermediates such as *OH, 
+*O, and *OOH. The binding energies of these intermedi -
+ates on the catalyst surface are key parameters that directly 
+determine the reaction kinetics and, consequently, the cata-
+lytic activity [ 9]. However, due to the scaling relationship 
+between *OH and *OOH intermediates, the independent 
+optimization of their adsorption energies remains challeng -
+ing, which is considered one of the fundamental limitations 
+restricting the performance of OER catalysts. Therefore, the 
+surface chemistry, electronic structure, distribution of active 
+sites, and metal–oxygen bonding characteristics of anodic 
+
+--- page 3 ---
+1 3
+Journal of the Australian Ceramic Society
+catalysts are critical factors governing the performance of 
+PEM water electrolysis. Nevertheless, the acidic and highly 
+oxidative operating conditions of PEM electrolyzers can 
+induce catalyst dissolution, loss of active sites, and struc -
+tural degradation, thereby significantly limiting long-term 
+operational stability [10, 11]. Due to its high electrochemi -
+cal stability and good electrical conductivity under acidic 
+conditions, iridium dioxide (IrO2) is one of the most widely 
+used OER catalysts for PEM electrolyzer anodes [ 12, 13]. 
+Although RuO2 can exhibit higher catalytic activity in some 
+cases, its insufficient stability against dissolution under 
+acidic environments and high anodic potentials limits its 
+applicability for long-term PEM water electrolysis opera -
+tions. In contrast, IrO 2 provides a more favorable balance 
+between catalytic activity and durability, and is currently 
+regarded as the benchmark anodic catalyst for PEM elec -
+trolyzer technologies [ 14]. However, the low abundance 
+and high cost of iridium significantly restrict the large-scale 
+implementation of Ir-based materials [ 15, 16]. Moreover, 
+further improvements in the OER activity and iridium uti -
+lization efficiency of IrO2-based catalysts are still required. 
+Therefore, the development of advanced material designs 
+that can maintain or enhance catalytic activity and long-
+term stability while reducing iridium loading has become 
+a crucial research objective [ 17]. In recent years, several 
+strategies, including elemental doping, nanostructure engi -
+neering, and the incorporation of support materials, have 
+been extensively explored to address these challenges [ 5]. 
+Among these approaches, support engineering has emerged 
+as a critical research field with the recognition that catalytic 
+performance is governed not only by the intrinsic proper -
+ties of the active phase but also by strong metal–support 
+interactions (SMSI), surface oxygen vacancies, and the 
+degree of surface hydroxylation [ 18]. Although carbon-
+based supports provide advantages such as high surface 
+area and excellent electrical conductivity, their applica -
+tion under high anodic potentials is limited by oxidative 
+instability. Therefore, conductive metal oxide supports, 
+including TiO2, SnO2, and Sb-doped SnO2, have been inves-
+tigated as more stable alternatives [ 10, 18, 19]. However, 
+the relatively weak electronic interactions in these systems 
+may limit the extent of catalytic enhancement and restrict 
+further improvements in OER performance [ 18]. In this 
+context, rare earth oxides, such as LaOx and CeOx, have 
+recently attracted increasing attention as promising sup -
+port materials for OER electrocatalysis [ 18, 20–22]. LaOx 
+possesses several advantageous features, including high 
+basicity, a strong tendency to generate oxygen vacancies, 
+and the ability to promote surface hydroxylation, which can 
+regulate the adsorption behavior of OER intermediates and 
+facilitate reaction kinetics [ 18]. Meanwhile, CeOx exhib -
+its unique redox properties associated with the Ce 3+/Ce4+ 
+couple, enabling high oxygen storage capacity and oxygen 
+vacancy mobility, thereby influencing electron transfer pro-
+cesses and surface reaction pathways [ 23–26]. In addition, 
+both oxides have the potential to establish SMSI, which can 
+modify the electronic structure of Ir active sites and opti -
+mize their catalytic properties [ 18]. Nevertheless, the role 
+of interfacial interactions between LaOx/CeOx supports and 
+IrO2 under PEM electrolyzer operating conditions remains 
+insufficiently understood. In particular, comparative studies 
+systematically investigating the influence of these two sup -
+port materials on electrocatalytic behavior, surface chemis-
+try, and PEM electrolyzer performance are still limited. The 
+catalyst synthesis strategy is another crucial parameter that 
+directly influences the crystal structure, particle size, sur -
+face functionality, and electrochemical performance of the 
+resulting materials. Conventional synthesis methods gener -
+ally require high energy consumption, multiple processing 
+steps, and environmentally harmful chemical reagents [27]. 
+In contrast, green synthesis approaches developed in recent 
+years offer sustainable and environmentally benign alterna-
+tives. Bioactive compounds present in plant extracts, such 
+as polyphenols, flavonoids, and other phytochemicals, can 
+act as reducing and stabilizing agents, enabling the forma -
+tion of controlled nanostructures [28, 29]. These approaches 
+provide several advantages, including lower energy require-
+ments, reduced generation of toxic waste, and the utilization 
+of renewable resources. However, studies investigating the 
+performance of IrO 2 catalysts supported on green-synthe -
+sized La2O3 and CeO2 materials for PEM water electrolysis 
+remain highly limited.
+In this study, La 2O3 and CeO 2 oxide supports were 
+synthesized via a green synthesis route and subsequently 
+employed as supports for IrO 2 anode catalysts prepared 
+by the Adams fusion method. Unlike previous studies that 
+have primarily focused on the individual performance of 
+oxide-supported Ir-based catalysts, this work provides a 
+direct comparative evaluation of green-synthesized La 2O3- 
+and CeO 2-supported IrO 2 catalysts under identical PEM 
+water electrolysis operating conditions. By correlating the 
+structural characteristics of the oxide supports with their 
+electrochemical performance, this study provides new 
+insights into the role of oxide supports in governing the 
+OER activity and efficiency of IrO 2-based anodes for PEM 
+water electrolysis.
+Materials and methods
+Materials
+IrCl3·xH2O, Ce(NO 3)3·6H2O, La(NO 3)3·6H2O, and 
+H2PtCl6 .xH 2O, and NaNO 3 were purchased from 
+
+--- page 4 ---
+1 3
+Journal of the Australian Ceramic Society
+Sigma-Aldrich and used as received without further purifi -
+cation. Nafion solution (5 wt%, Alfa Aesar) was employed 
+as the proton-conducting ionomer for catalyst ink prepa -
+ration. Isopropanol, ethanol, sodium hydroxide (NaOH), 
+sodium borohydride (NaBH 4), sulfuric acid (H 2SO4), 
+and deionized water were used throughout the catalyst 
+synthesis, electrode preparation, and electrochemical 
+measurements.
+Preparation of pistachio leaf extract
+Pistachio (Pistacia vera) leaves collected from local agri -
+cultural fields in Siirt, Türkiye, were initially washed 
+thoroughly to remove surface impurities and dried under 
+ambient conditions. The dried leaves were subsequently 
+ground and sieved to obtain a homogeneous powder. For 
+the preparation of the plant extract, 50 g of sieved pistachio 
+leaf powder was added into 300 mL of deionized water and 
+refluxed at 80 °C for 2 h under reflux conditions using a 500 
+mL round-bottom flask. After extraction, the solution was 
+filtered to remove residual solid particles, and the obtained 
+aqueous extract was stored at 4 °C until further use for green 
+synthesis.
+Green synthesis of oxide supports
+La2O3 and CeO2 oxide supports were synthesized separately 
+following the same green synthesis procedure using pista -
+chio leaf extract as a green reducing and stabilizing agent. 
+Briefly, 3  g of the corresponding metal nitrate precursor 
+(La(NO3)3·6H2O and Ce(NO3)3·6H2O) was dissolved in 50 
+mL of pistachio leaf extract under continuous stirring. The 
+pH of the solution was adjusted to 9 using 1  M NaOH, and 
+the resulting suspension was magnetically stirred at room 
+temperature for 24 h to facilitate the formation of hydroxide 
+precursors. The obtained precipitate was collected by filtra-
+tion, thoroughly washed with deionized water, and dried at 
+110 °C for 3  h. Subsequently, the dried precursor was cal -
+cined at 700 °C for 2 h in air to obtain crystalline La 2O3 or 
+CeO2 nanoparticles. The synthesized oxide supports were 
+stored under ambient conditions for subsequent catalyst 
+preparation and characterization [30].
+Synthesis of IrO2–supported oxide anode catalysts
+IrO2-supported oxide catalysts (IrO 2–CeO2 and IrO 2–
+La2O3) were synthesized via the Adams fusion method 
+and employed as anodic electrocatalysts for PEM water 
+electrolysis. The synthesis route for the green-synthesized 
+oxide supports and the subsequent preparation of the IrO 2-
+supported catalysts is schematically illustrated in Fig.  1. 
+Briefly, an aqueous solution of IrCl 3·xH2O, NaNO 3, and 
+the green-synthesized oxide support (CeO 2 or La2O3) were 
+mixed at a mass ratio of 1:3:8, respectively. The resulting 
+suspension was magnetically stirred at 50  °C for 12 h until 
+complete solvent evaporation. The obtained solid precursor 
+was finely ground and calcined in air at 400  °C to obtain 
+crystalline IrO 2-supported oxide catalysts. After calcina -
+tion, the catalysts were thoroughly washed several times 
+with deionized water to remove residual sodium species and 
+soluble by-products, followed by drying prior to structural 
+characterization and electrochemical evaluation [15].
+Preparation of Pt/C cathode electrocatalyst
+A 40 wt% Pt/C catalyst was synthesized by a chemical 
+reduction method using Vulcan XC-72R carbon as the sup-
+port material. Initially, a predetermined amount of carbon 
+powder was dispersed in 10 mL ethanol and magnetically 
+stirred for 2  h, followed by ultrasonication for 10  min to 
+obtain a homogeneous suspension. Separately, a Pt precur -
+sor solution was prepared using H 2PtCl6.xH2O and stirred 
+for 1  h. The two solutions were mixed and stirred for an 
+additional 1  h, followed by 10  min ultrasonication. The 
+pH of the suspension was adjusted to 9 using 1  M NaOH 
+solution, and the temperature was increased to 80  °C. Sub-
+sequently, NaBH4 solution was slowly added under continu-
+ous stirring to reduce Pt ions onto the carbon support. After 
+completion of the reduction process, the mixture was stirred 
+for an additional hour and cooled to room temperature. The 
+obtained Pt/C catalyst was collected by filtration, washed 
+several times with deionized water, and dried at 80  °C for 
+5 h [28].
+Membrane electrode assembly (MEA) preparation 
+and single-cell PEM water electrolysis testing
+Nafion 117 was used as the proton exchange membrane. 
+Prior to MEA preparation, the membrane was chemically 
+activated by immersion in 0.5 M H2SO4 at 80 °C for 1 h, fol-
+lowed by thorough rinsing with deionized water. The anode 
+electrodes were prepared by depositing IrO2–CeO2 or IrO2–
+La2O3 catalyst inks onto carbon cloth using a brush-coating 
+technique. The catalyst ink was prepared by dispersing the 
+synthesized catalyst powder in an isopropanol/Nafion solu -
+tion under ultrasonic agitation to obtain a homogeneous 
+suspension. The active electrode area was 1.5  × 1.5 cm 2. 
+The anode catalyst was deposited to achieve an elemental Ir 
+loading of approximately 0.21 mgIrcm -2. The cathode was 
+prepared using a 40 wt% Pt/C catalyst with a Pt loading 
+of approximately 0.3 mgPtcm -2.The MEA was assembled 
+by hot pressing the anode, cathode, and Nafion 117 mem -
+brane at 130 °C under a pressure of 1000 psi for 3 min. The 
+electrochemical performance of the fabricated MEAs was 
+
+--- page 5 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 1 Schematic illustration of the green synthesis of oxide supports and the subsequent preparation of IrO 2-supported oxide catalysts via the 
+Adams fusion method
+ 
+evaluated in a single-cell PEM water electrolyzer under 
+ambient pressure. Polarization measurements were carried 
+out over the temperature range of 20–70  °C. Deionized 
+water was continuously supplied to the anode compartment 
+at a constant flow rate of 30 mL min -1 throughout the elec-
+trolysis experiments. Prior to each measurement, the elec -
+trolyzer was allowed to reach thermal equilibrium at the 
+selected operating temperature. The PEM electrolyzer was 
+operated in a two-electrode configuration using a DC power 
+supply. The applied cell voltage was varied stepwise, and 
+the corresponding current was recorded at each voltage after 
+steady-state conditions had been established. The reported 
+voltages represent the voltage applied across the full PEM 
+electrolyzer cell (anode–cathode).
+
+--- page 6 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 2 XRD patterns of the synthesized catalysts: (a) IrO2–CeO2 and (b)IrO2–La2O3
+ 
+Electrochemical measurements
+Electrochemical measurements were carried out in 0.5 M 
+H2SO4 solution using the CHI660E device. The working elec-
+trode was a glassy carbon electrode; the reference electrode 
+was Ag/AgCl (3 M, KCl); and the counter electrode was a 
+platinum sheet. Cyclic voltammetry (CV) measurements were 
+taken at a scan rate of 50 mV/s. Before CV measurements, the 
+solution was saturated with N2 gas. 2.5 mg of catalyst in a com-
+bination of 185 µL 2-propanol and 15 µL Nafion solution (5%) 
+was sonicated in an ultrasonic bath for 60 min. Then, 2.5 µL of 
+the mixture was applied to the glassy carbon electrode surface 
+using a micropipette, and measurements were performed.
+Catalyst characterization
+The crystal structure, morphology, and surface chemical 
+composition of the synthesized catalysts were investigated 
+using X-ray diffraction (XRD), scanning electron micros -
+copy (SEM), transmission electron microscopy (TEM), and 
+X-ray photoelectron spectroscopy (XPS) techniques. XRD 
+analysis was performed to identify the crystalline phases 
+and structural characteristics of the catalysts. SEM and TEM 
+analyses were employed to evaluate the surface morphol -
+ogy, particle size, and nanostructural features. XPS measure-
+ments were conducted to investigate the surface chemical 
+composition and oxidation states of the constituent elements.
+Results and discussion
+Structural characterization
+XRD analysis was performed to investigate the crystal -
+line structure and phase composition of the IrO 2–CeO2 and 
+IrO2–La2O3 composite catalysts. The corresponding XRD 
+patterns are presented in Fig. 2.
+The diffraction results confirm the formation of IrO 2-
+based oxide structures after the Adams fusion process and 
+demonstrate the coexistence of IrO 2 and oxide support 
+phases within the composite catalyst systems. The charac -
+teristic diffraction peaks of rutile IrO2 are typically observed 
+at 2θ values of approximately 28°, 34°, 40°, 54°, and 58°, 
+corresponding to the (110), (101), (200), (211), and (220) 
+crystal planes, respectively [ 31]. In the obtained XRD pat -
+terns, the diffraction peaks associated with the rutile IrO 2 
+phase were clearly observed, confirming the successful con-
+version of the iridium precursor into crystalline IrO 2. For 
+the CeO 2-supported catalyst, additional diffraction peaks 
+corresponding to the cubic fluorite structure of CeO 2 were 
+identified. The characteristic reflections of CeO 2, including 
+the (111), (200), (220), (311), (222), (400), (331), and (420) 
+planes, are consistent with previously reported literature 
+values [32]. The coexistence of IrO 2 and CeO 2 diffraction 
+peaks confirms the successful incorporation of the oxide 
+support into the IrO 2-based catalyst structure. The rela -
+tively sharp diffraction peaks suggest the formation of well-
+defined crystalline domains.
+The XRD pattern of the La2O3-supported catalyst exhib-
+ited broader diffraction features compared with the CeO 2-
+supported system, indicating smaller crystallite domains. 
+The observed reflections were assigned to the IrO 2 phase 
+and hexagonal La2O3 oxide structure. The characteristic dif-
+fraction peaks of La 2O3 located at approximately 2θ  = 26°, 
+28.6°, 29.9°, 39°, 46°, 52°, and 55.3°, corresponding to the 
+(100), (101), (102), (201), (110), (103), and (112) planes, 
+respectively, are consistent with previous reports [ 33]. The 
+broader diffraction features of the La 2O3-supported cata -
+lyst may be associated with smaller crystallite domains and 
+structural imperfections within the composite structure. The 
+
+--- page 7 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 3 XPS survey spectra of IrO2-based catalysts supported on different metal oxides:(a) IrO2–CeO2 and (b) IrO2–La2O3 catalysts
+ 
+average crystallite size was calculated using the Debye–
+Scherrer equation, D  = Kλ/βcosθ using the IrO 2 (110) dif -
+fraction peak located at approximately 2θ  = 28°. A Scherrer 
+constant (K) of 0.9 and a Cu Kα wavelength (λ) of 1.5406 
+Å were used, where β is the full width at half maximum 
+(FWHM) of the diffraction peak and θ is the Bragg angle 
+[34]. The calculated crystallite sizes were 4.28  nm for the 
+La2O3-supported catalyst and 10.46  nm for the CeO 2-sup-
+ported catalyst, showing a smaller calculated IrO 2 crys -
+tallite size for the La 2O3-supported catalyst than for the 
+CeO2-supported catalyst. This difference indicates that the 
+two oxide-supported catalysts exhibit distinct crystallite 
+characteristics. However, the present XRD results alone do 
+not establish a direct relationship between crystallite size 
+and the observed electrochemical performance. The sur -
+face elemental composition and chemical environment of 
+the synthesized IrO 2–CeO2 and IrO 2–La2O3 catalysts were 
+investigated by XPS. The corresponding survey spectra are 
+presented in Fig. 3.
+The XPS survey spectrum of the IrO₂–CeO₂ catalyst 
+(Fig. 3a) exhibits characteristic signals corresponding to the 
+Ce 3d, Ir 4d, O 1s, C 1s, and Na 1s regions, indicating the 
+presence of Ir, Ce, O, C, and trace Na species on the catalyst 
+surface. The detected signals are located at approximately 
+880–900 eV (Ce 3d), 295–310  eV (Ir 4d), 529–532  eV (O 
+1s), 284.8–285.0 eV (C 1s), and around 1070  eV (Na 1s), 
+respectively. These results are consistent with the XRD 
+analysis and support the formation of an IrO 2–CeO2 com-
+posite structure. These signals indicate the coexistence of 
+Ir, Ce, and O species on the catalyst surface and support the 
+formation of the IrO2–CeO2 composite structure, consistent 
+with the XRD results. The Ir 4d signals provide information 
+regarding the chemical environment of surface iridium spe-
+cies and their interaction with oxygen. Previous XPS stud -
+ies have demonstrated that IrO 2 exhibits distinct electronic 
+characteristics compared with metallic Ir and IrCl 3 species, 
+confirming its unique oxidized iridium environment [ 35]. 
+Therefore, the observation of the Ir 4d signal supports 
+the presence of iridium oxide species within the compos -
+ite structure. The Ce 3d region is widely recognized as an 
+important core-level region for investigating the chemical 
+state and electronic structure of cerium oxide materials. In 
+CeO2-based systems, detailed analysis of the Ce 3d spec -
+trum is commonly used to evaluate the coexistence of Ce 3+ 
+and Ce4+ species and their associated redox behavior. How-
+ever, accurate determination of the Ce3+/Ce4+ ratio requires 
+high-resolution Ce 3d analysis with appropriate peak decon-
+volution. Morgan et al. emphasized that the surface chemis-
+try of ceria should be interpreted by considering both Ce 3d 
+and O 1s spectra, and that oxygen vacancy analysis should 
+not be based solely on the high binding energy component 
+of the O 1s spectrum [ 36]. The O 1s signal observed in 
+the range of 529–532  eV is associated with contributions 
+from lattice oxygen species as well as surface hydroxyl and 
+adsorbed oxygen species. In CeO 2-based systems, the low 
+binding energy component is generally assigned to lattice 
+oxygen, whereas the higher binding energy components are 
+related to surface defects, hydroxyl groups, and adsorbed 
+oxygen species. The C 1s signal detected at approximately 
+284.8–285.0 eV is attributed to adventitious carbon species 
+present on the catalyst surface. The C–C/C–H component 
+of adventitious carbon is commonly used as a reference for 
+binding energy calibration in XPS measurements. However, 
+Biesinger reported that the position of the adventitious car -
+bon peak may vary depending on surface chemistry and 
+measurement conditions [ 37]. Therefore, the C 1s signal 
+observed in the IrO2–CeO2 sample is considered mainly as a 
+surface contamination and calibration reference rather than 
+a structural component of the synthesized catalyst. The Na 
+1s signal observed in the survey spectrum is attributed to 
+
+--- page 8 ---
+1 3
+Journal of the Australian Ceramic Society
+trace sodium species originating from the NaNO 3 precur-
+sor used during the Adams fusion method. The Na 1s signal 
+may be associated with residual sodium-containing species 
+originating from the Adams fusion process. The XRD and 
+XPS results support the coexistence of IrO2 and CeO2 com-
+ponents in the composite; however, this observation does 
+not rule out potential electrochemical effects associated 
+with residual Na species.
+The XPS results of the IrO2–CeO2 sample are consistent 
+with the structural information obtained from XRD analy -
+sis and demonstrate the coexistence of IrO2 and CeO2 com-
+ponents on the catalyst surface. These findings suggest the 
+formation of an accessible IrO 2–CeO2 interfacial structure, 
+which may provide electrochemically active oxide surfaces 
+for OER applications in PEM water electrolysis. The sur -
+face elemental composition of the IrO2–La2O3 nanoparticles 
+was further investigated by XPS, and the corresponding 
+survey spectrum is presented in Fig.  3b. The spectrum 
+contains characteristic signals corresponding to Na 1s, La 
+3d5/2, O 1s, Ir 4d 5/2, and C 1s regions. These results indi -
+cate the simultaneous presence of Ir, La, and O species on 
+the catalyst surface and support the successful formation 
+of the IrO 2–La2O3 composite structure through the Adams 
+fusion method. The Ir 4d 5/2 signal observed at approxi -
+mately 300 eV indicates the presence of oxidized iridium 
+species with Ir–O bonding environments. The characteris -
+tic XPS features of IrO 2, which are distinct from metallic 
+Ir and IrCl 3 species, have been extensively reported in the 
+literature [35]. The La 3d 5/2 signal located in the range of 
+approximately 830–850  eV confirms the presence of lan -
+thanum oxide species on the composite surface. The La 3d 
+region is widely used as a primary XPS region for evaluat -
+ing the chemical bonding environment of lanthanum-based 
+oxides, and the La 3d spin–orbit splitting provides valuable 
+information regarding the oxidation environment of lantha-
+num species [ 38]. The reported La 3d 5/2 binding energy of 
+approximately 834.5  eV for La 2O3 is consistent with the 
+signal observed in the present study, supporting the pres -
+ence of lanthanum oxide species [39]. When combined with 
+the XRD results, the XPS analysis indicates that the La 2O3 
+component is present together with the IrO 2 phase on the 
+composite surface. The O 1s signal located at approximately 
+530 eV is associated with metal–oxygen bonding environ -
+ments and lattice oxygen species originating from both Ir–O 
+and La–O interactions. In lanthanum oxide systems, the O 
+1s signal contains contributions from lattice oxygen, and an 
+O 1s binding energy of approximately 528.6  eV has been 
+reported for La2O3 structures [40]. The C 1s signal observed 
+at approximately 285 eV is assigned to adventitious carbon 
+species on the surface. The influence of surface chemistry 
+and measurement conditions on adventitious carbon calibra-
+tion has been previously reported [ 41]. The Na 1s signal is 
+attributed to residual sodium species originating from the 
+NaNO3 precursor used during the Adams fusion synthesis. 
+Although the catalysts were washed after calcination, the 
+XPS results indicate that trace surface sodium remained 
+detectable. Residual Na species should not be considered 
+electrochemically irrelevant, since Na⁺ contamination in 
+PEM water electrolysis has been reported to interfere with 
+proton transport through ion exchange within Nafion-based 
+membranes and to adversely affect MEA performance [ 42, 
+43]. However, the present study does not independently 
+quantify the effect of the detected residual Na on long-term 
+PEMWE stability, and further purification and durability 
+studies are required to clarify its influence. A compara -
+tive evaluation of the IrO 2–CeO2 and IrO 2–La2O3 samples 
+reveals that both catalysts exhibit Ir, O, C, and Na signals, 
+while the respective support components are identified by 
+the Ce 3d and La 3d signals. These XPS results confirm the 
+presence of IrO2 and the corresponding oxide-support com-
+ponents in both composite catalysts. However, the present 
+XPS analysis does not provide direct evidence for specific 
+catalyst–support interactions or electronic effects. The mor-
+phology of IrO 2–CeO2 and IrO 2–La2O3 catalysts was ana -
+lyzed by SEM, and the corresponding images are shown in 
+Fig. 4.
+The morphology of the IrO 2–CeO2 and IrO 2–La2O3 
+catalysts was investigated by SEM, and the correspond -
+ing images are presented in Fig.  4. The SEM image of the 
+IrO2–CeO₂ catalyst (Fig. 4a) reveals an irregular and highly 
+aggregated morphology. The particles appear as intercon -
+nected oxide clusters rather than isolated individual parti -
+cles, indicating a strong tendency for agglomeration during 
+the synthesis and thermal treatment processes. The observed 
+rough surface features and heterogeneous particle distribu -
+tion suggest the formation of a non-uniform oxide struc -
+ture. SEM is widely used for evaluating the morphology, 
+particle distribution, and aggregation behavior of oxide-
+based nanostructured materials [ 44]. Similar aggregation 
+behavior has been reported for CeO2-based oxide materials, 
+where nanoparticle interactions and surface energy effects 
+influence the final surface morphology and structural orga -
+nization [44]. The SEM image of the IrO 2–La2O3 catalyst 
+(Fig. 4b) demonstrates a heterogeneous morphology con -
+sisting of irregular aggregated regions and partially plate-
+like structures. The sample exhibits interconnected oxide 
+clusters, surface irregularities, and open regions rather than 
+a smooth and compact morphology. Similar morphologi -
+cal characteristics have been reported for La-based oxide 
+materials, where synthesis conditions and thermal treatment 
+processes strongly influence particle organization, aggre -
+gation behavior, and surface structure [ 45, 46]. Compared 
+with the IrO 2–CeO2 catalyst, the La 2O3-supported sample 
+exhibits a more pronounced plate-like and heterogeneous 
+
+--- page 9 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 4 SEM images of IrO2-based catalysts supported on different metal oxides: (a) IrO2–CeO2 and (b) IrO2–La2O3 catalysts
+ 
+Fig. 5 TEM images of IrO2-based catalysts supported on different metal oxides: (a) IrO2–CeO2 and (b) IrO2–La2O3 catalysts
+ 
+surface morphology, suggesting that the nature of the oxide 
+support affects the structural evolution of the composite cat-
+alyst during synthesis. Taken together, both IrO2–CeO2 and 
+IrO2–La2O3 catalysts exhibit aggregated oxide structures 
+with heterogeneous surface morphologies. The observed 
+differences in particle organization and surface features 
+indicate that the oxide support plays an important role in 
+controlling the morphology of IrO 2-based composite cata -
+lysts. Together with the XRD results, the smaller crystallite 
+size observed for the La2O3-supported catalyst suggests that 
+the support material influences IrO 2 crystallite growth and 
+dispersion during catalyst formation. The morphological 
+characteristics and particle distribution of the IrO 2–CeO2 
+and IrO 2–La2O3 catalysts were investigated by TEM, and 
+the corresponding images are presented in Fig. 5.
+The TEM image of the IrO 2–CeO2 catalyst (Fig.  5a) 
+reveals a nanoscale particulate morphology consisting of 
+interconnected nanoparticle domains. TEM is widely used 
+for the evaluation of particle morphology, size distribu -
+tion, and aggregation behavior of nanostructured materi -
+als. The dark contrast regions observed against the lighter 
+TEM background correspond to electron-dense regions 
+associated with the oxide particles. The IrO 2–CeO2 sample 
+exhibits nanosized particles together with larger aggre -
+gated regions, indicating partial particle agglomeration after 
+synthesis. Considering the 100  nm scale bar, the observed 
+contrast features confirm the formation of nanoscale oxide 
+domains, while the larger dark regions are attributed to 
+aggregated particle assemblies. Such aggregation behavior 
+is commonly observed in oxide-based nanomaterials due 
+to particle–particle interactions and surface energy effects 
+during synthesis and thermal treatment processes [ 47, 48]. 
+The TEM image of the IrO 2–La2O3 catalyst (Fig.  5b) also 
+demonstrates a heterogeneous nanoscale particulate mor -
+phology. The image shows dispersed dark contrast regions 
+together with interconnected particle assemblies, indicating 
+
+--- page 10 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 6 Cyclic voltammograms of the IrO 2–CeO2 catalyst recorded in 
+N2-saturated 0.5 M H2SO4 solution. (a) CV curve recorded at 50 mV/s, 
+(b) cyclic voltammograms recorded at different scan rates from 100 to 
+200 mV/s, and (c) linear fitting of ΔI versus scan rate used for Cdl and 
+ECSA determination
+ 
+Fig. 7 Cyclic voltammograms of the IrO 2–La2O3 catalyst recorded in 
+N2-saturated 0.5 M H2SO4 solution. (a) CV curve recorded at 50 mV/s, 
+(b) cyclic voltammograms recorded at different scan rates from 100 to 
+200 mV/s, and (c) linear fitting of ΔI versus scan rate used for Cdl and 
+ECSA determination
+ 
+the presence of nanosized oxide domains with a certain 
+degree of aggregation. Although some particles appear 
+individually separated, a considerable fraction of the struc -
+ture consists of aggregated regions. Similar aggregation 
+behavior has been reported for La2O3-based nanostructured 
+materials, where synthesis conditions strongly influence 
+particle organization and morphology [49]. The TEM obser-
+vations indicate that the La 2O3-supported catalyst consists 
+of heterogeneous nanoscale oxide structures with intercon -
+nected particle arrangements. Taken together, TEM analy -
+sis confirms the nanoscale nature of both IrO 2–CeO2 and 
+IrO2–La2O3 composite catalysts and reveals differences in 
+their particle organization and aggregation behavior. The 
+observed morphological variations are consistent with the 
+influence of different oxide supports on the structural evo -
+lution of IrO 2-based composite catalysts during synthesis. 
+Combined with the XRD results, the TEM observations are 
+consistent with the smaller calculated IrO 2 crystallite size 
+observed for the La 2O3-supported catalyst compared with 
+the CeO2-supported catalyst.
+Electrochemical Measurements
+Figures 6 and 7 show the cyclic voltammetry (CV) curves 
+of the IrO2-CeO2 and IrO2- La2O3 catalysts in 0.5 M H2SO4 
+solution. Measurements were performed at a scan rate of 50 
+mV/s. The curves in Figs.  6 and 7 show that in IrO 2-CeO2 
+and IrO2- La2O3 catalysts, oxygen uptake in the OER region 
+is sharper for IrO2- La2O3 and slightly flatter for IrO2-CeO2.
+Figures 6 and 7 also show the plots derived from the non-
+faradaic potential region of the CV curves recorded at dif -
+ferent scan rates. The double-layer capacitance (Cdl) was 
+determined from the slope of the linear relationship between 
+
+--- page 11 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 8 Polarization curves of metal oxide-supported IrO 2 anode catalysts in a PEM water electrolysis at different operating temperatures (20–
+70 °C): (a) IrO2– La2O3 and (b) IrO2– CeO2
+ 
+the capacitive current difference and the scan rate. The elec-
+trochemically active surface area (ECSA) was calculated 
+according to the following equation [50]:
+𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 𝐸 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 (1)
+where Cdl represents the double-layer capacitance and Cs 
+(0.035 mFcm-2) is the specific capacitance [ 51]. The calcu-
+lated ECSA values were 10.2 and 0.72 cm 2 for the IrO 2–
+CeO2 and IrO 2–La2O3 catalysts, respectively. It should be 
+noted that these values represent capacitance-derived esti -
+mates of ECSA and were calculated using the same litera -
+ture-based specific capacitance value (Cs  = 0.035 mF cm-2) 
+for both catalysts to provide a consistent basis for compari-
+son. However, the actual specific capacitance may depend 
+on the surface composition, morphology, and surface chem-
+istry of the catalyst. Therefore, the use of a single Cs value 
+for the chemically distinct IrO 2–CeO2 and IrO2–La2O3 sur-
+faces introduces uncertainty into the absolute ECSA values, 
+and their quantitative comparison should be interpreted with 
+caution. Nevertheless, normalization by the identical ele -
+mental Ir loading provides an additional quantitative com -
+parison of catalyst performance. At 70 °C and a cell voltage 
+of 1.6 V , IrO2–La2O3 and IrO2–CeO2 delivered current den-
+sities of 1.35 and 0.71 A cm-2, respectively. Considering the 
+elemental Ir loading of approximately 0.21 mgIr cm -2 for 
+both catalysts, these values correspond to Ir-mass activities 
+of approximately 6.43 and 3.38 A mgIr-1 for IrO2–La2O3 and 
+IrO2–CeO2, respectively. Thus, under identical operating 
+conditions and Ir loading, IrO 2–La2O3 exhibited approxi -
+mately 1.9-fold higher current output per unit mass of Ir 
+than IrO 2–CeO2. Despite its substantially lower estimated 
+ECSA, IrO2–La2O3 exhibited superior PEM water electrol -
+ysis performance compared with IrO2–CeO2. This apparent 
+discrepancy indicates that the capacitance-derived ECSA 
+alone does not adequately describe the overall catalyst per -
+formance under PEM electrolyzer operating conditions. The 
+PEM water electrolysis performance may also depend on 
+factors such as the intrinsic activity and utilization of acces-
+sible active sites, ionic and electronic transport within the 
+catalyst layer, and other electrode-level characteristics.
+PEM water electrolysis performance
+The PEM water electrolysis performance of IrO 2 catalysts 
+supported on different metal oxides (La 2O3 and CeO2) was 
+systematically evaluated within a temperature range of 
+20–70 °C. The polarization curves (Fig. 8a–b) demonstrate 
+that the cell performance is strongly influenced by both the 
+operating temperature and the nature of the oxide support. 
+For all catalyst systems, the decrease in cell voltage at a 
+given current density with increasing temperature can be 
+attributed to enhanced electrochemical reaction kinetics, 
+improved proton transport, and reduced overall cell resis -
+tance under elevated-temperature operating conditions. The 
+higher temperature facilitates the OER kinetics at the anode, 
+resulting in lower polarization losses and improved electro-
+lyzer performance [52–54].
+Detailed analysis of the polarization curves (Fig.  8a–b) 
+reveals that the electrochemical performance of the catalyst 
+systems can be evaluated within three distinct operational 
+regimes. At low current densities (<  200 mA cm-2), the cell 
+
+--- page 12 ---
+1 3
+Journal of the Australian Ceramic Society
+Table 1 Current density values obtained at a cell voltage of 1.6  V for 
+IrO2 catalysts with different support materials at various cell tempera-
+tures
+Temperature (oC) IrO2–La2O3 (mA cm− 2) IrO2–CeO2 (mA cm− 2)
+20 470 110
+30 720 210
+40 960 320
+50 1080 430
+60 1200 590
+70 1350 710
+Table 2 Cell voltages of IrO2, IrO2–CeO2, and IrO2–La2O3 anode cata-
+lysts measured at a current density of 1 A cm− 2 at 30 and 70 °C
+Temperature (oC) Catalysts V@1 A cm-2
+30 IrO2 3.25
+30 IrO2– La2O3 1.89
+30 IrO2– CeO2 2.92
+70 IrO2 2.46
+70 IrO2– La2O3 1.30
+70 IrO2– CeO2 2.05
+performance is mainly governed by activation losses associ-
+ated with electrode reaction kinetics, particularly the slug -
+gish OER kinetics at the anode catalyst layer [53, 55]. In this 
+region, the IrO2–La2O3 catalyst exhibits lower cell voltages 
+compared with the IrO2–CeO2 catalyst (Fig. 8a–b), indicat-
+ing superior overall electrochemical performance and more 
+favorable OER characteristics under PEM water electroly -
+sis conditions. This enhanced behavior coincides with the 
+distinct structural characteristics observed for the La 2O3-
+supported catalyst. In particular, XRD analysis revealed 
+a smaller average crystallite size for IrO 2–La2O3 than for 
+IrO2–CeO2. However, the present characterization does 
+not provide direct evidence linking specific catalyst–sup -
+port interactions or surface properties to the observed elec -
+trochemical enhancement. In contrast, the higher voltage 
+requirement of the IrO 2–CeO2 system suggests compara -
+tively higher polarization losses at low current densities. At 
+intermediate current densities (200–800 mA cm-2), the polar-
+ization curves exhibit an approximately linear increase in 
+cell voltage, indicating an increasing contribution of ohmic 
+losses associated with ionic transport resistance through 
+the membrane and electronic/contact resistances within the 
+membrane electrode assembly [53, 56]. The IrO2–La2O3 cat-
+alyst maintains lower cell voltages in this region (Fig.  8a), 
+suggesting more efficient electrode operation and reduced 
+polarization losses. This behavior is consistent with the dis-
+tinct structural characteristics observed for the La 2O3-sup-
+ported catalyst; however, the present data do not allow the 
+contribution of specific interfacial effects or catalyst-layer 
+properties to be independently identified. In comparison, the 
+higher voltage values observed for the IrO 2–CeO2 system 
+indicate increased polarization losses under these operat -
+ing conditions (Fig.  8b). At high current densities (>  800 
+mAcm-2), mass transport limitations become increasingly 
+important due to gas bubble accumulation and restricted 
+transport of reactants and products within the catalyst layer, 
+which can negatively affect the overall PEM water elec -
+trolysis performance [ 57, 58]. In this region, the ability of 
+the IrO2–La2O3 catalyst to maintain lower cell voltages sug-
+gests more favorable electrode characteristics under high-
+rate electrolysis conditions. This behavior may be related 
+to differences in catalyst morphology, surface structure, and 
+catalyst layer properties, as observed from SEM and TEM 
+analyses. The heterogeneous morphology observed for the 
+catalysts may contribute to differences in electrochemical 
+accessibility and mass-transport behavior within the elec -
+trode structure, particularly at high current densities. The 
+higher cell-voltage requirement of the IrO 2–CeO2 catalyst 
+at elevated current densities may therefore reflect differ -
+ences in catalyst morphology, interfacial characteristics, and 
+electrochemically accessible sites. However, the individual 
+contributions of kinetic and mass-transport effects cannot 
+be quantitatively distinguished from the present polarization 
+data alone. The trends observed in the polarization curves 
+are further supported by the current densities measured at a 
+constant cell voltage of 1.6 V (Table 1). At 70 °C, the higher 
+current density achieved by the IrO2–La2O3 catalyst demon-
+strates its superior electrochemical performance compared 
+with the IrO 2–CeO2 system. The increasing performance 
+difference with temperature demonstrates that the relative 
+advantage of the La 2O3-supported catalyst becomes more 
+pronounced under elevated-temperature operating condi -
+tions. The origin of this temperature-dependent behavior 
+cannot be resolved from the present polarization and struc -
+tural characterization data alone and would require addi -
+tional kinetic and surface-sensitive analyses.
+The cell voltage values obtained at a constant current den-
+sity of 1 Acm-2 provide a direct comparison of the electro -
+chemical performance of the investigated catalyst systems. 
+At 30 °C, the IrO2–La2O3 catalyst exhibited the lowest cell 
+voltage (1.89 V), compared with 2.92 V for IrO2–CeO2 and 
+3.25 V for unsupported IrO2 (Table 2). Increasing the oper-
+ating temperature to 70 °C improved the performance of all 
+three catalyst systems. At this temperature, the cell voltages 
+at 1 Acm-2 decreased to 1.30  V for IrO2–La2O3, 2.05 V for 
+IrO2–CeO2, and 2.46 V for unsupported IrO2. The polariza-
+tion curves obtained at 70  °C (Fig. 9) further demonstrate 
+the superior performance of the La 2O3-supported catalyst 
+over both the CeO 2-supported and unsupported IrO 2 cata-
+lysts. The pronounced decrease in cell voltage with increas-
+ing temperature indicates improved overall electrochemical 
+performance, which may be associated with enhanced reac-
+tion kinetics and reduced polarization losses at elevated 
+operating temperatures [52].
+
+--- page 13 ---
+1 3
+Journal of the Australian Ceramic Society
+Fig. 9  Polarization curves of IrO 2–La2O3, IrO 2–CeO2, and unsup -
+ported IrO2 anode catalysts in PEM water electrolysis at 70 °C
+ 
+The temperature-dependent performance enhancement 
+of the IrO2–La2O3 catalyst became particularly pronounced 
+above approximately 40  °C. A similar temperature-depen -
+dent enhancement has also been reported for La-containing 
+catalyst systems, including La 2O3-supported catalysts in 
+PEM fuel cells [ 22]. Although PEM fuel cells and PEM 
+water electrolyzers involve different electrode reactions and 
+electrochemical environments, the occurrence of compara -
+ble temperature-dependent behavior in La-containing cata -
+lyst systems is noteworthy. This similarity suggests that the 
+La-containing oxide component may contribute favorably 
+to electrochemical performance at elevated temperatures. 
+Nevertheless, the present results alone are not sufficient to 
+establish a specific temperature-induced activation mecha -
+nism for La2O3, and additional kinetic and surface-sensitive 
+investigations would be required to clarify the origin of this 
+behavior.
+The observed performance differences were accom -
+panied by distinct structural characteristics of the La 2O3- 
+and CeO2-supported catalysts. In particular, XRD analysis 
+revealed a smaller average crystallite size for IrO 2–La2O3 
+(4.28 nm) than for IrO 2–CeO2 (10.46 nm), while SEM and 
+TEM analyses showed differences in morphology and par -
+ticle organization between the two catalyst systems. These 
+experimentally observed differences indicate that the nature 
+of the oxide support influences the structural characteristics 
+of the resulting IrO 2-based catalysts. However, the present 
+XRD, XPS, SEM, and TEM results do not establish a direct 
+causal relationship between these structural differences and 
+the superior PEM water electrolysis performance of IrO 2– 
+La2O3. Therefore, possible contributions from catalyst–sup-
+port interactions, electronic effects, or surface chemistry 
+should be regarded as potential factors rather than experi -
+mentally established mechanisms.
+The present results nevertheless demonstrate a clear 
+influence of the oxide support on the electrochemical per -
+formance of the IrO2-based anode catalysts under the inves-
+tigated PEM water electrolysis conditions. Both IrO2–CeO2 
+and IrO2– La2O3 exhibited lower cell-voltage requirements 
+than unsupported IrO₂, while IrO2– La2O3 showed the most 
+pronounced performance enhancement, particularly at ele -
+vated operating temperatures. Similar performance improve-
+ments have been reported for oxide-supported IrO2 catalysts 
+and have been discussed in relation to support-dependent 
+changes in catalyst dispersion and electrode properties 
+[59–61]. In the present study, however, the specific origin 
+of the enhanced performance of IrO2–La2O3 cannot be con-
+clusively determined from the available characterization. 
+Further high-resolution surface characterization and kinetic 
+analyses would be required to determine whether interfa -
+cial, electronic, or other surface-related effects contribute to 
+the observed electrochemical behavior. To further assess the 
+performance achieved relative to the Ir content, the pres -
+ent results were compared with previously reported Ir-based 
+anode catalysts for PEM water electrolysis, as summarized 
+in Table 3. Because the reported studies employ different 
+catalyst loadings, membranes, operating temperatures, and 
+cell configurations, the comparison should be interpreted 
+with consideration of these differences. Nevertheless, the 
+comparison provides a quantitative context for evaluating 
+the performance obtained at the relatively low Ir loading 
+used in the present study. At 70  °C and a cell voltage of 
+1.6 V , IrO2– La2O3 and IrO2–CeO2 delivered current densi-
+ties of 1.35 and 0.71  A cm− 2, respectively. Considering the 
+identical elemental Ir loading of approximately 0.21 mgIr 
+cm− 2, these values correspond to Ir-mass-normalized per -
+formances of approximately 6.43 A mgIr− 1 for IrO2– La2O3 
+and 3.38  A mgIr− 1 for IrO 2–CeO2. Thus, under identical 
+operating conditions and Ir loading, the La 2O3-supported 
+catalyst exhibited approximately 1.9-fold higher current 
+output per unit mass of Ir than the CeO2-supported catalyst.
+Conclusions
+In this study, green-synthesized La2O3 and CeO2 oxide sup-
+ports were successfully combined with IrO 2 via the Adams 
+fusion method and comparatively evaluated as anode 
+electrocatalysts for PEM water electrolysis. The results 
+demonstrate that the nature of the oxide support plays an 
+important role in determining the structural characteristics 
+and electrochemical performance of IrO 2-based catalysts. 
+The IrO2–La2O3 catalyst exhibited a smaller average crys -
+tallite size (4.28 nm) than IrO2–CeO2 (10.46 nm), indicating 
+
+--- page 14 ---
+1 3
+Journal of the Australian Ceramic Society
+Table 3 Comparison of recently reported Ir-based anode catalysts for PEM water electrolysis under single-cell MEA conditions
+Anode catalysts Cathode catalyst Anode loading 
+mg cm-2
+Cathode 
+loading mg 
+cm-2
+Membrane Temp (⁰C) Representative cell perfor-
+mance (V)
+Ref.
+Ir-Black 40% Pt/C 2.0 0.8 Nafion-115 90 1.67 [62]
+IrO2 Pt-black 2.0 2.5 Nafion-115 80 1.60 [63]
+IrO2/SnO2 40% Pt/C 1.5 0.5 Nafion-212 80 1.57 [64]
+Ir0.4Ru0.6MoxOy Pt/C 1.5 0.5 Nafion-1035 80 1.65 [65]
+IrO2/TiO2 40 wt% Pt/C 0.77 0.22 Nafion 212 80 1.68 [66]
+IrO2/ATO 20 wt% Pt/C 2.0 0.5 Nafion 115 80 1.73 [67]
+IrO2 monolayer Pt/C 1.50 0.30 Nafion 115 80 1.63 [68]
+Composite IrOx Pt/C 0.20 0.30 Nafion 115 80 1.73 [69]
+IrNiOₓ 40 wt% Pt/C 0.50 0.50 Nafion 212 80 1.56 [70]
+Ir-based GDE on Ni 
+support
+40 wt% Pt/C 0.054 1.0 Nafion 212 90 1.6 [71]
+IrNiOₓ platelets 40 wt% Pt/C 0.20 0.30 Nafion 212 80 1.7 [72]
+IrO2-La2O3 40 wt% Pt/C 0.21 0.30 Nafion 117 70 1.60 V@ 1.35 A cm-2 This 
+work
+IrO2-CeO2 40 wt% Pt/C 0.21 0.30 Nafion 117 70 1.60 V@ 0.71 A cm-2 This 
+work
+that the two oxide supports resulted in distinctly different 
+structural characteristics. Among the investigated catalysts, 
+IrO2–La2O3 exhibited the best PEM water electrolysis per -
+formance, with substantially lower cell-voltage require -
+ments than both IrO2–CeO2 and unsupported IrO2. At 70 °C 
+and a current density of 1  A cm − 2, IrO 2–La2O3 required 
+a cell voltage of 1.30  V , compared with 2.05 V for IrO 2–
+CeO2 and 2.46  V for unsupported IrO 2. The performance 
+advantage of the La2O3-supported catalyst became increas-
+ingly pronounced at elevated operating temperatures, dem -
+onstrating the beneficial influence of the La 2O3 support 
+under the investigated PEM water electrolysis conditions. 
+The superior performance of IrO 2–La2O3 was accompa -
+nied by distinct structural characteristics, most notably its 
+smaller average crystallite size compared with IrO 2–CeO2. 
+However, the present characterization does not establish 
+a direct causal relationship between these structural dif -
+ferences and the enhanced electrochemical performance. 
+Accordingly, specific contributions from catalyst–support 
+interactions, electronic effects, or surface chemistry can -
+not be conclusively determined from the present results and 
+require further high-resolution surface characterization and 
+kinetic investigations. The results demonstrate that green-
+synthesized oxide-support engineering represents a promis-
+ing strategy for improving the performance of IrO 2-based 
+PEM water electrolysis anodes and may contribute to the 
+development of more efficient electrocatalyst systems for 
+sustainable hydrogen production.
+Acknowledgements The authors like to acknowledge the Research 
+Foundation of Siirt University for their financial support via project 
+2024- SİÜFEB-036.
+Author contributions  Nuran ŞEN: Conceptualization, investigation, 
+visualization, writing—review & editing. Orhan BAYTAR: Concep -
+tualization, investigation, visualization, writing—review & editing. 
+Abdurrahman AKDAĞ: Conceptualization, investigation, visualiza -
+tion, writing—review & editing. Ömer ŞAHİN: Investigation, visual -
+ization, writing—review & editing. Arzu EKİNCİ: Conceptualization, 
+investigation, visualization, writing—review & editing. All authors 
+read and approved the final manuscript.
+Funding Not applicable.
+Data availability Not applicable.
+Declarations
+Ethical approval and consent to participate Not applicable.
+Consent for publication Informed consent was obtained prior to per -
+forming the procedure, including permission for publication of all pho-
+tographs and images included herein.
+Competing interests The authors declare no competing interests.
+Human ethics Not applicable.
+Author information Nuran ŞEN, Siirt University, institute of science, 
+Siirt, Turkey. nuransen@gmail.com. Abdurrahman AKDAĞ, Harran 
+University, V ocational School of Health Services, Şanlıurfa, Turkey. 
+aakdag@harran.edu.tr Ömer ŞAHİN, Istanbul Technical Univer -
+sity, Faculty of Engineering, Department of Chemical Engineering, 
+İstanbul, Turkey. omersahin@itü.edu.tr. Orhan BAYTAR, Siirt Uni -
+versity, Faculty of Engineering, Department of Chemical Engineering, 
+Siirt, Turkey.baytarorhan@siirt.edu.tr Arzu EKİNCİ, Siirt University, 
+Faculty Of Health Sciences, Department Of Occupational Health And 
+Safety, Siirt, Turkey. aekinci@siirt.edu.tr.
+
+--- page 15 ---
+1 3
+Journal of the Australian Ceramic Society
+References
+1. Ceballos-Alvarez, C., Maziar, J., Moradizadeh, L., Siaj, M., 
+Shahgaldi, S., Izquierdo, R.: Enhanced Graphene Oxide-Nafion® 
+membranes for proton exchange membrane water electrolysis. J. 
+Membr. Sci. 734, 124267 (2025)
+2. Pollet, B.G.: The use of power ultrasound for the production of 
+PEMFC and PEMWE catalysts and low-Pt loading and high-per-
+forming electrodes. Catalysts. 9(3), 246 (2019)
+3. Xie, Z., Chen, H., Wang, X., Wu, Y .A., Wang, Z., Jana, S., Zou, 
+Y ., Zhao, X., Liang, X., Zou, X.: Honeycomb-structured IrOx 
+foam platelets as the building block of anode catalyst layer in 
+PEM water electrolyzer. Angew. Chem. 137(3), e202415032 
+(2025)
+4. Abdelkareem, M.A., Sayed, E.T., Nakagawa, N.: Significance of 
+diffusion layers on the performance of liquid and vapor feed pas-
+sive direct methanol fuel cells. Energy. 209, 118492 (2020)
+5. Siracusano, S., Giacobello, F., Arico, A.S.: Ag/Ti-suboxides as 
+non-PGM anode electrocatalyst for PEM water electrolysis. J. 
+Power Sources. 565, 232903 (2023)
+6. Bernt, M., Schramm, C., Schröter, J., Gebauer, C., Byrknes, J., 
+Eickes, C., Gasteiger, H.: Effect of the IrOx conductivity on the 
+anode electrode/porous transport layer interfacial resistance in 
+PEM water electrolyzers. J. Electrochem. Soc. 168(8), 084513 
+(2021)
+7. Ayers, K., Danilovic, N., Ouimet, R., Carmo, M., Pivovar, B., 
+Bornstein, M.: Perspectives on low-temperature electrolysis and 
+potential for renewable hydrogen at scale. Annual Rev. Chem. 
+Biomol. Eng. 10(1), 219–239 (2019)
+8. Hu, F., Huang, P., Feng, X., Zhou, C., Zeng, X., Liu, C., Wang, G., 
+Yang, X., Hu, H.: A porous network of boron-doped IrO 2 nanon-
+eedles with enhanced mass activity for acidic oxygen evolution 
+reactions. Mater. Horiz. 12(2), 630–641 (2025)
+9. Du, S., Chen, R., Chen, W., Gao, H., Jia, J., Xiao, Z., Xie, C., Li, 
+H., Tao, L., Huo, J.: Activation of iridium site by anchoring ruthe-
+nium atoms on defects for efficient anodic catalyst in polymer 
+electrolyte membrane water electrolyzers. J. Energy Chem. 75, 
+260–266 (2022)
+10. Wu, Q., Wang, Y ., Zhang, K., Xie, Z., Sun, K., An, W., Liang, 
+X., Zou, X.: Advances and status of anode catalysts for proton 
+exchange membrane water electrolysis technology. Mater. Chem. 
+Front. 7(6), 1025–1045 (2023)
+11. Wang, C., Feng, L.: Recent advances and perspectives of Ir-based 
+anode catalysts in PEM water electrolysis. Energy Adv. 3(1), 
+14–29 (2024)
+12. Lewinski, K.A., van der Vliet, D., Luopa, S.M.: NSTF advances 
+for PEM electrolysis-the effect of alloying on activity of NSTF 
+electrolyzer catalysts and performance of NSTF based PEM elec-
+trolyzers. Electrochem. Soc. Trans. 228 69(17), 893–917 (2015)
+13. Yun, T.G., Sim, Y ., Lim, Y ., Kim, D., An, J.-S., Lee, H., Du, Y ., 
+Chung, S.-Y .: Surface dissolution and amorphization of electro-
+catalysts during oxygen evolution reaction: Atomistic features 
+and viewpoints. Mater. Today. 58, 221–237 (2022)
+14. Jin, H., Choi, S., Bang, G.J., Kwon, T., Kim, H.S., Lee, S.J., 
+Hong, Y ., Lee, D.W., Park, H.S., Baik, H.: Safeguarding the RuO 
+2 phase against lattice oxygen oxidation during acidic water elec-
+trooxidation. Energy Environ. Sci. 15(3), 1119–1130 (2022)
+15. Çokyaşa, M., Baytar, O., Şahin, Ö., Ekinci, A.: Comparison of 
+IrO2@ FeVS and IrO2@ Co–FeVS catalysts in PEM electroly -
+sis at different temperatures. Int. J. Hydrog. Energy. 204, 153252 
+(2026)
+16. Lv, H., Yao, H., Sun, Y ., Hu, D., Gao, Y ., Chen, J., Zhang, C.: 
+Ultrafine IrNi nanoparticles supported onto titanium nitride as 
+low-iridium and highly active OER electrocatalysts for proton 
+exchange membrane water electrolysis. Int. J. Hydrog. Energy. 
+84, 634–640 (2024)
+17. Fu, C., O’Carroll, T., Shen, S., Luo, L., Zhang, J., Xu, H., Wu, 
+G.: Metallic-Ir-based anode catalysts in PEM water electrolyzers: 
+Achievements, challenges, and perspectives. Curr. Opin. Electro-
+chem. 38, 101227 (2023)
+18. Moriau, L., Smiljanić, M., Lončar, A., Hodnik, N.: Supported 
+iridium-based oxygen evolution reaction electrocatalysts‐recent 
+developments. ChemCatChem. 14(20), e202200586 (2022)
+19. Yang, C., Rousse, G., Louise Svane, K., Pearce, P.E., Abakumov, 
+A.M., Deschamps, M., Cibin, G., Chadwick, A.V ., Dalla Corte, 
+D.A.: Anton Hansen, Cation insertion to break the activity/stabil-
+ity relationship for highly active oxygen evolution reaction cata -
+lyst. Nat. Commun. 11(1), 1378 (2020)
+20. Zhou, B., Liu, X., Li, L., Liu, M., Liao, H., Yu, Y ., Liu, F., Tan, 
+P., Pan, J.: Hydroxylation of IrO2 via La doping enhances oxy -
+gen evolution reaction performance for PEM water electrolysis. 
+Chem. Eng. J. 166886 (2025)
+21. Yan, G., Wang, Y ., Zhang, Z., Dong, Y ., Wang, J., Carlos, C., 
+Zhang, P., Cao, Z., Mao, Y ., Wang, X.: Nanoparticle-decorated 
+ultrathin La2O3 nanosheets as an efficient electrocatalysis for 
+oxygen evolution reactions. Nano-micro Lett. 12(1), 49 (2020)
+22. Baytar, O., Akdag, A., Şahin, Ö., Ekinci, A., Canpolat, G.: High 
+PEMFC performance at reduced platinum loadings using La2O3-
+supported catalysts synthesized via a green route from agricul -
+tural waste extracts. J. Aust. Ceram. Soc. 1–17 (2026)
+23. Trovarelli, A.: Catalytic properties of ceria and CeO2-containing 
+materials. Catal. Reviews. 38(4), 439–520 (1996)
+24. Zhang, R., Yuan, Z., Qiu, X., Rui, Z., Shi, X., Li, J., Tan, A., Liu, 
+J.: Multifunctional Pt-CeO 2-CNT composite membranes for 
+high-performance PEM water electrolysis with reduced H 2 per -
+meation and enhanced chemical durability. J. Mater. Chem. A. 
+13(38), 32416–32426 (2025)
+25. Li, F., Liu, D., Sun, K., Yang, S., Peng, F., Zhang, K., Guo, G., 
+Si, Y .: Towards a future hydrogen supply chain: A review of tech-
+nologies and challenges. Sustainability. 16(5), 1890 (2024)
+26. Şahin, Ö., Baytar, O., Akdag, A., Ekinci, A.: Green-synthesized 
+CeVO4–carbon hybrid supports for enhanced Pd utilization in 
+PdRu cathode catalysts for PEM fuel cells. Mater. Sci. Semicon -
+duct. Process. 216, 111107 (2026)
+27. Ekinci, A., Şahin, Ö., Baytar, O.: Effect of a novel metal-free 
+green synthesis catalyst on the positive role of microwave irra -
+diation in hydrogen production from the hydrolysis of sodium 
+borohydride. Process Saf. Environ. Prot. 187, 644–651 (2024)
+28. Tarhan, S., Ekinci, A., Baytar, O., Akdag, A., Şahin, Ö.: Green-
+synthesized ZrFeO nanoparticles as efficient cathode materials in 
+PEM fuel cells. Int. J. Hydrog. Energy. 142, 852–863 (2025)
+29. Akin, A., Baytar, O., Akdag, A., Şahin, Ö., Ekinci, A.: Structural 
+and electrochemical optimization of platinum-saving Pt-CoNiO/C 
+catalysts synthesized via green methods for high-performance 
+PEM fuel cells. Korean J. Chem. Eng. 43(4), 1085–1101 (2026)
+30. Baytar, O., Şahin, Ö., Akdag, A., Canpolat, G., Ekinci, A.: Appli-
+cations of environmentally friendly metal oxides as PEM fuel cell 
+cathode catalysts. Int. J. Precision Eng. Manufacturing-Green 
+Technol. 13(1), 147–165 (2026)
+31. Liu, F., Sun, X., Chen, X., Li, C., Yu, J., Tang, H.: Synthesis 
+and characterization of 3-DOM IrO2 electrocatalysts templated 
+by PMMA for oxygen evolution reaction. Polymers. 11(4), 629 
+(2019)
+32. Kumar, E., Selvarajan, P., Muthuraj, D.: Synthesis and character-
+ization of CeO2 nanocrystals by solvothermal route. Mater. Res. 
+16, 269–276 (2013)
+33. Ismail, W., Belal, A., Abdo, W., El-Shaer, A.: Investigating the 
+physical and electrical properties of La2O3 via annealing of La 
+(OH) 3. Sci. Rep. 14(1), 7716 (2024)
+
+--- page 16 ---
+1 3
+Journal of the Australian Ceramic Society
+34. Hassanzadeh-Tabrizi, S.: Precise calculation of crystallite size of 
+nanomaterials: A review. J. Alloys Compd. 968, 171914 (2023)
+35. Freakley, S.J., Ruiz-Esquius, J., Morgan, D.J.: The X‐ray pho -
+toelectron spectra of Ir, IrO2 and IrCl3 revisited. Surf. Interface 
+Anal. 49(8), 794–799 (2017)
+36. Morgan, D.J.: Photoelectron spectroscopy of ceria: Reduction, 
+quantification and the myth of the vacancy peak in XPS analysis. 
+Surf. Interface Anal. 55(11), 845–850 (2023)
+37. Biesinger, M.C.: Accessing the robustness of adventitious carbon 
+for charge referencing (correction) purposes in XPS analysis: 
+Insights from a multi-user facility data review. Appl. Surf. Sci. 
+597, 153681 (2022)
+38. Teterin, Y .A., Teterin, A.Y .: Structure of X-ray photoelectron 
+spectra of lanthanide compounds. Rus. Chem. Rev. 71(5), 347–
+381 (2002)
+39. Li, J.P.H., Zhou, X., Pang, Y ., Zhu, L., V ovk, E.I., Cong, L., van 
+Bavel, A.P., Li, S., Yang, Y .: Understanding of binding energy 
+calibration in XPS of lanthanum oxide by in situ treatment. Phys. 
+Chem. Chem. Phys. 21(40), 22351–22358 (2019)
+40. Pang, Y ., Zhou, X., V ovk, E.I., Guan, C., Li, S., van Bavel, A.P., 
+Yang, Y .: Understanding lanthanum oxide surface structure by 
+DFT simulation of oxygen 1s calibrated binding energy in XPS 
+after in situ treatment. Appl. Surf. Sci. 548, 149214 (2021)
+41. Greczynski, G., Hultman, L.: Reliable determination of chemical 
+state in x-ray photoelectron spectroscopy based on sample-work-
+function referencing to adventitious carbon: resolving the myth 
+of apparent constant binding energy of the C 1s peak. Appl. Surf. 
+Sci. 451, 99–103 (2018)
+42. Tan, A., Pang, B., Song, J., Qiu, X., Ju, C., Liu, P., Li, J., Liu, J.: 
+Poisoning effects of Na-ions on membrane electrode assemblies 
+in proton exchange membrane water electrolysis and strategies 
+for recovery. Chem. Eng. Sci. 293, 120083 (2024)
+43. Schalenbach, M., Keller, L., Janotta, B., Bauer, A., Tempel, H., 
+Kungl, H., Bonnet, M., Eichel, R.-A.: The effect of ion exchange 
+poisoning on the ion transport and conduction in polymer electro-
+lyte membranes (PEMs) for water electrolysis. J. Electrochem. 
+Soc. 169(9), 094510 (2022)
+44. Kwon, S., Jamal, H., Choi, J.-Y ., Park, H.-H., Song, J., Lee, C.-S.: 
+Synthesis and characterization of graphene quantum dot/SiNP/
+carbon nanomaterial composites. Appl. Nanosci. 12(11), 3219–
+3228 (2022)
+45. Ochigbo, S.S., Sadiku, R.E.: Introduction to the synthesis and 
+characterization of nanostructured materials. In: Nanostructured 
+Materials for Biomedical Applications, pp. 1–34. Elsevier (2024)
+46. Hanif, Z., Jabeen, N., Anwaar, S., Aftab, A., Hussain, S.Z., Anwar, 
+T., Qureshi, H., Munazir, M., Zaman, W., Soufan, W.: Synthesis 
+and characterization of Lanthanum Oxide nanoparticles using 
+Citrus aurantium and their effects on Citrus limon Germination 
+and Callogenesis. Sci. Rep. 14(1), 21737 (2024)
+47. Bonevich, J., Haller, W.: NIST—NCL Joint Assay Protocol, 
+PCC-7: Measuring the size of nanoparticles using transmission 
+electron microscopy (TEM). National Institute of Standards and 
+Technology, Gaithersburg, MD (2010)
+48. Zhang, H., Wang, Y ., Song, D., Wang, L., Zhang, Y ., Wang, Y .: 
+Cerium-based electrocatalysts for oxygen evolution/reduction 
+reactions: progress and perspectives. Nanomaterials. 13(13), 
+1921 (2023)
+49. Kishore, J., Dunuwilla, T.S., Raja, V .K.B., Abraham Louis, S., 
+Boopathy, L.K., Saravanan, D., Zhvania, M., Gupta, M.: Charac-
+terization of La2O3 Nanoparticles and Their Effects on Bacteria, 
+Vero and MG63 Cells, and Zebrafish Development. Bioengineer-
+ing. 12(9), 995 (2025)
+50. McCrory, C.C., Jung, S., Ferrer, I.M., Chatman, S.M., Peters, 
+J.C., Jaramillo, T.F.: Benchmarking hydrogen evolving reaction 
+and oxygen evolving reaction electrocatalysts for solar water 
+splitting devices. J. Am. Chem. Soc. 137(13), 4347–4357 (2015)
+51. Dong, Y ., Sun, H., Liu, G.: Exploring the electrocatalytic activ-
+ity of cobalt disulfide nanosheets towards the hydrogen evolution 
+reaction with in situ ECAFM. Sustainable Energy Fuels. 5(16), 
+4115–4125 (2021)
+52. Bonanno, M., Müller, K., Bensmann, B., Hanke-Rauschenbach, 
+R., Aili, D., Franken, T., Chromik, A., Peach, R., Freiberg, A.T., 
+Thiele, S.: Review and prospects of PEM water electrolysis at 
+elevated temperature operation. Adv. Mater. Technol. 9(2), 
+2300281 (2024)
+53. Carmo, M., Fritz, D.L., Mergel, J., Stolten, D.: A comprehensive 
+review on PEM water electrolysis. Int. J. Hydrog. Energy. 38(12), 
+4901–4934 (2013)
+54. Wang, T., Cao, X., Jiao, L.: PEM water electrolysis for hydrogen 
+production: fundamentals, advances, and prospects. Carbon Neu-
+trality. 1(1), 21 (2022)
+55. Feng, Q., Liu, G., Wei, B., Zhang, Z., Li, H., Wang, H.: A review 
+of proton exchange membrane water electrolysis on degradation 
+mechanisms and mitigation strategies. J. Power Sources. 366, 
+33–55 (2017)
+56. García-Salaberri, P.A., van Eijk, L., Bangay, W., Ferner, K.J., Ha, 
+M.H., Moore, M., Perea, I., Kusoglu, A., Secanell, M., Das, P.K.: 
+Materials engineering for high performance and durability pro -
+ton exchange membrane water electrolyzers. ACS Appl. Energy 
+Mater. 8(18), 13050–13121 (2025)
+57. Schalenbach, M., Carmo, M., Fritz, D.L., Mergel, J., Stolten, D.: 
+Pressurized PEM water electrolysis: Efficiency and gas crossover. 
+Int. J. Hydrog. Energy. 38(35), 14921–14933 (2013)
+58. Ebbert, M.A., Litster, S.: Experimental assessment and analy -
+sis of mass transport limiting current density in water vapor-fed 
+polymer electrolyte membrane electrolyzers. Sci. Rep. 14(1), 
+31637 (2024)
+59. Puthiyapura, V .K., Pasupathi, S., Su, H., Liu, X., Pollet, B., Scott, 
+K.: Investigation of supported IrO2 as electrocatalyst for the oxy-
+gen evolution reaction in proton exchange membrane water elec-
+trolyser. Int. J. Hydrog. Energy. 39(5), 1905–1913 (2014)
+60. Yang, Z., Wu, X., Cai, L., Yun, J., Zhang, J., Liang, X., Zhao, H.: 
+Porous Antimony Tin Oxide with a Particle Assembly Structure 
+as an IrO2 Support for an Efficient Oxygen Evolution Reaction 
+in Proton-Exchange Membrane Water Electrolysis. ACS Appl. 
+Mater. Interfaces. 17(15), 23348–23356 (2025)
+61. Bagheri, S., Khalil, I., Julkapli, N.M.: Cerium (IV) oxide nano -
+composites: Catalytic properties and industrial application. J. 
+Rare Earths. 39(2), 129–139 (2021)
+62. Grigoriev, S., Mamat, M., Dzhus, K., Walker, G., Millet, P.: Plati-
+num and palladium nano-particles supported by graphitic nano-
+fibers as catalysts for PEM water electrolysis. Int. J. Hydrog. 
+Energy. 36(6), 4143–4147 (2011)
+63. Zhang, Y ., Wang, C., Wan, N., Liu, Z., Mao, Z.: Study on a novel 
+manufacturing process of membrane electrode assemblies for 
+solid polymer electrolyte water electrolysis. Electrochem. Com -
+mun. 9(4), 667–670 (2007)
+64. Lim, J.Y ., Rahman, G., Chae, S.Y ., Lee, K.Y ., Kim, C.S., Joo, 
+O.S.: Highly stable RuO2/SnO2 nanocomposites as anode elec -
+trocatalysts in a PEM water electrolysis cell. Int. J. Energy Res. 
+38(7), 875–883 (2014)
+65. Cheng, J., Zhang, H., Ma, H., Zhong, H., Zou, Y .: Preparation of 
+Ir0. 4Ru0. 6MoxOy for oxygen evolution by modified Adams’ 
+fusion method. Int. J. Hydrog. Energy. 34(16), 6609–6613 (2009)
+66. Kim, M.Y ., Ban, H.-J., Song, Y .-W., Lim, J., Park, S.-J., Kim, 
+W.J., Hong, Y ., Kang, B.-S., Kim, H.-S.: Synthesis and electro-
+chemical properties of nano-composite IrO2/TiO2 anode catalyst 
+for SPE electrolysis cell. Int. J. Hydrog. Energy. 47(73), 31098–
+31108 (2022)
+67. Puthiyapura, V .K., Mamlouk, M., Pasupathi, S., Pollet, B.G., 
+Scott, K.: Physical and electrochemical evaluation of ATO 
+
+--- page 17 ---
+1 3
+Journal of the Australian Ceramic Society
+supported IrO2 catalyst for proton exchange membrane water 
+electrolyser. J. Power Sources. 269, 451–460 (2014)
+68. Yang, D., Zhang, C., Qin, Y ., Yue, Y ., Liu, Y ., Shi, X., Hua, K., An, 
+X., Jin, L., Zhang, Y .: Single-faceted IrO2 monolayer enabling 
+high-performing proton exchange membrane water electrolysis 
+beyond 10,000 h stability at 1.5 A cm-2. Nat. Commun. 16(1), 
+7236 (2025)
+69. Ferner, K.J., Litster, S.: Composite anode for PEM water elec -
+trolyzers: lowering iridium loadings and reducing material costs 
+with a conductive additive. ACS Appl. Energy Mater. 7(18), 
+8124–8135 (2024)
+70. Kang, S.Y ., Park, J.E., Jang, G.Y ., Choi, C., Cho, Y .H., Sung, 
+Y .E.: Directly Coated Iridium Nickel Oxide on Porous-Trans -
+port Layer as Anode for High‐Performance Proton‐Exchange 
+Membrane Water Electrolyzers. Adv. Mater. Interfaces. 10(12), 
+2202406 (2023)
+71. Oh, J.H., Han, G.H., Kim, H., Jang, H.W., Park, H.S., Kim, 
+S.Y ., Ahn, S.H.: Activity and stability of Ir-based gas diffusion 
+electrode for proton exchange membrane water electrolyzer. 
+Chem. Eng. J. 420, 127696 (2021)
+72. Jeon, S.S., Jeon, H., Lee, J., Haaring, R., Lee, W., Nam, J., Cho, 
+S.J., Lee, H.: Highly active and durable iridium nickel oxide 
+platelets for a proton exchange membrane water electrolyzer with 
+low iridium loading. ACS Catal. 15(6), 4963–4974 (2025)
+Publisher’s note Springer Nature remains neutral with regard to juris-
+dictional claims in published maps and institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner) holds 
+exclusive rights to this article under a publishing agreement with the 
+author(s) or other rightsholder(s); author self-archiving of the accepted 
+manuscript version of this article is solely governed by the terms of 
+such publishing agreement and applicable law.

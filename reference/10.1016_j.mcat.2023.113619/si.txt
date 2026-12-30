@@ -1,0 +1,217 @@
+
+--- page 1 ---
+1 
+ 
+Supplementary Material 
+ 
+ 
+IrO2 deposited on RuO2 as core-shell structured 
+RuO2@IrO2 for oxygen evolution reaction in 
+electrochemical water electrolyzer 
+ 
+ 
+Huibin Lia, Yinzhi Pana, Lei Wua, Rui Hea, Zirong Qina, Shasha Luob, Lijun Yangb, Jianhuang 
+Zenga, b * 
+ 
+aSchool of Chemistry and Chemical Engineering, South China University of Technology; 
+Guangdong Key Lab for Fuel Cell Technology, Guangzhou 510641, China 
+bSino-Science Hydrogen Co. Ltd., No. 25 Huanshi Road, Guangzhou 511458, China 
+ 
+ 
+ 
+*Corresponding author, cejhzeng@scut.edu.cn (J.H. Zeng) 
+ 
+
+--- page 2 ---
+2 
+ 
+Table S1. OER activity comparison of RuO2@IrO2-20 and different catalysts of reported in the 
+references.  
+Sample Electrolyte 
+Catalyst loading 
+(μg cm−2) 
+Overpotential at 10 
+mA cm−2 (mV) reference 
+RuO2@IrO2-20 0.5 M H2SO4 30 275 This work 
+IrO2–RuO2@Ru (3 : 1) 0.5 M H2SO4 379 281 [1] 
+Ru@IrOx 0.05 M H2SO4 100 282 [2] 
+Ru0.8Ir0.2O2 0.5 M H2SO4 380 >320 [3] 
+Ir0.5Ru0.5O2 0.5 M H2SO4 204 ~320 [4] 
+IrO2/Nb-TiO2 0.1 M HClO4 230 ~310 [5] 
+AC/NNS (Ir atomic on 
+IrO2 NNS) 1 M H2SO4 250 308 [6] 
+IrO2 NN-L 1 M H2SO4 250 315 [7] 
+Ru0.25Ir0.75O2/C 0.5 M H2SO4 200 275 [8] 
+IrNiOx-ATO 0.05 M H2SO4 10.2 330 [9] 
+IrO2@RuO2 0.5 M H2SO4 380 265 [10] 
+3D-IrO2/N@C 0.5 M HClO4 120 280 [11] 
+IrOx@IrO2 0.1 M HClO4 100 309 [12] 
+Commercial RuO2 0.5 M H2SO4 35.7 330 [13] 
+Commercial IrO2 0.5 M H2SO4 35.7 360 [13] 
+ 
+
+--- page 3 ---
+3 
+ 
+Table S2. Overpotential (η), mass activity (MA), electrochemically active surface area (ECSA) 
+estimated from double layer capacitance (Cdl) and specific activity (SA) of the catalysts 
+Catalyst 
+η 
+(mV) 
+MA 
+(A mg−1oxide) 
+Cdl 
+(mF cm−2) 
+ECSA 
+(m2 g−1) 
+Specific activity 
+(mA cm−2) 
+RuO2-400 294 1.151 0.488 8.1 14.15 
+RuO2@IrO2-10 276 1.683 0.682 11.1 15.11 
+RuO2@IrO2-20 275 1.624 0.605 10.1 16.11 
+RuO2@IrO2-30 286 1.313 0.924 15.4 8.53 
+DT-IrO2 365 0.373 5.214 86.9 0.43 
+ 
+ 
+
+--- page 4 ---
+4 
+ 
+Table S3. Catalyst performance comparison before and after OER stability evaluation 
+Catalyst 
+Before Stability 
+CA-10h 
+(1.5V) MA loss 
+(%) 
+CP-2h 
+(10 mA cm-2) MA loss 
+(%) η 
+(mV) 
+MA 
+(A mg-1oxide) 
+η 
+ (mV) 
+MA 
+(A mg-1oxide) 
+η 
+(mV) 
+MA 
+(A mg-1oxide) 
+RuO2-400 294 1.151 354 0.441 62% 378 0.292 75% 
+RuO2@IrO2-10 276 1.683 337 0.583 65% 343 0.743 55% 
+RuO2@IrO2-20 275 1.624 302 1.069 34% 306 0.987 39% 
+RuO2@IrO2-30 286 1.313 352 0.451 66% 349 0.502 61% 
+DT-IrO2 365 0.373 408 0.140 62% 400 0.091 76% 
+ 
+ 
+
+--- page 5 ---
+5 
+ 
+ 
+Fig. S1 TG-DTG curve for the RuO2@Ir(OH)3 precursor powder 
+ 
+0 100 200 300 400 500 600
+60
+70
+80
+90
+100
+Mass:32.4%(600 °C)
+TG / %
+Temperature / °C
+ RuO2@Ir(OH)3 -0.6
+-0.4
+-0.2
+0.0
+Mass lost:-3.6%
+Mass lost:-20.5%
+Mass lost:-3.5%
+DTG / (%/min)
+
+--- page 6 ---
+6 
+ 
+ 
+Fig. S2 SEM images of (a1−2) RuO2-400 and (b1−2) RuO2@IrO2-20  
+ 
+ 
+
+
+--- page 7 ---
+7 
+ 
+ 
+Fig. S3 CV of the catalysts with different scan rates for (a)RuO2-400, (b) RuO2@IrO2-10, (c) 
+RuO2@IrO2-20, (d) RuO2@IrO2-30 and (e) DT-IrO2
+
+
+--- page 8 ---
+8 
+ 
+ 
+Fig. S4 (a) CA curves of RuO2-400, DT-IrO2 and RuO2@ IrO2-20 measured at 1.5 V for 10 h, (b) 
+LSV curves monitored with a scan rate of 10 mV s−1 before and after 10 h at 1.5 V, the insert is 
+zoomed-in illustration for a better comparison, (c) Tafel plot and (d) EIS results obtained at 1.6 V 
+ 
+
+
+--- page 9 ---
+9 
+ 
+ 
+Fig. S5 TEM of (a) RuO2-400, (b) DT-IrO2 and (c) RuO2@IrO2-20 after CP evaluation 
+ 
+
+
+--- page 10 ---
+10 
+ 
+References: 
+[1] G. Li, S. Li, J. Ge, C. Liu, W. Xing, Discontinuously covered IrO2–RuO2@Ru electrocatalysts for 
+the oxygen evolution reaction: how high activity and long-term durability can be simultaneously 
+realized in the synergistic and hybrid nano-structure, J. Mater. Chem. A. 5 (2017) 17221-17229. 
+https://doi.org/10.1039/c7ta05126c. 
+[2] J. Shan, C. Guo, Y. Zhu, S. Chen, L. Song, M. Jaroniec, Y. Zheng, S. -Z. Qiao, Charge -
+Redistribution-Enhanced Nanocrystalline Ru@IrO x Electrocatalysts for Oxygen Evolution in 
+Acidic Media, Chem. 5 (2019) 445-459. https://doi.org/10.1016/j.chempr.2018.11.010. 
+[3] N. Mamaca, E. Mayousse, S. Arrii -Clacens, T.W. Napporn, K. Servat, N. Guillet, K.B. Kokoh, 
+Electrochemical activity of ruthenium and iridium based catalysts for oxygen evolution reaction, 
+Appl. Catal. B. 111-112 (2012) 376-380. https://doi.org/10.1016/j.apcatb.2011.10.020. 
+[4] L.-E. Owe, M. Tsypkin, K.S. Wallwork, R.G. Haverkamp, S. Sunde, Iridium –ruthenium single 
+phase mixed oxides for oxygen evolution: Composition dependence of electrocatalytic activity, 
+Electrochim. Acta. 70 (2012) 158-164. https://doi.org/10.1016/j.electacta.2012.03.041. 
+[5] C. Hao, H. Lv, C. Mi, Y. Song, J. Ma, Investigation of Mesoporous Niobium -Doped TiO2 as an 
+Oxygen Evolution Catalyst Support in an SPE Water Electrolyzer, ACS Sustain. Chem. Eng. 4 
+(2016) 746-756. https://doi.org/10.1021/acssuschemeng.5b00531. 
+[6] J. Lim, G. Kang, J.W. Lee, S.S. Jeon, H. Jeon, P.W. Kang, H. Lee, Amorphous Ir atomic clusters 
+anchored on crystalline IrO 2 nanoneedles for proton exchange membrane water oxidation, J . 
+Power Sources. 524 (2022) 231069. https://doi.org/10.1016/j.jpowsour.2022.231069. 
+[7] J. Lim, D. Park, S.S. Jeon, C.-W. Roh, J. Choi, D. Yoon, M. Park, H. Jung, H. Lee, Ultrathin IrO2 
+Nanoneedles for Electrochemical Water Oxidation, Adv. Funct. Mater. 28 (2018) 1704796. 
+
+--- page 11 ---
+11 
+ 
+https://doi.org/10.1002/adfm.201704796. 
+[8] T. Audichon, B. Guenot, S. Baranton, M. Cretin, C. Lamy, C. Coutanceau, Preparation and 
+characterization of supported RuXIr1-XO2 nano-oxides using a modified polyol synthesis assisted 
+by microwave activation for energy storage applications, Appl. Catal. B. 200 (2017) 493 -502. 
+https://doi.org/10.1016/j.apcatb.2016.07.048. 
+[9] H.N. Nong, L. Gan, E. Willinger, D. Teschner, P. Strasser, IrOx core-shell nanocatalysts for cost-
+and energy -efficient electrochemical water splitting, Chem. Sci. 5 (2014) 2955 -2963. 
+https://doi.org/10.1039/C4SC01065E. 
+[10] T. Audichon, T.W. Napporn, C. Canaff, C. Morais, C. Comminges, K.B. Kokoh, IrO2 Coated on 
+RuO2 as Efficient and Stable Electroactive Nanocatalysts for Electrochemical Water Splitting, J. 
+Phys. Chem. C. 120 (2016) 2562-2573. https://doi.org/10.1021/acs.jpcc.5b11868. 
+[11] M.K. Kundu, R. Mishra, T. Bhowmik, S. Kanrar, S. Barman, Three -dimensional hierarchically 
+porous iridium oxide-nitrogen doped carbon hybrid: An efficient bifunctional catalyst for oxygen 
+evolution and hydrogen evolution reaction in acid, Int. J. Hydrog. Energy. 45 (2020) 6036-6046. 
+https://doi.org/10.1016/j.ijhydene.2019.12.186. 
+[12] C. Baik, S.W. Lee, C. Pak, Glycine -induced ultrahigh-surface-area IrO2@IrOx catalyst with 
+balanced activity and stability for efficient water splitting, Electrochim. Acta. 390 (2021) 138885. 
+https://doi.org/10.1016/j.electacta.2021.138885. 
+[13] R. Samanta, P. Panda, R. Mishra, S. Barman, IrO 2-Modified RuO2 Nanowires/Nitrogen-Doped 
+Carbon Composite for Effective Overall Water Splitting in All pH, Energy & Fuels. 36 (2022) 
+1015-1026. https://doi.org/10.1021/acs.energyfuels.1c04082. 
+ 

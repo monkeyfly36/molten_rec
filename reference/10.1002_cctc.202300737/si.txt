@@ -1,0 +1,458 @@
+
+--- page 1 ---
+ChemCatChem
+SupportingInformation
+Two-Dimensional Amorphous Iridium Oxide for Acidic
+Oxygen Evolution Reaction
+Hao Yu,Fan Liao,Wenxiang Zhu,Keyang Qin,Jie Shi,Mengjie Ma,Youyong Li,
+Miaomiao Fang,Jiaqi Su,Beibei Song,Lamei Li,RustemR. Zairov,Yujin Ji,*
+Mingwang Shao,*andQi Shao*
+Wiley VCH Donnerstag, 05.10.2023
+2319 / 316435 [S. 242/242] 1
+
+--- page 2 ---
+ 
+1 
+ 
+Table of Contents 
+1. Experimental Procedures 
+2. Figure S1. (a) SEM image, (b) XRD pattern and (c) SEM-EDS of Am-IrO2 bulk synthesized with using K2CO3. (d) SEM image, (e) XRD pattern and (f) SEM-
+EDS of Am-IrO2 bulk with using KNO3 only. Other synthetic conditions are the same as Am -IrO2. 
+3. Figure S2. AFM image and the corresponding thickness of Am-IrO2. 
+4. Figure S3. SEM-EDS spectrum and atomic ratio of Ir to O in Am-IrO2. 
+5. Figure S4. (a) SEM image and (b) TEM image of Am -IrO2-250. (c) AFM image and the corresponding thickness of Am-IrO2-250. (d) SAED image of Am -IrO2-
+250. (e) XRD pattern of Am-IrO2-250. (f) SEM-EDS result and atomic ratio of Ir to O in Am-IrO2-250. 
+6. Figure S5. (a) SEM image and (b) TEM image of Am -IrO2-300. (c) AFM image and the corresponding thickness of Am-IrO2-300. (d) SAED image of Am -IrO2-
+300. (e) XRD pattern of Am-IrO2-300. (f) SEM-EDS results and atomic ratio of Ir to O in Am-IrO2-300. 
+7. Figure S6. The synthesis temperature dependent thickness changes of different catalysts. 
+8. Figure S7. (a) SEM image and (b) TEM image of 1T -IrO2. (c) AFM image and the corresponding thickness of 1T-IrO2. (d) XRD pattern of 1T -IrO2. (e) SEM-
+EDS result and atomic ratio of Ir to O in 1T-IrO2. (f) HRTEM image and (inset) SAED image of 1T-IrO2. 
+9. Figure S8. (a) SEM image and (b) TEM image of rutile-IrO2. (c) XRD pattern of rutile-IrO2. (d) SEM-EDS result and atomic ratio of Ir to O in rutile-IrO2. 
+10. Figure S9. XPS spectra of (a) Ir 4f peaks for Am-IrO2 and 1T-IrO2, and (b) O 1s peaks for Am-IrO2 and 1T-IrO2. 
+11. Figure S10. EPR spectra of Am-IrO2 and 1T-IrO2. 
+12. Figure S 11. Calibration of the saturated calomel electrode (SCE) electrode with respect to reversible hydrogen electrode (RHE) in 0.5 M H 2SO4 aqueous 
+electrolytes bubbled with pure hydrogen gas at room temperature. Scan rate: 1 mV s -1. 
+13. Figure S12. The mercury under potential deposition method was used to determine the surface area. CV curve s of (a) C-IrO2, (b) Am-IrO2-250, (c) Am-IrO2-
+300, (d) Am-IrO2-350 and (e) 1T-IrO2 in 0.1 M HClO4 containing 1.0 mM mercury nitrate. The scanning rate is 100 mV s -1. 
+14. Figure S13. The ECSAs of Am-IrO2, C-IrO2 and 1T-IrO2 catalysts, calculated by UPD method, respectively. 
+15. Figure S14. (a) The LSV curves of Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350. (b) Tafel plots obtained from the LSV curve s in (a). (c) Comparison of quality 
+activities and TOF values based on UPD areas of Am-IrO2-250, Am-IrO2-300 and Am -IrO2-350 at 1.50 V vs. RHE. ( d) Nyquist diagram of catalysts at the 
+potential of 10 mA cm -2 corresponds to Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350 respectively. The curves were the fitting result using the equivalent circuit 
+shown in the illustration. 
+16. Figure S15. The ECSAs values of Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350 catalysts by the UPD method, respectively. 
+17. Figure S16. LSV curves of Am-IrO2 before and after 90 hours stability test. 
+18. Figure S17. (a) SEM image and (b) TEM image of A m-IrO2 after 90 hours stability test, (c) HRTEM image and SAED image of A m-IrO2 after 90 hours stability 
+test. (d) XRD of Am-IrO2 after 90 hours stability test. 
+19. Figure S18. (a) Ir 4f XPS spectrum and (b) O 1s XPS spectrum of Am-IrO2 after 90 hours stability test. 
+20. Figure S19. Assembly picture of PEM equipment. 
+21. Figure S20. I–V curves of PEM electrolysers using Am -IrO2 or C-IrO2 as anodic catalyst and commercial Pt/C as cathodic catalyst. No cell voltages were iR 
+compensated. 
+22. Figure S21.  Theoretical models of 1T -IrO2 and Am -IrO2 in DFT calculations, where the 1T -IrO2 with single and double oxygen vacancies are chosen to 
+represent the amorphous configurations. 
+23. Figure S22. Adsorption configurations of four-electron OER intermediates on 1T-IrO2. 
+24. Table S1. ICP-MS test of Am-IrO2 during the 90 hours long-term stability test to check the concentration of dissolved Ir in the electrolyte.  
+25. Table S2. The comparison of activity performances of Am-IrO2 and the reported electrocatalysts in acidic OER. 
+26. Table S3. Computed OER overpotentials via AEM and LOM on 1T -IrO2 and Am-IrO2. 
+
+--- page 3 ---
+ 
+2 
+ 
+Experimental Procedures 
+1.1 Chemicals 
+Iridium trichloride (IrCl3, 99.9%) was purchased from Alfa Aesar. Iridium oxide (IV) (IrO2, 99%) was purchased from Aladdin Chemical 
+Regeneration Company. Potassium nitrate (KNO 3, 99%) was purchased from Macklin. Potassium carbonate  (K2CO3, 99%), sulfuric 
+acid (H 2SO4, ≥ 96.0%), and perchloric  acid (HClO 4, 70.0-72.0%) were obtained by Sinopharm Chemical Reagent Co., Ltd. Nafion 
+solution (5 wt%) and mercury nitrate (II) hydrate (Hg(NO 3)2 H2O, 99.99%) were obtained by Sigma -Aldrich. Isopropyl alcohol is 
+purchased from Chemical Reagent Company of Sinopharm Group. All reagents are analytical reagent grade and do not need further 
+purification. Double distilled water was used throughout the experiment. PEM device was purchased from Gaossunion (Tianjin) 
+Photoelectric Technology Co., Ltd. Commercial Nafion N117 films were purchased from Alfa Aesar. 
+ 
+1.2 Synthetic of Am-IrO2 
+250 mg IrCl3, 5 g K2CO3 and 5 g KNO3 were mixed and grounded to form a uniform mixture. Then it was put into a corundum crucible 
+located in a muffle furnace. The temperature was heated to 350 ºC at the rate of 10 ºC per minute and fixed at this temperature for 1 
+h, and then naturally cool to room temperature. The product was washed several times with water and centrifuged to obtain Am -IrO2. 
+Am-IrO2-250, Am-IrO2-300 and 1T-IrO2 were synthesized by changing the reaction temperature to 250 oC, 300 oC, 500 oC. Rutile-IrO2 
+was obtained by annealing 1T-IrO2 at 900 ºC. Am-IrO2 bulk was prepared with only 10 g of K 2CO3 or KNO 3 while keeping other 
+experimental parameters unchanged. 
+ 
+1.3 Characterizations 
+The XRD patterns of all samples were recorded by X -ray powder diffraction (XRD, Empyrean). Cu-Kα Radiation source (λ = 0.15406 
+nm) was used. The working voltage was 40  kV, and the current was 40  mA. SEM images were recorded with ZEISS G500 scanning 
+electron microscope and Hitachi field emission scanning electron microscope SU8230. Low power transmission electron microscope 
+(TEM) images were collected on the Hitachi HT7700 transmission electron microscope with an acceleration voltage of 120 kV. Th e 
+high-resolution TEM images and EDS spectra of the samples were characterized by FEI Tecnai F20 transmission electron 
+microscope with an acceleration voltage of 200 kV. The continuous ultrathin carbon layer on a holey carbon/formvar support film 
+were purchased from Zhongjingkeyi (Beijing) Film Technology Co., LTD. The surface terrain height of the nanosheets was measured 
+by AFM (Bruker Dimension Icon). X-ray photoelectron spectroscopy (XPS) analysis was studied on Thermo Scientific ESCALAB 250 
+XI X-ray photoelectron spectrometer. All data were calibrated by the C 1s peak of 284.6 eV. Electron paramagnetic resonance (EPR) 
+was performed at a JES -X320 Electron spin resonance spectrometer. The concentration of catalyst was determined by inductively 
+coupled plasma atomic emission spectrometry (ICP-AES, Varian 710-ES). 
+ 
+1.4 Electrochemical measurements 
+All electrochemical experiments were conducted on CHI660E electrochemical workstation (Shanghai Chenhua, China). The 
+traditional three electrode system is adopted. Glass carbon electrode (GCE, area: 0. 196 cm2) or carbon paper (1 ×  1 cm2) was used 
+as working electrode, calomel electrode used as reference electrode, and carbon rod was used as counter electrode.  OER 
+measurements were carried out  in an oxygen saturated 0.1 M HClO 4 or 0.5 M H 2SO4 electrolyte. For measurements with iR 
+correction, R is the ohmic resistance caused by the electrolyte/contact resistance of the device. The scanning speed is 5 mV s-1 for 
+LSV measurement. 400 μL Isopropanol and 10 μL 0.5 wt% Nafion solution were mixed with 2 mg catalyst (1T-IrO2, Am-IrO2 or C-IrO2) 
+and subjected to ultrasonic treatment to form homogeneous catalyst ink. 10 μL the ink is dispersed on GCE and dried naturally  for 
+test. Each catalyst undergoes at least three catalytic activity and durability tests.  
+In a scale -up experiment, 0.85 mg of catalyst was mixed with 200 μL Isopropanol and 10 μL 0.5 wt% Nafion solution and 
+ultrasonically treated to form a homogeneous catalyst ink. We disperse all ink on 1 ×  1  cm2 carbon paper and dry it naturally for 
+magnification test. XRD results of Am-IrO2 after stability test were obtained by analyzing the electrocatalyst dropped on carbon paper 
+after stability test.  
+For PEM device, anode Am-IrO2 and cathode Pt/C (20%, commercially available) are respectively dropped on the active area of 0.5 ×  
+0.5 cm2 Ti mesh. 0.85 mg 5% Am-IrO2, 200 μL Isopropanol and 10 μL 0.5 wt% Nafion solution  were mixed and ultrasonically treated 
+to obtain catalyst ink. The electrolyte is 0.5 M H 2SO4, and the reaction temperature is 60 ºC. N117 membrane  was used for PEM 
+device. 
+The calculation equation through ECSA is as follows Eqs. 1, 2: 
+ECSA=
+Q
+C                  (1) 
+Q=
+Speak
+v                   (2) 
+C is the coulomb charge of 210 μC cmIr-2.[42] Speak is the integral area of adsorbed mercury in CV curve, and n is the scanning rate of 
+100 mV s-1. 
+According to Equation 3, TOF is defined as the ratio between the total oxygen cycles of each geometric area and the number of 
+active sites of each geometric area. 
+TOP=
+#total O2 turnover/cm2 per geometric area
+#active sites/cm2 per geometric area                   (3) 
+
+--- page 4 ---
+ 
+3 
+ 
+The total number of oxygen turnover is derived from according to Eq. 4: 
+#O2= (j
+mA
+cm2) × (
+1 Cs-1
+1000 mA) × (
+1 mol e-1
+96485 C) × (
+1 mol O2
+4 mol e- ) × (
+6.023×1023O2 molecules
+1 mol O2
+)                  (4) 
+=1.56×1015
+O2
+s
+cm2 per
+mA
+cm2  
+Equation 5 determines the average active surface atoms on the ultrathin Am-IrO2 platform surface. 
+#active sites=
+0.5 atom2
+(3.11×3.11)Å × sin 60° =5.97×1014 atomcm2                  (5) 
+TOF of Am-IrO2 was calculated as follow (Eq. 6). 
+TOFUPD/ECSA=
+(1.56×1015O2 s⁄
+cm2 per mAcm2)×│j│
+(active sites)×AUPD/ECSA                   (6) 
+ 
+1.5 DFT calculations 
+All spin -polarized DFT calculations were conducted in the Vienna Ab Initio Simulation Package (VASP) version 5.4.1 .[54, 55] The 
+electronic exchange and correlation formula adopted the Perdew-Burke-Ernzerhof functional with Grimm’s D3 correction method.[56, 57] 
+A plane-wave cutoff energy of 400 eV was set and the convergence threholds of energy and force were corresponding to 1E-4 eV and 
+-0.03 eV Å-1, respectively. Periodic slab models of the (3  × 3) IrO2 supercell, and four-layred IrO2 (10-10) and (11-20) surfaces were 
+constructed to simulate the defect formation and the OER free energy evolution. The computational hydrogen electrode method w as 
+adopted to evaluate the four-electron OER overpotentials.[58] More details can be found in our previous paper.[42]  
+
+--- page 5 ---
+ 
+4 
+ 
+ 
+Figure S1. (a) SEM image, (b) XRD pattern and (c) SEM-EDS of Am-IrO2 bulk synthesized with using K2CO3. (d) SEM image, (e) XRD pattern and (f) SEM-EDS 
+of Am-IrO2 bulk with using KNO3 only. Other synthetic conditions are the same as Am-IrO2. 
+  
+
+
+--- page 6 ---
+ 
+5 
+ 
+  
+Figure S2. AFM image and the corresponding thickness of Am-IrO2. 
+  
+
+
+--- page 7 ---
+ 
+6 
+ 
+ 
+Figure S3. SEM-EDS spectrum and atomic ratio of Ir to O in Am-IrO2. 
+  
+
+
+--- page 8 ---
+ 
+7 
+ 
+ 
+Figure S4. (a) SEM image and (b) TEM image of Am -IrO2-250. (c) AFM image and the corresponding thickness of Am-IrO2-250. (d) SAED image of Am-IrO2-250. 
+(e) XRD pattern of Am-IrO2-250. (f) SEM-EDS result and atomic ratio of Ir to O in Am-IrO2-250. 
+  
+
+
+--- page 9 ---
+ 
+8 
+ 
+ 
+ 
+Figure S5. (a) SEM image and (b) TEM image of Am -IrO2-300. (c) AFM image and the corresponding thickness of Am-IrO2-300. (d) SAED image of Am-IrO2-300. 
+(e) XRD pattern of Am-IrO2-300. (f) SEM-EDS results and atomic ratio of Ir to O in Am-IrO2-300. 
+  
+
+
+--- page 10 ---
+ 
+9 
+ 
+ 
+Figure S6. The synthesis temperature dependent thickness changes of different catalysts. 
+  
+
+
+--- page 11 ---
+ 
+10 
+ 
+ 
+Figure S7. (a) SEM image and (b) TEM image of 1T -IrO2. (c) AFM image and the corresponding thickness of 1T-IrO2. (d) XRD pattern of 1T -IrO2. (e) SEM-EDS 
+result and atomic ratio of Ir to O in 1T-IrO2. (f) HRTEM image and (inset) SAED image of 1T-IrO2. 
+  
+
+
+--- page 12 ---
+ 
+11 
+ 
+ 
+Figure S8. (a) SEM image and (b) TEM image of rutile-IrO2. (c) XRD pattern of rutile-IrO2. (d) SEM-EDS result and atomic ratio of Ir to O in rutile-IrO2. 
+  
+
+
+--- page 13 ---
+ 
+12 
+ 
+ 
+Figure S9. XPS spectra of (a) Ir 4f peaks for Am-IrO2 and 1T-IrO2, and (b) O 1s peaks for Am-IrO2 and 1T-IrO2. 
+  
+
+
+--- page 14 ---
+ 
+13 
+ 
+ 
+Figure S10. EPR spectra of Am-IrO2 and 1T-IrO2. 
+  
+
+
+--- page 15 ---
+ 
+14 
+ 
+ 
+Figure S11. Calibration of the saturated calomel electrode (SCE) electrode with respect to reversible hydrogen electrode (RHE) in 0.5 M H 2SO4 aqueous 
+electrolytes bubbled with pure hydrogen gas at room temperature. Scan rate: 1 mV s -1. 
+  
+
+
+--- page 16 ---
+ 
+15 
+ 
+ 
+Figure S12. The mercury under potential deposition method was used to determine the surface area. CV curve s of (a) C-IrO2, (b) Am-IrO2-250, (c) Am-IrO2-300, 
+(d) Am-IrO2-350 and (e) 1T-IrO2 in 0.1 M HClO4 containing 1.0 mM mercury nitrate. The scanning rate is 100 mV s -1. 
+  
+
+
+--- page 17 ---
+ 
+16 
+ 
+ 
+Figure S13. The ECSAs of Am-IrO2, C-IrO2 and 1T-IrO2 catalysts, calculated by UPD method, respectively. 
+  
+
+
+--- page 18 ---
+ 
+17 
+ 
+ 
+Figure S14. (a) The LSV curve s of Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350. (b) Tafel plots obtained from the  LSV curves in (a). (c) Comparison of quality 
+activities and TOF values based on UPD areas of Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350 at 1.50 V vs. RHE. (d) Nyquist diagram of catalysts at the potential 
+of 10 mA cm-2 corresponds to Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350 respectively. The curves were the fitting result using the equivalent circuit shown in the 
+illustration. 
+  
+
+
+--- page 19 ---
+ 
+18 
+ 
+ 
+Figure S15. The ECSAs values of Am-IrO2-250, Am-IrO2-300 and Am-IrO2-350 catalysts by the UPD method, respectively. 
+  
+
+
+--- page 20 ---
+ 
+19 
+ 
+ 
+Figure S16. LSV curves of Am-IrO2 before and after 90 hours stability test. 
+  
+
+
+--- page 21 ---
+ 
+20 
+ 
+ 
+Figure S17. (a) SEM image and (b) TEM image of Am-IrO2 after 90 hours stability test, (c) HRTEM image and SAED image of Am-IrO2 after 90 hours stability test. 
+(d) XRD of Am-IrO2 after 90 hours stability test. 
+  
+
+
+--- page 22 ---
+ 
+21 
+ 
+ 
+Figure S18. (a) Ir 4f XPS spectrum and (b) O 1s XPS spectrum of Am-IrO2 after 90 hours stability test. 
+  
+
+
+--- page 23 ---
+ 
+22 
+ 
+ 
+Figure S19. Assembly picture of PEM equipment. 
+
+
+--- page 24 ---
+ 
+23 
+ 
+ 
+Figure S20. I–V curves before and after stability test  of PEM electrolysers using Am -IrO2 or C-IrO2 as anodic catalyst and commercial Pt/C as cathodic catalyst. 
+No cell voltages were iR compensated. 
+
+
+--- page 25 ---
+ 
+24 
+ 
+ 
+Figure S21. Theoretical models of 1T -IrO2 and Am-IrO2 in DFT calculations, where the 1T -IrO2 with single and double oxygen vacancies are chosen to repres ent 
+the amorphous configurations. 
+
+
+--- page 26 ---
+ 
+25 
+ 
+ 
+Figure S22. Adsorption configurations of four-electron OER intermediates on 1T-IrO2.  
+
+
+--- page 27 ---
+ 
+26 
+ 
+Table S1. ICP-MS test of Am-IrO2 during the 90 hours long-term stability test to check the concentration of dissolved Ir in the electrolyte.  
+Time (h) Dissolved iridium after stability test at 10 mA cm-2 (μgIr L-1) 
+1 0.2513 
+5 0.7462 
+10 1.8966 
+20 4.0170 
+40 7.1939 
+80 15.4723 
+  
+
+--- page 28 ---
+ 
+27 
+ 
+Table S2. The comparison of activity performances of Am-IrO2 and the reported electrocatalysts in acidic OER. 
+Sample Electrolyte overpotential at 10 mA cm-2 (mV) 
+Tafel 
+slope 
+(mV dec-
+1) 
+Mass 
+activity 
+(mA mgIr-
+1) 
+TOF (s-1) Stability Reference 
+Am-IrO2 0.5 M H2SO4 230 53.8 163.5 @ 1.5 V 3.7 @ 1.5 V 90 h @ 10  mA cm-2 This work 
+3D Ir superstructure 0.1 M HClO4 270 40.8 / / 5 h @ 10  mA cm-2 [59] 
+mesoporous Ir 
+nanosheets 
+0.5 M 
+H2SO4 240 49 360 @ 1.5 V / 2000 CV cycles @ 1.0 to 1.6 V [60] 
+Ir-NS 0.5 M H2SO4 254 72.5 1280 @ 1.5 V 0.25 @ 300 mV 1000 CV cycles @ 1.3 to 1.6 V [61] 
+Amorphous Ir NSs 0.1 M HClO4 255 40 221.8@ 1.53 V 0.16 @ 300 mV 8 h @ 10  mA cm-2 [62] 
+IrO2 ns 0.5 M H2SO4 350 57 437 / / [63] 
+sputtered IrOX films 0.1 M HClO4 490 100 / / 2 h @ 1  mA cm-2 [64] 
+IrOOH nanosheets 0.1 M HClO4 344 58 / / 8 h @ 1  mA cm-2 [65] 
+mesoporous IrOX-150 0.5 M H2SO4 250 47 1300 @ 1.55 V / 12 h @ 2.5  mA cm-2 [66] 
+1T-IrO2 0.5 M H2SO4 235 / 140 @ 1.5 V 2 @ 1.5 V 18 h @ 40  mA cm-2 [54] 
+3R-IrO2 0.1 M HClO4 188 52 691 @ 1.5 V 5.7 @ 1.5 V 511 h @ 10  mA cm-2 [67] 
+Ir-IrOX/C 0.5 M H2SO4 198 106.3 98.5 @ 198 mV 0.1767 @ 300 mV 6 h @ 10  mA cm-2 [68] 
+IrOX/SrIrO3 0.5 M H2SO4 270-290 / / / 30 h @ 10  mA cm-2 [69] 
+d-ZnIr(OH)6 NSs/C 0.5 M H2SO4 252 56.1 1002 @ 1.53 V / 10 h @ 10  mA cm-2 [70] 
+
+--- page 29 ---
+ 
+28 
+ 
+Table S3. Computed OER overpotentials via AEM and LOM on 1T -IrO2 and Am-IrO2. 
+Overpotential (V) AEM LOM 
+1T-IrO2 (10-10) 0.68 1.42 
+Am-IrO2-1-Osv 0.60 1.55 
+Am-IrO2-1-Odv 0.64 1.55 
+1T-IrO2 (11-20) 0.46 2.24 
+Am-IrO2-2-Osv 0.49 0.79 
+Am-IrO2-2-Odv 0.39 1.49 
+  
+
+--- page 30 ---
+ 
+29 
+ 
+Reference 
+[54] M. Bornert, Comput. Mater. Sci. 1996, 5, 17-31. 
+[55] G. Kresse, J. Furthmü ller, Phys. Rev. B 1996, 54, 11169-11186. 
+[56] S. Grimme, J. Antony, S. Ehrlich, H. Krieg, J. Chem. Phys. 2010, 132, 154104. 
+[57] J. P. Perdew, K. Burke, M. Ernzerhof, Phys. Rev. Lett. 1996, 77, 3865-3868. 
+[58] J. K. Nø rskov, J. Rossmeisl, A. Logadottir, L. Lindqvist, J. R. Kitchin, T. Bligaard, H. Jó nsson, J. Phys. Chem. B 2004, 108, 17886-17892. 
+[59] Y. Pi, N. Zhang, S. Guo, J. Guo, X. Huang, Nano Lett. 2016, 16, 4424-4430. 
+[60] B. Jiang, Y. Guo, J. Kim, A. E. Whitten, K. Wood, K. Kani, A. E. Rowan, J. Henzie, Y. Yamauchi, J. Am. Chem. Soc. 2018, 140, 12434-12441. 
+[61] Y. Xie, X. Long, X. Li, C. Chang, K. Qu, Z. Yang, Chem. Commun. 2021, 57, 8620-8623. 
+[62] G. Wu, X. Zheng, P. Cui, H. Jiang, X. Wang, Y. Qu, W. Chen, Y. Lin, H. Li, X. Han, Y. Hu, P. Liu, Q. Zhang, J. Ge, Y. Yao, R.  Sun, Y. Wu, L. Gu, X. Hong, 
+Y. Li, Nat. Commun. 2019, 10, 4855. 
+[63] D. Takimoto, Y. Ayato, D. Mochizuki, W. Sugimoto, Electrochemistry 2017, 85, 779-783. 
+[64] D. R. Baker, M. B. Graziano, B. M. Hanrahan, J. Phys. Chem. C 2018, 122, 12207-12214. 
+[65] D. Weber, L. M. Schoop, D. Wurmbrand, S. Laha, F. Podjaski, V. Duppel, K. Mü ller, U. Starke, B. V. Lotsch, J. Mater. Chem. A 2018, 6, 21558-21566. 
+[66] B. Jiang, J. Kim, Y. Guo, K. C. W. Wu, S. M. Alshehri, T. Ahamad, N. Alhokbany, J. Henzie, Y. Yamachi, Catal. Sci. Technol. 2019, 9, 3697-3702. 
+[67] Z. Fan, Y. Ji, Q. Shao, S. Geng, W. Zhu, Y. Liu, F. Liao, Z. Hu, Y. -C. Chang, C.-W. Pao, Y. Li, Z. Kang, M. Shao, Joule 2021, 5, 3221-3234. 
+[68] L. Zu, X. Qian, S. Zhao, Q. Liang, Y. E. Chen, M. Liu, B. -J. Su, K.-H. Wu, L. Qu, L. Duan, H. Zhan, J. -Y. Zhang, C. Li, W. Li, J. Y. Juang, J. Zhu, D. Li, A. 
+Yu, D. Zhao, J. Am. Chem. Soc. 2022, 144, 2208-2217. 
+[69] L. C. Seitz, C. F. Dickens, K. Nishio, Y . Hikita, J. Montoya, A. Doyle, C. Kirk, A. Vojvodic, H. Y. Hwang, J. K. Norskov, T. F. Jaramillo, Science 2016, 353, 
+1011-1014. 
+[70] S. Liu, Y. Zhang, X. Mao, L. Li, Y. Zhang, L. Li, Y. Pan, X. Li, L. Wang, Q. Shao, Y. Xu, X. Huang, Energy Environ. Sci. 2022, 15, 1672-1681. 
+ 

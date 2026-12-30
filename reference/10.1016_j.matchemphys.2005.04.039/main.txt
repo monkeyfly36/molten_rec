@@ -1,0 +1,546 @@
+
+--- page 1 ---
+Materials Chemistry and Physics 94 (2005) 226–232
+Preparation and characterisation of nanocrystalline IrxSn1−xO2
+electrocatalytic powders
+A. Marshall∗, B. Børresen, G. Hagen✠, M. Tsypkin, R. Tunold
+Group of Electrochemistry, Department of Materials Technology
+NTNU, 7491 Trondheim, Norway
+Received 14 January 2005; received in revised form 6 April 2005; accepted 20 April 2005
+Abstract
+Nanocrystalline oxide powders of the type Ir xSn1−xO2 (0.2 ≤ x ≤ 1) have been produced and characterised. These oxides have been
+developed primarily as oxygen evolution electrocatalysts for proton exchange membrane (PEM) water electrolysers. Two methods were
+used to produce the oxide materials: the modiﬁed polyol method and the Adams fusion method. X-ray diffraction analysis suggests that an
+iridium–tin oxide solid solution with a rutile structure can be produced using the modiﬁed polyol method, with a linear relationship between
+the lattice parameters and composition. The crystal size of the solid solution phase is below 15 nm for all compositions. The Adams fusion
+method results in at least two separate oxide phases, namely a tin rich oxide and an iridium rich oxide. X-ray photoelectron spectroscopy
+(XPS) analysis revealed no signiﬁcant difference between the bulk and surface compositions, and that the iridium was present in at least two
+valent states. The electrical resistivity of the powders was compared, and an exponential increase in resistivity with tin addition was found.
+Overall the resistivity measurements suggest that the limit for tin addition is around 50–60 mol% due to the high ohmic losses expected at
+higher tin contents in a PEM water electrolyser.
+© 2005 Elsevier B.V . All rights reserved.
+Keywords: Electrocatalysts; Oxides; Electrical conductivity; Crystal structure
+1. Introduction
+Proton exchange membrane (PEM) water electrolysers
+have been shown to be a promising method of producing car-
+bon free hydrogen [1]. Recently, IrO2 based materials have
+been examined as the anode or oxygen evolution electrode
+at our group [2–6]. In this work the preparation and struc-
+tural characterisation of IrxSn1−xO2 (0.2 ≤ x ≤ 1) nanocrys-
+talline powders is investigated. In particular, two methods for
+producing noble metal based oxides are compared based on
+X-ray diffraction (XRD) analysis and electrical conductivity
+measurements.
+Noble metal oxides as electrocatalysts (particularly
+IrO2 and RuO 2) are well established in many industrial
+electrochemical processes in the form of dimensionally
+stable anodes (DSA) as developed by Beer [7]. Most DSA
+∗ Corresponding author. Tel.: +47 73594021; fax: +47 73594083.
+E-mail address: aaron.marshall@material.ntnu.no (A. Marshall).✠ Deceased.
+electrodes are prepared by thermal decomposition of metal
+precursors onto titanium substates. This method is thought
+to be unsuitable for PEM water electrolysers due to the difﬁ-
+culty in obtaining good contact between the electrocatalytic
+layer and the membrane electrolyte. Therefore, to obtain an
+electrocatalytic layer on the membrane, either pre-prepared
+powders may be applied as an ink to the membrane [8,9]
+or electrocatalytic particles can be synthesised directly
+on the surface or within the membrane [10,11].I no u r
+laboratory we normally use an ink-spray method, so have
+been concentrating on preparing noble metal based oxide
+powders.
+Many methods are available for the synthesis of noble
+metal based oxides. The Adams fusion method[12] has been
+widely used to produce ﬁne noble metal oxide powders [2–
+5,13], and is based on the oxidation of metal precursors in a
+molten nitrate melt. Sol-gel methods have also proved use-
+ful in producing noble metal based oxides [14–18], however
+precursor type can effect the properties of the material [18]
+as can the solvent removal stage [19]. Preparation of metal
+0254-0584/$ – see front matter © 2005 Elsevier B.V . All rights reserved.
+doi:10.1016/j.matchemphys.2005.04.039
+
+--- page 2 ---
+A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232 227
+oxides by thermal or chemical oxidation of metallic colloids
+is an interesting concept as there exists a wide range of meth-
+ods to synthesise such colloids[20,21]. The polyol method is
+a relatively simple way to synthesise nanosized noble metal
+colloids such as iridium or ruthenium [22,23], by the reduc-
+tion of metal precursors in ethylene glycol. Our additional
+steps include the separation of the metallic colloids from the
+ethylene glycol by centrifugation, followed by thermal oxi-
+dation at elevated temperatures in air.
+Previously it has been shown that SnO2 improves the sta-
+bility of IrO2–RuO2 anodes in PEM water electrolysers[13].
+It has also been suggested that SnO 2 does not reduce that
+activity of RuO2 as much as TiO2 [24,25]. For these reasons,
+additions of SnO2 to IrO2 has been investigated.
+2. Experimental
+2.1. Oxide preparation
+2.1.1. Modiﬁed polyol method
+Metal precursors (H 2IrCl6·4H2O1 and SnCl 2·2H2O2)
+were added to ethylene glycol to achieve a total metal
+concentration of 1.67 × 10−2 mol l−1. The glycol-precursor
+solution was then heated under a nitrogen atmosphere
+to the reﬂuxing temperature and magnetically stirred for
+2 h by which time a colloid had formed. The pH of this
+colloid–glycol mixture was then normally adjusted to pH 2.5
+by the addition of 0.1 M NaOH solution and magnetically
+stirred for 10 min. This aided the separation process of the
+colloid from the glycol, which was achieved by centrifu-
+gation. The recovered colloid was washed in deionised
+water three times, before being ultrasonically dispersed in
+acetone and dried in air at 60 ◦C. This dry colloid was then
+annealed in air at 500 ◦C for 30 min to oxidise the metallic
+material.
+2.1.2. Adams fusion method
+Metal precursors (H2IrCl6·4H2O and SnCl2·2H2O) were
+added to 10 ml of isopropanol to achieve a total metal concen-
+tration of 7–9× 10−2 mol l−1. This was magnetically stirred
+for 1–2 h to ensure complete dissolution of the precursors,
+followed by the addition of 10 g of ﬁnely ground NaNO 3.
+This solution-NaNO3 mixture was heated at 70◦C in air un-
+til completely dry. Using isopropanol as the precursor solvent
+appeared to give a more homogenous mixture than if water
+was used. The dry salt mixture was then placed into a pre-
+heated furnace at 500 ◦C for 30 min. The fused salt-oxide
+mixture was cooled slowly to room temperature then washed
+three times in deionised water to remove the remaining salts.
+The oxide was separated by centrifugation and the recovered
+oxide powder dried in air at 90◦C.
+1 OMG AG & Co. KG—99.92% metals basis.
+2 Alfa Aesar—ACS grade.
+2.2. Characterisation
+X-ray diffraction was performed on the dry electro-
+catalytic powders using a Siemens D5005 powder X-ray
+diffractometer, with a step size of 0.2◦, step time of 50 s, slit
+opening of 0.5◦,a n daC uK /H9251 X-ray source (λ = 0.154 nm).
+The diffraction patterns were ﬁtted to a pseudo-V oigt proﬁle
+and the crystal size distribution calculated using Warren-
+Auerbach analysis. X-ray photoelectron spectroscopy (XPS)
+analysis was performed on the electrocatalysts, by preparing
+thin layers on aluminium foil, using a Naﬁon solution as a
+binder, with the layer normally containing 5 wt.% Naﬁon. A
+VG ESCALAB MkII instrument was used with an Al K/H9251 X-
+ray source, with the full spectrum collected with a band pass
+of 50 eV and the speciﬁc regions collected with a band pass
+of 20 eV . The surface ratio of iridium and tin was determined
+by comparison of the Ir 4f and Sn 3d 5/2 photoelectron lines
+and the use of appropriate sensitivity factors [26]. Curve
+ﬁtting was carried out using Gaussian–Lorentzian type
+proﬁles (XPSPeak 4.1) and the C 1s line (BE = 284.6 eV)
+was used as reference for the binding energy.
+3. Results and discussion
+3.1. Modiﬁed polyol method
+On addition of the metal precursors to the ethylene glycol,
+the measured pH was seen to range from −0.15 to 0.2, with
+the pH increasing linearly with increasing tin content. The
+colour of the solution was observed as the glycol mixture
+was heated (Table 1). Similar observations have been made
+during ruthenium synthesis by this method [27].
+The colour changes are suggested to be due to the ex-
+change or loss of ligands from the precursor complexes. Af-
+ter 2 h of reﬂuxing, the measured pH was 0.83 irrespective
+of the iridium:tin ratio. It has been shown that the pH of
+glycol–ruthenium colloid mixtures can determine the degree
+of agglomeration [27], an effect seen in most colloidal dis-
+persions. In this work the colloid dispersion was seen to ag-
+glomerate between pH 1 and 2 when the colloid consisted of
+equal molar fractions of iridium and tin. For the majority of
+samples, the pH was adjusted to 2.5 prior to centrifugation
+to assist the separation process. It was observed however,
+that as the tin content decreased, the colloid exhibited less
+agglomeration at pH 2.5. Such an observation suggests that
+the iridium and tin species have a strong interaction during
+Table 1
+Observed colour changes during polyol reaction
+Time (min) Colour
+0 Dark purple–brown
+1 Yellow–brown
+2 Clear yellow
+3–4 Red–brown
+8–10 Brown–black (colloid)
+
+--- page 3 ---
+228 A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232
+Fig. 1. Effect of agglomeration pH on Ir 0.5Sn0.5O2, •—IrO2, ⋄—SnO2,
+∆—Ir.
+this procedure. This interaction is likely to be beneﬁcial when
+solid solutions are desired. The observation is suggested to be
+due to the change in point of zero charge (pzc) with compo-
+sition. On the Pauling scale, the electronegativities are 1.96
+and 2.20 for Sn and Ir, respectively, so the pzc for iridium
+rich species should be lower than Sn rich species. The pzc
+of iridium and tin oxides have been reviewed, and it is clear
+that the pzc of iridium oxide is lower than tin oxide [28].I t
+has been suggested that particles agglomerate when the ab-
+solute zeta potential is lower than 50 mV[27]. XRD analysis
+was performed on annealed Ir0.5Sn0.5O2 samples, where the
+colloids prior to oxidation were separated from the ethylene
+glycol at different pH values (Fig. 1). Clear rutile oxide peaks
+are seen for all three samples, however the sample prepared
+at pH 1.5 also shows small peaks associated with metallic
+iridium (40.7 and 47.3 2θ).
+Upon close inspection it is also seen that the low pH sample
+contains multiple oxide phases as indicated by the shoulder
+to the left of the main oxide diffraction peaks. Proﬁling these
+peaks suggests that there is both a tin rich oxide and a iridium
+rich oxide. The main peak positions are listed inTable 2, and
+suggests that the tin rich oxide is almost pure SnO2, and that
+the iridium containing phase is a solid solution between tin
+and iridium oxide (approximately 40 mol% IrO 2). Rubel et
+al. [29] has also reported that in IrO 2–SnO2 thin ﬁlms that
+there can be some non-homogeneity and surface enrichment
+by iridium.
+The reason for the appearance of two separate oxide phases
+is not completely understood, however it is suggested that at
+lower pH values, preferential agglomeration occurs, creating
+colloid agglomerates rich in metallic iridium. This may then
+lead to the heterogeneous oxide during the annealing stage.
+Table 2
+Peak positions (2θ) for oxide when colloid agglomerated at pH 1.5
+Sn rich oxide Ir rich oxide SnO 2 IrO2
+26.70 27.39 26.6 28.1
+33.92 34.40 33.9 34.7
+51.96 52.92 51.8 54.0
+Fig. 2. XRD of IrxSn1−xO2 (modiﬁed Polyol method), •—IrO2, ⋄—SnO2.
+This is consistent with the observation that tin rich colloids
+show stronger agglomeration at pH 2.5 than iridium rich col-
+loids (iridium rich colloids have a lower pzc and therefore will
+agglomerate at lower pH values than tin rich colloids). There-
+fore, to ensure that a homogenous agglomerate is obtained,
+high pH values should be used to ensure all colloidal material
+is present in the agglomerate. Unfortunately, the diffraction
+patterns for the metallic colloids are very broad, and give no
+further conclusive information regarding this agglomeration
+stage. The crystal size distribution for the iridium containing
+oxide phase showed no signiﬁcant difference as the agglomer-
+ation pH varied, with the average crystal size around 2–3 nm.
+It is suggested that the agglomeration process should be taken
+out at pH 2–3 to limit the observed separate phase formation.
+The XRD patterns for Ir xSn1−xO2 (0.2 ≤ x ≤ 1), an-
+nealed at 500 ◦C for 30 min with a initial agglomeration pH
+of 2.5, again show rutile type oxide peaks (Fig. 2). It is sug-
+gested that this is a solid solution between iridium and tin
+oxide. It is observed that as the tin content decreases the
+peaks become broader, indicating that iridium rich oxides
+have smaller crystal sizes. The peak positions for this phase
+is seen to vary with composition, with both lattice parame-
+ters showing a linear relationship to the composition (Fig. 3).
+The intercepts at x = 1 and x = 0 correspond closerly with
+the typical values for pure IrO 2 (a = 0.4498, c = 0.3154)
+and SnO2 (a = 0.4738, c = 0.3188).
+The crystallinity of the oxide phase was estimated by com-
+paring the area of the peaks associated with crystalline ma-
+terial and that associated with amorphous material [30]. The
+transition of amorphous to crystalline material is not well
+deﬁned so this serves as an general indicator only. The re-
+sults show that samples with higher tin contents ( x< 0.5)
+are approximately 75–80% crystalline whereas those con-
+taining more iridium ( x> 0.5) are around 60% crystalline.
+This is reﬂected in the mean crystal size with the crystal size
+increasing with increasing tin content (Fig. 4).
+Solution solutions between iridium and tin oxide have had
+some attention in previous literature. Metastable iridium–
+tin oxide based solid solutions of the type (Sn, Ru, Ir)O 2,
+
+--- page 4 ---
+A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232 229
+Fig. 3. Lattice parameters of Ir xSn1−xO2, •—a, ⋄—c.
+have been prepared via direct air oxidation and Adams fusion
+method [13]. After heat treatment at 800 ◦C this metastable
+oxide was seen to decompose into (Ru, Ir)O 2 and SnO 2.
+DSA type Ti/IrOx–Sb2O5–SnO2 electrodes showed an IrOx–
+Sb2O5–SnO2 solid solution by XRD analysis, which was also
+decomposed into separate SnO2 and Ir phases after high tem-
+perature annealing [31]. Ir–Sn oxide powders prepared via a
+sol–gel method gave broad XRD patterns consistent with a
+solid solution between iridium and tin oxide with the lattice
+parameters of the solid solution phase showing a linear rela-
+tionship over the entire composition range [14]. Ir–Sn oxide
+DSA electrodes also showed a single rutile phase, with the
+d110 parameter showing a smooth variation with composi-
+tion [32]. Previous work by us has indicated that Ir–Sn oxide
+solid solutions are only meta-stable and start to decompose
+into separate phases at 600–650 ◦C [6]. Others have found
+either no or very limited solubility of IrO2 in SnO2 [33,34] at
+high temperatures, possibly conﬁrming that only a metastable
+solution is possible. From a theoretical standing, comparing
+the ionic radii of Ir 4+ and Sn 4+ (0.077 and 0.083 nm, re-
+spectively) it is seen that the Hume-Rothery rule for solid
+solutions [35] is fulﬁlled. In this work, because strong in-
+teraction between the iridium and tin species occurs in the
+Fig. 4. Mean crystal size of Ir xSn1−xO2.
+polyol stage, an highly mixed Ir–Sn material is probably pro-
+duced prior to the annealing/oxidation stage increasing the
+likelihood of a stable or metastable solid solution forming.
+Interestingly, pure Sn colloids could not be formed using the
+method disclosed above. This indicates there must be an in-
+teraction between the precursors or intermediates during the
+colloid formation, rather than a simple co-formation pathway
+(i.e. iridium and tin colloids do not form independently from
+each other).
+3.2. Adams fusion fusion
+Adams fusion method [12] is based on the oxidation of
+metal precursors with molten NaNO 3 as shown below. The
+reaction is fast and has been shown to directly produce IrO2
+when the pyrolysis temperature is at least 460 ◦C for 30 min
+[5].
+H2IrCl6 + 6NaNO3 → 6NaCl + Ir(NO3)4 + 2HNO3 (1)
+Ir(NO3)4 → IrO2 + 4NO2 + O2 (2)
+In order to reduce differences caused by the heat treat-
+ment in each method, the pyrolysis of the iridium and tin
+precursors was carried out at 500◦C for 30 min. As expected
+the XRD patterns show that this produces a rutile type oxide
+(Fig. 5), but unlike the modiﬁed polyol method, there is evi-
+dence to suggest that two separate phases are produced rather
+than a single solid solution phase. By proﬁling the obtained
+XRD pattern, it is seen that the pattern can be explained by
+a mixture of two highly dispersed rutile oxide phases ( Fig.
+6). The peak positions of the proposed phases correspond
+closely with the peak positions for the pure oxides of iridium
+and tin, with the slight deviation in positions indicating that
+the separate phases probably are not completely pure, and
+may in fact be solid solutions with differing compositions.
+As the peaks are so broad, precise determination of the struc-
+ture was not possible from this XRD analysis. EDX analysis
+showed that the bulk composition was very close to the de-
+sired composition, as the pyrolysis process (Eqs.(1) and (2))
+Fig. 5. XRD of Ir xSn1−xO2 (Adams fusion method), •—IrO2, ⋄—SnO2.
+
+--- page 5 ---
+230 A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232
+Fig. 6. Proﬁle ﬁtting of Ir 0.5Sn0.5O2 (Adams fusion method) •—IrO2, ⋄—
+SnO2.
+is a strong oxidising environment in which all precursors are
+oxidised with almost 100% yield. The crystal size of the ox-
+ide material also shows a different relationship to the oxides
+prepared by the modiﬁed polyol method. The Adams fusion
+oxides clearly show an increased broadening of the diffrac-
+tion peaks as tin was added whereas the polyol oxide showed
+a clear decrease in the line broadening with tin content. This
+shows that although the preparation temperatures were iden-
+tical, the mechanism of crystal formation is quite different,
+with a decrease in crystallinity observed for the Adams fu-
+sion oxides and an increase in crystal size observed for the
+Polyol oxide as tin was added.
+The presence of multiple phases and apparent lack of a sin-
+gle solid solution phase is suggested to arise from the poor
+interaction between the precursors during the initial stages
+of the reaction. There is a signiﬁcant difference in /Delta1G0f for
+SnO2 and IrO2 (−510 kJ mol−1 [36] and −186.5k Jm o l−1
+[37], respectively) indicating that SnO2 will form ﬁrst. Also
+the SnCl2 · 2H2O used in this work has a low melting point
+(37–38 ◦C) which may result in a heterogeneous mixture prior
+to the pyrolysis stage. This means that any changes in the ox-
+ide properties (from pure IrO2) most likely would arise from
+a dispersion effect rather than an effect due to the different
+crystal parameters. As SnO 2 is believed to form ﬁrst, it is
+thought that these non-conductive or semi-conducting crys-
+tals may be covered in IrO 2. This will likely improve the
+overall dispersion and usage of the active component.
+3.3. X-ray photoelectron spectroscopy
+A typical XPS survey spectrum is shown in Fig. 7, along
+with the Ir 4f and Sn 3d regions ( Figs. 8 and 9 ) for oxides
+produce by the modiﬁed polyol method. The large F 1s peak
+is from the Naﬁon present in the sample, and this peak was al-
+ways located at 688–689 eV . This served as a good reference
+when the C 1s peak was very small and difﬁcult to accurately
+position, and in these cases the F 1s peak was set to 688.9 eV
+which is a typical value for F 1s in PTFE. As discussed pre-
+viously [38], analysis of the Ir 4f region is very difﬁcult with
+considerable disagreement in literature regarding the valence
+states in a normal IrO2 DSA type electrode. What is certain
+however, is that the iridium is present in more than one va-
+Fig. 7. Typical XPS survey spectrum of IrxSn1−xO2.
+Fig. 8. Typical Ir 4f region of IrxSn1−xO2.
+lence state as shown by the two peak pairs inFig. 8. The ﬁfth
+peak located around 67.5 eV is necessary to adequately ﬁt
+the high energy side of this region. This has been previously
+discussed and was suggested to be a result of the ﬁnal state
+screening [38]. Accurate binding energies for the Ir 4f region
+peaks could not be found due to an uncertainty of± 0.20 eV
+and the added uncertainty caused by the multiple peak
+Fig. 9. Typical Sn 3d region of IrxSn1−xO2.
+
+--- page 6 ---
+A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232 231
+Fig. 10. Binding energy of the Sn 3d 5/2 photoelectron line.
+ﬁtting. The low valent Ir 4f7/2 photoelectron line was found
+at binding energies between 61.1 and 62.1 eV and the high
+valent Ir 4f7/2 photoelectron line at 62.3–63.3 eV . The peak
+splitting was around 1.2–1.5 eV for both sets of peaks. These
+binding energies are higher than metallic iridium (BE Ir 0
+4f7/2 = 60.8 eV) and therefore are contributed to oxidised
+iridium. Analysis of the Sn 3d photoelectron lines showed
+that the binding energy shifts to higher values as the tin con-
+tent increased ( Fig. 10). This is in contrast with a previous
+investigation [29] and may show that there is an interaction at
+the atomic level between iridium and tin. The binding energy
+of the Sn 3d 5/2 at high tin contents is similar to the bind-
+ing energy found by others [29] and is consistent with Sn4+.
+To conﬁrm this apparent interation, a detailed study should
+be carried out to accurately determine the binding energies
+of the Ir 4f photoelectrons. The ratio of iridium:tin at the
+surface showed a small deviation from the bulk ratio, with
+the surface showing a slight enrichment of tin (normally 5–
+10 mol%) in the case of the oxides prepared by the modiﬁed
+polyol method.
+3.4. Electrical conductivity measurements
+The electrical conductivity of the active layer in a PEM
+water electrolyser cell is very important [2]. In this work the
+electrical conductivity of the electrocatalytic powders was
+compared by pressing the oxide powder between two pistons.
+The total resistance was measured between the two pistons as
+a function of pressed powder thickness. A standard microme-
+ter gauge was used both to measure the thickness and provide
+a constant compression force. This enabled the resistivity to
+be estimated without including the piston-oxide contact re-
+sistance. A typical plot of resistance versus pressed powder
+thickness shows that the relationship is linear allowing the
+resistivity to be found from the gradient (Fig. 11). Normally
+values between 10 m/Omega1 cm and 200/Omega1 cm can be measured by
+this method. Fig. 12 shows the resistivity as function of tin
+content for oxides prepared by the modiﬁed polyol method
+and the Adams fusion method.
+Fig. 11. Resistance of pressed powders.
+Overall, as tin is added to the oxide, the electrical resis-
+tivity increases as expected, with approximately 3 orders
+of magnitude difference between IrO 2 and Ir 0.25Sn0.75O2.
+There is also a small but signiﬁcant difference between the
+materials produced by the two methods, with the oxides
+from Adams fusion method generally showing twice the
+electrical resistivity of the oxides produced by the modiﬁed
+polyol method. This is believed to arise from the difference
+in structure of the oxides. If a solid solution is present, lower
+resistivities could be expected due to a continuous electronic
+path through the oxide. In a two phase oxide powder, the
+insulating tin oxide phase will likely reduce the probability
+of an electronic pathway. Overall the electrical resistivity of
+the oxide particles will contribute to a performance loss in
+a PEM water electrolyser.
+Electrical conductivity of DSA type oxide layers has had
+some attention in literature [24], and as discussed, the con-
+ductivity of the oxides rarely causes a signiﬁcant performance
+loss as the highest resistivity reported is on the order of
+10−2 /Omega1 cm. The mechanism or cause of the resistivity is also
+suggested to occur primarily from the intergrain regions, and
+that the conductivity occurs with a “hopping” mechanism.
+Fig. 12. Resistivity of IrxSn1−xO2 powders.
+
+--- page 7 ---
+232 A. Marshall et al. / Materials Chemistry and Physics 94 (2005) 226–232
+Clearly in a layer consisting of particles (as in a PEM water
+electrolyser), the resistance will be increased due to the large
+number of grain and particle boundaries. The contribution of
+the oxide layers resistivity to performance loss in PEM wa-
+ter electrolysers has been discussed previously [2], however
+the ohmic drop of the polymer electrolyte membrane was
+included in these measurements so comparing these results
+is difﬁcult. Some simple calculations can however be used
+to estimate the possible ohmic losses in a PEM water elec-
+trolyser. Of course the addition of a polymer electrolyte to
+the electrocatalytic layer will likely increase the total elec-
+trical resistivity of the layer and therefore these estimations
+represent the minimum expected electronic ohmic loss. The
+thickness of a catalytic layer would normally be 5–10 /H9262m
+assuming an electrocatalyst loading of 1–3 mg cm−2. There-
+fore, the ohmic drop caused by the oxide will be approxi-
+mately 0.05–0.1, 0.5–1, 5–10, and 50–100 mV at 1 A cm−2
+for oxide resistivties of 0.1, 1, 10, and 100/Omega1 cm, respectively.
+When we also consider that the lateral conductivity will in-
+crease this loss further due to the porous nature of the backing
+plate [4], we clearly see that only oxides with resistivities of
+10 /Omega1 cm or less will be suitable for PEM water electrolysis
+applications. In this case, the limit for tin addition to iridium
+oxide is around 50–60 mol%. Direct resistance measurements
+in PEM water electrolysers are now being carried out to as-
+sess whether this estimated ohmic loss actually appears in
+real MEA layers.
+4. Conclusions
+The crystal properties of IrxSn1−xO2 powders, depend on
+the method used to prepare such materials. Adams fusion
+method results in an oxide consisting of at least two separate
+oxide phases, with one of these containing mostly SnO2. The
+modiﬁed polyol method is believed to form a solid solution
+between iridium and tin oxide, with the lattice parameters in-
+creasing linearly with tin content. Addition of tin also causes
+the average crystal size to increase from around 3.5 to 15 nm.
+XPS clearly showed that iridium was present in at least two
+valence states while the tin was only present in a single va-
+lence state corresponding with the binding energy of Sn4+ at
+high tin contents. Comparing the electrical resistivity of these
+oxides shows that tin increases the resistivity and that oxides
+produced via Adams fusion method have higher resistivities.
+By making simple estimations of possible ohmic losses in a
+PEM water electrolyser, it is suggested that the limit for tin
+addition is around 50–60 mol%.
+Acknowledgements
+The authors would like to acknowledge the ﬁnancial
+support from the Norwegian Research Council and Norsk
+Hydro ASA.
+References
+[1] R. Oberlin, M. Fischer, Proceedings of the Sixth World Hydrogen En-
+ergy Conference on Hydrogen Energy Progress VI, Pergamon Press,
+1986, p. 333.
+[2] E. Rasten, Electrocatalysis in Water Electrolysis with Solid Polymer
+Electrolyte, Ph.D. thesis, NTNU, Trondheim, Norway, 2001.
+[3] E. Rasten, G. Hagen, R. Tunold, Proc. Energy and Electrochemical
+Processes for a Cleaner Environment 1991, Electrochemical Society,
+Pennington, 1991, p. 151.
+[4] E. Rasten, G. Hagen, R. Tunold, Electrochim. Acta 48 (2003) 3945.
+[5] A. Marshall, B. Børresen, G. Hagen, M. Tsypkin, R. Tunold, First Euro-
+pean Hydrogen Energy Conference 2–5 September, Grenoble, France,
+2003 CO1/71.
+[6] A. Marshall, B. Børresen, G. Hagen, M. Typskin, R. Tunold, J. New.
+Mat. Electrochem. Syst. 7 (2004) 197.
+[7] H. Beer, British Patent 1,147,442 (1969).
+[8] S. Gottesfeld, T. Zawodzinski, Polymer Electrolyte Fuel Cells, vol. 5,
+Wiley-VCH, 1997, p. 197.
+[9] M. Wilson, S. Gottesfeld, J. Appl. Electrochem. 22 (1992) 1.
+[10] P. Millet, M. Pineri, R. Durand, J. Appl. Electrochem. 19 (1989)
+162.
+[11] H. Takenaka, E. Torikai, Y . Kawami, N. Wakabayashi, Int. J. Hydrogen
+Energy 7 (1982) 397.
+[12] R. Adams, R. Shriner, J. Am. Chem. Soc. 45 (9) (1923) 2171.
+[13] R. Hutchings, K. M ¨uller, S. Stucki, J. Mater. Sci. 19 (1984) 3987.
+[14] Y . Murakami, H. Ohkawauchi, M. Ito, K. Yahikozawa, Y . Takasu, Elec-
+trochim. Acta 39 (1994) 2551.
+[15] Y . Murakami, S. Tsuchiya, K. Yahikozawa, Y . Takasu, Electrochim.
+Acta 39 (1994) 651.
+[16] M. Ito, Y . Murakami, H. Kaji, H. Ohawauchi, K. Yahikozawa, Y .
+Takasu, J. Electrochem. Soc. 141 (1994) 1243.
+[17] K. Kameyama, S. Shohji, S. Onoue, K. Nishimura, K. Yahikozawa, Y .
+Takasu, J. Electrochem. Soc. 140 (1993) 1034.
+[18] T. Lassali, J. Boodts, L. Bulhoes, J. Non-Cryst. Solids 273 (2000)
+129.
+[19] T. Boiadjieva, G. Cappelletti, S. Ardizzone, S. Rondinini, A. Vertova,
+Phys. Chem. Chem. Phys. 5 (2003) 1689.
+[20] H. B ¨onnemann, R. Richards, E. J. Inorg. Chem. (2001) 2455.
+[21] N. Toshima, T. Yonezawa, New J. Chem. (1998) 1179.
+[22] F. Bonet, V . Delmas, S. Grugeon, R. Herrera-Urbina, P. Silvert, K.
+Tekaia-Elhsissen, NanoStruct. Mater. 11 (1999) 1277.
+[23] L. Kurihara, G. Chow, P. Schoen, NanoStruct. Mater. 5 (1995) 607.
+[24] S. Trasatti, Electrochim. Acta 36 (1991) 225.
+[25] J. Boodts, S. Trasatti, Electrochim. Acta 137 (1990) 3784.
+[26] J. Moulder, W. Stickle, P. Sobol, K. Bomben, Handbook of X-ray Pho-
+toelectron Spectroscopy, Perkin-Elmer Corp, USA, 1992.
+[27] A. Miyazaki, K. Takeshita, K. Aika, Y . Nakano, Chem. Lett. (1998)
+361.
+[28] S. Ardizzone, S. Trasatti, Adv. Colloid Interface Sci. 64 (1996)
+173.
+[29] M. Rubel, R. Haasch, P. Mrozek, A. Wieckowski, C. De Pauli, S.
+Trasatti, Vacuum 45 (1994) 423.
+[30] S. Krimm, A. Tobolsky, J. Polym. Sci. 7 (1951) 57.
+[31] X. Chen, G. Chen, P. Yue, J. Phys. Chem. B 105 (2001) 4623.
+[32] E. Balko, P. Nguyen, J. Appl. Electrochem. 21 (1991) 678.
+[33] C. McDaniel, S. Schneider, J. Res. NBS 71 (1967) 119.
+[34] F. Reames, Mater. Res. Bull. 11 (1976) 1091.
+[35] W. Hume-Rothery, G. Raynor, The Structure of Metals and Alloys,
+Institute of Metals, London, 1954.
+[36] C. Mallika, A.E.S. Raj, K. Nagaraja, O. Sreedharan, Thermochim. Acta
+371 (2001) 95.
+[37] S. Trasatti, G. Lodi, S. Trasatti, Electrodes of Conductive Metallic
+Oxides, Elsevier Scientiﬁc Publishing Company, 1980, p. 301.
+[38] L.J. Atanasoska, R. Atanasoska, S. Trasatti, Vacuum 40 (1990) 91.

@@ -1,0 +1,791 @@
+
+--- page 1 ---
+Highly active and stable IrO 2 and IrO 2eTa2O5
+catalysts for oxygen evolution reaction
+Huibin Li a, Yinzhi Pan a, Lei Wu a, Rui He a, Zirong Qin a, Shasha Luo b,
+Lijun Yang b, Jianhuang Zeng a,b,*
+a School of Chemistry and Chemical Engineering, South China University of Technology; Guangdong Key Lab for Fuel
+Cell Technology, Guangzhou 510641, China
+b Sino-Science Hydrogen Co. Ltd., No. 25 Huanshi Road, Guangzhou 511458, China
+highlights
+/C15 Amorphous IrO 2 and IrO 2eTa2O5 were synthesized by modiﬁed Adams method.
+/C15 IrO2eTa2O5(7: 3) shows OER activity of 0.9 A mg /C01 and overpotential of 326 mV@10 mA cm /C02.
+/C15 IrO2eTa2O5(7: 3) also exhibits excellent stability.
+article info
+Article history:
+Received 24 January 2023
+Received in revised form
+4 March 2023
+Accepted 23 March 2023
+Available online 8 April 2023
+Keywords:
+Oxygen evolution reaction
+Iridium oxide
+IrO2eTa2O5
+Modiﬁed adams method
+abstract
+The oxygen evolution reaction (OER) performance of nanosized iridium oxide-nanosheet-like
+based electrocatalysts synthesized by a modiﬁed Adams method is reported in this work.
+Cysteamine hydrochloride was introduced during the synthesis of IrO 2 to induce the evo-
+lution of nanosheet-like morphology from spherical particles. The IrO2 crystallinity prepared
+by the modiﬁed Adams method was greatly affected by calcination temperature. When the
+temperature increases to 400 /C14C, the resulted iridium oxide transitions from pseudo-
+amorphous to crystal rutile type. Electrochemical evaluation results show that the IrO 2
+synthesized at 400 /C14C performs the best in terms of enhanced mass activity
+(1.104 A mg /C01@1.6 V) and lower overpotential (315 mV@10 mA cm /C02)a sc o m p a r e dw i t ht h e
+counterparts prepared at other temperatures. Ta2O5 with different molar ratios of Ir/Ta was
+incorporated to further improve the stability of iridium oxide and to reduce its usage as
+anode catalyst. Ultrathin IrO 2eTa2O5 nanosheets with optimized Ir/Ta ¼ 7: 3 M ratio
+outperform the commercial IrO 2 benchmark in terms of OER activity and stability. The
+overpotential of IrO2eTa2O5(7: 3) is at 326 mV@10 mA cm/C02,a n di t sm a s sa c t i v i t yi sa sh i g ha s
+0.9 A mg /C01@1.6 V. Chronopotentiometry and chronoamperometry tests verify its excellent
+durability.
+© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+* Corresponding author . School of Chemistry and Chemical Engineering, South China University of Technology; Guangdong Key Lab for
+Fuel Cell Technology, Guangzhou 510641, China.
+E-mail address: cejhzeng@scut.edu.cn (J. Zeng).
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 48 (2023) 26021 e26031
+https://doi.org/10.1016/j.ijhydene.2023.03.360
+0360-3199/© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+Introduction
+The demand for green and renewable energy alternatives has
+increased over the past decades due to the increasing public
+concerns on environmental pollution and the depletion of
+fossil fuels. As a clean and efﬁcient energy carrier and storage
+medium, hydrogen has drawn much attention from research
+institutions and industry, and is widely considered a promising
+alternative to fossil fuels in the future [1,2]. However, hydrogen
+does not exist in nature in large quantities. Currently, about
+96% of hydrogen in the market is produced by fossil fuel
+reforming, whereas only a marginal 1% e2% is obtained by
+water electrolysis. Motivated in part by the development in
+renewable energy, hydrogen production using electricity from
+renewable power sources, such as unused surplus wind and
+photovoltaic power, shows great promise [ 3].
+One of the most promising candidates for water splitting
+devices to produce high-purity hydrogen is proton exchange
+membrane water electrolyzer (PEMWE) [ 4]. Compared with
+conventional alkaline counterpart, PEMWE is relatively simple
+in system conﬁguration because the gas treatment device is
+small and does not need a special alkali tank. PEMWE also
+responds faster and has higher power density and efﬁciency
+[5].
+However, one of the main issues faced in the large-scale
+deployments of PEMWE is its high cost. This issue is mainly
+related to the high cost associated with the use of precious
+metal catalysts and proton conductive membranes. Electro-
+chemical water hydrolysis is generated through the oxygen
+evolution reaction (OER, 4OH/C0 ¼ 2H2O þ O2 þ 4e/C0) at the anode
+and the hydrogen evolution reaction (HER, 2H þ þ 2e/C0 ¼ H2)a t
+the cathode [ 6]. OER is sluggish particularly because it is
+thermodynamically and kinetically unfavorable for the
+removal of four electrons to form eOH. Therefore, many
+studies aim to improve the activity and durability of OER
+electrocatalysts under strong acidic conditions [ 7].
+Although many transition metal electrocatalysts have
+recently been reported to display good HER and OER activity in
+alkaline media, and reduce the cost of alkaline electrolytic
+water [ 8,9], they are unstable in strong acidic condition [ 10].
+RuO2, IrO 2, and their solid solutions are considered the best
+electrocatalysts for OER in acidic environment [ 11,12]. How-
+ever, they suffer from high cost and low abundance in the
+Earth, making the search of active, stable, and inexpensive
+OER catalysts a most important task [ 13]. Modiﬁed or doped
+RuO2 and IrO 2 have been intensively investigated because
+they may modulate the catalyst performance via electronic
+and/or geometrical effects while reducing the amount of
+precious metals used at the anode [ 14]. Thus, some highly
+corrosion-resistant transition metal oxides, including Ta 2O5
+[15e17], SnO 2 [18], TiO 2 [19], Co 3O4 [20,21], Mn 2O3 [22], and
+Nb2O5 [23], were explored as additions to anode noble metals.
+Transition metal doping can improve the conductivity and
+change the morphology of the material, which is a conﬁrmed
+strategy to improve the catalyst [ 24,25].
+Although RuO2 is the most active catalyst for OER, it can be
+easily converted to RuO 4 at high potential. Therefore, it is not
+the best candidate for OER in acidic media [ 26,27]. Some other
+trinational metal oxides, such as Ta 2O5 or Nb 2O5, are often
+added either as dopants or cocatalysts to further improve the
+stability of iridium oxide while maintaining reasonable ac-
+tivity. Ta 2O5 itself is not OER active and helps to better
+disperse the catalytically active IrO 2, which increases the
+active center of the OER and improves the resistance to
+erosion [17].
+Many methods, including Adams fusion synthesis [ 28e32],
+modiﬁed polyol method [ 33,34], sol-gel [ 35,36], hydrothermal
+method [37], ion sputtering [38], metal organic chemical vapor
+deposition [ 39], and sulﬁte complex path [ 40], have been re-
+ported to be effective in iridium oxide preparation. These
+different synthetic routes aimed to obtain iridium oxides with
+maximized speciﬁc activity together with appropriate nano-
+structures. Some of these methods involved the use of so-
+phisticated equipment and complicated process, making
+them economically unsuitable for production scale-up [ 41].
+Adams method is acknowledged to be relatively simple and is
+often employed by researchers and industry users. As
+described by Adams and Shriner, this method requires the
+fusion of metal chloride precursors with NaNO 3 in air at high
+temperatures. Chemical reactions that may occur during the
+synthesis of IrO 2 by the Adams method are as follows [ 42]:
+2IrCl3 þ 6NaNO3/6NaCl þ 2Ir(NO3)3 þ 2HNO3, (1)
+2Ir(NO3)3 / 2IrO2 þ 6NO2 þ O2. (2)
+This method was applied previously in the synthesis of
+various nanostructured materials other than IrO 2. During the
+nanostructure formation, the surface/interfacial energy be-
+tween the targeting active components and the molten NaNO3
+interact and generate speciﬁc morphologies at different stages
+with the increase in temperature. Therefore, the morphology
+and properties of the resulted iridium oxides are greatly
+inﬂuenced by the speciﬁc preparation conditions, the type of
+inorganic salt, and the composition of the precursors [ 43]. The
+calcination temperature has a remarkable effect on the
+physical properties of IrO 2 catalysts, such as crystal structure,
+crystallinity, and morphology [ 44].
+In this study, IrO 2 and IrO 2eTa2O5 nanosheets were suc-
+cessfully synthesized by calcination at high temperature in air
+via a modiﬁed Adams method. The novelty of this study is the
+introduction of cysteamine hydrochloride during the synthesis
+of IrO 2 to induce the evolution of nanosheet-like morphology
+from spherical particles as well as the optimized addition of
+Ta2O5 to further improve the stability of iridium oxide while
+maintaining acceptable activity. The catalytic activity of the
+synthesized catalysts was evaluated in 0.5 M H2SO4 solution by
+electrochemical measurements, including cyclic voltammetry
+(CV), chronoamperometry (CA), and chronopotentiometry (CP).
+High OER performance and enhanced stability were obtained
+for the optimized IrO2eTa2O5 catalyst owing to the addition of
+highly corrosion-resistant Ta element and its better dispersion
+as anode catalysts.
+Experimental
+All chemicals, including iridium chloride hydrate (IrCl 3$3H2O)
+from Sigma-Aldrich, tantalum pentachloride (TaCl 5), sodium
+international journal of hydrogen energy 48 (2023) 26021 e2603126022
+
+--- page 3 ---
+nitrate (NaNO 3), cysteamine hydrochloride (cysteamine-HCl),
+sulfuric acid (H 2SO4, 95%) and isopropyl alcohol (IPA, 99%)
+from Macklin, and Naﬁon (5 wt%) from Dupont, were sourced
+from the manufacturers without further puriﬁcation. Com-
+mercial IrO2 from Duralyst (hereafter named as DT- IrO 2) was
+used as a benchmark. Deionized (DI) water with a resistivity
+greater than 18.0 MU cm/C01 was prepared by using an ultrapure
+puriﬁcation system.
+Synthesis of IrO 2 and IrO 2eTa2O5 nanosheets
+IrO2 nanosheets were prepared by using the Adams fusion
+method [ 32], as illustrated in Fig. S1 . IrCl 3$3H2O (100 mg),
+NaNO3 (2 g), and cysteamine-HCl (50 mg) were dissolved in
+5 mL DI water. The solution was stirred at 80 /C14C for 1 h, cooled
+down to room temperature, followed by an immediate in-situ
+freeze-drying. The freeze-drying was to prevent the pre-
+cursors from aggregation, which can lead to possible sintered
+particle size of the resulted catalysts. The freeze-dried powder
+was ﬁnely ground and ball-milled. A tubular furnace was used
+to heat treat the powder in an alumina crucible. The tem-
+perature ramp was 5 /C14Cm i n /C01 to the target and held for
+30 min, and then cooled down in the furnace to room tem-
+perature. Different target temperatures, 350 /C14C, 400 /C14C, 450 /C14C,
+500 /C14C, 550 /C14C, and 600 /C14C were applied. The calcined samples
+were thoroughly washed with copious DI water and ﬁltrated,
+and hereafter named as IrO 2-T (T denotes the targeted
+temperature).
+The synthesis of IrO2eTa2O5 nanosheets followed a similar
+method to that of IrO 2 nanosheets rather than adding
+different amounts of TaCl 5 as precursors. Different molar ra-
+tios of Ir: Ta ¼ x: y (x: y ¼ 9: 1, 8: 2, 7: 3, 6: 4, 5: 5) were designed
+for evaluation, hereafter named as IrO 2eTa2O5(x: y).
+Characterization of materials
+The ultraviolet evisible (UV evis) absorption spectrum was
+obtained by using a Shimadzu UV3600. Thermogravimetric
+(TG) analysis was performed by using a NETZSCH STA 449 F5
+from 0 /C14C to 800 /C14C. Transmission electron microscopy (TEM)
+images, high-resolution TEM, and mapping were obtained by
+using a JEOL JEM2100Plus at an accelerating voltage of 200 kV.
+Scanning electron microscopy (SEM) was observed by using a
+HITACHI Regulus 8100. X-ray diffraction (XRD) patterns were
+obtained by using a Bruker D8 ADVANCE diffractometer with
+Cu Ka X-ray source ( l ¼ 1.540598 /C23A) and 2 q from 10/C14 to 90/C14.X -
+ray photoelectron spectroscopy (XPS) was performed by using
+a Thermo Fisher Escalable 250Xi spectrometer, calibrated with
+C 1s signal at 284.8 eV as a reference. The metal content of the
+catalyst was determined by using an Agilent inductively
+coupled plasma emission spectrometer (ICP OES 730).
+Electrochemical evaluations
+Electrochemical measurements were performed by using a
+typical three-electrode setup via a potentiostat (Autolab
+PGSTNT302 N). A glassy carbon rotating disk electrode (5 mm
+diameter, Pine Research Instrumentation, AFE5T050GC),
+graphite carbon rod, and Ag/AgCl saturated with KCl (RE-5B,
+BASi) were used as the working electrode (WE), counter
+electrode (CE), and reference electrode (RE), respectively [ 45].
+The catalyst ink was prepared by dispersing 5 mg catalyst in
+the solution consisting 4 mL isopropanol, 1 mL DI water, and
+25 mL 5 wt% Naﬁon solution. The working electrode was pre-
+pared by pipetting the catalyst ink to a loading of 30 mg IrO 2
+cm/C02 on the WE after homogenization.
+Evaluations were performed in O 2-saturated 0.5 M H 2SO4
+solution at room temperature. The potential was calibrated
+with a reversible hydrogen electrode (RHE) for each and every
+measurement. The rotating rate of the disk electrode during
+experiments was set to 1600 r.p.m, which effectively acceler-
+ated the diffusion of O 2 bubbles precipitated on the electrode
+surface [ 46]. All the potentials were reported to RHE in this
+work unless speciﬁed otherwise.
+The electrochemical active area (ECSA) was calculated by
+using CV after measuring the double-layer capacitance ( Cdl)
+and speciﬁc capacitance ( Cs) using the equation ECSA ¼ Cdl/Cs
+[47]. The catalysts were activated by performing 10 cycles in
+the range 0.05 e1.5 V at a scan rate of 100 mV s /C01. Cs was
+assumed to be an atomically smooth GC surface, with a value
+of 0.06 mF cm/C02 in 0.5 M H2SO4. Cdl was obtained by using CV in
+the non-faradaic current region at 0.87e0.97 V at a scan rate of
+20, 25, 30, 35, and 40 mV s /C01. Linear sweep voltammetry (LSV)
+was taken from 1.2 V to 1.8 V at a scan rate of 5 mV s /C01. The
+current density at 1.6 V was used to compare the OER mass
+activity (MA) of the catalyst. CP at 10 mA cm /C02 for 2 h was
+performed to evaluate the durability of the catalysts. CA at
+1.5 V for 10 h was performed to further evaluate the durability
+of some catalysts [ 32,48].
+Results and discussion
+Effects of the calcination temperature
+Some small organic molecules with N-containing groups,
+such as cysteamine, glycine and ammonia, are often added
+during the synthesis in the traditional Adams method. They
+most probably assisted in crystallographic orientation by
+chelating with Ir as structure-directing agents. These chem-
+icals themselves ﬁnally were calcined into volatile COx and
+NOx gases [29]. In this work, the addition of cysteamine-HCl in
+the IrCl3 solution turned the color from a clear dark brown to
+opaque yellow suspension, indicating the immediate forma-
+tion of Ir-cysteamine complex. Fig. S2 compares the UV evis
+absorption spectrum of IrCl 3, cysteamine-HCl blank, and Ir-
+cysteamine complex. The absorption peak of Ir precursor at
+250 nm diminished upon chelating with cysteamine-HCl,
+which mediates the reaction pathway for the synthesis of Ir
+nanoparticles.
+In order to ﬁnd out the right calcination temperature range
+for the complete decomposition of NaNO3 in the composite,
+TG and derivative TG analyses were performed on the freeze-
+dried NaNO 3-containing precursor powders under air from
+room temperature to 800 /C14C at a ramp of 5 /C14Cm i n/C01, as shown
+in Fig. S3. Mass loss at temperature less than 200 /C14C was due to
+loss of the physically adsorbed water and cysteamine-HCl
+(3.5 wt%). The fastest weight loss occurred from 250 /C14Ct o
+420 /C14C with two main stages, one was at 320 /C14C (37.2 wt%) and
+another one occurred at 400 /C14C (27.0 wt%), which was mainly
+international journal of hydrogen energy 48 (2023) 26021 e26031 26023
+
+--- page 4 ---
+ascribed to the decomposition of molten NaNO 3. The residual
+weight, most probably IrO 2 products, remained to be virtually
+unchanged at temperatures greater than 450 /C14C.
+The XRD patterns of the IrO 2 obtained at different temper-
+atures are shown in Fig. 1(a). The calcination temperature was
+changed from 350 /C14Ct o6 0 0 /C14C, with an interval of 50 /C14C. More
+pronounced and resolved diffraction peaks evolved with an
+increase in calcination temperature from 350 /C14Ct o6 0 0 /C14C.
+Three diffraction peaks at Brag angles of 28.0 /C14,3 4 . 7/C14, and 54.1/C14
+corresponded to the (110), (101), and (211) facets of IrO 2 (PDF-
+No.150870), respectively. The relative crystallinity of IrO 2 was
+calculated by using the equation AsAg /C2 100%, where As is the
+integrated area of the strongest diffraction peak (110,
+2q z 28.1/C14), and Ag is the integrated area of the (110) diffraction
+peak for a standard holocrystalline benchmark IrO 2.T h e
+crystallinity of IrO2-400 was only 12.1%, which was reﬂected by
+its weak diffraction peaks at the (110) and (101) facets, which is
+a typical amorphous characteristic [ 49]. When the calcination
+temperature increased to 450 /C14C, the (101) peak, which is a
+rutile phase, evolved, and the crystallinity increased to 17.9%.
+When the heating temperature is higher than 600 /C14C, the
+crystal facets of iridium oxide gradually evolved. The crystal-
+linity of IrO 2-500 and IrO 2-600 increased to 67.4% and 80.6%,
+respectively. The diffraction peaks at Brag angles of 66.0/C14,6 9 . 3/C14,
+and 73.2 /C14 corresponded to the (310), (301) and (302) facets of
+IrO2, respectively. The sharp and intense peaks at the (110),
+(101), and (220) facets are typical with rutile structure [ 50].
+The average particle size of IrO 2 was calculated by using
+Scherrer equation with (110) reﬂection at 2 q ¼ 28.1/C14 [28]. For
+IrO2 nanoparticles calcined at 350 /C14C, 400 /C14C, 450 /C14C, 500 /C14C,
+550 /C14C, and 600 /C14C, the average size was 4.3, 4.5, 5.1, 5.4, 5.6,
+and 6.2 nm, respectively, which increased with temperature.
+When the temperature is lower than 400 /C14C, the particle size
+does not change excessively with the calcination temperature.
+The average grain size increases proportionately when the
+temperature rises to higher than 450 /C14C. The temperature at
+450 /C14C might be the threshold for crystal formation. Highly
+OER active IrO 2 might be originated from the electronic
+structure of the amorphous Ir III/IV hydroxyl oxides other
+than crystalline IrO 2. The superior intrinsic activity of these
+materials is related to their ability to accommodate nucleo-
+philic reactive oxygen species [ 51].
+Fig. 1 (b) presents the XPS wide scan. The 4f peak was
+deconvoluted at 3 eV peak separation and Ir 4f 7/2/4f5/2 ¼ 4: 3
+peak area ratio, as shown in Fig. 1(c). The binding energy of Ir
+4f7/2 in IrO2-400, attributed to Ir 4þ, is located at 61.7 eV, which
+is extremely close to that of Ir 4f 7/2 in single-crystal IrO 2 re-
+ported in the literature [ 15]. In Fig. 1 (d), the H eOeH binding
+energy from the deconvolution of O 1s spectrum is at 533.9 eV,
+and the metal-O binding energy is situated at 531.4 eV, indi-
+cating that the catalyst consists of two forms of oxygen with
+an area ratio of 1: 2 [ 52].
+The TEM image of DT-IrO 2 is shown in Fig. S4 . Obvious
+aggregation can be observed, and the particle sizes are widely
+distributed from 10 nm to 16 nm. From the TEM images in
+Fig. 2 (a1ed1), the nanosheets are generated from the edge of
+IrO2-350 and grew inward. When the temperature increases to
+400 /C14C, 2D uniformly dispersed nanosheets are formed. The
+nanosheets start to shrink and agglomerate at 450 /C14C, and they
+shrink into more stable 1D nanoneedles at 500 /C14C. The SEM
+images of IrO 2 prepared at different calcination temperatures
+are displayed in Fig. 2 (a2ed2, a3 ed3). The size of the IrO 2
+increased with an increase in temperature, which agreed well
+with the XRD pattern analysis.
+The LSV curves of IrO 2 synthesized at different tempera-
+tures together with DT-IrO 2 are shown in Fig. 3 (a). The over-
+potential at a current density of 10 mA cm /C02 and the MA at
+1.6 V for the catalysts are plotted in Fig. 3 (b) for a better
+comparison. The MA of IrO 2 peaked at 400 /C14C and then
+decreased with the further increase in the calcination tem-
+perature. The highest MA was found to be IrO 2-400. Its MA at
+1.6 V was as high as 1.104 A mg /C01 IrO2, whereas the MA of DT-
+IrO2 was only 0.373 A mg /C01IrO2. The overpotential ( h)a ta
+current density of 10 mA cm /C02 was 315 and 365 mV for IrO 2-
+400 and DT-IrO 2, respectively. Compared with the spherical
+DT-IrO2, 2-dimensional nanosheet displays better conductiv-
+ity and generates interfacial electronic effects through
+exposed surfaces, leading to higher material utilization [53]. In
+addition, in acidic conditions, the material surface with low
+crystallinity would produce partial hydroxylation, which ac-
+celerates the formation of O eO bond and improves the OER
+reaction rate [ 54]. The activity of IrO 2-400 was registered to be
+one of the most efﬁcient OER as compared to those of state-of-
+the-art Ir-based catalysts listed in Table S1.
+As discussed in the XRD pattern analysis, the IrO 2 crystal-
+linity increased with temperature, and the catalyst transi-
+tioned from amorphous to rutile, resulting in better electronic
+conductivity. The increased temperature was accompanied by
+the removal of hydrophilic group in the catalysts [ 55]. The
+catalyst particle grew expectedly with temperature, conse-
+quently less active center for OER. Double-layer capacitance
+(Cdl) was measured to evaluate the active center of the cata-
+lysts because it is directly proportional to ECSA. The CV curves
+with different scan rates for the catalysts prepared at different
+temperatures and DT-IrO 2 are shown in Figs. S7(a ee). The
+overpotential ( h), MA, and ECSA estimated from double-layer
+capacitance and speciﬁc activity are tabulated in Table S2 .
+The speciﬁc activity of IrO 2-400 is the highest (8.208 mA cm /C02)
+among all the catalysts tested, which is 19 times that of DT-
+IrO2. Although IrO 2 displays high OER activity, it still suffers
+from poor electrochemical stability. To improve the catalytic
+performance of RuO2 with high OER activity but poor stability,
+Puthiyapura et al. adopted the Adams method to prepare
+more active and stable Ru 0$8Nb0$2O2 as the anode catalyst [ 23].
+When compared with IrO 2, IrO 2eTa2O5, amorphous-
+structured Ti ﬁber-loaded IrO 2eTa2O5 exhibits larger ECSA
+and high stability in acidic media [ 16].
+Ta2O5 addition to iridium oxides
+The XRD patterns of IrO 2eTa2O5 nanosheets with different Ir/
+Ta molar ratios are shown in Fig. 4(a). Compared with the XRD
+pattern of IrO 2-400, the peak intensity for all IrO 2eTa2O5
+decreased regardless of the Ir/Ta molar ratios. The diffraction
+peaks are broadened with an increase in Ta content. The
+broadened and decreased peak intensity inferred that the Ta-
+doped iridium oxide is low in crystallinity and the catalyst size
+is calculated to be 4.1 nm. The diffraction peaks at Brag angles
+of 24.6 /C14 and 34.7 /C14 corresponded to the (113) facets of Ta2O5
+international journal of hydrogen energy 48 (2023) 26021 e2603126024
+
+--- page 5 ---
+and (101) facets of IrO2, respectively. Considering that a trade-
+off between activity and stability must be maintained, the
+optimum Ir/Ta molar ratio is identiﬁed by electrochemical
+evaluation of the doped catalysts. IrO 2eTa2O5(7: 3) displayed
+high activity and stability. Therefore, this catalyst was used
+for extensive material and electrochemical evaluations. The
+crystallinity of IrO 2eTa2O5(7: 3) is calculated to be 10.6% and
+the grain size is 3.9 nm, which is slightly smaller than that of
+pure IrO 2, indicating that a small amount of Ta doping can
+regulate IrO2 crystallinity and prevent the growth of particles.
+XPS spectral deconvolution of IrO 2eTa2O5(7: 3) was per-
+formed to evaluate the effect of synergic interaction between
+iridium and tantalum on its chemical state, as shown inFig. 4(b)
+Ir 4f, 4(c) Ta 4f, and 4(d) O1s. Ir 4f7/2 in IrO2eTa2O5(7: 3) is located
+at 61.9 eV, which is positively shifted than that of pure IrO 2
+(61.7 eV), and Ta 4f7/2 core level in IrO2eTa2O5(7: 3) is situated at
+26.3 eV, which is 0.2 eV lower than that of Ta 2O5 (26.50 eV).
+Electronic and structural interaction between Ir and Ta is
+possibly the reason for the binding energy shift and can
+potentially affect the conductivity and OER activity of the
+catalyst.
+The TEM image of the IrO 2eTa2O5(7: 3) is shown in Fig. 5(a),
+and the particle size is around 4.2 nm, which agrees well with
+the XRD analysis. The HR-TEM image in Fig. 5(b) displays clear
+lattice fringes with lattice spacing of 0.32 nm, corresponding
+to the (110) crystal plane of IrO 2. The selected area electron
+diffraction diagram is displayed in Fig. 5(c). The identiﬁed ﬁve
+concentric rings correspond to the (110), (101), (200), (211), and
+(220) crystalline planes in the IrO 2eTa2O5(7: 3). In accordance
+with the SEM images in Fig. 5 (d and e), IrO 2eTa2O5(7: 3) dis-
+plays nanolamellar structure composed of submicron-sized
+particles. Ir, Ta, and O are uniformly distributed on the sur-
+face of IrO 2eTa2O5(7: 3) nanosheets, as shown in the element
+mappings in Fig. 5(f1e4).
+Fig. 1 e (a) XRD patterns of IrO 2 prepared by Adams fusion method at different temperatures, rutile IrO 2 crystal
+(PDF#15e0870) is displayed as a reference (b) X-ray photoelectron full spectrum for the IrO 2-400, deconvolution of (c) Ir 4f,
+and (d) O 1s spectrum.
+international journal of hydrogen energy 48 (2023) 26021 e26031 26025
+
+--- page 6 ---
+Fig. 2 e TEM images (a1-d1), SEM images (a2-d2), and HR-SEM images (a3-d3) of IrO 2 lamella prepared under different
+calcination temperatures (a1-a3) 350 /C14C, (b1-b3) 400 /C14C, (c1-c3) 450 /C14C, and (d1-d3) 500 /C14C.
+Fig. 3 e OER performance of IrO 2-350, IrO 2-400, IrO 2-450, IrO 2-500, and DT-IrO 2 (a) LSV curves recorded with a scan rate of
+10 mV s ¡1, (b) Mass activity estimated at 1.6 V and overpotential at 10 mA cm ¡2. Test conditions: 30 mgIrO₂ cm¡2,O 2-
+saturated 0.5 M H 2SO4, 1600 r.p.m.
+international journal of hydrogen energy 48 (2023) 26021 e2603126026
+
+--- page 7 ---
+The LSV curves of IrO 2eTa2O5 with different Ir/Ta molar
+ratios and DT-IrO 2 are shown in Fig. 6(a). The overpotential at
+a current density of 10 mA cm /C02 and the MA at 1.6 V for the
+catalysts are plotted in Fig. 6 (b) for a better comparison. The
+MA decreases from 1.104 A mg /C01IrO2 to 0.776 A mg /C01IrO2, and
+the overpotential increases from 315 mV to 331 mV with up to
+50% Ta addition. The MA of the catalyst decreased propor-
+tionally with the increase in Ta addition. When the Ta content
+was less than 30%, the MA remained higher than
+0.9 A mg /C01IrO2, and the overpotential was less than 326 mV.
+This ﬁnding indicates that a reasonably high OER activity can
+be maintained with the addition of 30% Ta. The CV curves
+with different scan rates for DT-IrO 2 and IrO 2eTa2O5(x: y) are
+shown in Figs. S7(e ej), and the detailed results are given in
+Table S3. High speciﬁc activity was found for IrO 2eTa2O5(7: 3)
+and IrO 2eTa2O5(5: 5), indicating that IrO 2 modiﬁed with
+appropriate Ta2O5 may improve the distribution of active sites
+on the catalyst surface. Considering that MA is one of the most
+important index for a good OER catalyst, the IrO 2eTa2O5(7: 3)
+synthesized in this work is the optimized catalyst.
+Electrochemical durability evaluation
+The stability of IrO 2-400, DT-IrO 2, and IrO 2eTa2O5(7: 3) was
+tested by CP at constant current density of 10 mA cm /C02 for 2 h,
+as shown in Fig. 7(a). A steep rise in voltage was observed for
+all the three catalysts at the beginning. IrO 2eTa2O5(7: 3) ex-
+hibits the best electrocatalytic stability at the end of the test.
+The CP test results for the other IrO 2eTa2O5(x: y) are listed in
+Table S4 . The LSV curves before and after the stability in
+Fig. 7 (b) are closer to each other, indicating similar degrada-
+tion. The Tafel slope in Fig. 7 (c) for the IrO 2eTa2O5(7: 3), DT-
+Fig. 4 e (a) XRD patterns of IrO 2eTa2O5 and IrO 2-400, rutile IrO 2 crystal (PDF#15 e0870) and Ta 2O5 (PDF#33e1391) are
+displayed as references. X-ray photoelectron spectrum of the IrO 2eTa2O5(7: 3), deconvolution of (b) Ir 4f, (c) Ta 4f, and (d) O 1s
+spectrum.
+international journal of hydrogen energy 48 (2023) 26021 e26031 26027
+
+--- page 8 ---
+IrO2, and IrO 2-400 is 60, 76, and 53 mV dec /C01 before the sta-
+bility test, respectively. Smaller Tafel slope often indicates
+faster reaction kinetics. Therefore, IrO 2eTa2O5(7: 3) with the
+lowest Tafel slope before and after CP conﬁrmed its best ac-
+tivity and stability [ 56].
+CA was further used to evaluate the OER stability. The
+catalyst was biased at 1.5 V for 10 h, and the current was
+recorded with time, as shown in Fig. S5. The CA test results of
+IrO2eTa2O5(x: y) are listed in Table S4. The MA degradation of
+IrO2eTa2O5(3: 7) was 10% and 17% after the CA and CP
+Fig. 5 e (a) TEM image, (b) HR-TEM image, (c) SAED images with corresponding FFT plot (inset), (d) SEM image, (e) HR-SEM
+image of IrO 2eTa2O5(7: 3). EDS compositional mapping of IrO 2eTa2O5(7: 3) for individual Ir (f1), Ta (f2), O (f3), and IrO 2eTa2O5
+(f4).
+Fig. 6 e (a) LSV curves recorded with a scan rate of 10 mV s ¡1, (b) IrO 2eTa2O5(x: y) mass activity estimated at 1.6 V and
+overpotential at 10 mA cm ¡2
+international journal of hydrogen energy 48 (2023) 26021 e2603126028
+
+--- page 9 ---
+evaluation, respectively, and that of IrO 2-400 decreased by
+28% and 52%, respectively. In comparison, the benchmarked
+DT-IrO2 catalyst decayed by 62% and 76% after CA and CP,
+respectively. Therefore, the consistency evaluation results
+conﬁrmed the best stability for IrO2eTa2O5(3: 7) relative to that
+of pure IrO 2-400 and DT-IrO 2.
+The TEM images after the CP stability test are shown in
+Fig. S6 . Obvious particle agglomeration was observed for DT-
+IrO2 after the stability test ( Fig. S6a). Although some degree of
+the nanosheet structure was destroyed in Fig. S6(b) for IrO 2-
+eTa2O5(7: 3), it still maintained relatively complete
+morphology as compared to IrO 2-400 in Fig. S6(c) . IrO 2eTa2-
+O5(7: 3) resisted severe shrinkage stacking, which can be the
+reason for its high electrocatalytic durability.
+Conclusion
+In this study, pseudo-amorphous iridium oxide nanosheet-
+like morphology iridium oxides were prepared by using a
+modiﬁed Adams method with cysteamine hydrochloride as
+structuring-directing agent to achieve lowered noble metal
+iridium usage while maintaining satisfactory activity for ox-
+ygen reduction reaction. The calcination temperature varied
+from 350 /C14C to 650 /C14C to investigate its effect on the crystal-
+linity and catalytic activity. The pseduous-amorphous IrO 2
+synthesized by calcination at 400 /C14C for 30 min displayed high
+activity and stable OER performance. Ta 2O5 with optimized
+content was added to the iridium oxide for reducing noble
+Fig. 7 e (a) Chronopotentiometry curves of IrO 2-400, IrO 2eTa2O5(7: 3) and DT-IrO 2 measured at 10 mA cm ¡2 for 2 h, (b) LSV
+curves with a scan rate of 10 mV s ¡1, the insert is zoomed-in illustration for a better comparison, (c) Tafel plot, (d) Change in
+overpotentials after the durability test, x-axis represents initial overpotential and y-axis represents overpotential after the
+durability test. The region surrounded by blue dashed lines indicates a target area proposed by Jaramillo and co-workers
+[57].
+international journal of hydrogen energy 48 (2023) 26021 e26031 26029
+
+--- page 10 ---
+metal loading and further enhancing the stability. IrO 2eTa2-
+O5(7: 3) was found to show the best performance. Its over-
+potential was as low as 326 mV, which was 39 mV lower than
+the commercial benchmark, and its MA and speciﬁc activity
+were 2.4 and 24 times higher than that of the benchmark.
+IrO2eTa2O5(7: 3) demonstrated excellent stability, and its MA
+loss and overpotential increase were 17% and 5 mV after 2 h at
+10 mA cm /C02, respectively.
+Declaration of competing interest
+The authors declare that they have no known competing
+ﬁnancial interests or personal relationships that could have
+appeared to inﬂuence the work reported in this paper.
+Acknowledgements
+This work was funded by Key Science and Technology Project
+of Guangzhou (Project number: 202206050003).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.ijhydene.2023.03.360.
+references
+[1] Barreto AML, Riahia K. The hydrogen economy in the 21st
+century a sustainable development scenario. Int J Hydrogen
+Energy 2003;28:267 e84.
+[2] Li Y, Sun Y, Qin Y, Zhang W, Wang L, Luo M, Yang H, Guo S.
+Recent advances on water-splitting electrocatalysis
+mediated by noble-metal-based nanostructured materials.
+Adv Energy Mater 2020;10:1903120 .
+[3] Ursua A, Gandia LM, Sanchis P. Hydrogen production from
+water electrolysis: current status and future trends. Proc IEEE
+2012;100:410e26.
+[4] Carmo M, Fritz DL, Mergel J, Stolten D. A comprehensive
+review on PEM water electrolysis. J Hydrogen Energy
+2013;38:4901e34.
+[5] Oh HS, Nong HN, Reier T, Gliech M, Strasser P. Oxide-
+supported Ir nanodendrites with high activity and durability
+for the oxygen evolution reaction in acid PEM water
+electrolyzers. Chem Sci 2015;6:3321 e8.
+[6] You B, Sun Y. Innovative strategies for electrocatalytic water
+splitting. Acc Chem Res 2018;51:1571 e80.
+[7] Danilovic N, Subbaraman R, Chang KC, Chang SH, Kang YJ,
+Snyder J, Paulikas AP, Strmcnik D, Kim YT, Myers D,
+Stamenkovic VR, Markovic NM. Activity-stability trends for
+the oxygen evolution reaction on monometallic oxides in
+acidic environments. J Phys Chem Lett 2014;5:2474 e8.
+[8] Jiang E, Li J, Li X, Ali A, Wang G, Ma S, Kang Shen P, Zhu J.
+MoP-Mo2C quantum dot heterostructures uniformly hosted
+on a heteroatom-doped 3D porous carbon sheet network as
+an efﬁcient bifunctional electrocatalyst for overall water
+splitting. Chem Eng J 2022;431:133719 .
+[9] Zhu J, Jiang E, Wang X, Pan Z, Xu X, Ma S, Kang Shen P, Pan L,
+Eguchi M, Nanjundan AK, Shapter J, Yamauchi Y. Gram-Scale
+production of Cu 3P-Cu2O Janus nanoparticles into nitrogen
+and phosphorous doped porous carbon framework as
+bifunctional electrocatalysts for overall water splitting.
+Chem Eng J 2022;427:130946 .
+[10] Pan Q, Wang L. Recent perspectives on the structure and
+oxygen evolution activity for non-noble metal-based
+catalysts. J Power Sources 2021;485:229335 .
+[11] Tahir M, Pan L, Idrees F, Zhang X, Wang L, Zou J-J, Wang ZL.
+Electrocatalytic oxygen evolution reaction for energy
+conversion and storage: a comprehensive review. Nano
+Energy 2017;37:136 e57.
+[12] Reier T, Nong HN, Teschner D, Schl €ogl R, Strasser P.
+Electrocatalytic oxygen evolution reaction in acidic
+environments e reaction mechanisms and catalysts. Adv
+Energy Mater 2017;7:1601275 .
+[13] Polonsky´ J, Mazu´ r P, Paidar M, Christensen E, Bouzek K.
+Performance of a PEM water electrolyser using a TaC-
+supported iridium oxide electrocatalyst. Int J Hydrogen
+Energy 2014;39:3072 e8.
+[14] Pittkowski R, Krtil P, Rossmeisl J. Rationality in the new
+oxygen evolution catalyst development. Curr Opin
+Electrochem 2018;12:218 e24.
+[15] Mehdipour M, Tabaian SH, Firoozi S. Effect of IrO 2
+crystallinity on electrocatalytic behavior of IrO 2eTa2O5/
+MWCNT composite as anodes in chlor-alkali membrane cell.
+Ceram Int 2019;45:19971 e80.
+[16] Amano F, Furusho Y, Yamazoe S, Yamamoto M.
+Structureestability relationship of amorphous IrO 2eTa2O5
+electrocatalysts on Ti felt for oxygen evolution in sulfuric
+acid. J Phys Chem C 2022;126:1817 e27.
+[17] Xu W, Haarberg GM, Sunde S, Seland F, Ratvik AP,
+Zimmerman E, Shimamune T, Gustavsson J, /C23Akre T.
+Calcination temperature dependent catalytic activity and
+stability of IrO 2eTa2O5 anodes for oxygen evolution reaction
+in aqueous sulfate electrolytes. J Electrochem Soc
+2017;164:F895e900.
+[18] Li G, Yu H, Wang X, Sun S, Li Y, Shao Z, Yi B. Highly effective
+IrxSn1-xO2 electrocatalysts for oxygen evolution reaction in
+the solid polymer electrolyte water electrolyser. Phys Chem
+Chem Phys 2013;15:2858 e66.
+[19] Oakton E, Lebedev D, Povia M, Abbott DF, Fabbri E, Fedorov A,
+Nachtegaal M, Cop /C19eret C, Schmidt TJ. IrO 2-TiO2:a
+high-surface-area, active, and stable electrocatalyst for the
+oxygen evolution reaction. ACS Catal 2017;7:2346 e52.
+[20] G. Huang, M. Hu, X. Xu, A.A. Alothman, M.S.S. Mushab, S. Ma,
+P.K. Shen, J. Zhu, Y. Yamauchi, Optimizing heterointerface of
+Co2PeCoxOy nanoparticles within a porous carbon network
+for deciphering superior water splitting, small structures, n/a
+2200235.
+[21] Pi Y, Shao Q, Wang P, Guo J, Huang X. General Formation of
+monodisperse IrM (M ¼ Ni, Co, Fe) bimetallic nanoclusters as
+bifunctional electrocatalysts for acidic overall water
+splitting. Adv Funct Mater 2017;27:1700886 .
+[22] Wang X, Huang G, Pan Z, Kang S, Ma S, Shen PK, Zhu J.
+One-pot synthesis of Mn 2P-Mn2O3 heterogeneous
+nanoparticles in a P, N -doped three-dimensional porous
+carbon framework as a highly efﬁcient bifunctional
+electrocatalyst for overall water splitting. Chem Eng J
+2022;428:131190.
+[23] Puthiyapura VK, Pasupathi Sivakumar, Basu S, Wu X, Su H,
+Varagunapandiyan N, Pollet B, Scott K. Ru xNb1/C0xO2 catalyst
+for the oxygen evolution reaction in proton exchange
+membrane water electrolysers. Int J Hydrogen Energy
+2013;38:8605e16.
+[24] Pfeifer V, Jones TE, Velasco V /C19elez JJ, Massu /C19e C, Arrigo R,
+Teschner D, Girgsdies F, Scherzer M, Greiner MT, Allan J,
+Hashagen M, Weinberg G, Piccinin S, H €avecker M, Knop-
+Gericke A, Schl €ogl R. The electronic structure of iridium and
+its oxides. Surf Interface Anal 2016;48:261 e73.
+international journal of hydrogen energy 48 (2023) 26021 e2603126030
+
+--- page 11 ---
+[25] Meng G, Sun W, Mon AA, Wu X, Xia L, Han A, Wang Y,
+Zhuang Z, Liu J, Wang D, Li Y. Strain regulation to optimize
+the acidic water oxidation performance of atomic-layer IrO x.
+Adv Mater 2019;31:1903616 .
+[26] Over H. Fundamental studies of planar single-crystalline
+oxide model electrodes (RuO 2, IrO2) for acidic water splitting.
+ACS Catal 2021;11:8848 e71.
+[27] Cherevko S, Geiger S, Kasian O, Kulyk N, Grote J-P, Savan A,
+Shrestha BR, Merzlikin S, Breitbach B, Ludwig A,
+Mayrhofer KJJ. Oxygen and hydrogen evolution reactions on
+Ru, RuO 2 , Ir, and IrO 2 thin ﬁlm electrodes in acidic and
+alkaline electrolytes: a comparative study on activity and
+stability. Catal Today 2016;262:170 e80.
+[28] Felix C, Bladergroen B, Linkov V, Pollet B, Pasupathi S. Ex-situ
+electrochemical characterization of IrO 2 synthesized by a
+modiﬁed Adams fusion method for the oxygen evolution
+reaction. Catalyst 2019;9 .
+[29] Baik C, Lee SW, Pak C. Glycine-induced ultrahigh-surface-
+area IrO 2@IrOx catalyst with balanced activity and stability
+for efﬁcient water splitting. Electrochim Acta
+2021;390:138885.
+[30] Liu Y, Wang C, Lei Y, Liu F, Tian B, Wang J. Investigation of
+high-performance IrO 2 electrocatalysts prepared by Adams
+method. Int J Hydrogen Energy 2018;43:19460 e7.
+[31] Ahmed J, Mao Y. Ultraﬁne iridium oxide nanorods
+synthesized by molten salt method toward electrocatalytic
+oxygen and hydrogen evolution reactions. Electrochim Acta
+2016;212:686e93.
+[32] Lim J, Park D, Jeon SS, Roh C-W, Choi J, Yoon D, Park M,
+Jung H, Lee H. Ultrathin IrO 2 nanoneedles for electrochemical
+water oxidation. Adv Funct Mater 2018;28:1704796 .
+[33] Nguyen TD, Nguyen HH, Dai C, Wang J, Scherer GG. Activity
+and stability optimization of Ru xIr1-xO2 nanocatalyst for the
+oxygen evolution reaction by tuning the synthetic process.
+Int J Hydrogen Energy 2020;45:46 e55.
+[34] Nguyen TD, Scherer GG, Xu ZJ. A facile synthesis of size-
+controllable IrO 2 and RuO 2 nanoparticles for the oxygen
+evolution reaction. Electrocatalysis 2016;7:420 e7.
+[35] Song S, Zhang H, Ma X, Shao Z, Baker RT, Yi B.
+Electrochemical investigation of electrocatalysts for the
+oxygen evolution reaction in PEM water electrolyzers. Int J
+Hydrogen Energy 2008;33:4955 e61.
+[36] Liu Y, Li Z, Li J. IrO 2/SnO2 electrodes: prepared by sol egel
+process and their electrocatalytic for pyrocatechol. Acta
+Mater 2004;52:721 e7.
+[37] Wu Y, Tariq M, Zaman WQ, Sun W, Zhou Z, Yang J. Ni eCo
+codoped RuO 2 with outstanding oxygen evolution reaction
+performance. ACS Appl Energy Mater 2019;2:4105 e10.
+[38] Slavcheva E, Radev I, Bliznakov S, Topalov G, Andreev P,
+Budevski E. Sputtered iridium oxide ﬁlms as electrocatalysts
+for water splitting via PEM electrolysis. Electrochim Acta
+2007;52:3889e94.
+[39] Chen CA, Chen YM, Huang YS, Tsai DS, Liao PC, Tiong KK.
+Synthesis and structural characterization of twinned V-
+shaped IrO 2 nanowedges on TiO 2 nanorods via MOCVD. J
+Alloys Compd 2009;480:107 e10.
+[40] Siracusano S, Baglio V, Di Blasi A, Briguglio N, Stassi A,
+Ornelas R, Trifoni E, Antonucci V, Aric /C18o AS. Electrochemical
+characterization of single cell and short stack PEM
+electrolyzers based on a nanosized IrO 2 anode
+electrocatalyst. Int J Hydrogen Energy 2010;35:5558 e68.
+[41] Jang H, Lee J. Iridium oxide fabrication and application: a
+review. J Energy Chem 2020;46:152 e72.
+[42] Adams R, Shriner RL. Platinum oxide as a catalyst in the
+reduction of organic compounds III. Preparation and
+properties of the oxide of platinum obtained by the fusion of
+chloroplatinic acid with sodium nitrate. J Am Chem Soc
+1923;45:2171e9.
+[43] Abbott DF, Lebedev D, Waltar K, Povia M, Nachtegaal M,
+Fabbri E, Cop /C19eret C, Schmidt TJ. Iridium oxide for the oxygen
+evolution reaction: correlation between particle size,
+morphology, and the surface hydroxo layer from operando
+XAS. Chem Mater 2016;28:6591 e604.
+[44] Li G, Li S, Xiao M, Ge J, Liu C, Xing W. Nanoporous IrO 2
+catalyst with enhanced activity and durability for water
+oxidation owing to its micro/mesoporous structure.
+Nanoscale 2017;9:9291 e8.
+[45] Stevens MB, Enman LJ, Batchellor AS, Cosby MR, Vise AE,
+Trang CDM, Boettcher SW. Measurement techniques for the
+study of thin ﬁlm heterogeneous water oxidation
+electrocatalysts. Chem Mater 2016;29:120 e40.
+[46] Wei C, Rao RR, Peng J, Huang B, Stephens IEL, Risch M, Xu ZJ,
+Shao-Horn Y. Recommended practices and benchmark
+activity for hydrogen and oxygen electrocatalysis in water
+splitting and fuel cells. Adv Mater 2019;31:1806296 .
+[47] Lv H, Wang S, Li J, Shao C, Zhou W, Shen X, Xue M, Zhang C.
+Self-assembled RuO2@IrOx core-shell nanocomposite as high
+efﬁcient anode catalyst for PEM water electrolyzer. Appl Surf
+Sci 2020;514:145943 .
+[48] Mayousse E, Maillard F, Fouda-Onana F, Sicardy O, Guillet N.
+Synthesis and characterization of electrocatalysts for the
+oxygen evolution in PEM water electrolysis. Int J Hydrogen
+Energy 2011;36:10474 e81.
+[49] Wu G, Zheng X, Cui P, Jiang H, Wang X, Qu Y, Chen W, Lin Y,
+Li H, Han X, Hu Y, Liu P, Zhang Q, Ge J, Yao Y, Sun R, Wu Y,
+Gu L, Hong X, Li Y. A general synthesis approach for
+amorphous noble metal nanosheets. Nat Commun
+2019;10:4855.
+[50] Hu W, Chen S. Grain size effect of IrO 2 nanocatalysts for the
+oxygen evolution reaction. Wuhan Univ J Nat Sci
+2013;18:289e94.
+[51] Fabbri E, Habereder A, Waltar K, K €otz R, Schmidt TJ.
+Developments and perspectives of oxide-based catalysts for
+the oxygen evolution reaction. Catal Sci Technol
+2014;4:3800e21.
+[52] Povia M, Abbott DF, Herranz J, Heinritz A, Lebedev D, Kim B-J,
+Fabbri E, Patru A, Kohlbrecher J, Sch €aublin R, Nachtegaal M,
+Cop/C19eret C, Schmidt TJ. Operando X-ray characterization of
+high surface area iridium oxides to decouple their activity
+losses for the oxygen evolution reaction. Energy Environ Sci
+2019;12:3038e52.
+[53] Cheng ZF, Huang BL, Pi YC, Li LG, Shao Q, Huang XQ. Partially
+hydroxylated ultrathin iridium nanosheets as efﬁcient
+electrocatalysts for water splitting. Natl Sci Rev
+2020;7:1340e8.
+[54] Jiang B, Guo YN, Kim J, Whitten AE, Wood K, Kani K,
+Rowan AE, Henzie J, Yamauchi Y. Mesoporous metallic
+iridium nanosheets. J Am Chem Soc 2018;140:12434 e41.
+[55] Chandra D, Takama D, Masaki T, Sato T, Abe N, Togashi T,
+Kurihara M, Saito K, Yui T, Yagi M. Highly efﬁcient
+electrocatalysis and mechanistic investigation of
+intermediate IrO x(OH)y nanoparticle ﬁlms for water
+oxidation. ACS Catal 2016;6:3946 e54.
+[56] Fang Y-H, Liu Z-P. Mechanism and Tafel lines of electro-
+oxidation of water to oxygen on RuO 2(110). J Am Chem Soc
+2010;132:18214e22.
+[57] McCrory CC, Jung S, Ferrer IM, Chatman SM, Peters JC,
+Jaramillo TF. Benchmarking hydrogen evolving reaction and
+oxygen evolving reaction electrocatalysts for solar water
+splitting devices. J Am Chem Soc 2015;137:4347 e57.
+international journal of hydrogen energy 48 (2023) 26021 e26031 26031

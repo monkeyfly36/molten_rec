@@ -1,0 +1,1271 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1016/j.jpowsour.2024.235367",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0707",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "Mn0.3Ru0.7O2",
+        "structure": "rutile Mn-Ru oxide solid solution",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 1.856,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "MnSO4·H2O",
+              "amount": 1.13,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              210
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              12
+            ],
+            [
+              30,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0708",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "Mn0.2Ru0.8O2",
+        "structure": "Mn-Ru oxide",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "MnSO4·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0709",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "Mn0.4Ru0.6O2",
+        "structure": "Mn-Ru oxide",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "MnSO4·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0710",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "Mn0.7Ru0.3O2",
+        "structure": "Mn-Ru oxide",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "MnSO4·H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0711",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "RuO2 nanosheets",
+        "structure": "rutile RuO2 nanosheets",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 1.856,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              250
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0712",
+      "source": {
+        "doi": "10.1016/j.jpowsour.2024.235367",
+        "journal": "Journal of Power Sources",
+        "year": 2024
+      },
+      "product": {
+        "name": "MnO2 nanosheets",
+        "structure": "rutile MnO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Add_to_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "MnSO4·H2O",
+              "amount": 1.13,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "deionized water",
+              "amount": 1,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "oven"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 10,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": "preheated_furnace",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "dried precursor powder",
+              "amount": 200,
+              "unit": "mg"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": "crucible",
+            "atmosphere": null,
+            "temperature_C": 355,
+            "time_min": 10,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "deionized_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "1M_KOH",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              260
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}

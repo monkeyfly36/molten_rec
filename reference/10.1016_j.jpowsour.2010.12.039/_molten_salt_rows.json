@@ -1,0 +1,21 @@
+[
+  {
+    "uid": "JPS2010-01",
+    "Structure": "Ru-Ir oxide solid solution",
+    "DOI": "10.1016/j.jpowsour.2010.12.039",
+    "Journal": "Journal of Power Sources",
+    "Publication_date": 2011,
+    "Application": "OER",
+    "Base_precursor": "[\"RuCl3\", 0.7]",
+    "Dopant_precursor": "[[\"H2IrCl6·xH2O\", 0.3]]",
+    "Elements": "[\"Ir\"]",
+    "Salt": "[[\"NaNO3\", 10]]",
+    "Temperature": 450,
+    "Time": 60,
+    "Product": "Ru0.7Ir0.3O2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"PEMWE\",\"Electrolyte\":\"Pure_Water\",\"Temp_C\":130}",
+    "Overpotential": "[[1000,1510]]",
+    "Stability": "null"
+  }
+]

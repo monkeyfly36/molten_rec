@@ -1,0 +1,434 @@
+
+--- page 1 ---
+Technical Communication
+Preparation of Ir 0.4Ru0.6MoxOy for oxygen evolution by
+modiﬁed Adams’ fusion method
+Jinbin Cheng a,b, Huamin Zhang a,*, Haipeng Ma a, Hexiang Zhong a, Yi Zou a
+aLab of PEMFC Key Materials and Technologies, Dalian Institute of Chemical Physics, Chinese Academy of Science,
+457 Zhongshan Road, Dalian, Liaoning 116023, China
+bGraduate School of the Chinese Academy of Sciences, Beijing 100039, China
+article info
+Article history:
+Received 20 April 2009
+Received in revised form
+22 June 2009
+Accepted 22 June 2009
+Available online 17 July 2009
+Keywords:
+Water electrolysis
+Solid polymer electrolyte
+Anodic catalyst
+Modiﬁed Adams’ fusion method
+Oxygen evolution reaction
+abstract
+A novel anodic electrocatalyst Ir 0.4Ru0.6MoxOy for solid polymer electrolyte (SPE) water
+electrolysis is prepared by the modiﬁed Adams’ fusion method. The XRD, ICP, and BET are
+employed to determine the physical characteristics of Ir 0.4Ru0.6MoxOy and Ir 0.4Ru0.6O2, and
+the electrochemical properties of the electrocatalysts are examined by cyclic voltammetry
+(CV) in 0.5 M H 2SO4. The results show that Ir 0.4Ru0.6MoxOy has much smaller particle size,
+larger speciﬁc surface areas and active surface area compared with Ir 0.4Ru0.6O2. The results
+of single cell performance and the electrochemical impedance spectroscopy (EIS) tests also
+prove that Ir 0.4Ru0.6MoxOy has higher performance than Ir 0.4Ru0.6O2.
+ª 2009 International Association for Hydrogen Energy. Published by Elsevier Ltd. All rights
+reserved.
+1. Introduction
+The advanced water electrolysers using solid polymer elec-
+trolyte (SPE), speciﬁcally proton exchange membrane (PEM),
+can be used to produce hydrogen, which is a recyclable and
+nonpolluting energy carrier. Water electrolysis is a process
+consuming a lot of energy, and the excessive energy loss of
+SPE water electrolyser is mostly attributed to the anodic
+overpotential. Since Henry B. Beer obtained the patent on the
+dimensionally stable anodes (DSA) in 1965 [1], the application
+of noble metal oxides as anodic electrocatalysts (particularly
+IrO2 and RuO2) of water electrolysis has been well established
+in many industrial electrochemical processes.
+IrxRu1/C0xO2 compound has been considered to possess
+considerable activity and stability in the acidic medium [2–5].
+Wen and Hu [4] fabricated Ru–Ir binary oxides by thermal
+decomposition and found that the maximum electrocatalytic
+activity was demonstrated by the Ru 0.3Ir0.7O2 electrode. Mat-
+tos-Costa et al. [5] prepared Ir xRu1/C0xO2 coatings on Ti plates
+via sol–gel method and observed the ‘‘best’’ performance for
+the Ru0.7Ir0.3O2 coating. The IrxRu1/C0xO2 catalysts studied above
+were prepared on Ti plates and used as DSA, which was
+distinguished from the SPE electrolysis cell.
+The oxides used as anodic electrocatalysts in SPE water
+electrolysers, such as IrO 2,I r xSn1/C0xO2 and Ir xRuyTazO2, had
+been investigated. Rasten et al. [6] prepared IrO 2 via Adams’
+* Corresponding author . Tel.: þ86 411 8437 9072; fax: þ86 411 8466 5057.
+E-mail address: zhanghm@dicp.ac.cn (H. Zhang).
+Available at www.sciencedirect.com
+journal homepage: www.elsevier.com/locate/he
+0360-3199/$ – see front matter ª 2009 International Association for Hydrogen Energy. Published by Elsevier Ltd. All rights reserved.
+doi:10.1016/j.ijhydene.2009.06.061
+international journal of hy drogen energy 34 (2009) 6609–6613
+
+--- page 2 ---
+fusion method at various annealing temperatures, and the
+optimum temperature was found to be 490 /C14C. Marshall et al.
+[7,8] had studied Ir xSn1/C0xO2 catalysts, and found that addition
+of tin oxide to iridium oxide particles showed no beneﬁcial
+effect other than dilution of the more expensive iridium oxide
+at all the examined current densities. The Ir xRuyTazO2 cata-
+lysts were also synthesized and examined by Marshall et al.
+[9], and high performance was obtained for anode materials
+containing 20–40 mol% Ru and 0–20 mol% Ta.
+The Adams’ fusion method, ﬁrst found by Adams and
+Shriner, was often used to prepare noble metal oxides [10,11]
+and was found to be fast and convenient for the screening of
+different catalysts [12]. To improve the active surface area of
+IrxRu1/C0xO2, the preparation of Ir xRu1/C0xO2–MOx (M, dopant
+metal) is an effective way. Therefore, addition of some oxides
+during the process of Adams’ fusion method can be useful.
+Generally, a large amount of dopant should be added to the
+mixture. However, because the doped MO x often has weak
+catalytic activity and conductivity, high proportion of dopant
+has been proved to be unavailable [7–9,13,14]. Therefore, the
+doped content in Ir xRu1/C0xO2–MOx must be less. Molybdenum
+oxide was found to be contributory to the enlargement of
+RuO2–MoO3/Ti electrode [15]. Moreover, there was a reaction
+between MoO3 and NaNO3, and the formula can be written as
+follows:
+2MoO3 þ 4NaNO3 / 2Na2MoO4 þ 4NO[ þ 3O2[ (1)
+Because the product, Na 2MoO4, was dissoluble in water,
+most molybdenum could be removed. As a result, a minute
+quantity of molybdenum was doped in Ir xRu1/C0xO2
+homogeneously.
+Ir0.4Ru0.6O2 has been proved to have considerable activity
+and stability as an anodic electrocatalyst in acidic electrolyte
+water electrolysis [4,5,7–9]. In this work, Ir 0.4Ru0.6O2 was
+prepared via Adams’ fusion method and Ir 0.4Ru0.6MoxOy was
+prepared via modiﬁed Adams’ fusion method. Cyclic voltam-
+metry, electrochemical impedance spectroscopy, and
+stationary current density–potential relations were used to
+investigate the properties of the two electrocatalysts. The
+crystal structure was characterized by XRD. The Mo content in
+Ir0.4Ru0.6MoxOy and the BET surface areas were investigated.
+The performance of single cells using the two electrocatalysts
+was also tested.
+2. Experimental
+2.1. Preparation of Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy
+oxides
+The Adams’ fusion method was adopted to prepare
+Ir0.4Ru0.6O2. Metal precursors (H 2Ir6Cl6$6H2O and RuCl 3$2H2O)
+(Sino-Platinium Metals Co) and NaNO 3 (Tianjin Bodi Chemical
+Co) were added to distilled water and a homogeneous mixture
+was prepared. The Ir/Ru molar ratio in the precursor was 2:3.
+Water was evaporated from the mixture and the salt mixture
+was introduced into ceramic furnace. After heating to 350 /C14C
+at 10 /C14C/min (kept for 10 min), the mixture was heated to
+490 /C14Ca t5 /C14C/min and kept for 30 min. The salt mixture was
+cooled to room temperature and washed with distilled water.
+The oxides were obtained ﬁnally by drying the mixture at
+60 /C14C in vacuum oven for 12 h.
+The modiﬁed Adams’ fusion method was adopted to
+prepare Ir 0.4Ru0.6MoxOy. In the modiﬁed process, MoO 3$H2O
+was added to the mixture, and the pH value of mixture was
+adjusted to about 7 with 1 M NaOH water solution. Mo was
+accounted for 40 mol% of the total metal content in the
+precursor. The remaining steps were the same as those for the
+preparation of Ir 0.4Ru0.6O2.
+2.2. Preparation of thin-ﬁlm electrocatalyst layers
+(TFEL) and MEA
+To prepare the TFEL, a homogeneous ink composed of cata-
+lyst, Naﬁon solution (5 wt%, DuPont; one-third of the mass of
+catalyst) and isopropanol was sprayed directly onto each side
+of a Naﬁon 1035 membrane [16]. The Naﬁon loading in the
+TFEL was 25 wt% for both sides, and the catalyst loading was
+0.5 mg cm/C02 Pt/C (28.4 wt%, T.K.K. Corp.) for cathode and
+1.5 mg cm/C02 Ir0.4Ru0.6O2 or Ir 0.4Ru0.6MoxOy for anode. MEA
+(with 5 cm2 active area) was fabricated by placing the catalyst-
+coated membrane between two carbon papers (TGP-H-060,
+Toray) and hot pressed at 140 /C14C and 10 MPa.
+2.3. Electrochemical analysis
+The CV tests were conducted with a Potentiostat (EG&G PAR,
+Model 2273A). The catalyst layer deposited on the glassy
+carbon electrode (GCE) (4 mm in diameter) was prepared as
+follows [17]: a mixture containing 1 mL of ethanol, 5.00 mg of
+catalyst and 50 mL of Naﬁon solution (5 wt.%) was homoge-
+nized for 30 min in an ultrasonic bath. The mixture (25 mL) was
+cast on a clean GCE surface and dried in air. All the
+measurements were carried out in a standard three-electrode
+cell. A Pt foil served as counterelectrode and the saturated
+silver chloride (Ag/AgCl) electrode was used as reference
+electrode. A solution of 0.5 M H 2SO4 was used as electrolyte.
+The scan range of CV was from 0.2 V Ag/AgCl to 1.2 V Ag/AgCl and
+the scan rate was 20 mV s /C01. The electrolyte was deaerated
+with bubbling N 2 prior and during all measurements.
+Electrochemical impedance spectroscopy (EIS) of the water
+electrolysis with single SPE cell was conducted at 1.45 V RHE
+with a Potentiostat (EG&G PAR, Model 2273A) for frequency
+measurements extending from 20 mHz to 100 kHz, and 10 mV
+amplitude of sinusoidal potential perturbation was employed.
+The impedance data were modeled via ZSimpWin software.
+2.4. Physical characteristics of Ir xRu1-xMoyOz oxides
+XRD analyses were performed with a Shimadzu diffractometer
+(XRD-6000) with a Cu K a radiation source ( l ¼ 1.54056 A˚ )t o
+characterize catalysts’ crystalline structure. The TEM micro-
+scope was used to investigate the morphology of both elec-
+trocatalysts with a JEOL JEM-2011 electron microscope
+operated at 120 kV. Inductively coupled plasma-atomic emis-
+sion spectroscopy (ICP-AES) analysis with a model Plasma-
+Spec-II (LEEMAN USA) was conducted to determine the content
+of Mo in Ir 0.4Ru0.6MoxOy. BET surface areas of the different
+international journal of hydrogen energy 34 (2009) 6609–66136610
+
+--- page 3 ---
+catalysts were determined by an ASAP-2010 (Micromeritics)
+physisorption system with N 2 as the adsorbate at 77 K.
+3. Results and discussion
+3.1. Physical characterization measurements
+Fig. 1 shows XRD patterns of Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy
+powders. As can be seen in Fig. 1 , all peaks match a rutile
+structure, and there are no reﬂections corresponding to
+molybdenum oxides. The lattice parameters of Ir 0.4Ru0.6O2
+and Ir0.4Ru0.6MoxOy calculated by Jade software are as follows:
+Ir0.4Ru0.6O2, a ¼ 4.50 and c ¼ 3.11 A˚ ;I r 0.4Ru0.6MoxOy, a ¼ 4.49
+and c ¼ 3.09 A˚ . Mo doping appears to have little effect on the
+structure of the rutile phase, which suggests that little
+molybdenum has been doped inside the Ir 0.4Ru0.6O2 crystal-
+lites. The relative intensities of the (1 1 0), (1 0 1), (2 1 1) and
+(3 0 1) rutile lines found to be slightly decreased in the
+composite phase indicate that Ir 0.4Ru0.6MoxOy has smaller
+average size of crystallites than Ir 0.4Ru0.6O2. Calculated with
+the Scherrer formula according to peak (1 0 1), the average
+sizes of crystallites in Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy are
+estimated to be 4.2 nm and 2.1 nm, respectively.
+Fig. 2 a and b show typical TEM images for Ir 0.4Ru0.6O2 and
+Ir0.4Ru0.6MoxOy, respectively. Because of the conglomeration
+of oxide particles, there is no considerable uniformity of
+particles observed. However, it is easy to distinguish that
+Ir0.4Ru0.6MoxOy consists of smaller particles. The particle size
+for Ir 0.4Ru0.6O2 catalyst ranges between 5 and 8 nm, and the
+mean particle diameter for Ir 0.4Ru0.6MoxOy is from 2 to 4 nm,
+which accords with the results of XRD.
+The result of ICP test shows that the content of molyb-
+denum doped in the Ir0.4Ru0.6MoxOy is 2.73 wt%. Therefore, the
+possible reason for the ‘‘absence’’ of the typical diffraction
+peaks for molybdenum oxides can be the extremely low
+content of molybdenum in the catalyst. The other possible
+reason is that the molybdenum oxides are well dispersed in
+Ir0.4Ru0.6O2 particles and exist in an amorphous form. It is
+suggested that iridium and ruthenium ions at the interface
+can connect with molybdenum by the Ir(Ru)–O–Mo bonds
+around the rutile crystallite, which causes the distortion
+stress of the rutile matrices and inhibits the growth of crys-
+tallite grains. As a result, more defects of lattice may appear
+and particle size may be reduced.
+The BET surface areas of Ir0.4Ru0.6O2 and Ir0.4Ru0.6MoxOy are
+138.4 m2 g/C01 and 214.8 m 2 g/C01, respectively. It can be found
+that Ir 0.4Ru0.6MoxOy prepared by modiﬁed Adams’ fusion
+method is associated with a considerable increase in the
+speciﬁc surface area, which can be ascribed to the smaller
+particles.
+3.2. Cyclic voltammetry
+The voltammetric curves of Ir 0.4Ru0.6O2 and Ir0.4Ru0.6MoxOy at
+20 mV s /C01 scan rate in 0.5 M aqueous H 2SO4 at room temper-
+ature are shown in Fig. 3 . For the curve of Ir 0.4Ru0.6O2, the
+peaks of redox transition are not clear due to the superposi-
+tion of the redox processes. The apparent peak in the curve for
+20 30 40 50 60 70
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450Intensity
+Ir0.4Ru0.6MoxOy
+Ir0.4Ru0.6O2
+(110)
+(101)
+(211)
+(200)
+(210)
+(301)
+(112)
+(220)
+2  /Degree
+Fig. 1 – XRD patterns of Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy.
+Fig. 2 – TEM images of (a) Ir 0.4Ru0.6O2 and (b) Ir 0.4Ru0.6MoxOy catalysts.
+international journal of hy drogen energy 34 (2009) 6609–6613 6611
+
+--- page 4 ---
+Ir0.4Ru0.6MoxOy observed at about 1.05 V Ag/AgCl is attributed to
+the redox transitions of surface oxyruthenium groups: Ru(IV)/
+Ru(VI). The peaks corresponding to the molybdenum oxide are
+hard to ﬁnd, and the possible reason is the very low content of
+the molybdenum oxide.
+Fig. 3 shows larger voltammetric charge from Ir 0.4Ru0.6-
+MoxOy than from Ir 0.4Ru0.6O2, which indicates that the active
+surface area increases through modiﬁed Adams’ fusion
+method. As a technique to determine the in situ surface area
+[18], the q* is the sum of the anodic and the cathodic charge
+densities measured from voltammograms, and higher q* value
+means larger activity area. The q* values are 100 and 174 mC
+cm/C02 for Ir0.4Ru0.6O2 and Ir0.4Ru0.6MoxOy, respectively, and the
+result indicates that the activity area increases through
+modiﬁed Adams’ fusion method. This result can be ascribed to
+the reduction of particle size, enlargement of active surface
+area and perhaps increasing defects of the lattice. The anodic/
+cathodic voltammetric charge ratios, Qa/Qc, are 1.05 for
+Ir0.4Ru0.6O2 and 1.04 for Ir0.4Ru0.6MoxOy. The values are close to
+1, supporting the reversible behaviour of the solid state
+surface redox transition for both electrocatalysts.
+3.3. Electrochemical impedance spectroscopy
+The typical Nyquist plots of the electrochemical impedance
+behaviour for single cell in Fig. 4 are determined at a potential
+of 1.45 VRHE corresponding to the oxygen evolution region. The
+equivalent circuit matching closely the observed impedance
+diagrams can be represented by RU R1Q1(RctQdl), where RU, R1,
+Rct, Q1 and Qdl represent ohmic resistance, resistance of mass
+of the catalytic ﬁlm, charge transfer resistance, constant
+phase element (CPE) and double layer capacitance of the oxide
+ﬁlm/solution interface ( Cdl), respectively. The RU values for
+cells with Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy as anodic electro-
+catalysts are 0.128 and 0.117 U cm2, respectively, which indi-
+cates that the conductivity of catalyst does not change a lot.
+The Rct values for cells with Ir0.4Ru0.6O2 and Ir0.4Ru0.6MoxOy are
+0.74 and 0.52 U cm2, respectively. This result indicates that the
+Ir0.4Ru0.6MoxOy has higher activity than Ir 0.4Ru0.6O2, which is
+ascribed to the larger active area.
+3.4. Single cell test
+Fig. 5 shows the single cell performance with Ir 0.4Ru0.6O2 and
+Ir0.4Ru0.6MoxOy as anodic electrocatalysts. The typical polari-
+zation is carried out at 80 /C14C, which is under normal water
+electrolysis conditions. The cell with Ir 0.4Ru0.6MoxOy shows
+higher performance than the cell with Ir 0.4Ru0.6O2. The cell
+voltages at 1000 mA cm /C02 are 1.606 and 1.646 V for Ir 0.4Ru0.6-
+MoxOy and Ir0.4Ru0.6O2, respectively. The IR-free curves of the
+cell voltage are also shown in Fig. 5 , and it reveals the cell
+performance excluding the loss due to increased ohmic
+resistance at high current. The result also shows that
+Ir0.4Ru0.6MoxOy prepared by modiﬁed Adams’ fusion method
+has higher activity than Ir 0.4Ru0.6O2.
+0.2 0.4 0.6 0.8 1.0 1.2
+-0.004
+-0.002
+0.000
+0.002
+0.004
+Current density / A cm-2
+Potential / VAg/AgCl
+Ir0.4Ru0.6O2
+Ir0.4Ru0.6MoxOy
+Fig. 3 – Cyclic voltammogram of Ir 0.4Ru0.6O2 and
+Ir0.4Ru0.6MoxOy at 20 mV s L1 in 0.5 M H 2SO4.
+0.0 0.2 0.4 0.6 0.8 1.0 1.2
+0.0
+0.1
+0.2
+0.3
+0.4
+Ir0.4Ru0.6MoyOz
+fitted Ir0.4Ru0.6MoyOz
+Ir0.4Ru0.6O2
+fitted Ir0.4Ru0.6O2
+Zreal /    cm2
+Zimag /    cm2
+Fig. 4 – Nyquist diagram of Ir 0.4Ru0.6O2 and Ir 0.4Ru0.6MoxOy
+electrocatalysts measured at DC potential 1.45 V RHE during
+oxygen evolution.
+0 500 1000 1500 2000
+1.4
+1.5
+1.6
+1.7
+1.8
+1.9Ecell / V
+Current density / mA cm-2
+Ir0.4Ru0.6O2
+Ir0.4Ru0.6MoxOy
+Ir0.4Ru0.6O2-IR free
+Ir0.4Ru0.6MoxOy-IR free
+Fig. 5 – Polarization curves of a PEM water electrolysis cell
+at 80 8C using different anode electrocatalysts.
+international journal of hydrogen energy 34 (2009) 6609–66136612
+
+--- page 5 ---
+4. Conclusions
+In this work, Ir0.4Ru0.6MoxOy was prepared by modiﬁed Adams’
+fusion method. As a result, a minute quantity of Mo was doped
+and the amorphous form was depicted. The modiﬁed Adams’
+fusion method could decrease the particle size and improve
+the BET surface area without deteriorating the conductivity.
+The possible reason for the reduced particle size is that
+iridium and ruthenium ions at the interface can connect with
+molybdenum by the Ir(Ru)–O–Mo bonds around the rutile
+crystallite, which inhibits the growth of crystallite grains
+during the fusion process. Considering the less electro-
+catalytic activity of MoO x, the decrease of particle size and the
+increase of active area can be the primary reasons for
+the increase of performance. Moreover, it is hoped that the
+modiﬁed Adams’ fusion method will be a convenient tech-
+nique to obtain other noble metal oxides (PtO 2, AuO2, etc) with
+smaller particle size and larger active area. Further research is
+ongoing in our lab.
+Acknowledgements
+We thank the National Research and Development Program of
+China (863 Program), Nos 2007AA11A106 and 2007AA05Z129
+for ﬁnancial support.
+references
+[1] Beer H. Improvements in or relating to electrodes for
+electrolysis. British Patent 1965;1:147–442.
+[2] Ko¨ tz R, Stucki S. Stabilization of RuO 2 by IrO 2 for anodic
+oxygen evolution in acid media. Electrochim Acta 1986;31:
+1311–6.
+[3] Angelinetta C, Trasatti S. Surface properties of RuO 2 þ IrO2
+mixed oxide electrodes. J Electroanal Chem 1986;214:535–46.
+[4] Wen TC, Hu CC. Hydrogen and oxygen evolutions on Ru–Ir
+binary oxides. J Electrochem Soc 1992;139:2158–63.
+[5] Mattos-Costa FI, De Lima-Neto P, Machado SAS, Avaca LA.
+Characterisation of surfaces modiﬁed by sol–gel derived
+RuxIr1/C0 xO2 coatings for oxygen evolution in acid medium.
+Electrochim Acta 1998;44:1515–23.
+[6] Rasten E, Hagen G, Tunold R. Electrocatalysis in water
+electrolysis with solid polymer electrolyte. Electrochim Acta
+2003;48:3945–52.
+[7] Marshall A, Børresen B, Hagenm G, Tsypkin M, Tunold R.
+Electrochemical characterisation of Ir xSn1/C0 xO2 powders as
+oxygen evolution electrocatalysts. Electrochim Acta 2006;51:
+3161–7.
+[8] Marshall A, Børresen B, Hagen G, Tsypkin M, Tunold R.
+Preparation and characterisation of nanocrystalline
+IrxSn1/C0 xO2 electrocatalytic powders. Mater Chem Phys
+2005;94:226–32.
+[9] Marshall A, Sunde S, Tsypkin M, Tunold R. Performance of
+a PEM water electrolysis cell using Ir xRuyTazO2
+electrocatalysts for the oxygen evolution electrode. Int
+J Hydrogen Energy 2007;32:2320–4.
+[10] Ma HC, Liu CP, Liao JH, Su Y, Xue XZ, Xing W. Study of
+ruthenium oxide catalyst for electrocatalytic performance in
+oxygen evolution. J Mol Catal A–Chem 2006;247:7–13.
+[11] Weininger L, Russell R. Corrosion of the ruthenium oxide
+catalyst at the anode of a solid polymer electrolyte cell.
+J Electrochem Soc 1978;125:1482–6.
+[12] Adams R, Shriner RL. Platinum oxide as a catalyst in the
+reduction of organic compounds. III. Preparation and
+properties of the oxide of platinum obtained by the fusion of
+chloroplatinic acid with sodium nitrate. J Am Chem Soc 1923;
+45:2171–9.
+[13] Lin SM, Wen TC. Oxygen evolution on Ir–Ru–Sn ternary
+oxide-coated electrodes in H 2SO4 solution. J Electrochem Soc
+1993;140:2265–71.
+[14] Kameyama K, Tsukada K, Yahikozawa K, Takasu Y. Surface
+characterization of RuO 2–IrO2–TiO2 coated titanium
+electrodes. J Electrochem Soc 1994;141:643–7.
+[15] Takasu Y, Murakami Y. Design of oxide electrodes with large
+surface area. Electrochim Acta 2000;45:4135–41.
+[16] Song SD, Zhang HM, Ma XP, Shao ZG, Zhang YN, Yi BL.
+Bifunctional oxygen electrode with corrosion-resistive gas
+diffusion layer for unitized regenerative fuel cell.
+Electrochem Commun 2006;8:399–405.
+[17] Liu G, Zhang HM, Zhai YF, Zhang Y, Xu DY, Shao ZG. Pt 4ZrO2/C
+cathode catalyst for improved durability in high
+temperature PEMFC based on H 3PO4 doped PBI. Electrochem
+Commun 2007;9:135–41.
+[18] Ardizzone S, Fregonara G, Trasatti S. ‘‘Inner’’ and ‘‘outer’’
+active surface of RuO 2 electrodes. Electrochim Acta 1990;35:
+263–7.
+international journal of hy drogen energy 34 (2009) 6609–6613 6613

@@ -1,0 +1,2013 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1016/j.ijhydene.2023.03.360",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0659",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-350",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              336
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0660",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-400",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              315
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0661",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-450",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 450,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              330
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0662",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-500",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 500,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              370
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0663",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-550",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 550,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0664",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-600",
+        "structure": "IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 600,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0665",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-Ta2O5(9:1)",
+        "structure": "IrO2-Ta2O5 composite",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              318
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0666",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-Ta2O5(8:2)",
+        "structure": "IrO2-Ta2O5 composite",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              324
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0667",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-Ta2O5(7:3)",
+        "structure": "IrO2-Ta2O5 composite",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              326
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0668",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-Ta2O5(6:4)",
+        "structure": "IrO2-Ta2O5 composite",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              330
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0669",
+      "source": {
+        "doi": "10.1016/j.ijhydene.2023.03.360",
+        "journal": "International Journal of Hydrogen Energy",
+        "year": 2023
+      },
+      "product": {
+        "name": "IrO2-Ta2O5(5:5)",
+        "structure": "IrO2-Ta2O5 composite",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "IrCl3·3H2O",
+              "amount": 0.284,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "TaCl5",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 2,
+              "unit": "g"
+            },
+            {
+              "role": "other",
+              "name": "cysteamine-HCl",
+              "amount": 50,
+              "unit": "mg"
+            },
+            {
+              "role": "solvent",
+              "name": "DI_water",
+              "amount": 5,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 80,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        },
+        {
+          "step": 3,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "alumina_crucible",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 30,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "DI_water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": 25
+          },
+          "Overpotential": [
+            [
+              10,
+              331
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1958 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1016/j.jmst.2026.11.090",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0687",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-ZrRuO2",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 0.27,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              167
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              700
+            ]
+          ]
+        },
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1700
+            ]
+          ],
+          "Stability": [
+            [
+              50,
+              500
+            ],
+            [
+              150,
+              100
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0688",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-RuO2",
+        "structure": "rutile RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 0.27,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": [
+            [
+              10,
+              184
+            ]
+          ],
+          "Stability": [
+            [
+              10,
+              400
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0689",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-ZrRuO2-300",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 0.27,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 300,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0690",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-ZrRuO2-400",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 0.27,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 400,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0691",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-ZrRuO2-450",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": 0.27,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": 0.03,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 450,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0692",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-Zr0.05Ru0.95O2",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0693",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-Zr0.2Ru0.8O2",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0694",
+      "source": {
+        "doi": "10.1016/j.jmst.2026.11.090",
+        "journal": "Journal of Materials Science & Technology",
+        "year": 2027
+      },
+      "product": {
+        "name": "MS-Zr0.3Ru0.7O2",
+        "structure": "RuO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Direct_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "RuCl3·xH2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "Zr(NO3)4·5H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "citric acid",
+              "amount": 0.125,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 30,
+              "unit": "mL"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": 50,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 120,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": "ice_bath",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "NH4OH (25-30 wt%, to pH 6-7)",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "vacuum"
+          }
+        },
+        {
+          "step": 4,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": 4.6,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaCl",
+              "amount": 0.4,
+              "unit": "g"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 120,
+            "heating_rate_C_per_min": 10,
+            "heating_mode": "conventional",
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "cool",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": "natural",
+            "target": "room_temperature",
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "soak",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.5M_HCl",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "water",
+            "dry_mode": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "Three-Electrode",
+            "Electrolyte": "0.5M_H2SO4",
+            "Temp_C": null
+          },
+          "Overpotential": null,
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}

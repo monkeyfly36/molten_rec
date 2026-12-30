@@ -1,0 +1,365 @@
+
+--- page 1 ---
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2017.
+Supporting Information
+for Adv. Funct. Mater., DOI: 10.1002/adfm.201704796
+Ultrathin IrO2 Nanoneedles for Electrochemical Water
+Oxidation
+Jinkyu Lim, Dongmin Park, Sun Seo Jeon, Chi-Woo Roh,
+Juhyuk Choi, Daejin Yoon, Minju Park, Hyeyoung Jung, and
+Hyunjoo Lee*
+
+--- page 2 ---
+ 
+  
+S1 
+ 
+Copyright WILEY-VCH Verlag GmbH & Co. KGaA, 69469 Weinheim, Germany, 2016. 
+ 
+Supporting Information  
+ 
+ 
+Ultrathin IrO2 Nanoneedles for Electrochemical Water Oxidation 
+ 
+Jinkyu Lim, Dongmin Park, Sun Seo Jeon, Chi-Woo Roh, Juhyuk Choi, Daejin Yoon, Minju 
+Park, Hyeyoung Jung, and Hyunjoo Lee* 
+ 
+ 
+Additional Data; 
+Figure S1~S19, Table S1~S3 
+
+--- page 3 ---
+ 
+  
+S2 
+ 
+  
+ 
+Figure S1. Details about indexing electron diffraction spots obtained from HAADF -STEM 
+images of IrO2 NN-L. 
+ 
+* Iridium oxide crystal information from PDF#00-015-0870; 
+ 
+Tetragonal cell: 4.4983Å x 4.4983 Å x 3.1544 Å   
+Zone axis: [
+ ] 
+ 
+In reciprocal lattice,  
+ 
+  
+ 
+  
+  
+ 
+ 
+  
+ 
+  
+  
+ 
+ 
+   
+  
+  
+  
+  
+
+--- page 4 ---
+ 
+  
+S3 
+ 
+ 
+ 
+ 
+Figure S2. The size distribution of diameter, length, and aspect ratio of NN -S, NN-M, and 
+NN-L.  
+ 
+
+--- page 5 ---
+ 
+  
+S4 
+ 
+ 
+Table S1. Sizes of IrO2 nanoneedles and unshaped nanoparticles estimated from TEM images.  
+ 
+ 
+Calcination 
+temperature 
+Diameter 
+(nm) 
+Length 
+(nm) 
+Aspect ratio 
+NN-S 450 °C 3.2 ± 0.8  7.8 ± 2.5 2.5 ± 1.0 
+NN-M 450 °C 2.3 ± 0.5  16.8 ± 5.1 7.4 ± 2.7 
+NN-L 
+450 °C 2.0 ± 0.5  29.7 ± 7.0 15.9 ± 4.6 
+550 °C 2.7 ± 0.6  43.6 ± 12.7 16.9 ± 5.4 
+650 °C 3.6 ± 0.7  47.9 ± 11.9 14.0 ± 4.6 
+NP 
+450 °C 2.9 ± 0.4  n.a. 
+550 °C 4.0 ± 0.8  n.a. 
+650 °C 8.6 ± 1.7 n.a. 
+ 
+ 
+
+--- page 6 ---
+ 
+  
+S5 
+ 
+ 
+ 
+ 
+Figure S3. Morphology change of IrO 2 nanoparticles synthesized with larger amounts of 
+cysteamine. TEM images of IrO2 nanoparticles synthesized using (a) 75 mg and (b) 100 mg of 
+cysteamine. 
+
+--- page 7 ---
+ 
+  
+S6 
+ 
+ 
+ 
+Figure S4. XRD data of IrO 2 NN-L, NN -M, NN -S, and unshaped nanoparticles. The 
+reference of rutile IrO2 crystal (PDF#00-015-0870) was demonstrated together. 
+ 
+ 
+ 
+ 
+
+--- page 8 ---
+ 
+  
+S7 
+ 
+ 
+ 
+Figure S5. XPS Ir 4f spectra of IrO 2 NN-L, NN -M, NN -S, unshaped nanoparticles, and Ir 
+black. Black dashed vertical lines represent Ir0 4f7/2 at 60.9 eV, Ir4+ 4f7/2 at 61.9 eV, Ir0 4f5/2 at 
+63.9 eV, and Ir4+ 4f5/2 at 64.9 eV, respectively. 
+
+--- page 9 ---
+ 
+  
+S8 
+ 
+ 
+ 
+Figure S6. TEM images of (a) IrO 2 NN-L synthesized using cysteamine gel without HCl 
+moiety, (b) IrO2 NN-L synthesized using Ir acetate precursor and cysteamine gel without HCl 
+moiety, (c) IrO 2 nanoparticles synthesized using the same mole number of NaCl as the 
+cysteamine (26 mg) in the absence of cysteamine , (d) IrO 2 nanoparticles synthesized using 
+1000 mg of NaCl. All the other conditions  were the same as those for the recipe for IrO 2 NN-
+L. 
+
+--- page 10 ---
+ 
+  
+S9 
+ 
+ 
+ 
+  
+Figure S7. TEM images of the IrO2 NN-L synthesized at various calcination temperatures; (a) 
+350 °C (b) 450 °C, (c) 550 °C, and (d) 650 °C. 
+
+--- page 11 ---
+ 
+  
+S10 
+ 
+ 
+ 
+  
+Figure S8. TEM images of IrO 2 nanoparticles synthesized in the absence of cysteamine at 
+various calcination temperatures: (a) 350 °C, (b) 450 °C, (c) 550 °C, and (d) 650 °C. 
+ 
+
+--- page 12 ---
+ 
+  
+S11 
+ 
+ 
+ 
+Figure S9. (a) A photograph showing the formation of yellow Ir -cysteamine complex; clear 
+dark brown IrCl 3 aqueous solutions became opaque yellow after adding cysteamine at 80 °C, 
+(b) UV -Vis DRS spectra of Ir chloride, cysteamine salt, and Ir -cysteamine complex. The 
+measurements were conducted on the powder samples. (c) TEM image of IrO 2 nanoneedles 
+synthesized by calcining Ir-cysteamine complex filtered from (a) with NaNO3 salts. 
+
+--- page 13 ---
+ 
+  
+S12 
+ 
+ 
+Figure S10. TEM images of IrO 2 nanoneedles synthesized with (a) ethylenediamine and (b) 
+ethanedithiol instead of cysteamine. 
+
+--- page 14 ---
+ 
+  
+S13 
+ 
+ 
+ 
+Figure S11. T GA results  of Ir -cysteamine complex under Ar flow with a rampin g rate of 
+5 °C/min. 
+
+--- page 15 ---
+ 
+  
+S14 
+ 
+ 
+ 
+Figure S12. XRD patterns of IrO2 NN-L at various calcination temperatures of 350 - 650 °C. 
+The pattern of rutile IrO2 crystal (PDF#00-015-0870) was demonstrated together as a 
+reference. 
+ 
+
+--- page 16 ---
+ 
+  
+S15 
+ 
+ 
+ 
+Figure S13. Specific capacitance (C S) estimation. (a) CV curves in the non -faradaic current 
+region at different scan rates, (5; purple, 10; violet, 20; royal, 30; blue, 40; green, 50; yellow, 
+60; orange, and 70; red mV/s) and (b) current -scan rate plots for polished GC RDE (diameter 
+= 5 mm). These data were used to estimate CS of Ar-saturated 1 M H2SO4(aq) solution. 
+
+--- page 17 ---
+ 
+  
+S16 
+ 
+ 
+ 
+Figure S14. Double layer capacitance (CDL) estimation. CV curves in the non-faradaic current 
+region at different scan rates, (5; purple, 10; violet, 20; royal, 30; blue, 40; green,  50; yellow, 
+60; orange, and 70; red mV/s) and current -scan rate plots of IrO 2 NP, NN-S, NN-M, and NN-
+L. The slopes of fitted lines in the current -scan rate relations were considered as C DL.
+
+--- page 18 ---
+ 
+  
+S17 
+ 
+ 
+0.0 0.2 0.4 0.6 0.8 1.0
+0
+40
+80
+120Adsorption (ml/g STP)
+Relative Pressure (P/P0)
+ NP
+ NN-S
+ NN-M
+ NN-L
+ 
+Figure S15. N2 adsorption and desorption isotherms at 77 K of IrO2 NP, NN-S, NN-M, and 
+NN-L.  
+ 
+
+--- page 19 ---
+ 
+  
+S18 
+ 
+ 
+Table S2. ECSA estimated from capacitances and BET specific surface area, and their ratios 
+for IrO2 NP, NN-S, NN-M, and NN-L. 
+ 
+ ECSA (m2/g) BET (m2/g) ECSA/BET 
+NP 205.1  196.5 1.04 
+NN-S 123.6 114.0 1.08 
+NN-M 141.6 125.3 1.13 
+NN-L 181.0 140.9 1.28 
+
+--- page 20 ---
+ 
+  
+S19 
+ 
+ 
+Table S3. Comparison of activities of the OER electrocatalysts in acidic condition. 
+ 
+Overpotential at  
+10 mA/cm2 (V) Electrolyte 
+iR 
+compensation 
+Ref. 
+IrO2 NN-L 0.313 1 M H2SO4 x this work 
+Ir thin film 0.340 1 M H2SO4 o [1] 
+Ir nanodendrites/A TO 0.396 0.05 M H2SO4 o [2] 
+IrNiOx/A TO 0.330 0.05 M H2SO4 o [3] 
+IrNiCu DNF/C 0.303 0.1 M HClO4 o [4] 
+IrNi nanocluster 0.350 0.5 M H2SO4 x [5] 
+Ir nanocluster 0.370 0.5 M H2SO4 x [5] 
+IrNi oxide 0.310 0.1 M HClO4 o [6] 
+IrOx/SrIrO3 0.274 0.5 M H2SO4 o [7] 
+ 
+[1] J. Am. Chem. Soc., 2015, 137, 4347-457. 
+[2] Chem. Sci., 2015, 6, 3321-3328. 
+[3] Angew. Chem. Int. Ed., 2015, 54, 2975-2979. 
+[4] ACS Nano, 2017, 11, 5500-5509. 
+[5] Adv. Funct. Mater., 2017, 27, 1700886. 
+[6] J. Am. Chem. Soc., 2015, 137, 13031-13040. 
+[7] Science, 2016, 353, 1011-1014. 
+ 
+
+--- page 21 ---
+ 
+  
+S20 
+ 
+ 
+ 
+Figure S16. Electric conductivity measured using a collinear four point probe method at room 
+temperature. 
+  
+
+--- page 22 ---
+ 
+  
+S21 
+ 
+ 
+ 
+Figure S1 7. TEM images of the IrO 2 NN-L before and after the OER durability test, which 
+was performed by running chronopotentiometry at 10 mA/cm2 for 2 h. 
+
+--- page 23 ---
+ 
+  
+S22 
+ 
+ 
+Figure S18. Effects of calcination temperature on OER for IrO 2 NN-L and unshaped 
+nanoparticles prepared at (a) 350 °C, (b) 450 °C, (c) 550 °C, and (d) 650 °C. LSV results were 
+recorded with a scan rate of 10 mV/s. The solid line represents initial performance and the 
+dashed line represents performance after the durability test performed at 10 mA/cm 2 for 2 h. 
+Inset of each plot is chronopotentiometry curve measured at 10 mA/cm 2. Chan ge in 
+overpotentials after the durability test for (e) NN -L and (f) unshaped nanoparticles; the x -axis 
+represents initial overpotential and the y -axis represents overpotential after the durability test. 
+Measurement conditions: 0.25 mg catalysts/cm2, Ar -saturated 1 M H 2SO4(aq), GC RDE with 
+1600 rpm rotation, 25 °C.  
+
+--- page 24 ---
+ 
+  
+S23 
+ 
+ 
+ 
+ 
+Figure S19. Composition of a single cell for PEM water electrolyzer. 
+ 
+ 

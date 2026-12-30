@@ -1,0 +1,676 @@
+
+--- page 1 ---
+Activity of IrO 2 supported on tantalum-doped TiO 2
+electrocatalyst for solid polymer electrolyte water
+electrolyzer
+Hong Lv,
+ *ab Guanghui Zhang, ab Chuanpu Hao, ab Cangen Mi, c Wei Zhou, ab
+Daijun Yang, ab Bing Li ab and Cunman Zhang *ab
+TiO2 doped tantalum was successfully synthesized via an evaporation-induced self-assembly method (EISA)
+as a support of IrO 2 for a solid polymer electrolyte water electrolyzer (SPEWE). The IrO 2 was synthesized on
+the surface of Ta-doped TiO 2 support by using the Adams fusion method. The samples were characterized
+by BET, XRD, SEM, TEM, CV, EIS and polarization curves of single cells. The doping amount of Tantalum
+(5, 10, 20, 30 at%) was thoroughly investigated to evaluate the e ﬀects on structure, electric conductivity
+and oxygen evolution reaction (OER) activity of Ta-doped titania supported IrO 2. The results indicated
+that a signi ﬁcant e ﬀect of the Ta dopant on the phase composition and conductivity. Among all the
+catalysts, with the optimized catalyst IrO 2 loading, the terminal applied potential was 1.849 V at
+1000 mA cm /C02 and 80 /C14C in a SPE water electrolysis cell using 80IrO 2/Ti0.7Ta0.3O2 as anode. IrO 2
+loading 80% IrO 2/Ti0.7Ta0.3O2 showed better performance than that of the pristine IrO 2 after normalizing
+the current density for IrO 2 loading. The increased performance can be attributed to the better
+dispersion of the IrO 2 on Ti 0.7Ta0.3O2 resulting in smaller crystallites and large surface area. In closing,
+Ti0.7Ta0.3O2 showed outstanding promise as an electrocatalyst support in SPE water electrolysis.
+1. Introduction
+Hydrogen is a clean, e ﬃcient and extensive source energy, and
+is considered to be an ideal energy carrier in the future. As far
+as we know, there are many methods to produce hydrogen. 1
+The solid polymer electrolyte water electrolyzer (SPEWE)
+technology, which provides several advantages over traditional
+technologies including higher energy e ﬃciency, environ-
+mental friendliness, higher production rates, higher purity,
+better safety and more compact design, will play a more and
+more important role in the water electrolysis industry. 2 The
+eﬃciency of the SPEWE is mainly determined by the electro-
+chemical processes at the anode. Among all oxygen evolution
+reaction (OER) catalysts, IrO 2 is considered to be the most
+suitable for the anode of the SPEWE due to its high OER
+activity, as well as its considerable stability upon exposure to
+an acidic polymer electrolyte under a high anode potential, 3
+though the cost and scarcity of iridium limits the expansion of
+SPEWE applications. The addition of a support (such as TiO 2
+and SnO 2) not only promotes the dispersion of the nano-
+particles but also e ﬃciently removes adsorbed hydroxyl
+species and releases more active reaction sites of IrO 2.4–7
+Titanium oxide-based materials have garnered special atten-
+tion because of their excellent corrosion resistance in various
+electrolyte media. 8,9 The high corrosion re sistance and elec-
+trochemical stability demonstrated by titanium oxides even at
+low pH has encouraged studies of these materials in fuel
+cells.10 Titania has the added advantage of being cost-e ﬀective,
+nontoxic, and readily available. However, because of the low
+electron conductivity of TiO 2,I r O 2 supported on bare TiO 2
+electrocatalyst is deemed unsuitable.
+Doping titania with metals such as Nb, Ta and W can
+increase its electron conductivity, and several such doped
+titania materials, such as Nb 0.2Ti0.9O2, and Ti 0.7W0.3O2 have
+been previously evaluated for electrochemical stability. 11–13
+Tantalum-modied TiO 2 has previously been used as a thick
+lm gas sensor, nanowires for solar cells, and for varistor
+applications and possesses electrical conductivities of as high
+as 103 Sc m/C01 when synthesized as an epitaxial thin lm.14–16
+In this study, IrO 2 supported on tantalum-doped TiO 2 as
+catalyst for SPEWE was interrogated, the structure, morphology,
+and electrocatalytic activity for OER of the supports and sup-
+ported catalysts were determined, and single cells based on
+these catalysts were tested. The role of such interactions in
+enhancing catalytic activity was investigated.
+aSchool of Automotive Studies, Tongji University, Shanghai 201804, People's Republic
+of China. E-mail: lvhong@tongji.edu.cn; zhangcunman@tongji.edu.cn; Fax: +86-21-
+6958-3850; Tel: +86-21-6958-3850
+bClean Energy Automotive Engineering Center, Tongji University, Shanghai 201804,
+People's Republic of China
+cCollege of Materials and Engineering, Hunan University, Changsha, Hunan 410082,
+People's Republic of China
+Cite this: RSC Adv.,2 0 1 7 ,7,4 0 4 2 7
+Received 12th June 2017
+Accepted 14th August 2017
+DOI: 10.1039/c7ra06534e
+rsc.li/rsc-advances
+This journal is © The Royal Society of Chemistry 2017 RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 | 40427
+RSC Advances
+PAPER
+Published on 17 August 2017
+Licensed under CC-BY 3.0
+
+--- page 2 ---
+2. Materials and methods
+For catalyst preparation and characterization, the following
+chemicals and equipments were used as received: tetrabutyl
+titanate (Ti(C 4H9O)4, Sinopharm, Shanghai, China), ethanol
+(Sinopharm, Shanghai, China), tantalum (Ta) ethoxide
+(C10H25O5Ta, Alfa Aesar, Heysham, Lancashire, UK), hexadecyl
+trimethylammonium bromide (CTAB, Sinopharm, Shanghai,
+China), hydrochloric acid (HCl, Sinopharm, Shanghai, China),
+chloroiridic acid (H 2IrCl6$6H2O, Ir content is 35%, Hesen,
+Shanghai, China), isopropyl alcohol (Sinopharm, Shanghai,
+China), sodium nitrate (NaNO 3, Sinopharm, Shanghai, China),
+H2SO4 (0.5 M, Sinopharm, Shanghai, China), methanol/Na on
+(50 : 1 wt%, DuPont, Wilmington, Delaware, USA), Na on 117
+(DuPont, Wilmington, Delaware, USA), H 2O2 solution (Sino-
+pharm, Shanghai, China), 40 wt% Pt/C (Johnson Matthey,
+London, UK) catalyst, Na on solution (5 wt%, DuPont, Wil-
+mington, Delaware, USA), mu ﬄe furnace (SX-2-8-10, Grand
+Yield, Shanghai, China), planetary ball mill (QM-1SP04, Nanj-
+ing, China), tube furnace (HTL1400-40, Hao Yue, Shanghai),
+glassy carbon disk electrode (GCE, 5.6 mm diameter), electro-
+chemical workstation (Model 760, CH Instruments, Austin,
+Texas, USA), Motech LPS305 programmatic DC power supply
+(Motech, Tainan, Taiwan, China), Solartron Analytical 1260
+impedance analyzer and Solartron Analytical 1287 potentiostat
+(Solartron Analytical, Farnborough, Hampshire, UK).
+2.1 Preparation of materials
+Firstly, Ta-doped TiO2 were prepared by an evaporation-induced
+self-assembly method (EISA), which was e ﬀective for the
+synthesis of mesoporous niobium-doped TiO 2 with a high
+specic surface area 11 and denoted as Ti 1/C0xTaxO2, where x
+(0.05, 0.1, 0.2, 0.3) accorded with the molar percent content of
+Ta. Then, the resultant powder was annealed under a strong
+reducing atmosphere. Finally, the Adams fusion method was
+adopted due to its high feasibility and reproducibility for sup-
+ported IrO 2 synthesis.11
+2.1.1 Preparation of Ta-doped TiO 2 supports. Ti(C4H9O)4
+was dissolved in ethanol, then C 10H25O5Ta was mixed into the
+ethanolic solution of Ti(C 4H9O)4 with continuous vigorous
+stirring for 30 min. A er the solution become uniform, diluted
+HCl by ethanol and a solution containing CTAB and ethanol was
+added to the precursor mixture dropwise under vigorous stir-
+ring at 50 /C14C for 1 h. Then, adding suitable amount deionized
+water and continuous vigorous stirring for 1 h, a er the nal
+stirring, a homogeneous transparent liquid was obtained. In the
+synthesis, the total molar ratio of the raw materials was kept
+at (Ti(C 4H9O)4 +C 10H25O5Ta) : HCl : H 2O : CTAB : ethanol
+¼ 2.49 : 2.55 : 32.28 : 0.37 : 62.31. We applied rotary evapora-
+tion at 60 /C14C and room pressure for 24 h to accelerate the
+formation of the mesostructure, disregarding the pore ordering.
+The obtained semitransparent gel was transferred to a mu ﬄe
+furnace and calcined at 100 /C14C for 2 h and then at 200 /C14C for 4 h
+with the 1 /C14C min /C01 heating rate to condense the colloidal Ti-
+based particles into a rm mesoporous matrix. Then, the
+powder was grinding-balled using planetary ball mill with
+a rotation speed of 200 rpm for 4 h at room temperature. The
+grinding-ball powder was followed by nal calcination at 350 /C14C
+for 4 h under air atmosphere for the complete removal of the
+surfactant. Ta-doped TiO 2 powders were obtained a er cooling
+down.
+The resultant Ti 1/C0xTaxO2 powder was annealed at 500 /C14Ci n
+a tube furnace under a reducing atmosphere of 4% H 2 in argon
+for 1 h using a heating rate of 5 /C14C min/C01.
+2.1.2 Preparation of supported catalysts. H2IrCl6$6H2O was
+dissolved in isopropyl alcohol in which as-prepared TiO 2
+support powder and ultra ne NaNO3 were suspended. The ball
+milling treatment was carried out with a rotation speed of
+550 rpm for 7 h at room temperature. Then, the suspension was
+grinding-balled-milling using planetary ball mill with a rotation
+speed of 400 rpm for 1 h and 150 rpm for 4 h at room
+temperature. A er ball milling, the mixture was dried at 70 /C14C
+overnight. The light yellow powder was treated at 400 /C14C for 1 h
+using a heating rate of 5 /C14C min /C01 in mu ﬄe furnace for the
+Adams fusion reaction. Black catalyst powders were obtained
+aer being washed with 0.1 M HCl and ethyl alcohol using
+centrifugation several times to eliminate residual salts, then,
+20 mL deionized water was added and followed by freeze drying.
+The supported catalysts were denoted as 40IrO 2/Ti1/C0xTaxO2.
+2.2 Physical characterization
+The samples were characterized by X-ray di ﬀraction (XRD) to
+know the phase, the XRD patterns were collected using a Bruker
+D8 Advance X-ray di ﬀractometer (Bruker, Karlsruhe, Germany)
+with a Cu K a radiation source ( l ¼ 0.154056 nm). The speci c
+surface area and pore size distribution of the supports were
+measured by the N 2 absorption/desorption technique using
+a Micromeritics ASAP 2020 system (Micromeritics, Norcross,
+Georgia, USA) and calculated by the Brunauer –Emmett–Teller
+(BET). Scanning electron microscope (SEM) observations were
+observed on a FEISIRION200 (FEI, Hillsboro, Oregon, America)
+to know the morphology and the thickness of catalysts on MEA.
+Transmission electron microscopy (TEM) equipped with an
+energy-dispersive spectrometer (EDS) analyzer were observed on
+a JEOL 2010F microscope (JEOL, Tokyo, Japan) to elucidate the
+dispersion of IrO2 on the supports and elements content. Notice
+that As-prepared catalysts were held on carbon-coated copper
+grids as sample table a er ultrasonic dispersion in ethanol.
+X-ray photoelectron spectroscopy (XPS) measurements were
+carried out on PHI 5000C ESCA System instrument (Petroleum
+Helicopters Inc) to know the chemical state using a mono-
+chromatic Al K a X-ray source with 14.0 kV and 250 W. The
+electronic combination was corrected with carbon pollution
+(C 1s ¼ 284.6 eV), and curve tting was carried out using
+Gaussian–Lorentzian type pro les (CasaXPS 2.3).
+Electrical conductivity measurements were carried out on
+cylindrical pellets compressed from the powder samples at
+3 MPa between two copper electrodes, as shown in the sche-
+matic diagram in Fig. 1. The basal area of the cylindrical pellet
+was restricted by the xture to 1 cm 2, and the thickness was
+measured by a vernier caliper fastened on the xture. The
+resistivity was directly measured by a JG-ST2258A resistivity
+40428 | RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 This journal is © The Royal Society of Chemistry 2017
+RSC Advances Paper
+
+--- page 3 ---
+tester (Jingge Electronic, Suzhou, Jiangsu, China) by inputting
+the thickness-area ratio as a parameter, followed by conversion
+to conductivity.
+2.3 Electrochemical characterization
+For the electrochemical evaluation of the as-prepared catalysts
+in the half-cell, catalyst powder was suspended in methanol/
+Naon solution, 1 mL of mixture containing of 5 mg of cata-
+lyst methanol and Na ons solution (5 wt%, DuPont) was
+homogenized for 1 hour in an ultrasonic bath. The homoge-
+neous ink (10 mL) was then drop-cast on the prepolished GCE
+(5.6 mm in diameter) surface and dried in air. The catalyst
+loading was about 0.2 mg cm /C02. The electrochemical OER
+activity of the IrO 2 and 40IrO 2/Ti1/C0xTaxO2-2 was measured in
+a three-electrode system in 0.5 M H 2SO4 electrolyte at 25 /C14C. The
+solution was bubbled with N 2 for 30 min prior to the experi-
+ments until the measurements ended. A silver chloride elec-
+trode was used as the reference electrode, and a platinum wire
+was used as the counter electrode. The CV was measured at
+a scan rate of 50 mV s /C01 between /C00.17 and 1.18 V vs. Ag/AgCl.
+All the electrochemical characterization were measured with
+a Model 760 electrochemical workstation.
+2.4 SPE water electrolysis cell testing
+AN a on 117 membrane was used as the proton exchange
+membrane a er being sequentially boiled in a 3 wt% H 2O2
+solution, distilled water, and a 5 wt% H 2SO4 solution for 1 h
+each as a pretreatment. A commercial 40 wt% Pt/C catalyst was
+adopted as the cathodic electrocatalyst and the as-prepared
+catalysts were used as anodic electrocatalysts, and. The anodic
+and cathodic catalysts were directly deposited onto one and the
+other side of the Na on 117 membrane, respectively, by a spray
+coating technique to prepare the membrane electrode assem-
+blies (MEA). The homogeneous solutions were sonicated from
+mixtures of catalysts, isopropyl alcohol, 5 wt% Na on solution,
+and deionized water. For each MEA, the Na on loading in the
+catalyst layer was 25 wt% for both sides, the anode and cathode
+catalyst loadings were 2.5 mg cm /C02 and 0.5 mg cm /C02 Pt
+respectively. A er being sandwiched by a Ti mesh and carbon
+paper (current collecting layers) over the anode and cathode
+respectively, the MEA was clamped between Ti ow eld plates
+for assembly into a single-cell electrolyzer, as shown in the
+schematic diagram in Fig. 2. The single cell (with an e ﬀective
+area of 3.645 cm 2) performance was evaluated at 80 /C14C under
+0.8 MPa. Deionized water was preheated to 80 /C14C and supplied
+to the anode compartment by a pump at a ow rate of
+40 mL min /C01. The single cell was charged by a Motech LPS305
+programmatic DC power supply for the polarization curve
+measurement. The EIS for the single cell was measured at
+100 mA cm /C02 via a two-electrode method, with the anode being
+tested as the working electrode and the cathode as the counter
+and reference electrodes. It was carried out with Solartron
+1287 Electrochemical Interface in conjunction with Solartron
+1260 Frequency Response Analyzer.
+3. Results and discussion
+3.1 Structural analysis of the supports and supported
+catalysts
+Fig. 3 showed the XRD patterns of Ti 1/C0xTaxO2 aer removing
+the template agent (a) and Ti 1/C0xTaxO2 annealed under
+a reducing atmosphere (b). From the patterns of Ti 1/C0xTaxO2
+Fig. 1 The scheme of electrical conductivity measurement.
+Fig. 2 The schematic of the SPE water electrolysis.
+This journal is © The Royal Society of Chemistry 2017 RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 | 40429
+Paper RSC Advances
+
+--- page 4 ---
+calcined under air atmosphere in Fig. 3(a), the typical peaks at
+approximately 25 /C14 and 48 /C14 can be easily recognized as the
+anatase lattice planes (101) and (200), whereas the peaks at
+approximately 27 /C14,3 6 /C14 and 41 /C14 represent the (110), (101) and
+(111) planes of rutile respectively. Apart from these TiO 2 phases,
+no compound with Ta was detected at any Ta content, verifying
+that the Ta was totally doped into the TiO 2 lattice and formed
+a solid solution.
+The phase transformation from anatase to rutile took place
+aer anneal under a reducing atmosphere in Fig. 3(b), which
+was indicated by the obvious the di ﬀraction peak intensity
+enhancement of rutile. The peak of Ta 2O5 was detected at 23.2 /C14
+in the Ti 0.7Ta0.3O2 sample because of the solid solubility
+decrease in high temperature under a reducing atmosphere,
+which indicated trace Ta 2O5 was precipitated from the crystal
+lattice.
+Fig. 4 showed the XRD patterns of unsupported IrO 2 and
+40IrO2/Ti1/C0xTaxO2.A er loading IrO 2, 40IrO 2/Ti1/C0xTaxO2
+showed slightly broader di ﬀraction peaks. Because the smaller
+grain size of IrO 2 having wider di ﬀraction peak superimposed
+with the di ﬀraction peaks of supports. Compounds containing
+Ir, Ti and Ta did not appeared, which prove IrO 2, TiO 2 and
+Ta2O5 had better thermal chemical compatibility.
+The N 2 adsorption isotherms and pore size distributions of
+the titania supports are shown in Fig. 5, and the BET surface
+areas calculated via the BET methods from the nitrogen
+adsorption isotherms are listed in Table 1. It was obvious that
+highly porous titania supports had been successfully prepared
+by EISA method. Type IV adsorption isotherms with hysteresis
+loops at high relative pressure were found for all titania
+samples, which indicated the pores mainly consist of voids
+between non-ordered grains. The in uence from di ﬀerent Ta
+amount is remarkable. Once the Ta is introduced to the titania
+lattice within the solubility, the BET surface area increases from
+164 m 2 g/C01 for Ti 0.95Ta0.05O2 to 178 and 182 m 2 g/C01 for
+Ti0.8Ta0.2O2 and Ti 0.7Ta0.3O2 respectively. However the Ta
+content reached 10 at%, the Ta-doped TiO 2 support possessed
+the highest BET surface area. In terms of pore size distributions,
+all samples calcined under air atmosphere at 350 /C14C showed the
+most probable pore sizes ranged within 6.8 to 7.9 nm. The pore
+sizes enlarged to 11.4 –13 nm a er annealed under a reducing
+atmosphere at 500 /C14C. Thus it showed that when the tempera-
+ture increased, the pore size obviously increased while the BET
+surface area declined accordingly. That's because the meso-
+porous structure of samples had been damaged due to 500 /C14C
+heat treatment in H 2/Ar.
+Fig. 6 showed the morphologies about IrO 2, 40IrO 2/
+Ti0.95Ta0.05O2, 40IrO 2/Ti0.9Ta0.1O2 and 40IrO 2/Ti0.7Ta0.3O2. The
+crystal lattice stripe of doped TiO 2 support was clearly visible
+which indicated crystallinity was very high and mutual veri -
+cation with XRD. The Ta doped titania supports maintained
+a highly porous morphology such as Fig. 6(c), which was char-
+acterized by light gray grains of diameter approximately 10 –
+15 nm and white piled pores among the particles. As could be
+seen from Fig. 6(b –d), tiny equiaxed IrO 2 nanocrystals as darker
+dots cling to the outer surface of the Ta-doped titania in much
+better dispersion in comparison with unsupported IrO 2.
+Furthermore, the grain size of supported IrO 2 was approxi-
+mately 3 nm and the grain size of unsupported IrO 2 was 4.3 nm.
+The grain size of supported IrO 2 was much smaller than
+unsupported IrO 2, which was attributed to e ﬀect of Ta-doped
+titania. The mesoporous support provided more nucleation
+sites for crystallization process of IrO 2, promoting heteroge-
+neous nucleation which prompted IrO 2 forming ne grain.
+XPS is a widely used method in the eld of catalysis, as it
+examines the elemental composition, chemical state and elec-
+tronic state. For the 40IrO 2/Ti0.9Ta0.1O2 catalyst, the high reso-
+lution XPS of Ta 4f spectrum in Fig. 7(a) showed typical peaks at
+Fig. 3 XRD patterns of the supports. (a) Calcined under air atmo-
+sphere; (b) annealed under a reducing atmosphere.
+Fig. 4 XRD patterns of unsupported IrO 2 and 40IrO2/Ti1/C0xTaxO2.
+40430 | RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 This journal is © The Royal Society of Chemistry 2017
+RSC Advances Paper
+
+--- page 5 ---
+26.2 eV and 28.1 eV related to 4f7/2 and 4f5/2, as well as the tting
+peaks calculated by the method of deconvolution. The spectrum
+of Ti 0.9Ta0.1O2 showed only one pair of Ta 4f doublets with
+binding energies that suggested single valence states as Ta (+5).
+This result corresponded with the conclusion researched by
+Wang17 and Hur. 18 So the replacement of Ti 4+ ions (radius
+60.5 pm) by the slightly larger Ta 5+ ions (radius 64 pm) caused
+a slight lattice expansion of the TiO 2 crystallite. Considering the
+oxygen states of tantalum and titanium, it can be simply
+understood that the dominant lattice defects in the Ta-doped
+TiO2 should not be the oxygen vacancies, but interstitial
+oxygen, O i, which was formed through a defect reaction by the
+following eqn (1.1):
+Ta2O5/2TacTi þ 4O/C2O þ O0i (1.1)
+where Ta Ti and O O denote the tantalum ions at titanium site
+and oxygen ions at oxygen sites, respectively, and symbols, c, /C2
+and 0 are the Kr ¨oger–Vink notations for the net charge +1, the
+zero net charge, and the net charge /C01, respectively 19 and
+resulted in increased electrical conductivity.
+The results of the powder conductivity measurements were
+listed in Table 2. As shown in the table, the conductivities of the
+Ta-doped titania were much higher than that of the pristine
+titania, and they gradually rose with the Ta amount, indicating
+a signicant eﬀect of the Ta dopant on the improvement of the
+titania conductivity. That's because the charger carrier
+increased with increment of Ta-dopant by the defect reaction.
+The electrical conductivity of Ti 0.7Ta0.3O2 could achieved
+9.66 /C2 10/C02 Sc m /C01. This recommended support conductivity
+value of 0.1 S cm /C01 and is deemed adequate to prepare
+acceptable porous electrodes. 20 The result showed that the
+conductivity of our sample was lower than the same support
+conductivity on 0.2 S cm /C01 synthesized by Kumar et al. 23 The
+diﬀerence of conductivity was dueto BET surface area of support,
+to be specic ,t h eh i g h e rB E Ts u r f a c ea r e at h a taﬀected the contact
+of particles could lead to lower conductivity. The BET surface area
+of was 85 m 2 g/C01 for our sample while 26 m 2 g/C01 for Kumar's
+sample, which is more suitable to be an electrocatalyst support.
+3.2 Electrochemical activity of the supported catalysts
+Cyclic voltammetry measurements of unsupported IrO 2 and
+40IrO2/Ti1/C0xTaxO2, were taken to determine how the amount of
+surface active sites varied with the increase in Ta doping. Fig. 8
+showed the catalyst voltammograms obtained in N 2-saturated
+0.5 M H 2SO4 at a sweep rate of 50 mV s /C01. The data of the
+current density in this gure were normalized to the IrO 2
+loading.
+As in the oxygen region, the Ir-based catalysts caused the
+adsorption–desorption of OH /C0 groups and carry out further
+redox, such as the Ir( III)/Ir(IV) and Ir( IV)/Ir(VI) transition at
+approximately 0.42 vs. Ag/AgCl and 0.95 vs. Ag/AgCl, respec-
+tively. For unsupported IrO 2, it did not show an obvious vol-
+tammetric charge in 0.42 vs. Ag/AgCl and had a weak
+Fig. 5 The N 2 adsorption isotherms and pore size distributions of
+Ti1/C0xTaxO2.
+Table 1 BET results of the titania supports before and after heat
+treatment
+Sample
+(350 /C14C Air) Ti 0.95Ta0.05O2 Ti0.9Ta0.1O2 Ti0.8Ta0.2O2 Ti0.7Ta0.3O2
+BET (m2 g/C01) 164 198 178 182
+D (nm) 7.9 7.6 7.3 6.8
+Sample
+(500 /C14CH 2/Ar) Ti 0.95Ta0.05O2 Ti0.9Ta0.1O2 Ti0.8Ta0.2O2 Ti0.7Ta0.3O2
+BET (m2 g/C01)7 7 9 8 8 2 8 5
+D (nm) 13 12.7 11.7 11.4
+This journal is © The Royal Society of Chemistry 2017 RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 | 40431
+Paper RSC Advances
+
+--- page 6 ---
+voltammetric charge in 0.95 vs. Ag/AgCl, which indicating that
+unsupported IrO 2 has a lower surface active sites.
+The voltammetric charge can be considered an estimate of
+the number of surface active sites, however, it would not be easy
+to work out the exact electrochemical surface area (ECSA) of
+IrO2 like that of nano-Pt due to the uncertainty in distinguishing
+the pseudocapacitance and verifying the state of the adsorbed
+OH groups on the catalyst surface, at the same time, it did not
+happen the clearly under potential deposition (UPD) and
+desorption of H. Hence, in this work, the charges from /C00.17 to
+1.18 vs. RHE were calculated for the qualitative comparison of
+the numbers of active sites. The voltammetric charges of cata-
+lyst as a function of scan rates, which was calculated by the
+following eqn (1.2): 21
+Q ¼
+ðE2
+E1
+jij
+vmIr
+dE (1.2)
+where i is the current density obtained in CV curves, v is the
+scan rate of 50 mV s /C01, mIr is the noble-metal Ir loading on the
+glassy carbon electrode, E is the scan potential between /C00.165
+to 1.18 vs. Ag/AgCl.
+The results showed in Table 3 as a sequence of 40IrO 2/
+Ti0.9Ta0.1O2 (1118 mC (cm 2 mg)/C01) > 40IrO 2/Ti0.7Ta0.3O2
+(1076 mC (cm 2 mg)/C01) > 40IrO 2/Ti0.8Ta0.2O2 (1045 mC
+(cm2 mg)/C01) > 40IrO 2/Ti0.95Ta0.05O2 (745 mC (cm 2 mg)/C01) > IrO 2
+(575 mC (cm 2 mg)/C01). Thus it demonstrated that the higher
+electrochemical performance with Ti 1/C0xTaxO2 support was
+achieved than unsupport IrO 2. The results could be understood
+by considering the following.
+Firstly, IrO 2 undergone crystalline re nement and disper-
+sion optimization when supported by the Ta-doped titania,
+leading to a signi cant augmentation of the electrochemical
+active area of the IrO 2 particles. Secondly, among the IrO 2 and
+all the supported catalysts, more information could be gured
+out by deconvolution of the Ir 4f doublets. The Ir 4f lines of
+these samples could be tted with three pairs of peaks with the
+same line-shape functions, standing for Ir in the valence states
+of +3, +4 and +6 respectively (Fig. 7). During catalysis of OER,
+the alternation between Ir( III) and Ir( IV) plays an important role
+in the oxidation of the hydroxyl, while Ir( VI) is easy to get
+corroded according to a reaction (eqn (1.3)) as follows. 22
+IrO2 +H 2O / IrO42/C0 +2 H + (1.3)
+Fig. 6 TEM images of unsupported IrO 2 (a) 40IrO2/Ti0.95Ta0.05O2 (b) 40IrO2/Ti0.9Ta0.1O2 (c) and 40IrO 2/Ti0.7Ta0.3O2 (d).
+40432 | RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 This journal is © The Royal Society of Chemistry 2017
+RSC Advances Paper
+
+--- page 7 ---
+Therefore the Ir( VI) proportion will give an approximate
+estimation of catalyst durability. According to proportions of Ir
+in diﬀerent valence states out of deconvolution of Ir 4f doublets,
+unsupported IrO 2 contains as much as 19% Ir( VI). While being
+supported by titania, Ir( VI) content has been signi cantly
+reduced the proportion of Ir( VI) down to 10.7% in 40IrO 2/
+Ti0.9Ta0.1O2. This could be an indication that the titania support
+play a considerable role in constraining the generation of
+unstable Ir oxide during Adams fusion, and Ta doping might
+further improve the durability of the supported catalyst.
+Furthermore, the 220 meV deviation of IrO 2 bind energy
+peak means strong metal support interactions as con rmed
+from XPS results in Fig. 7(d). There have been several reports on
+the unique ability of TiO 2 and doped TiO 2 supports to alter the
+electronic structure of supported noble metals (such as
+Fig. 7 Typical Ta 4f (a) and Ir 4f (b) regions of IrO 2/Ti0.9Ta0.1O2, Ir 4f (c) regions of unsupported IrO 2, Ir 4f (d) comparison between unsupported
+IrO2 and IrO2/Ti0.9Ta0.1O2. :, experimental data of Ta 4f doublets; C, experimental data of Ir 4f doublets.
+Table 2 Powder conductivity of Ti 1/C0xTaxO2
+Samples Conductivity (S cm /C01)
+TiO2 4.42 /C2 10/C06
+Ti0.95Ta0.05O2 2.63 /C2 10/C04
+Ti0.9Ta0.1O2 7.12 /C2 10/C04
+Ti0.8Ta0.2O2 3.21 /C2 10/C03
+Ti0.7Ta0.3O2 9.66 /C2 10/C02
+Fig. 8 Cyclic voltammetry of unsupported IrO 2 and 40IrO 2/
+Ti1/C0xTaxO2.
+Table 3 The charge storage capacities of unsupported IrO 2 and 40I–
+Ti1/C0xTaxO2
+Samples
+Voltammetric charge
+(Q)/mC (cm2 mg)/C01
+Unsupported IrO2 575
+40I–Ti0.95Ta0.05O2 754
+40I–Ti0.9Ta0.1O2 1118
+40I–Ti0.8Ta0.2O2 1045
+40I–Ti0.7Ta0.3O2 1076
+This journal is © The Royal Society of Chemistry 2017 RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 | 40433
+Paper RSC Advances
+
+--- page 8 ---
+platinum). This phenomenon has been classi ed under “strong
+metal-support interactions ” (SMSI) and has been shown to
+enhance both chemical stability and oxygen reduction reaction
+(ORR) activity. 23–26 This interaction between doped TiO 2
+supports and IrO 2 is likely to occur and shows to enhance both
+chemical stability and oxygen evolution reaction (OER) activity,
+which will be con rmed with evidence in a later research.
+Table 3 also showed that the voltammetric charge increased
+with increment of Ta-dopant, it was the highest (1118 mC
+(cm2 mg)/C01) under the condition of 10 at% Ta dopant. However,
+the gap of voltammetric charge was slight. Because of similarly
+mesoporous structure and BET surface area about the 40IrO 2/
+Ti1/C0xTaxO2 support within the range of 0.1 –0.3, and similarly
+grain size distribution of IrO 2 on support surface. When the Ta
+content reached 10 at%, the Ta-doped TiO 2 support possessed
+the highest specic surface. So this result was very much in line
+with voltammetric charge apropos, which demonstrates the
+importance of the BET surface area for surface active sites.
+Although the electrical conductivities of Ti 0.9Ta0.1O2 was lower
+than those of Ti 0.8Ta0.2O2 and Ti 0.7Ta0.3O2, the voltammetric
+charge of Ti0.9Ta0.1O2 was higher, which is because the coatings
+on the disk electrode is so thin that the electrical conductivity
+was not the leading factor in the CV testing process.
+3.3 Behavior in the electrolysis cell
+The polarization curves of single cells equipped with 40IrO 2/
+Ti1/C0xTaxO2 and unsupported IrO 2 at 80 /C14C were shown in Fig. 9
+with magnied curves at 10 –60 mA cm /C02 shown in the inset. At
+the low current density of 10 –60 mA cm /C02 where ohmic resis-
+tance and bubble e ﬀect does not signi cantly in uence, the
+MEA performance is used to compare the activity of the anode
+catalyst. The cathode performance can be considered as equal
+for all the MEA especially at low current density due to the faster
+kinetics of HER on Pt electrode. The potential of 40IrO 2/
+Ti0.9Ta0.1O2 showed the lowest, followed by 40IrO 2/Ti0.7Ta0.3O2,
+40IrO2/Ti0.8Ta0.2O2, 40IrO 2/Ti0.95Ta0.05O2 and unsupported
+IrO2, which was very much in line with the results of the
+cyclic voltammetry sections. At large current densities over
+100 mA cm /C02, the ohmic loss dominates in the whole cell
+potential, as re ected by the linear increase of potential versus
+current, the unsupported IrO 2 possessed the lowest ohmic loss,
+as shown by the smallest slope of the polarization curve, which
+made it require the lowest cell potential (1.923 V) to electrolyze
+water at 1000 mA cm /C02. The cell potentials at 1000 mA cm /C02
+were the comprehensive results of the overpotentials on active
+sites, species transfer and ohmic loss, exhibiting a sequence of
+40IrO2/Ti0.95Ta0.05O2 (2.126 V) > 40IrO 2/Ti0.8Ta0.2O2 (2.075 V) >
+40IrO2/Ti0.9Ta0.1O2 (2.003 V) > 40IrO 2/Ti0.7Ta0.3O2 (1.945 V) >
+unsupported IrO 2(1.923 V).
+Fig. 10 showed the cross section of MEA about unsupported
+IrO2 and 40IrO2/Ti1/C0xTaxO2. The thickness of 40IrO2/Ti1/C0xTaxO2
+was 20.26 mm and unsupported IrO 2 was 7.86 mm, which was
+due to the additional volume from the porous TiO 2. The
+thickness of anode catalyst layer e ﬀected on the mass and
+charge transfer. Especially, when the electrolysis cell was oper-
+ated under high current density (such as 1000 mA cm 2), a lot of
+Fig. 9 The polarization curves of single cells equipped with unsup-
+ported IrO2 and 40IrO2/Ti1/C0xTaxO2 at 80 /C14C.
+Fig. 10 The cross section of MEA about unsupported IrO 2 (a) and
+40IrO2/Ti1/C0xTaxO2 (b).
+40434 | RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 This journal is © The Royal Society of Chemistry 2017
+RSC Advances Paper
+
+--- page 9 ---
+bubbles was generated at the anode side. The thicker anode
+catalyst layer would lead to the water/gas transfer more di ﬃcult.
+So the performance of cell of unsupported IrO 2 was superior to
+40IrO2/Ti1/C0xTaxO2 under the high current density.
+EIS curves for unsupported IrO 2 and 40IrO 2/Ti1/C0xTaxO2 at
+100 mA cm /C02 were shown in Fig. 11. RU was the whole ohmic
+resistance of SPE water electrolyzer including Na on
+117 membrane, catalyst layer, bipolar plate, Ti mesh, carbon
+paper and wire. The di ﬀerence of RU was from the anode cata-
+lyst layer because the other conditions were much the same.
+Rct was the charge transfer resistance between solution interface
+and catalyst. CPE was used in order to explain the deviation
+from the ideal capacitor behavior. The possible reasons for
+a non-ideal behavior can be due to surface roughness, inho-
+mogeneous reaction rates on the surface.
+The data are interpreted by numerically tting with electrical
+equivalent circuits depicted in picture. It is easily observed
+that the single cell containing unsupported IrO 2 possessed the
+lowest ohmic resistance, followed by 40IrO 2/Ti0.7Ta0.3O2, 40IrO2/
+Ti0.8Ta0.2O2,4 0 I r O2/Ti0.9Ta0.1O2 and 40IrO 2/Ti0.95Ta0.05O2 in
+sequence, which matched with electric conductivity of Ti1/C0xTaxO2.
+With the optimized catalyst IrO 2 loading, MEAs prepared
+with IrO 2–Ti0.7Ta0.3O2 with various IrO 2 loading at 80 /C14C are
+compared in Fig. 12. The 80IrO 2/Ti0.7Ta0.3O2 and 60IrO 2/
+Ti0.7Ta0.3O2 showed better performance than pristine IrO 2. The
+MEA performance decreased with a decrease in the IrO 2
+loading. The cell potential increased from 1.849 V, 1.887,
+1.945 V at 1000 mA cm /C02 for 80IrO 2/Ti0.7Ta0.3O2, 60IrO 2/
+Ti0.7Ta0.3O2 and 40IrO2/Ti0.7Ta0.3O2 respectively. This might be
+due to better dispersion of the active IrO 2 catalyst on the
+Ti0.7Ta0.3O2 support covering its surface for IrO 2 loading
+>60 wt%. It was clear that the catalyst conductivity and IrO 2
+particle size have signi cant in uence in the performance of
+the MEA. The low performance for 40IrO 2/Ti0.7Ta0.3O2 may be
+attributed to its lower IrO 2 content (thus lower available active
+sites) and lower electrical conductivity.
+4. Conclusions
+Ta doped TiO 2 supports were successfully synthesized, charac-
+terized and evaluated in an electrochemical environment. Three
+diﬀerent samples of Ti 1/C0xTaxO2 (x ¼ 0.1, 0.2 and 0.3) were
+prepared and XRD con rmed that Ta was completely incorpo-
+rated within the TiO 2 lattice and trace Ta 2O5 was precipitated
+from the crystal lattice of Ti 0.7Ta0.3O2 sample annealed under
+a reducing atmosphere. Ti0.7Ta0.3O2 was found to have adequate
+electron conductivity (0.0966 S cm/C01) and suﬃcient BET surface
+area (85 m 2 g/C01). Among all the Ta-doped TiO 2 supports, the
+40IrO2/Ti0.7Ta0.3O2 on SPE electrolysis showed the best perfor-
+mance because of the lowest ohmic resistance and charge
+transfer resistance. With the optimized catalyst IrO 2 loading,
+the terminal applied potential was 1.849 V at 1000 mA cm /C02 and
+80 /C14C in a SPE water electrolysis cell using 80IrO 2/Ti0.7Ta0.3O2 as
+anode. In closing, Ti 0.7Ta0.3O2 showed outstanding promise as
+an electrocatalyst support in SPE water electrolysis.
+Conﬂicts of interest
+There are no con icts to declare.
+Acknowledgements
+This work is nancially supported by the National Natural
+Science Foundation of China (Grant No. 21306141).
+Notes and references
+1 E. Troncoso and M. Newborough, Int. J. Hydrogen Energy ,
+2011, 36, 120 –134.
+2 P. W. T. LUt and S. Srinivasan, J. Appl. Electrochem. , 1979, 9,
+269–283.
+3 S. Siracusano, V. Baglio, A. Stassi, R. Ornelas, V. Antonucci
+and A. S. Aric `o, Int. J. Hydrogen Energy , 2011, 36, 7822–7831.
+4 J. Xu, G. Liu, J. Li and X. Wang, Electrochim. Acta , 2012, 59,
+105–112.
+5 H. Song, X. Qiu and F. Li, Appl. Catal., A , 2009, 364,1 –7.
+6 P. Maz ´ur, J. Polonsk ´y, M. Paidar and K. Bouzek, Int.
+J. Hydrogen Energy , 2012, 37, 12081 –12088.
+7 P. G. Sheng-Yang Huang, S. Park and B. N. Popov, J. Am.
+Chem. Soc. , 2009, 131, 13898 –13899.
+Fig. 11 Nyquist diagrams of unsupported IrO 2 and 40IrO2/Ti1/C0xTaxO2.
+Fig. 12 The polarization curves of single cells with di ﬀerent IrO 2
+loading of Ti 0.7Ta0.3O2.
+This journal is © The Royal Society of Chemistry 2017 RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 | 40435
+Paper RSC Advances
+
+--- page 10 ---
+8 C.-P. Lo, G. Wang, A. Kumar and V. Ramani, Appl. Catal., B ,
+2013, 140–141, 133 –140.
+9 S.-Y. Huang, P. Ganesan and B. N. Popov, Appl. Catal., B ,
+2010, 96, 224 –231.
+10 T. Ioroi, T. Akita, S.-i. Yamazaki, Z. Siroma, N. Fujiwara and
+K. Yasuda, J. Electrochem. Soc. , 2011, 158, C329.
+11 C. Hao, H. Lv, C. Mi, Y. Song and J. Ma, ACS Sustainable
+Chem. Eng. , 2016, 4, 746 –756.
+12 C. V. Subban, Q. Zhou, A. Hu, T. E. Moylan, F. T. Wagner and
+F. J. Disalvo, J. Am. Chem. Soc. , 2010, 132, 17531 –17536.
+13 A. Kumar and V. Ramani, J. Am. Chem. Soc. , 2013, 160,
+F1207–F1215.
+14 E. Traversa, M. L. D. Vona, S. Licoccia, M. Sacerdoti,
+M. C. Carotta, M. Gallana and G. Martinelli, J. Sol-Gel Sci.
+Technol., 2000, 19, 193 –196.
+15 X. Feng, K. Shankar, M. Paulose and C. A. Grimes, Angew.
+Chem., 2009, 48, 8095 –8098.
+16 A. B. Gaikwad, S. C. Navale and V. Ravi, Mater. Sci. Eng., B ,
+2005, 123,5 0 –52.
+17 S.-C. Wang, K.-Y. Liu and J.-L. Huang, Thin Solid Films, 2011,
+520, 1454 –1459.
+18 J. H. Hur, M.-J. Lee, C. B. Lee, Y.-B. Kim and C.-J. Kim, Phys.
+Rev. B: Condens. Matter Mater. Phys. , 2010, 82, 155321.
+19 F. A. Kr ¨oger and H. J. Vink, Solid State Phys. , 1956, 3, 307 –
+435.
+20 P. T. Yu, W. Gu, J. Zhang, R. Makharia, F. T. Wagner and
+H. A. Gasteiger, Polymer Electrolyte Fuel Cell Durability , 2009.
+21 G. Li, H. Yu, X. Wang, S. Sun, Y. Li, Z. Shao and B. Yi, Phys.
+Chem. Chem. Phys. , 2013, 15, 2858 –2866.
+22 J.-B. Park, J.-S. Ham, M.-S. Shin, H.-K. Park, Y.-J. Lee and
+S.-M. Lee, J. Power Sources , 2015, 299, 537 –543.
+23 A. Kumar and V. Ramani, ACS Catal. , 2014, 4, 1516 –1525.
+24 V. T. Thanh Ho, K. C. Pillai, H.-L. Chou, C.-J. Pan, J. Rick,
+W.-N. Su, B.-J. Hwang, J.-F. Lee, H.-S. Sheu and
+W.-T. Chuang, Energy Environ. Sci. , 2011, 4, 4194–4200.
+25 A. Lewera, L. Timperman, A. Roguska and N. Alonso-Vante,
+J. Phys. Chem. C , 2011, 115, 20153 –20159.
+26 V. T. Ho, C. J. Pan, J. Rick, W. N. Su and B. J. Hwang, J. Am.
+Chem. Soc. , 2011, 133, 11716 –11724.
+40436 | RSC Adv.,2 0 1 7 ,7,4 0 4 2 7–40436 This journal is © The Royal Society of Chemistry 2017
+RSC Advances Paper

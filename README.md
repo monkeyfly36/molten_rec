@@ -6,7 +6,7 @@
 
 文献未给出合成温度、时间、用量时，对应格子留空；用量未知时数组中的用量记为 `null`。`Overpotential` 和 `Stability` 未给出时记为 `null`，不留空。数组和 JSON 在 CSV 中以字符串保存，读取后可用 `json.loads()` 还原。
 
-当前主表共 277 行，覆盖 52 篇文献，实验编号为 `EXP-0292` 至 `EXP-0514`。
+当前主表共 647 行，覆盖 110 篇文献，实验编号为 `EXP-0292` 至 `EXP-0798`。`熔盐合成文章汇总/20261230` 中新增 58 篇可提取文献；4 篇因非 OER 或未给出 OER 数据跳过，5 篇 PDF 损坏未提取。
 
 ## 列与单位
 
@@ -164,7 +164,7 @@ Ca-RuO2 文献另有 2 条方案：RuO2-Ov 和自制 RuO2。两者都是 LiNO3 �
 - `si.pdf`：支持信息；该文献在汇总目录中没有 SI 时，不放此文件
 - `synthesis.json`：该文献的分步骤合成方案
 
-当前共 52 个 DOI 文件夹。
+当前共 110 个 DOI 文件夹（含 20261230 批次）。
 
 以下文献的 SI 文件在汇总目录中缺失，提取时只使用了正文：
 
@@ -204,6 +204,18 @@ Ca-RuO2 文献另有 2 条方案：RuO2-Ov 和自制 RuO2。两者都是 LiNO3 �
 - `10.1002/adsc.70691`：目标反应为碱性 HER
 - `10.1039/D6EE02543A`：目标反应为 HER
 - `10.1016/j.jechem.2022.01.002`：目标反应为氮还原
+- `10.1002/anie.202202604`：硝酸盐电还原，非 OER
+- `10.1016/j.electacta.2008.07.020`：仅研究 ORR
+- `10.1016/j.matchemphys.2005.04.039`：未给出 OER 测试
+- `10.1016/j.jnucmat.2025.156068`：熔体导电性研究，非 OER
+
+`20261230` 文件夹中还有 5 个正文 PDF 损坏（Elsevier 验证页），未提取，需重新下载后再补录：
+
+- `Efficient IrO2-CeO2 composite material...`
+- `Hydroxylation of IrO2 via La doping...`
+- `Performance of a PEM water electrolyser using a TaC-supported...`
+- `Synthesis and electrochemical properties of nano-composite IrO2 TiO2...`
+- `The electrocatalytic properties of an IrO2 SnO2 catalyst...`
 
 商业催化剂不写入主表。同一熔盐路线制备的自制对照样品保留。
 

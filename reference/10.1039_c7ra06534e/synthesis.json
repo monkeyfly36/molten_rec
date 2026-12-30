@@ -1,0 +1,2422 @@
+{
+  "schema_version": "1.0",
+  "purpose": "把合成备注还原为可比较的步骤，供后续合成方案推荐使用。未知参数记为 null，不补文献未给出的数值。",
+  "units": {
+    "amount": "由 inputs.unit 指定，前驱体为 mmol，熔盐为 g",
+    "temperature_C": "℃",
+    "time_min": "min",
+    "heating_rate_C_per_min": "℃/min",
+    "Overpotential": "[[电流密度 mA cm-2, 过电位或槽压 mV]]；PEMWE 为槽压",
+    "Stability": "[[电流密度 mA cm-2, 时间 h]]"
+  },
+  "actions": [
+    {
+      "action": "mix",
+      "meaning": "将所列原料混合",
+      "typical_params": [
+        "method"
+      ]
+    },
+    {
+      "action": "add",
+      "meaning": "向已有体系加入原料，用于先熔盐再加前驱体",
+      "typical_params": [
+        "vessel",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "heat",
+      "meaning": "升温并保温",
+      "typical_params": [
+        "vessel",
+        "atmosphere",
+        "temperature_C",
+        "time_min",
+        "heating_rate_C_per_min",
+        "heating_mode"
+      ]
+    },
+    {
+      "action": "cool",
+      "meaning": "冷却",
+      "typical_params": [
+        "cooling_mode",
+        "target"
+      ]
+    },
+    {
+      "action": "wash",
+      "meaning": "洗涤",
+      "typical_params": [
+        "solvent"
+      ]
+    },
+    {
+      "action": "dry",
+      "meaning": "干燥",
+      "typical_params": [
+        "dry_mode",
+        "temperature_C",
+        "time_min"
+      ]
+    },
+    {
+      "action": "soak",
+      "meaning": "在溶液中浸泡",
+      "typical_params": [
+        "solvent",
+        "time_min"
+      ]
+    },
+    {
+      "action": "activate",
+      "meaning": "电化学或化学活化，得到实际测试相",
+      "typical_params": [
+        "solvent"
+      ]
+    }
+  ],
+  "enums": {
+    "role": [
+      "base_precursor",
+      "dopant_precursor",
+      "salt",
+      "solvent",
+      "other"
+    ],
+    "heating_mode": [
+      "conventional",
+      "preheated_furnace"
+    ],
+    "cooling_mode": [
+      "natural",
+      "quench"
+    ],
+    "method": [
+      "grind",
+      "stir",
+      "ultrasonic"
+    ],
+    "dry_mode": [
+      "vacuum",
+      "oven",
+      "air",
+      "freeze"
+    ]
+  },
+  "step_template": {
+    "step": 1,
+    "action": "mix",
+    "inputs": [
+      {
+        "role": "base_precursor",
+        "name": "RuCl3•xH2O",
+        "amount": 0.5,
+        "unit": "mmol"
+      }
+    ],
+    "params": {
+      "method": null,
+      "vessel": null,
+      "atmosphere": null,
+      "temperature_C": null,
+      "time_min": null,
+      "heating_rate_C_per_min": null,
+      "heating_mode": null,
+      "cooling_mode": null,
+      "target": null,
+      "solvent": null,
+      "dry_mode": null
+    }
+  },
+  "doi": "10.1039/c7ra06534e",
+  "recipes": [
+    {
+      "recipe_id": "EXP-0761",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "IrO2",
+        "structure": "rutile IrO2",
+        "application": "OER",
+        "is_pure": true
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1923
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0762",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "40IrO2/Ti0.95Ta0.05O2",
+        "structure": "IrO2/Ti0.95Ta0.05O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              2126
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0763",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "40IrO2/Ti0.9Ta0.1O2",
+        "structure": "IrO2/Ti0.9Ta0.1O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              2003
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0764",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "40IrO2/Ti0.8Ta0.2O2",
+        "structure": "IrO2/Ti0.8Ta0.2O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              2075
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0765",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "40IrO2/Ti0.7Ta0.3O2",
+        "structure": "IrO2/Ti0.7Ta0.3O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1945
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0766",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "60IrO2/Ti0.7Ta0.3O2",
+        "structure": "IrO2/Ti0.7Ta0.3O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1887
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    },
+    {
+      "recipe_id": "EXP-0767",
+      "source": {
+        "doi": "10.1039/c7ra06534e",
+        "journal": "RSC Advances",
+        "year": 2017
+      },
+      "product": {
+        "name": "80IrO2/Ti0.7Ta0.3O2",
+        "structure": "IrO2/Ti0.7Ta0.3O2",
+        "application": "OER",
+        "is_pure": false
+      },
+      "process": "Adams_molten",
+      "steps": [
+        {
+          "step": 1,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "dopant_precursor",
+              "name": "Ti(C4H9O)4",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "dopant_precursor",
+              "name": "C10H25O5Ta",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "solvent",
+              "name": "ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "stir",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 30,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 2,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "other",
+              "name": "HCl in ethanol",
+              "amount": null,
+              "unit": "mL"
+            },
+            {
+              "role": "other",
+              "name": "CTAB in ethanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 50,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 3,
+          "action": "add",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "DI water",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 60,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 4,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 60,
+            "time_min": 1440,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 5,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 100,
+            "time_min": 120,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 6,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 200,
+            "time_min": 240,
+            "heating_rate_C_per_min": 1,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 7,
+          "action": "mix",
+          "inputs": [],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 8,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": "air",
+            "temperature_C": 350,
+            "time_min": 240,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 9,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "tube_furnace",
+            "atmosphere": "4% H2/Ar",
+            "temperature_C": 500,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 10,
+          "action": "mix",
+          "inputs": [
+            {
+              "role": "base_precursor",
+              "name": "H2IrCl6·6H2O",
+              "amount": null,
+              "unit": "mmol"
+            },
+            {
+              "role": "other",
+              "name": "Ti(1-x)Ta(x)O2 support",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "salt",
+              "name": "NaNO3",
+              "amount": null,
+              "unit": "g"
+            },
+            {
+              "role": "solvent",
+              "name": "isopropanol",
+              "amount": null,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": "grind",
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": 720,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 11,
+          "action": "dry",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": 70,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 12,
+          "action": "heat",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": "muffle_furnace",
+            "atmosphere": null,
+            "temperature_C": 400,
+            "time_min": 60,
+            "heating_rate_C_per_min": 5,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 13,
+          "action": "wash",
+          "inputs": [],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": "0.1M HCl and ethanol",
+            "dry_mode": null
+          }
+        },
+        {
+          "step": 14,
+          "action": "dry",
+          "inputs": [
+            {
+              "role": "solvent",
+              "name": "water",
+              "amount": 20,
+              "unit": "mL"
+            }
+          ],
+          "params": {
+            "method": null,
+            "vessel": null,
+            "atmosphere": null,
+            "temperature_C": null,
+            "time_min": null,
+            "heating_rate_C_per_min": null,
+            "heating_mode": null,
+            "cooling_mode": null,
+            "target": null,
+            "solvent": null,
+            "dry_mode": "freeze"
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "condition": {
+            "Platform": "PEMWE",
+            "Electrolyte": "Pure_Water",
+            "Temp_C": 80
+          },
+          "Overpotential": [
+            [
+              1000,
+              1849
+            ]
+          ],
+          "Stability": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+
+--- page 1 ---
+Non-conductive TiO 2 as the anode catalyst support for PEM
+water electrolysis
+Petr Mazu´ r, Jakub Polonsky´, Martin Paidar, Karel Bouzek *
+Department of Inorganic Technology, Institute of Chemical Technology Prague, Technicka ´ 5, 166 28 Prague 6, Czech Republic
+article info
+Article history:
+Received 22 February 2012
+Received in revised form
+19 April 2012
+Accepted 26 May 2012
+Available online 27 June 2012
+Keywords:
+Water electrolysis
+Electrocatalyst support
+Conductivity
+Electrocatalyst utilization
+Electrocatalytic activity
+abstract
+The applicability of a non-conductive TiO 2 as the support of the anodic catalyst for PEM
+water electrolysis was tested. Three TiO 2 samples with different speciﬁc surface areas were
+modiﬁed by IrO 2 using a modiﬁed version of the Adams fusion method. A constant weight
+ratio of IrO 2/TiO2 of 0.6 was maintained in all cases. The size, speciﬁc surface area and
+morphology of IrO 2 electrocatalyst crystallites were investigated by X-ray diffraction,
+nitrogen adsorption (BET) and scanning electron microscopy, respectively. The electron
+conductivity of compressed catalyst powders was evaluated. Their electrochemical
+properties were studied on a rotating disk electrode (RDE) and ﬁnally in a laboratory
+electrolyser. Utilization of the TiO 2 support resulted in a reduction in the size of the IrO 2
+crystallites. It was found that the lower the speciﬁc surface area of the supports, the higher
+was the electrochemical activity of the catalyst. This is most likely due to the formation of
+a conductive IrO 2 ﬁlm on the surface of non-conductive supports. For the supports with
+a higher surface area, the amount of IrO 2 used was not sufﬁcient to form an adequately
+compact ﬁlm. This resulted in high electron resistance of such a catalyst. The RDE results
+were conﬁrmed by a laboratory electrolysis test. Taken together with the excellent stability
+of TiO2 in an anodic environment, these results suggest that these materials are promising
+supports if the appropriate amount of iridium is deposited.
+Copyright ª 2012, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights
+reserved.
+1. Introduction
+The present boom in renewable energy sources entails the
+urgent need for an energy storage system capable of
+compensating for the ﬂuctuation in an electricity distribution
+network. A system based on membrane water electrolysis is a
+promising option for this application [1e3]. Water electrolysis
+is currently operated on an industrial scale mainly in alkaline
+solutions, using a diaphragm (often made of asbestos) to
+separate the electrode compartments [4]. Nowadays, the
+membrane version of the process, employing a proton
+exchange membrane (PEM) both as the electrolyte and elec-
+trode separator, is attracting researchers’ attention. Compared
+to classical alkaline electrolysis, its advantages can be
+summarized as follows: (i) high time-space intensity of the
+process even at low temperatures, (ii) simplicity and ﬂexibility
+of operation, (iii) purity and possibility of direct compression of
+the gaseous electrolysis product (electrochemical compressor)
+[5]. Thus, such technology is predetermined for the immediate
+storage of local excesses of electricity produced, for example,
+by solar and/or wind power plants.
+The signiﬁcant drawback of this PEM water electrolysis is
+the high price of the construction materials (ﬂow plates,
+current collectors, electrodes, membrane). They have to
+withstand the aggressive oxidative environment of the
+process at elevated temperatures, typically around and above
+* Corresponding author . Tel.: þ420 22044 4019; fax: þ420 22044 4410.
+E-mail address: bouzekk@vscht.cz (K. Bouzek).
+Available online at www.sciencedirect.com
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 37 (2012) 12081 e12088
+0360-3199/$ e see front matter Copyright ª 2012, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights reserved.
+http://dx.doi.org/10.1016/j.ijhydene.2012.05.129
+
+--- page 2 ---
+100 /C14C. This is especially true in the case of an anode as an
+oxygen-evolving electrode polarized over 1.6 V vs. SHE.
+Amongst typically reported electrocatalysts, the highest
+catalytic activity for the oxygen evolution reaction (OER) is
+exhibited by RuO2. Nevertheless, due to its poor stability under
+the process conditions, it has to be stabilized by iridium or
+other elements [6e9]. Nowadays IrO 2 represents a typical
+electrocatalyst used on the anode side of a water electrolysis
+cell. The high price of an electrocatalytic material, such as
+iridium (1085 USD/troy ounce as of 29 November 2011 [10]), is
+thus one of the main obstructions to wider commercial
+implementation of the technology.
+In order to reduce the IrO 2 loading necessary for the
+required process intensity, a method of enhancing catalyst
+utilization, among others, is sought. The catalyst layer can be
+deposited either on a polymer electrolyte surface [11] or on
+porous diffusion media [12,13]. The formation of a reaction
+zone with a high area, i.e. a porous catalyst layer, is crucial to
+the efﬁcient utilization of a catalyst. Supporting a catalyst by
+selecting a suitable cheaper material represents a promising
+approach to solving this problem. The positive effect of using
+a catalyst support is as follows: (i) reduced crystallite size of
+the deposited electrocatalyst particles and improved homo-
+geneity of their size distribution due to an increased number
+of crystallization centres during deposition and the reduced
+probability of catalyst particle agglomeration; (ii) a potential
+synergistic effect between the support and the catalyst,
+leading to further enhancement of the catalytic activity
+[14e16]; (iii) formation of larger catalyst particles (active phase
+on the support) compared to unsupported ones. The last
+aspect may prevent deep penetration of the catalyst into the
+structure of a gas diffusion layer during deposition of a cata-
+lytic layer by means of catalytic ink. This helps to localize the
+catalyst close to the membrane surface and thus to contribute
+to its better utilization.
+The general requirements of a material to be used as an
+electrocatalyst support can be summarized as follows: (i) long-
+term stability under the process conditions, (ii) high speciﬁc
+surface area and (iii) sufﬁcient electron conductivity. Sufﬁcient
+electron conductivity sounds completely logical as the material
+is supposed to transfer electrical charge to or from the elec-
+trocatalyst deposited on its surface. Therefore it is surprising
+that Polonsky ´ et al. [17] report the possibility of overcoming
+the lack of conductivity of the support by ensuring a sufﬁcient
+load of electrocatalyst forming a continuous, electronically
+conductive phase on the support surface. Polonsky ´ investi-
+gated the potential of various ceramic supports (TaC, Si 3N4,
+WB, Mo2B5) for application as an anodic electrocatalyst support
+in PEM water electrolysis utilising a polymer electrolyte with
+phosphoric acid imbibed as the proton-conducting phase. He
+found TaC to be reasonably stable under the electrolysis
+conditions. Polonsky ´ ’s work builds on a study originally pub-
+lished by Nikiforov et al. [18], who suggested almost non-
+conductive SiCeSi as an IrO 2 support for a PEM steam electro-
+lyser. Both authors used a modiﬁed version of Adams fusion to
+deposit IrO 2 on the support surface. The same method of
+catalyst preparation was also recommended by Lefterova and
+Stoyanova [16,19], who reported the positive effect of titanium
+oxide and sub-oxide supports on the catalytic activity of
+Pt-based catalysts for the oxygen evolution reaction.
+The aim of this study was to prove the theory of the elec-
+trocatalyst layer taking over the role of electron conductor
+when deposited on the surface of an electronically non-
+conducting support material. The parameter within the
+scope of this study is the speciﬁc surface of such support
+material. The motivation for this study was that a high speciﬁc
+surface area is usually one of the basic requirements for
+support materials. However, this seems to be in contradiction
+to the necessity to form a continuous electrocatalyst layer on
+its surface. In this work TiO 2 was selected as the catalyst
+support because it represents a stable [20] and inexpensive
+material, readily available in powder form with various
+properties. Three commercial TiO 2 powders with different
+surface areas were modiﬁed by IrO 2 using a modiﬁed Adams
+fusion method [17,18,21]. The weight ratio of IrO 2/TiO2 was
+kept constant for all the prepared catalysts. They were tested
+with respect to their morphology, electrocatalytic activity
+as well as their behaviour in a laboratory cell for water
+electrolysis. The information obtained contributes to a better
+understanding of the role of the anode catalyst support in PEM
+water electrolysis, which is an asset for the selection of suit-
+able supporting materials.
+2. Materials and methods
+For catalyst preparation and characterization the following
+chemicals were used as received: TiO 2 powders R200M
+(10 m 2 g/C01, rutile, Precheza), P25 (50 m 2 g/C01, rutile-anatase
+mixture, Evonik) and P90 (90 m 2 g/C01, rutile-anatase mixture,
+Evonik); NaNO 3 (p.a., Lachema), ethanol (denatured with
+methanol), Naﬁon solution in isopropanol (5 wt.%, Ion Power),
+isopropanol (p.a., Penta). The iridium precursor (H 2[IrCl6]) was
+prepared in-house by dissolving iridium sponge (Alfa Aesar).
+The 0.5 M H 2SO4 electrolyte was prepared from H 2SO4
+(95e97.5 wt.%, p.a., Penta). Demineralized water with
+conductivity below 1.0 mSc m /C01 was prepared using a demi-
+neralization station made in-house.
+2.1. Catalyst preparation
+The Adams fusion, originally proposed for the preparation of
+the unsupported platinum oxides, here modiﬁed for iridium
+[17], was employed for preparing both a supported and an
+unsupported IrO2 catalyst. In accordance with the procedure,
+corresponding amounts of H 2[IrCl6], NaNO 3 and TiO 2 support
+(optionally) were mixed in ethanol at 70 /C14C for 6 h and the
+resulting mixture was subsequently heat-treated at 500 /C14C for
+1 h. In the case of the supported catalyst, the amounts of
+H2[IrCl6] and TiO 2 were calculated to obtain 60 wt.% of IrO 2 in
+the catalyst. As discussed in [17], chemical reactions corre-
+sponding to the Adams fusion were suggested by Marshall
+et al. [22]. 100% efﬁciency of the catalyst deposition was
+considered. The resulting catalysts were washed thoroughly
+with demineralized water to get rid of chlorides.
+2.2. Physico-chemical characterization of the catalyst
+The catalysts were characterized with respect to the size of
+the deposited IrO2 crystallites by X-ray diffraction (XRD) using
+international journal of hydrogen energy 37 (2012) 12081 e1208812082
+
+--- page 3 ---
+X’Pert PRO equipped with High Score Plus by PANalytical.
+Their distribution over the support was observed by scanning
+electron microscopy (SEM) using Hitachi S4700 equipped with
+a NORAN energy-dispersive spectrometer (EDS) analyser by
+Hitachi. The speciﬁc surface areas of the supports and the
+resulting catalysts were determined by means of the
+Brunauer-Emmett-Teller method (BET) of nitrogen adsorption
+using ASAP 2020 V3.00 H by Micromeritics. The surface
+composition of the catalysts was analysed by X-ray photo-
+electron spectroscopy (XPS) using ESCAProbeP by Omicron
+Nanotechnology Ltd. The electron conductivity of the
+prepared catalyst powders was evaluated in a cylindrical
+Plexiglas cell with a through hole of 6 mm inner diameter, into
+which two opposing steel pistons retracted. The powder was
+compressed by a pneumatic valve to a deﬁned constant
+pressure of 40 MPa and the resistance of the system was
+measured with a 34401 A digital multimeter by Hewlett
+Packard. The resistance values were recalculated to the elec-
+tron conductivities. It is important to bear in mind the fact
+that the conductivity of the powder is measured in this case
+and the transition resistance between the individual powder
+particles is a signiﬁcant component of the obtained value. This
+type of measurement is targeted to provide a qualitative
+comparison of the individual samples studied. The pressure
+used is sufﬁcient to provide a correspondingly intensive
+contact between the powder particles, allowing reproducible
+conductivity measurements.
+2.3. Electrochemical characterization of the catalyst
+The electrochemical properties of the catalysts (Tafel slope of
+the oxygen evolution reaction and anodic-to-cathodic charge
+ratio e Qa/Qc) were evaluated using a rotating disk electrode
+(RDE) with an MSRX speed controller by Pine in connection
+with a potentiostat/galvanostat PG310 by Heka. In accordance
+with the thin-ﬁlm method, the catalyst was deposited on the
+surface of a glassy carbon disc 5 mm in diameter in a form of
+its suspension in water to obtain an IrO 2 load of 40 mgc m /C02.
+Subsequently, the catalyst was covered with 16 mgc m /C02
+Naﬁon binder. The experiments were conducted in deaerated
+0.5 M H 2SO4 electrolyte at room temperature in a three-
+electrode arrangement. A saturated mercuro-sulphate elec-
+trode (SMSE) was used as a reference and connected with the
+electrolyte by a liquid junction. Platinum foil was employed as
+a counter-electrode. The electrode rotation rate was set to
+1000 rpm. For the Tafel slope measurement, linear sweep
+voltammetry was used at a potential scan rate of 1 mV s /C01 in
+the potential range of 0.7 e0.9 V vs. SMSE. The Tafel slope was
+evaluated from the linear part of the Tafel plot. Qa/Qc was
+measured by cyclic voltammetry at 500 mV s/C01 scan rate in the
+potential range of /C00.4e0.8 V vs. SMSE. Corresponding electric
+charges were obtained by integrating the I-t curve in the
+potential range of 0.0 e0.8 V vs. SMSE.
+2.4. Laboratory water electrolysis
+2.4.1. Preparation of the anodes
+Titanium felt (by Fumatech) was used as the anode gas
+diffusion layer (GDL). A catalytic layer was deposited on the
+top of the GDL by spraying a catalytic suspension. This
+consisted of the catalyst (supported or unsupported) and
+Naﬁon solution in isopropanol, which plays the role of
+a dispersive environment. Prior to the deposition, the mixture
+was homogenized for 30 min in an ultrasonic bath. The Naﬁon
+served both as a catalyst binder and as a proton-conductive
+phase in the catalytic layer. The concentration of Naﬁon in
+the suspension was set to obtain 15 wt.% of its content in the
+ﬁnal catalytic layer. The number of layers was determined to
+obtain an IrO 2 load of 0.9 mg cm /C02.
+2.4.2. Water electrolysis tests
+The anodes were ﬁnally tested in a laboratory single cell for
+water electrolysis at operational temperatures of 90, 110, 120
+and 130 /C14C. The operational pressure was set by back pressure
+regulators on 3 bars in both the anode and cathode compart-
+ments. The cell consisted of two gold-plated ﬂow-plates
+with parallel ﬂow channels; its active area was 4 cm 2. As the
+cathode, the commercially available platinum-based gas
+diffusion electrode HT-ELAT by BASF was used with a pla-
+tinum catalyst load of 0.5 mg cm/C02. A Naﬁon 117 membrane by
+DuPont was used as a polymer electrolyte. The cell was con-
+stricted on a constant moment of force of 5 Nm. Deminera-
+lised water with conductivity lower than 1.0 mSc m /C01 was
+circulated through the anodic compartment. It was preheated
+to its operational temperature prior to entering the cell. The
+load curve of the cell was measured under constant voltage
+conditions in the range of 1.3 e1.8 V by 0.05 V steps by means
+of a Statron stabilized power source by Statron Gera¨ tetechnik.
+The current response of the cell was recorded. The repro-
+ducibility of the experiments was /C610% under conditions of its
+carefully controlled set-up.
+3. Results and discussion
+3.1. Inﬂuence of catalyst support on the electrocatalyst
+properties
+In order to examine the inﬂuence of the speciﬁc surface of
+TiO2 supports on the properties of the resulting electro-
+catalysts in comparison to unsupported IrO 2 particles, various
+experimental techniques were used. At this stage the impact
+of the speciﬁc surface of the support on the textural charac-
+teristics and electron conductivity of the catalyst was inves-
+tigated. For this purpose, BET, XRD, XPS, SEM coupled with
+EDS together with measurements of the electron conductivity
+of powders were used. The results are summarized in Table 1.
+In accordance with the original assumption, the crystallites of
+IrO2 deposited on TiO 2 supports were, in general, smaller in
+size than the unsupported ones. The smaller size of the elec-
+trocatalyst particles can be presumed to result in its higher
+active speciﬁc surface area and thus higher activity. In
+contrast to the unsupported electrocatalyst, the decrease in
+the size of the IrO2 crystallites is connected with the increased
+number of crystallization centres on the surface of TiO2 during
+the Adams fusion. A more surprising fact is that the size of the
+crystallites does not exhibit any dependence on the speciﬁc
+surface of the support. It was originally expected that, with an
+increasing speciﬁc surface of the support, the number of
+crystallization centres would increase. According to this
+international journal of hydrogen energy 37 (2012) 12081 e12088 12083
+
+--- page 4 ---
+theory, the size of the crystallites was supposed to decrease in
+the reverse order. This is clearly not the case. With the
+possible exception of P25, where the size of the IrO 2 crystal-
+lites may be considered to be slightly smaller, the size of the
+IrO2 crystallites was similar for all three supports within the
+experimental error. Since the concentration of the Ir precursor
+in the reaction mixture was identical each time, the only
+explanation for such behaviour is the different technology
+used to produce the TiO 2 samples, resulting in a different
+number of crystallization centres per unit of speciﬁc surface
+area of the individual samples or in a relatively high activation
+barrier for IrO 2 crystallization even on the surface of the
+support. Hence, the number of actively growing IrO 2 crystals
+does not signiﬁcantly increase with the speciﬁc surface of the
+support.
+SEM pictures of the individual supported electrocatalysts,
+shown in Fig. 1 , exhibit no differences in the morphology of
+the IrO2 particles. This is to be expected because of the small
+size of the individual crystallites and their similarity in the
+individual samples. The differences observed in the photo-
+graphs are related to the size of the TiO 2 agglomerates. At this
+stage the information provided by the EDX element mapping
+shown in the same ﬁgure is more important. Here it can be
+seen that the Adams fusion provided a homogeneous distri-
+bution of IrO 2 over the surface of all supports tested. This
+information is important with respect to the applicability of
+these electrocatalysts.
+The speciﬁc surface area of the deposited IrO 2 is further
+relevant information. It is difﬁcult to separate the speciﬁc
+surface area of the support and the electrocatalytically active
+IrO2 from each other experimentally, see Section 3.2. There-
+fore, in the present study the BET speciﬁc surface area of the
+support by itself and of the sample modiﬁed by IrO 2 were
+determined. The difference between these two values related
+to the content of the individual phases (TiO 2 and IrO 2) in the
+sample was considered to be the speciﬁc surface area of the
+IrO2 phase. From these data it follows that, with the increasing
+speciﬁc surface area of the support, the speciﬁc surface area
+of the deposited IrO 2 increases. This increase is related to
+the more signiﬁcant distribution of the IrO 2 crystallites
+deposited over the support surface and thus their reduced
+agglomeration.
+The electron conductivity data obtained for the individual
+materials tested, summarized in Table 1 , are in accordance
+with these results. The electrocatalyst supported by R200M,
+with the lowest speciﬁc surface, exhibited conductivity very
+close to unsupported IrO 2. This conﬁrms the above observa-
+tion that, using a R200M support, the IrO 2 crystallites are
+relatively highly concentrated on the surface of the TiO 2
+support and that they agglomerate together. This results in
+the formation of a surface ﬁlm, consisting of an inter-
+connected network of IrO 2 particles, thus forming an elec-
+tronically conductive surface phase with properties similar to
+the unsupported bulk electrocatalyst. With increasing speciﬁc
+surface of the support, the situation is different. An increasing
+number of IrO 2 particles is ﬁxed on the support in isolated
+positions and thus does not contribute to the overall
+conductivity of the material.
+The theory of TiO 2 surface coverage by the IrO 2 particles
+was supported by XPS results. As documented in Table 1, the
+surface of R200M is completely covered by IrO 2. In the case of
+the P25 and P90 supports, characterized by a higher speciﬁc
+surface area, both IrO 2 and TiO2 were found on the surface of
+the catalyst in nearly equal ratios. The corresponding XPS
+spectra are not shown here. The similarity of the percentage
+of covered surface for the latter two materials may be con-
+nected with the fact that XPS only analyses an outer surface.
+Thus, it cannot assess the internal porous structure of these
+two types of TiO 2, where a signiﬁcant amount of IrO 2 may
+have accumulated.
+3.2. Electrochemical activity of the catalysts
+The electrocatalytic activity of the prepared samples repre-
+sents a decisive aspect with respect to their application. A
+deﬁnite answer to this question can only be provided by
+testing in the system of interest, i.e. in the present case in
+a water electrolysis cell. However, this is a highly time-
+consuming and costly approach. Therefore, for the screening
+studies and raw comparison of the electrocatalyst samples
+prepared, a simpliﬁed experimental approach based on vol-
+tammetric techniques was used. In the case of the powder
+catalyst, the sample under study was ﬁxed on the top of the
+inert supporting electrode by a thin ﬁlm of a suitable polymer.
+This approach was also chosen in the case of the present
+study.
+3.2.1. Cyclic voltammetry
+The speciﬁc active surface is a source of important informa-
+tion on the electrocatalyst properties. When using a Pt elec-
+trode, cyclic voltammetry represents an efﬁcient and accurate
+technique to obtain this information. For IrO 2 an electric
+Table 1 e Inﬂuence of the speciﬁc surface of the support on the properties of prepared electrocatalysts. Content of IrO 2 in all
+TiO2-supported samples was maintained constant at 60 wt.%.
+Type of support No support R200M P25 P90
+TiO2 speciﬁc surface area before IrO 2 deposition (m 2 g/C01) e 10 50 90
+TiO2 crystallite size (nm) e 203 22 14
+TiO2 particle size (nm) e 370 440 220
+IrO2 crystallite size (nm) 8.0 /C6 0.5 5.5 /C6 0.5 4.5 /C6 0.5 5.7 /C6 0.5
+Speciﬁc surface area after deposition (m 2 g/C01) 8 0 6 89 41 15
+Speciﬁc surface area of deposited IrO 2, calculated from
+the previous and the second row of the table (m 2 g/C01)
+80 107 123 132
+Electron conductivity (S cm /C01) 64.2 55.7 1.9 0.7
+IrO2/TiO2 surface ratio by XPS 1.0 1.0 0.5 0.45
+international journal of hydrogen energy 37 (2012) 12081 e1208812084
+
+--- page 5 ---
+charge corresponding to the anodic potential scan of the cyclic
+voltammetric curve is related to the total number of active
+sites [23]. However, to date there is a lack of information
+necessary for their quantiﬁcation. In order to assess the
+electrocatalytic properties of the catalysts prepared within the
+framework of this study the method used in a previous paper
+was applied [17]. Cyclic voltammograms of the IrO 2-based
+electrocatalysts ﬁxed on the surface of the glassy carbon (GC)
+rotating disk electrode by a thin Naﬁon ﬁlm were measured in
+sulphuric acid solution. The results obtained for IrO 2 on TiO 2
+catalyst supports with different speciﬁc surface areas are
+shown in Fig. 2. Utilization of the cyclic voltammetry results to
+identify the quality of the electrocatalyst surface, in terms of
+its similarity to the bulk IrO 2 properties, is based on an
+evaluation of the ratio of anodic-to-cathodic charge passed
+during the cyclic voltammogram (Qa/Qc). If the ratio is close to
+the unity, the system behaves reversibly as bulk IrO2 [24].A si n
+the previous case [17], in the present study both Qa and Qc
+were integrated in the potential range of 0.0 e0.8 V vs. SMSE,
+where the processes were not inﬂuenced by the evolution of
+gases on either of these two charge values. Polarization curves
+were measured at a scan rate of 500 mV s /C01. The data obtained
+are summarized in Table 2.
+The Qa/Qc ratio attained a value of almost 1 only for pure
+IrO2. The values obtained for the supported catalysts were
+higher and in general increased signiﬁcantly with the
+increasing speciﬁc surface of the support. Whereas for the
+support with the lowest speciﬁc surface (R200M) the Qa/Qc had
+Fig. 1 e SEM pictures and EDS element maps of TiO 2-supported electrocatalysts, speciﬁc surface area of the support:
+R200M e 10 m 2 gL1, P25 e 50 m 2 gL1, P90 e 90 m 2 gL1.
+international journal of hydrogen energy 37 (2012) 12081 e12088 12085
+
+--- page 6 ---
+a value of 1.14, for the support with the highest speciﬁc surface
+(P90) a value of 1.45 was obtained. These results indicate that
+only unsupported IrO 2 exhibits almost ideal behaviour. The
+situation is very similar for the sample supported by R200M.
+With a further increase in the speciﬁc surface of the support,
+the imperfections in the resulting material become more
+signiﬁcant. This ﬁnding correlates well with the results of the
+XPS and the conductivity measurements.
+3.2.2. Tafel slope measurement
+As previously [17], in the present study the Tafel slope value of
+the oxygen evolution reaction in 0.5 mol dm/C03 H2SO4 was used
+as an indicator of the electrocatalyst’s quality. The lower the
+slope value, the more active the electrocatalyst is considered
+to be. The possible reaction mechanisms of the anodic oxygen
+evolution are proposed in [25,26]. They were discussed in
+more detail together with the rate-determining steps and their
+inﬂuence on the Tafel slope value in [17].
+Similar to the Qa/Qc parameter, in the present case the
+lowest Tafel slope was obtained for IrO 2 supported by R200M
+(35 mV dec /C01). This value was even lower than that for
+unsupported IrO 2. For the supports with higher speciﬁc
+surface areas, the Tafel slope increased to 40 mV dec /C01 (for
+P25) and 50 mV dec /C01 (for P90), indicating a different rate-
+determining step of the oxygen evolution reaction. Such
+behaviour may be explained with the help of the above pre-
+sented characteristics of the electrocatalyst samples
+prepared. IrO2 supported by R200M shows only slightly lower
+electric conductivity than unsupported IrO2. At the same time,
+however, the speciﬁc surface of the IrO 2 phase is signiﬁcantly
+higher in this material (by approximately 30% with respect to
+unsupported IrO 2). This effect is favourable for the more
+intensive oxygen evolution reaction. The increasing speciﬁc
+surface of the two remaining supports is connected not only
+with the increasing speciﬁc surface area of the deposited IrO 2,
+but more importantly with the rapidly decreasing electron
+conductivity of the electrocatalyst. Whereas in the case of the
+P25 support this effect is still relatively insigniﬁcant with
+regard to the Tafel slope of the oxygen evolution reaction, in
+the case of the P90 support it becomes detrimental.
+3.3. Behaviour in the electrolysis cell
+Finally, both supported and unsupported electrocatalysts were
+tested in a laboratory single cell for water electrolysis at
+elevated pressure (3 bars) and operational temperatures of 90,
+110, 120 and 130 /C14C. Higher temperatures were avoided
+because of the limited temperature stability of the Naﬁon
+membrane in the experimental cell used. For all the catalysts
+tested, the intensity of the process increased with increasing
+operating temperature. This is due to the kinetics of the elec-
+trode reactions and the conductivity of the polymer electro-
+lyte, enhanced by the increased temperature. This trend is
+documented by Fig. 3. As can be seen in this ﬁgure, in the case
+of all systems utilising supported IrO 2 electrocatalyst raising
+the temperature from 90 to 130 /C14C resulted in an increase in
+current density by approximately 0.5 A cm/C02 at a cell voltage of
+1.8 V. In the case of the unsupported anode electrocatalyst this
+increase is signiﬁcantly lower and does not exceed 0.2 A cm /C02.
+Since in the case of the supported electrocatalysts the increase
+in current density is not dependent on the value of the original
+current load, it is difﬁcult to identify its origin. It seems to be
+related more to the enhancement of the polymer electrolyte
+conductivity than of the electrode reaction kinetics.
+For a direct comparison of the individual electrocatalysts,
+the polarization curves measured at a temperature of 120 /C14C
+are presented in Fig. 4 . The highest intensity of the water
+electrolysis process was observed in the case of IrO2 supported
+by R200M TiO 2. This is in accordance with the above experi-
+ments and the expectations they gave rise to. With increasing
+speciﬁc surface of the TiO 2 support used to prepare the anode,
+the performance of the resulting cell decreases. The discus-
+sion of this phenomenon provided in the previous chapter
+also applies in this case.
+The lowest intensity of the process was observed for
+unsupported IrO2. This is a surprising observation with regard
+to the previous results, especially the determination of elec-
+trocatalytic activity of the individual catalysts using RDE where
+this material exhibited the second highest electrocatalytic
+activity. The explanation lies in the low degree of electro-
+catalyst utilization. During deposition on the GDL, small
+agglomerates of unsupported IrO 2 penetrate deep into its
+Fig. 2 e Cyclic voltammograms of the electrocatalysts ﬁxed
+on the top of the GC RDE by thin-ﬁlm technique, integrated
+electrical charge used for the evaluation of Qa/Qc ratio,
+room temperature, geometric electrode area: 0.2 cm 2, IrO 2
+catalyst load: 40 mgc m L2, electrolyte: deaerated
+0.5 mol dm L3 H2SO4, potential scan rate 500 mV s L1,
+electrode rotation rate: 1000 rpm, IrO 2 supported by TiO 2 of
+various speciﬁc surface areas: 1 e no support, 2 e10 m2 gL1
+(R200M), 3 e50 m 2 gL1 (P25), 4 e90 m 2 gL1 (P90).
+Table 2 e Electrochemical properties of supported and
+unsupported catalysts measured by the thin-ﬁlm method
+on a glassy carbon RDE in 0.5 M H 2SO4 at room
+temperature.
+Type of support No support R200M P25 P90
+Qa/Qc 1.08 1.14 1.25 1.45
+Tafel slope (mV dec /C01) 38.9 34.6 39.8 49.5
+international journal of hydrogen energy 37 (2012) 12081 e1208812086
+
+--- page 7 ---
+structure. As a consequence, they lose contact with the poly-
+mer electrolyte and thus remain inactive during electrolysis.
+This is not the case with the supported electrocatalyst. As the
+TiO2 agglomerates are signiﬁcantly larger, they prevent elec-
+trocatalysts from penetrating deep into the GDL structure. A
+larger part of catalyst is ﬁxed close to the GDL surface. Thus the
+degree of IrO2 utilization is signiﬁcantly enhanced.
+4. Conclusions
+In the present work, the applicability of a non-conductive
+material as an anodic IrO 2 electrocatalyst support for PEM
+water electrolysis process was proven. The series of supported
+electrocatalysts was prepared at a constant IrO 2/TiO2 weight
+ratio of 0.6. The best performance was observed for TiO 2 with
+the lowest speciﬁc surface of 10 m 2 g/C01. This was explained in
+terms of TiO 2 surface coverage by agglomerates of IrO 2 in an
+amount sufﬁcient to exceed their percolation level, thus
+providing the entire material with sufﬁcient electron
+conductivity. One important conclusion, therefore, is that, in
+the case of non-conductive supporting materials, their high
+speciﬁc surface does not represent an advantage. It incurs
+a need for high loads of expensive, electrocatalytically active
+Fig. 3 e Load curves of a laboratory cell for water electrolysis utilising IrO 2 electrocatalysts supported by TiO 2 with various
+speciﬁc surfaces: (A) no support, (B) 10 m 2 gL1 (R200M), (C) 50 m 2 gL1 (P25), (D) 90 m 2 gL1 (P90), constant IrO 2 loading of
+0.9 mg cm L2 on the anode, 0.5 mg cm L2 of Pt on the cathode, polymer electrolyte membrane: Naﬁon 117, operational
+temperature: - 90 /C14C, D 110 /C14C and C 130 /C14C, pressure: 3 bars in both compartments.
+Fig. 4 e Load curves of a laboratory cell for water
+electrolysis utilising IrO 2 electrocatalysts supported by
+TiO2 with various speciﬁc surfaces: > no support,
+C 10 m2 gL1 (R200M), : 50 m2 gL1 (P25), - 90 m2 gL1 (P90),
+constant IrO 2 loading of 0.9 mg cm L2 on the anode,
+0.5 mg cm L2 of Pt on the cathode, polymer electrolyte
+membrane: Naﬁon 117, operational temperature: 120 /C14C,
+pressure: 3 bars in both compartments.
+international journal of hydrogen energy 37 (2012) 12081 e12088 12087
+
+--- page 8 ---
+material. Moreover, it does not result in a rapid enhancement
+of the speciﬁc surface of this costly component. The second
+important conclusion is that the anodes utilising supported
+electrocatalysts performed signiﬁcantly better in the water
+electrolysis cell than those using unsupported electro-
+catalysts. The reason is the absence of a microporous layer on
+the top of the GDL used in this study. Small agglomerates of
+unsupported IrO 2 can thus penetrate deep into the GDL
+structure. This results in the reduced degree of its utilization.
+By ﬁxing IrO 2 on a suitable support of corresponding dimen-
+sions, this phenomenon is minimized.
+Thus, the results of this work are useful for future research.
+They open up a means of solving the problem of the poor
+stability of potential electron-conductive supports of anodic
+electrocatalysts in an environment of PEM-type water elec-
+trolysis by using non-conductive materials, such as TiO 2.
+Acknowledgement
+Financial support of this work by the Ministry of Industry and
+Trade of the Czech Republic within the framework of Project
+No. FR-TI2/442, by the WELTEMP Project, Contract No. 212903
+and by the Ministry of Education, Youth and Sports of the
+Czech Republic within the framework of the Speciﬁc Univer-
+sity Research, Project No. MSMT No. 21/2011, is gratefully
+acknowledged.
+references
+[1] Ipsakis D, Voutetakis S, Seferlis P, Stergiopoulos F,
+Elmasides C. Power management strategies for a stand-alone
+power system using renewable energy sources and hydrogen
+storage. International Journal of Hydrogen Energy 2009;34:
+7081e95.
+[2] Troncoso E, Newborough M. Electrolysers for mitigating
+wind curtailment and producing ‘green’ merchant
+hydrogen. International Journal of Hydrogen Energy 2011;
+36:120e34.
+[3] Barbir F. PEM electrolysis for production of hydrogen from
+renewable energy sources. Solar Energy 2005;78:661 e9.
+[4] Ha¨ ussinger P, Lohmu¨ ller R, Watson AM. Hydrogen Ullmann’s
+encyclopedia of industrial chemistry. Wiley-VCH Verlag
+GmbH & Co. KGaA; 2000.
+[5] Grigoriev S, Porembsky V, Fateev V. Pure hydrogen
+production by PEM electrolysis for hydrogen energy.
+International Journal of Hydrogen Energy 2006;31:171 e5.
+[6] Marshall A, Sunde S, Tsypkin M, Tunold R. Performance of
+a PEM water electrolysis cell using IrxRuyTazO 2
+electrocatalysts for the oxygen evolution electrode.
+International Journal of Hydrogen Energy 2007;32:2320 e4.
+[7] Song S, Zhang H, Ma X, Shao Z, Baker RT, Yi B.
+Electrochemical investigation of electrocatalysts for the
+oxygen evolution reaction in PEM water electrolyzers.
+International Journal of Hydrogen Energy 2008;33:
+4955e61.
+[8] Valdez TI, Billings KJ, Sakamoto J, Mansfeld F, Narayanan SR.
+Iridium and lead doped ruthenium oxide catalysts for oxygen
+evolution. ECS Transactions 2009;25:1371 e82.
+[9] Hu J-M, Zhang J-Q, Cao C- N. Oxygen evolution reaction on
+IrO2-based DSA /C210 type electrodes: kinetics analysis of Tafel
+lines and EIS. International Journal of Hydrogen Energy 2004;
+29:791e7.
+[10] Platinum Today. Price charts. Johnson Matthew Plc., http://
+platinum.matthey.com/pgm-prices/price-charts; 2011 Nov 29.
+[11] Millet P, Andolfatto F, Durand R. Design and performance of
+a solid polymer electrolyte water electrolyzer. International
+Journal of Hydrogen Energy 1996;21:87 e93.
+[12] Andolfatto F, Durand R, Michas A, Millet P, Stevens P. Solid
+polymer electrolyte water electrolysis: electrocatalysis and
+long-term stability. International Journal of Hydrogen Energy
+1994;19:421e7.
+[13] Millet P, Ngameni R, Grigoriev SA, Mbemba N, Brisset F,
+Ranjbari A, et al. PEM water electrolyzers: from
+electrocatalysis to stack development. International Journal
+of Hydrogen Energy 2010;35:5043 e52.
+[14] Neophytides SG, Murase K, Zafeiratos S,
+Papakonstantinou G, Paloukis FE, Krstajic NV, et al.
+Composite hypo-hyper-d-intermetallic and interionic phases
+as supported interactive electrocatalysts. The Journal of
+Physical Chemistry B 2006;110:3030 e42.
+[15] Krstajic NV, Vracar LM, Radmilovic VR, Neophytides SG,
+Labou M, Jaksic JM, et al. Advances in interactive supported
+electrocatalysts for hydrogen and oxygen electrode
+reactions. Surface Science 2007;601:1949 e66.
+[16] Lefterova E, Stoyanova A, Topalov G, Radev D, Slavcheva E.
+Ebonex (TinO 2n/C01) and TiO 2/Carbon as catalyst support
+materials for PEM water splitting e comparative
+investigations. Bulg Nanoscience & Nanotechnology 2010;10:
+105e8.
+[17] Polonsky ´ J, Petrushina IM, Christensen E, Bouzek K, Prag CB,
+Andersen JET, et al. Tantalum carbide as a novel support
+material for anode electrocatalysts in polymer electrolyte
+membrane water electrolysers. International Journal of
+Hydrogen Energy 2012;37:2173 e81.
+[18] Nikiforov AV, Toma ´ s Garcı ´a AL, Petrushina IM,
+Christensen E, Bjerrum NJ. Preparation and study of IrO 2/
+SiCeSi supported anode catalyst for high temperature PEM
+steam electrolysers. International Journal of Hydrogen
+Energy 2011;36:5797 e805.
+[19] Stoyanova AE, Lefterova ED, Nikolova VI, Iliev PT,
+Dragieva ID, Slavcheva EP. Water splitting in PEM electrolysis
+with Ebonex supported catalysts. Bulgarian Chemical
+Communications 2010;42:167 e73.
+[20] Auer G, Woditsch P, Westerhaus A, Kischkewitz J,
+Griebler W-D, De Liedekerke M. Pigments, inorganic, 2. White
+pigments. Ullmann’s Encyclopedia of Industrial Chemistry;
+2009.
+[21] Adams R, Shriner RL. Platinum oxides as a catalyst in the
+reduction of organic compounds. III. Preparation and
+properties of the oxide of platinum obtained by the fusion of
+chloroplatinic acid with sodium nitrate. Journal of the
+American Chemical Society 1923;45:2171 e9.
+[22] Marshall A, Børresen B, Hagen G, Tsypkin M, Tunold R.
+Preparation and characterisation of nanocrystalline
+IrxSn1/C0xO2 electrocatalytic powders. Materials Chemistry and
+Physics 2005;94:226 e32.
+[23] Comninellis C, Vercesi GP. Characterization of DSA /C210-type
+oxygen evolving electrodes: choice of a coating. Journal of
+Applied Electrochemistry 1991;21:335 e45.
+[24] De Pauli CP, Trasatti S. Electrochemical surface
+characterization of IrO 2 þ SnO2 mixed oxide electrocatalysts.
+Journal of Electroanalytical Chemistry 1995;396:161 e8.
+[25] Bockris JOM. Kinetics of activation controlled consecutive
+electrochemical reactions: anodic evolution of oxygen. The
+Journal of Chemical Physics 1956;24:817 e27.
+[26] Matsumoto Y, Sato E. Electrocatalytic properties of transition
+metal oxides for oxygen evolution reaction. Materials
+Chemistry and Physics 1986;14:397 e426.
+international journal of hydrogen energy 37 (2012) 12081 e1208812088

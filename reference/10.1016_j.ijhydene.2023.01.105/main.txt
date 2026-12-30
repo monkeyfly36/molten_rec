@@ -1,0 +1,627 @@
+
+--- page 1 ---
+N/C doped nano-size IrO 2 catalyst of high activity
+and stability in proton exchange membrane water
+electrolysis
+Hong Lv a,b,*, Yongwen Sun a,b, Sen Wang a, Wenxuan Ji a,b, Wei Zhou a,b,
+Cunman Zhang a,b
+a Institute of Fuel Cell Composite Power Sources, Clean Energy Automotive Engineering Center, School of Automotive
+Studies, Tongji University, Shanghai 201804, PR China
+b School of Automotive Studies, Tongji University, Shanghai 201804, PR China
+highlights
+/C15 Carbon nitride was used as additive and dopant to synthesize N/C doped amorphous iridium oxide.
+/C15 N/C doped amorphous iridium oxide with large surface area and an oxygen-defective feature.
+/C15 N/C doped amorphous iridium oxide exhibits superior electrochemical activity and higher ECSA than pure iridium oxide.
+/C15 Electrolyzer achieved 1.774 V@1.5Acm /C02 of PEMWE excellent durability over 200 h.
+article info
+Article history:
+Received 30 October 2022
+Received in revised form
+29 December 2022
+Accepted 9 January 2023
+Available online 6 February 2023
+Keywords:
+Iridium oxide
+Water electrolysis
+Proton exchange membrane
+Oxygen evolution reaction
+abstract
+It is highly desirable to synthesize and deploy low-cost and highly efﬁcient catalysts for the
+oxygen evolution reaction (OER) to catalyze water splitting. We show that N/C doped
+amorphous iridium oxide combines the beneﬁts of nano-size (approximately 2 nm), which
+results in exposure to large active surface areas and features of oxygen defects, which
+make for an electronic structure suitable for the OER. Systematic studies indicate that the
+OER activity of the iridium oxide catalyst is accelerated by the effect of the structure and
+chemical state of the iridium element. Remarkably, the N/C doped amorphous iridium
+oxide catalyst shows a lower cell voltage of 1.774 V at 1.5 A cm /C02, compared with IrO 2
+(1.847 V at 1.5 A cm /C02), and it can maintain such a high current density for over 200 h
+without noticeable performance deterioration. This work provides a promising method for
+the improving OER electrocatalysts and the construction of an efﬁcient and stable PEM
+water cracking system.
+© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+Introduction
+One of the most promising technologies for converting
+hydrogen (and oxygen) from intermittent renewable energy
+sources like wind, solar, and tidal is electrocatalytic water
+splitting. Although alkaline water electrolysis (AWE) technol-
+ogy currently dominates the large-scale production of
+hydrogen through water electrolysis, proton exchange mem-
+brane water electrolysis (PEM) has been viewed as a more
+viable strategy due to its numerous advantages, including
+higher energy efﬁciency, higher maximum current densities,
+* Corresponding author . Institute of Fuel Cell Composite Power Sources, Clean Energy Automotive Engineering Center, School of
+Automotive Studies, Tongji University, Shanghai 201804, PR China.
+E-mail address: lvhong@tongji.edu.cn (H. Lv).
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 48 (2023) 16949 e16957
+https://doi.org/10.1016/j.ijhydene.2023.01.105
+0360-3199/© 2023 Hydrogen Energy Publications LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+higher gas purity, and greater operational ﬂexibility [ 1,2]. The
+oxygen evolution reaction (OER) and the hydrogen evolution
+reaction (HER) are two of the half-reactions involved in proton
+exchange membrane water electrolysis (PEM). In particular,
+OER, involving four electrons transfers, is more difﬁcult than
+HER (two electrons transfers) [ 3e7]. The use of suitable cata-
+lysts to improve the slow kinetics of OER is critical to the
+development of this technology [ 8e10]. To date, various cat-
+alysts including Ir-based, Ru-based, Ni-based, Co-based and
+Mn-based oxides have been developed for the OER, and
+Iridium oxide exhibits the highest intrinsic activity among
+them [11e13]. Prof. Kwang S Kim designed catalyst consists of
+a compressed metallic Ru core and an oxidized Ru shell with
+Ni single atoms, which exhibiting excellent activity and sta-
+bility [14]. More crucially, due to its low adsorption/desorption
+energy and effective charge accumulation capabilities,
+iridium oxide is still stable and has one of the lowest over-
+potentials in acidic electrolytes [ 15,16]. However, the exorbi-
+tant cost and scarcity of iridium continue to hinder the
+commercialization of PEMWE [ 17].
+Signiﬁcant research has shown that altering the structural
+characteristics of IrO 2 is an effective way to improve the
+chemical activity and stability of the electrocatalyst. The
+surface of crystalline rutile IrO 2, which has low intrinsic ac-
+tivity [ 18,19], while some scholars ascribed more electronic
+defects in amorphous IrO x can exhibit the better activity
+[20e22]. Regarding the activity of OER, it is usually assumed
+that the amorphous iridium oxide is more active than crys-
+talline iridium oxide, while the latter is more stable. In addi-
+tion, numerous studies have also shown that structural ﬂaws
+play a crucial role in the catalyst electronic structure and
+surface characteristics, and that the introducing ﬂaws into
+catalysts can improve their catalytic activity, as has been
+established in metal-based catalysts [ 23,24]. Recent research
+has also shown that non-stoichiometric and defective oxygen
+in the iridium oxide lattice can signiﬁcantly increase the cat-
+alytic activity of the OER [ 25,26]. Defect engineering is an
+efﬁcient strategy to improve catalytic activity [ 27]. Some
+studies have shown that there is a substantial link between
+the electronic structure of Ir and the intrinsic OER activity
+[28,29]. Strasser the showed that the Ir 3þ/(Ir3þ þ Ir4þ) ratios
+have a signiﬁcant impact on the intrinsic OER activity of Ir-
+based oxide catalysts [ 30]. Zhang showed that controlling
+the d-band centers and the energy barrier for the OER is
+possible by Pt/La co-doped iridium oxide [ 31].
+Recently, it has been widely reported that catalysts
+modiﬁed with a variety of other elements signiﬁcantly pro-
+motes OER activity [ 32e34]. Chou proved that N-incorpora-
+tion may effectively activate NiFeO x catalysts, improving the
+stability of the BiVO 4 photoanode and the activity of oxygen
+evolution [ 35].It has been reported previously that ﬂuorine
+doped IrO 2 as an electrocatalyst for OER in PEM-based elec-
+trolysis [ 36,37]. The F doping IrO 2 could enhance catalytic
+activity and maintain the stability as pure IrO 2. But the ef-
+fects of IrO 2 doped with other elements (N, P, S) are ignored
+in previous works.
+In this paper, we develop N/C doped amorphous iridium
+oxide with the beneﬁts of nano-size (1 e2 nm), which exposes
+a large active surface area, as well as an oxygen-deﬁcient
+feature, resulting in an electrical structure favorable to the
+OER. Excellent OER activity has been achieved by loading N/C
+doped amorphous iridium oxide in a strong acid solution
+(0.5 M H 2SO4), with low overpotential ( h) of 288, which can
+provide 10 mA cm /C02. The OER activity of the iridium oxide
+catalyst is accelerated by the inﬂuence effect of the structure
+and the chemical state of the iridium element. The N/C doped
+amorphous iridium oxide exhibits a low cell voltage in the
+PEM water electrolyzer with a single cell and retains long-
+lasting stability with effective corrosion resistance. The
+remarkable OER activity of this iridium oxide catalyst in two
+aspects provides a new direction for mixing non-metallic el-
+ements, such as N or P, developed with Ir or Ru, which is cost-
+effective and high-performance OER catalyst.
+Experimental
+Materials
+Hexachloroiridium Acid (H 2IrCl6) and all dopantprecursors
+(such as (CO(NH 2)2) 99.5%) Ethanol absolute (CH 3CH2
+OH > 99.8%), Sodium nitrate (NaNO 3), hydrogen peroxide
+(H2O2, 30%) and isopropanol (CH 3CH(OH)CH3, /C2199.7%) was
+obtained from Sigma-Aldrich, and sulfuric acid solution
+(H2SO4, 95% e98%) were purchased from Samchun. The prep-
+aration of all aqueous solutions was done with double distilled
+water (DDW).
+X- (x ¼ Carbon nitride: H 2IrCl6 catalysts were generated by
+altering the Adams method. Typically, 0.200 g of H 2IrCl6, 0.4 g
+Carbon nitride and 5.0 g of NaNO 3 were dissolved in 8 mL of
+isopropyl alcohol. Carbon nitride were synthesized through
+direct pyrolysis of urea at 450 /C14C for 70 min in the air with a
+heating rate of 3 /C14C/min. Then, the mixture is put into a ball-
+mill jar, sealed with Teﬂon tape and placed in a planetary
+ball miller (QM-35P3, Nanjing, China). The miller 's spinning
+speed is set to 150 rpm for 12 h. The resultant slurry is then
+dried in a vacuum oven overnight at 60 /C14C. The yellow powder
+was transferred into a porcelain boat and cooked for 2 h in a
+mufﬂe furnace at 500 /C14C (ramping rate ¼ 3 /C14C/min). After
+cooling to room temperature, rinse with a large amount of
+distilled water for ﬁve times, and freeze-drying for 12 h, pro-
+ducing the samples X eIrO2. For comparison, other samples
+prepared at different Ir: Carbon nitride molar ratios (1:2, 1:4,
+1:6, 1:8, 1:10) were synthesized and were labeled 2-IrO2, 4- IrO2,
+6- IrO 2, 8- IrO 2, respectively. Using the traditional Adams
+method, IrO 2 was produced at 500 /C14C without the addition of
+carbon nitride.
+Materials characterizations
+Field emission scanning electron microscopy (SEM, FEI
+QUANTA250FEG*) and high-resolution transmission electron
+microscopy were utilized to investigate morphology and
+microstructure (TEM, Talos F200X). Bruker D8 Advance X-ray
+diffractometer, Cu K radiation) was used to record X-ray
+diffraction (XRD) patterns. Using a typical X-ray source, the
+surface chemical composition was researched using X-ray
+photoelectron spectroscopy (XPS, AXIS UltraDLD).
+international journal of hydrogen energy 48 (2023) 16949 e1695716950
+
+--- page 3 ---
+Electrochemical measurements
+A three-electrode systems setup was used to test the OER
+performance of the catalysts. Three-electrode systems were
+conﬁgured with high Pt and an Ag/AgCl electrode
+(0.5 M H 2SO4) in acid media as a reference electrode. A CHI660
+Electrochemical Analyzer was used to perform the at room
+temperature (25 /C14C). All potentials mentioned above are
+related to the Reversible hydrogen electrode (RHE) scale in the
+following way:
+Eðvs RHEÞ¼ EðvsAg = AgClÞþ 0:197 þ 0:059V /C2 PH
+Ultrasonically dispersing 10 mg of material in a mixed so-
+lution including Naﬁon solution (5 wt%, 40 mL) and iso-propyl
+alcohol (2000 mL) yielded the catalyst ink. The glassy carbon
+electrode (0.196 cm 2) was then covered with ink and dried at
+room temperature. The linear scanning voltammetry (LSV)
+curve was tested with CHI 660 electrochemical workstation at
+a scanning rate of 10 mV s /C01 (Chenhua Instruments, Inc.,
+Shanghai). The three electrode test (LSV) at 25 /C14Ci nN 2-purged
+0.5 M H 2SO4., Cyclic voltammograms (CVs) were collected in
+the potential range of 0.87 e0.97 V vs. RHE at scan rates of 2, 3,
+5, 7 and 10 mV s-1. Equation (2)was used to obtain the elec-
+trochemically active surface area:
+ECSA ¼ Cdl=Cs
+Cdl denotes the electrical double-layer capacitance, which
+is determined at various scan rates using current density
+slope data. Cs is deﬁned as ideal planar metal oxide capaci-
+tance with a ﬂat surface, which is chosen to be 0.03 mF cm /C02.
+The CV curves in the non-faradaic capacitance region were
+used to estimate the electrochemical double-layer capaci-
+tance (Cdl).
+Electrochemical measurements in PEM electrolyzer
+A Naﬁon 117 membrane was sandwiched between two gas
+diffusion electrodes that had been painted with catalyst ink to
+create the membrane electrode assemblies (MEAs). Pt/C
+(Sigma Aldrich) was the cathode catalyst utilized in the single
+cell test, and it was supported on carbon paper that had been
+coated with Teﬂon. To construct the membrane electrode
+assembly (MEA), prepared catalyzer was used as the anode
+catalyst, and commercial (40 wt.%) Pt/C was used as the
+cathode catalyst. First, the Naﬁon 117 membrane underwent
+pretreatment using a 3 wt% H 2O2 solution at 90 /C14C for the
+purpose of oxidizing any organic contaminants. Then, it is
+treated multiple times in 5 wt.% H 2SO4 solution and ultrapure
+water. When compared to pure IrO 2 (undoped), the anode
+material utilized for the test contained the best electrocatalyst
+composition ever created. The anodic (cathodic) spray ink was
+created using the homogenous solution that was obtained. On
+MEA, the IrO2 (IrO2-6) and Pt mass loading are controlled to be
+2.0 mg cm /C02 and 0.4 mg cm /C02, respectively. Additionally, the
+MEA was produced as PEM water electrolyzer with a 4.0 cm 2
+effective area. The tests on the single fuel cell electrolyzer are
+then carried out using this MEA. The PEM electrolyzers were
+operated at 80 /C14C and a water ﬂow rate of 30 mL min /C01. Except
+for special notes, all the electrochemical properties of the
+prepared MEAs were characterized at above-mentioned
+condition. A link between a Solartron 1287 potentiostat and a
+1260 frequency response analyzer was used to assess the CV
+and EIS of a single PEM cell.
+Results and discussion
+Materials characterization
+The synthesis of the N/C doped amorphous iridium oxide is
+described in Fig. 1(a). The modiﬁed Adams fusion process was
+used to synthesize this catalyst, and carbon nitride was added
+as a dopant and additive, while IrO 2 acted as a baseline for
+comparison. First, X-ray diffraction (XRD) analysis was used to
+determine the crystalline structure and phase purity of the
+iridium oxide catalysts, as shown in Fig. 1 (b). It can be seen
+that IrO 2 exhibits typical peaks located at 26.2 /C14,3 5 /C14and 55 /C14,
+which correspond to the (110), (100) and (211) planes of the
+standard PDF card (15 e1807) of IrO 2, respectively [ 38]. In
+contrast to IrO 2, the XRD pattern of 6-IrO 2 reveals relatively
+weak and broad peaks, indicating an amorphous character-
+istic [39]. The N 2 absorption/desorption analysis is performed
+to investigate the speciﬁc surface area and hierarchical
+porosity (Fig. 1 (c)). Compared to IrO 2 (99.7 m2/g), 6/C0IrO2 has a
+larger BET surface area (219 m 2/g).
+Transmission electron microscopy was used to analyze the
+morphology and microstructure of catalysts (TEM). As shown
+in Fig. S1 , these nano-particles are ﬂocculent and they are
+interconnected with each other. As shown Fig. 2 (a), the
+average particle size of IrO 2 catalysts is approximately
+5e10 nm, which indicates the presence of highly agglomer-
+ated particles with crystalline sizes [ 8,40]. In contrast, the
+particle size of 6-IrO 2 displays the same tetragonal crystal
+structure but exhibits smaller size and thinner size distribu-
+tion (1 e2n m , Fig. 2 (b)), which consistent with reported that
+organics accelerate nucleation [ 41,42]. The smaller size of 6-
+IrO2 can provide more electrochemical contact interface and
+provide more catalytic active site. Any clearly visible lattice
+fringes in the sample 6-IrO2 could not be observed in the high-
+resolution TEM (HRTEM) images, which proves that it is
+amorphous. The electron diffraction pattern of 6-IrO 2 (inset)
+exhibits typical amorphous diffraction spots, which is in
+accord with the XRD results. The elemental-mapping images
+(Fig. 2 (c)) testify that Ir, O, C and N atoms are evenly distrib-
+uted in the whole framework, which agrees with the XPS
+result.
+X-ray photoelectron spectroscopy (XPS) was used to
+further study the surface chemical characteristics of the
+samples, which exhibits the status of corresponding elements
+in each catalyst. XPS survey spectra ( Fig. S2 ) of 6-IrO 2 reveals
+three peaks centered at 63.4 eV, 284.8 eV, 398.6 eV, and
+532.1 eV, which could be categorized as the Ir 4f, C 1s, N 1s, and
+O 1s, respectively [43]. Fig. 3 (a) exhibits the XPS spectra of Ir-4f
+could be distinguished as Ir 4f 5/2 at binding energy of 64.8 e V
+and Ir 4f 7/2 at binding energy of 61.8 eV. The doublet splitting
+energy of IrO 2 is 3 eV in accord with the previously reported
+[44]. The Ir species on the surface of 6-IrO 2 are primarily at the
+þ3 valence state, according to the peaks in the Ir 4f spectrum
+of 6-IrO2 shift to higher binding energies with Ir 4f5/2 at 65.4 eV
+and Ir 4f7/2 at 62.4 eV [ 22,45]. Notably, whereas O K-edge
+international journal of hydrogen energy 48 (2023) 16949 e16957 16951
+
+--- page 4 ---
+characteristics were present in all of the IrO 2 NPs at identical
+positions, peak form and relative intensity varied signiﬁcantly
+depending on the kinds of dopants. The binding energy peak
+at 529.8 eV (O I) generally originates from metal eoxygen
+bonding, while the peak at 531.4 eV (O III) is associated with
+surface eOH groups. The peak appeared at 532.6 eV (O Ⅳ)
+ascribing to water [ 46]. In detail, 6-IrO 2 NPs had particularly
+weak peak O I, and the broaden peak around 530.4 eV (O II)
+caused by O 2 p hole states by because O-species are present
+(Fig. 3(b)). According to the above results, the content of O II in
+6-IrO2 is up to 30.7%, which is higher than IrO 2. It has been
+demonstrated that oxygen defects is a competent way to
+enhance the electrochemical properties of iridium oxide, and
+oxygen defects play a crucial role in improving the binding
+energy with O [ 47].
+Electrochemical performance
+The electrochemical characterization of as-prepared samples
+are tested in 0.5 M H 2SO4 electrolyte solution with a scan rate
+of 10 mV s/C01 at 25 /C14C The linear scan polarization curves of the
+prepared electrocatalyst for OER are shown in Fig. 4 (c). The
+potential of OER for IrO 2 is 1.43 V verses RHE, (the equilibrium
+OER potential, 1.23 V vs RHE). As the C and N doping increased
+to 60 wt.%, it was observed ( Fig. 4 (c)) that while the voltage
+maintained a similar current at 1.43 V (vs. NHE), the current
+obtained with increasing voltage instead decreased. As the C
+and N doping increased to 60 and 80 wt.%, it was observed
+(Fig. 4 (c)) that while the OER maintained a similar current at
+1.43 V (vs. NHE), the current obtained with increasing voltage
+instead decreased. The 6-IrO 2 shows the lowest overpotential
+of 288 mV at 10 mA cm /C02, in all the examined catalysts (IrO 2,
+341 mV). Moreover, 6-IrO 2 also has the lowest Tafel slope
+among the samples, at 74 mV dec /C01. Compared to IrO 2 with
+higher crystallinity, 6-IrO 2 performs signiﬁcantly better.
+Because the rate-determining step (RDS) of the OER de-
+termines the Tafel slope, it is possible to assume that all of the
+OER catalysts have a comparable RDS [ 48]. The Brunauer-
+Emmett-Teller test displays that the 6-IrO 2 has higher spe-
+ciﬁc surface area ( Fig. 1 (c)), which is beneﬁcial to electro-
+chemical water splitting. Enhancing the number of active sites
+on a particular electrode is an effective way of increasing the
+activity (or reaction rate) of an electrocatalyst system (for
+example, by increasing the loading or modifying the catalyst
+structure to expose more active sites per gram) [ 49]. To iden-
+tify the key factors to the increased OER activity of 6-IrO 2, its
+ECSA was determined by dividing the Cdl of the OER catalysts
+by the speciﬁc capacitance obtained by the CV method. The
+CV curves ( Fig. 4(a) are produced at various scan rates (2, 3, 5,
+7, and 10 mV s /C01) in the potential range of 0.87 e0.97 V vs
+reversible hydrogen electrode (RHE). Fig. S3 displays a plot of
+the anodic and cathodic current densities at 0.92 V vs RHE
+Fig. 1 e (a). Preparation process of C/N doped Nano-size IrO 2 electrocatalyst (b) XRD patterns (C) N2 adsorption-desorption
+isotherm.
+international journal of hydrogen energy 48 (2023) 16949 e1695716952
+
+--- page 5 ---
+Fig. 2 e (a and b) HRTEM images of 6-IrO 2 and IrO2 and corresponding FFT patterns (inset) (c) high-resolution XPS spectra of N
+1s and C 1s.
+Fig. 3 e High resolution core level XPS spectra of (a) Ir 4f in 6-IrO 2 and IrO 2, (b) O K-edge features in 6-IrO 2 and IrO 2.
+international journal of hydrogen energy 48 (2023) 16949 e16957 16953
+
+--- page 6 ---
+against the scan rates. Furthermore, it was found that 6-IrO 2
+catalyst is the highest value of 56.52 m 2 g/C01, which is 1.85
+times that of IrO 2 catalyst. The ECSA showed a similar pattern
+to the SSA determined by the BET, demonstrating that larger
+SSAs result in a lot of accessible OER active sites. This is owing
+to the porous structure and nano size, which combine high
+SSA and high mesoporous fraction and boost ECSA molecules
+and ions by promoting rapid movement [50]. As a result, the 6-
+IrO2 catalyst exhibits substantial activity in complete elec-
+trochemical water splitting.
+To test the suitability of N/C doped IrO 2 as an anode cata-
+lyst in PEM water electrolysis, a PEM with 6-IrO2 was built and
+compared to one using pure IrO 2 as an anode catalyst. Fig (5)
+depicts the current-voltage curves recorded at 80 /C14C. further-
+more, the MEA with 6-IrO 2 exhibited a lower voltage than IrO 2
+at the same current up to 1.0 A cm /C02, which was consistent
+with the RDE results. The cell voltages at 1.5 A cm /C02 for 6-IrO2
+and IrO2 were 1.85 and 1.78 V, respectively. When compared to
+IrO2, the rise in cell voltage of the MEA with 6-IrO 2 was
+dramatically inhibited. The breakdown of the IrO 2 catalyst
+layer should be caused by the dissolution of iridium oxide acid
+species in oxidative and acid conditions [ 30]. Further, the
+durability of the MEA was evaluated for 200 h at a current
+density of 1.6 A cm /C02 (Fig. 5(b)). During the ﬁrst 20 h, neither 6-
+IrO2 nor IrO2 showed obvious signs of cell voltage rise, which
+can be attributed to the activation process. Subsequently,
+signiﬁcant potential upward growth was observed, the cell
+voltage of 6-IrO 2 increased from 1.795 V to 1.829 V, compared
+to 1.865 V e1.904 V IrO 2 (Fig. 5(c)).
+Conclusions
+In summary, we have demonstrated the using a facile prepa-
+ration method synthesis of highly active and stable OER cata-
+lysts, using C 3N4 as an additive and dopant. More extensive
+tests and XPS analysis show that, due to the poor electroneg-
+ativity of C and N atoms, their insertion in IrO 2 catalysts en-
+ables electron enrichment at Ir and O sites. In addition, the
+doped IrO2 catalyst has a high SSA value (219 m2 g/C01) and more
+Ir in the þ3 valence state, which can effectively increase the
+oxidation of water. As expected, the 6-IrO 2 exhibited an
+outstanding photocurrent density of 287 mV at 10 mA cm /C02)
+than IrO2 (341 mV at 10 mA cm/C02). More importantly, the 6-IrO2
+catalyst shows a lower cell voltage of 1.774 V at 1.5 A cm/C02 with
+a degradation rate of only 170 mVh /C01 for a 100 h stability test at
+1.6 A cm/C02. The results suggest that this technology has a wide
+range of applications in the ﬁeld of PEM water electrolysis. This
+ﬁnding offers up a new avenue for modiﬁcations to create high
+performance OER catalysts by combining non-metallic com-
+ponents like N or P with Ir or Ru to create high performance and
+reasonably priced OER catalysts.
+Fig. 4 e (a) CV curves of 6-IrO 2 measured within the range of 0.87 e0.97 V vs. RHE. (b) Corresponding plots of the current
+densities at 0.919 V vs. RHE with the different scan rates (2, 3, 5, 7, 10 mVs ¡1). (c) LSV curves normalized with geometrical
+surface area, and (d) the corresponding Tafel plots, Tafel slopes and stability of commercial IrO 2 and 6-IrO 2.
+international journal of hydrogen energy 48 (2023) 16949 e1695716954
+
+--- page 7 ---
+Declaration of competing interest
+The authors declare that they have no known competing
+ﬁnancial interests or personal relationships that could have
+appeared to inﬂuence the work reported in this paper.
+Acknowledgment
+This work was supported by the National Nature Science
+Foundation of China (No. 52271013).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.ijhydene.2023.01.105.
+references
+[1] Beni G, Schiavone LM, Shay JL, Dautremontsmith WC,
+Schneider BS. Electrocatalytic oxygen evolution on reactively
+sputtered electrochromic iridium oxide-ﬁlms. Nature
+1979;282:281e3.
+[2] Thangavel P, Ha M, Kumaraguru S, Meena A, Singh AN,
+Harzandi AM, et al. Graphene-nanoplatelets-supported NiFe-
+MOF: high-efﬁciency and ultra-stable oxygen electrodes for
+sustained alkaline anion exchange membrane water
+electrolysis. Energy Environ Sci 2020;13:3447 e58.
+[3] Antolini E. Iridium as catalyst and cocatalyst for oxygen
+evolution/reduction in acidic polymer electrolyte membrane
+electrolyzers and fuel cells. ACS Catal 2014;4:1426 e40.
+[4] Bockris JO, Otagawa T. The electrocatalysis of oxygen
+evolution on perovskites. J Electrochem Soc 1984;131:290e302.
+[5] Abbott DF, Lebedev D, Waltar K, Povia M, Nachtegaal M,
+Fabbri E, et al. Iridium oxide for the oxygen evolution
+reaction: correlation between particle size, morphology, and
+the surface hydroxo layer from operando XAS. Chem Mater
+2016;28:6591e604.
+[6] Ayers KE, Anderson EB, Capuano CB, Carter BD, Dalton LT,
+Hanlon G, et al. Research advances towards low cost, high
+efﬁciency PEM electrolysis. 10th polymer electrolyte fuel cells
+symposium (PEFC) conducted under the auspices of the
+218th meeting of the electrocehmical-society (ECS). Las
+Vegas, NV: Electrochemical Soc Inc; 2010. p. 3 e15.
+[7] Meena A, Thangavel P, Jeong DS, Singh AN, Jana A, Im H,
+et al. Crystalline-amorphous interface of mesoporous Ni2P @
+FePOxHy for oxygen evolution at high current density in
+alkaline-anion-exchange-membrane water-electrolyzer.
+Appl Catal B Environ 2022;306:121127 .
+Fig. 5 e (a) Schematic diagram of the home-made single-cell PEM water electrolyzer. (b) Polarization curves of the MEAs
+employed Nano-size IrO 2 electrocatalyst. (c) Stability test for 200 h at the current density of 1.6 A cm-2 for the prepared IrO2
+and 6-IrO 2.
+international journal of hydrogen energy 48 (2023) 16949 e16957 16955
+
+--- page 8 ---
+[8] Park S-A, Kim K-S, Kim Y-T. Electrochemically activated
+iridium oxide black as promising electrocatalyst having high
+activity and stability for oxygen evolution reaction. ACS
+Energy Lett 2018;3:1110 e5.
+[9] Thangavel P, Kim G, Kim KS. Electrochemical integration of
+amorphous NiFe (oxy)hydroxides on surface-activated
+carbon ﬁbers for high-efﬁciency oxygen evolution in alkaline
+anion exchange membrane water electrolysis. J Mater Chem
+2021;9:14043e51.
+[10] Sultan S, Ha M, Kim DY, Tiwari JN, Myung CW, Meena A,
+et al. Superb water splitting activity of the electrocatalyst
+Fe3Co(PO4)4 designed with computation aid. Nat Commun
+2019;10:5195.
+[11] Chung DY, Lopes PP, Martins P, He HY, Kawaguchi T, Zapol P,
+et al. Dynamic stability of active sites in hydr(oxy)oxides for
+the oxygen evolution reaction. Nat Energy 2020;5:222 e30.
+[12] Guo HY, Fang ZW, Li H, Fernandez D, Henkelman G,
+Humphrey SM, et al. Rational design of rhodium-iridium
+alloy nanoparticles as highly active catalysts for acidic
+oxygen evolution. ACS Nano 2019;13:13225 e34.
+[13] Wang X, Wan X, Qin X, Chen C, Qian X, Guo Y, et al.
+Electronic structure modulation of RuO2 by TiO2 enriched
+with oxygen vacancies to boost acidic O2 evolution. ACS
+Catal 2022;12:9437 e45.
+[14] Harzandi AM, Shadman S, Nissimagoudar AS, Kim DY,
+Lim H-D, Lee JH, et al. Ruthenium core eshell engineering
+with nickel single atoms for selective oxygen evolution via
+nondestructive mechanism. Adv Energy Mater
+2021;11:2003448.
+[15] Hu JM, Zhang JQ, Cao CN. Oxygen evolution reaction on IrO2-
+based DSA (R) type electrodes: kinetics analysis of Tafel lines
+and EIS. Int J Hydrogen Energy 2004;29:791 e7.
+[16] Buttler A, Spliethoff H. Current status of water electrolysis
+for energy storage, grid balancing and sector coupling via
+power-to-gas and power-to-liquids: a review. Renew Sustain
+Energy Rev 2018;82:2440 e54.
+[17] Freakley SJ, Ruiz-Esquius J, Morgan DJ. The X-ray
+photoelectron spectra of Ir, IrO2 and IrCl3 revisited. Surf
+Interface Anal 2017;49:794 e9.
+[18] Gauthier JA, Dickens CF, Chen LD, Doyle AD, Norskov JK.
+Solvation effects for oxygen evolution reaction catalysis on
+IrO2(110). J Phys Chem C 2017;121:11455 e63.
+[19] Diaz-Morales O, Raaijman S, Kortlever R, Kooyman PJ,
+Wezendonk T, Gascon J, et al. Iridium-based double
+perovskites for efﬁcient water oxidation in acid media. Nat
+Commun 2016;7 .
+[20] Gao J, Xu C-Q, Hung S-F, Liu W, Cai W, Zeng Z, et al. Breaking
+long-range order in iridium oxide by alkali ion for efﬁcient
+water oxidation. J Am Chem Soc 2019;141:3014 e23.
+[21] Daiane Ferreira da Silva C, Claudel F, Martin V, Chattot R,
+Abbou S, Kumar K, et al. Oxygen evolution reaction
+activity and stability benchmarks for supported and
+unsupported IrOx electrocatalysts. ACS Catal
+2021;11:4107e16.
+[22] Gonz/C19alez D, Sodupe M, Rodrı ´guez-Santiago L, Solans-
+Monfort X. Metal coordination determines the catalytic
+activity of IrO2 nanoparticles for the oxygen evolution
+reaction. J Catal 2022;412:78 e86.
+[23] Yan D, Li Y, Huo J, Chen R, Dai L, Wang S. Defect chemistry of
+nonprecious-metal electrocatalysts for oxygen reactions.
+Adv Mater 2017;29:1606459. 1-.20 .
+[24] Zhao X, Li X, Yan Y, Xing Y, Lu S, Zhao L, et al. Electrical and
+structural engineering of cobalt selenide nanosheets by Mn
+modulation for efﬁcient oxygen evolution. Appl Catal B
+Environ 2018;236:569 e75.
+[25] Wang C, Lan F, He Z, Xie X, Zhao Y, Hou H, et al. Iridium-
+based catalysts for solid polymer electrolyte electrocatalytic
+water splitting. ChemSusChem 2019;12:1576 e90.
+[26] Pavlovic Z, Ranjan C, van Gastel M, Schl €ogl R. The active site
+for the water oxidising anodic iridium oxide probed through
+in situ Raman spectroscopy. Chem Commun
+2017;53:12414e7.
+[27] Grimaud A, Demortiere A, Saubanere M, Dachraoui W,
+Duchamp M, Doublet ML, et al. Activation of surface oxygen
+sites on an iridium-based model catalyst for the oxygen
+evolution reaction. Nat Energy 2017;2:16189 .
+[28] Sp€ori C, Briois P, Nong HN, Reier T, Billard A, Ku ¨ hl S, et al.
+Experimental activity descriptors for iridium-based catalysts
+for the electrochemical oxygen evolution reaction (OER). ACS
+Catal 2019;9:6653 e63.
+[29] Millet P, Mbemba N, Grigoriev SA, Fateev VN, Aukauloo A,
+Eti/C19evant C. Electrochemical performances of PEM water
+electrolysis cells and perspectives. Int J Hydrogen Energy
+2011;36:4134e42.
+[30] Claudel F, Dubau L, Berthom /C19e G, Sola-Hernandez L,
+Beauger C, Piccolo L, et al. Degradation mechanisms of
+oxygen evolution reaction electrocatalysts: a combined
+identical-location transmission electron microscopy and X-
+ray photoelectron spectroscopy study. ACS Catal
+2019;9:4688e98.
+[31] Hao S, Wang Y, Zheng G, Qiu L, Xu N, He Y, et al. Tuning
+electronic correlations of ultra-small IrO2 nanoparticles with
+La and Pt for enhanced oxygen evolution performance and
+long-durable stability in acidic media. Appl Catal B Environ
+2020;266:118643.
+[32] Zhao F, Wen B, Niu WH, Chen Z, Yan C, Selloni A, et al.
+Increasing iridium oxide activity for the oxygen evolution
+reaction with hafnium modiﬁcation. J Am Chem Soc
+2021;143:15616e23.
+[33] Lee Y, Ahn JH, Shin S, Jung SH, Park HS, Cho YG, et al. Metal-
+nitrogen intimacy of the nitrogen-doped ruthenium oxide for
+facilitating electrochemical hydrogen production. Appl Catal
+B Environ 2022:303 .
+[34] Dang NK, Tiwari JN, Sultan S, Meena A, Kim KS. Multi-site
+catalyst derived from Cr atoms-substituted CoFe
+nanoparticles for high-performance oxygen evolution
+activity. Chem Eng J 2021;404:126513 .
+[35] Xue Y, Fang J, Wang X, Xu Z, Zhang Y, Lv Q, et al. Sulfate-
+functionalized RuFeOx as highly efﬁcient oxygen evolution
+reaction electrocatalyst in acid. Adv Funct Mater
+2021;31:2101405.
+[36] Ghadge SD, Patel PP, Datta MK, Velikokhatnyi OI, Kuruba R,
+Shanthi PM, et al. Fluorine substituted (Mn,Ir)O2:F high
+performance solid solution oxygen evolution reaction
+electro-catalysts for PEM water electrolysis. RSC Adv
+2017;7:17311e24.
+[37] Kadakia KS, Jampani PH, Velikokhatnyi OI, Datta MK, Patel P,
+Chung SJ, et al. Study of ﬂuorine doped (Nb,Ir)O2 solid
+solution electro-catalyst powders for proton exchange
+membrane based oxygen evolution reaction. Mater Sci Eng, B
+2016;212:101e8.
+[38] Zhong WW, Lin ZP, Feng SS, Wang D, Shen SJ, Zhang QH,
+et al. Improved oxygen evolution activity of IrO2 by in situ
+engineering of an ultra-small Ir sphere shell utilizing a
+pulsed laser. Nanoscale 2019;11:4407 e13.
+[39] Lee H, Kim JY, Lee S, Hong JA, Kim N, Baik J, et al.
+Comparative study of catalytic activities among transition
+metal-doped IrO2 nanoparticles. Sci Rep 2018;8 .
+[40] Touni A, Papaderakis A, Karfaridis D, Vourlias G,
+Sotiropoulos S. Oxygen evolution reaction at IrO2/Ir(Ni) ﬁlm
+electrodes prepared by galvanic replacement and
+anodization: effect of precursor Ni ﬁlm thickness. Molecules
+2019;24.
+[41] Lim J, Park D, Jeon SS, Roh CW, Choi J, Yoon D, et al. Ultrathin
+IrO2 nanoneedles for electrochemical water oxidation. Adv
+Funct Mater 2018;28 .
+international journal of hydrogen energy 48 (2023) 16949 e1695716956
+
+--- page 9 ---
+[42] Baik C, Lee SW, Pak C. Glycine-induced ultrahigh-surface-
+area IrO2@IrOx catalyst with balanced activity and stability
+for efﬁcient water splitting. Electrochim Acta 2021:390 .
+[43] Mom RV, Falling LJ, Kasian O, Algara-Siller G, Teschner D,
+Crabtree RH, et al. Operando structure eactivityestability
+relationship of iridium oxides during the oxygen evolution
+reaction. ACS Catal 2022;12:5174 e84.
+[44] Lettenmeier P, Majchel J, Wang L, Saveleva VA, Zafeiratos S,
+Savinova ER, et al. Highly active nano-sized iridium
+catalysts: synthesis and operando spectroscopy in a proton
+exchange membrane electrolyzer. Chem Sci 2018;9:3570 e9.
+[45] Kadakia K, Datta MK, Jampani PH, Park SK, Kumta PN. Novel
+F-doped IrO2 oxygen evolution electrocatalyst for PEM based
+water electrolysis. J Power Sources 2013;222:313 e7.
+[46] Ge R, Li L, Su J, Lin Y, Tian Z, Chen L. Ultraﬁne defective RuO2
+electrocatayst integrated on carbon cloth for robust water
+oxidation in acidic media. Adv Energy Mater 2019;9:1901313 .
+[47] Yu ZP, Xu JY, Li YF, Wei B, Zhang N, Li Y, et al. Ultraﬁne
+oxygen-defective iridium oxide nanoclusters for efﬁcient and
+durable water oxidation at high current densities in acidic
+media. J Mater Chem 2020;8:24743 e51.
+[48] Wang S, Lv H, Tang FM, Sun YW, Ji WX, Zhou W, et al. Defect
+engineering assisted support effect:IrO2/N defective g-C3N4
+composite as highly efﬁcient anode catalyst in PEM water
+electrolysis. Chem Eng J 2021:419 .
+[49] Seh ZW, Kibsgaard J, Dickens CF, Chorkendorff I, Nørskov JK,
+Jaramillo TF. Combining theory and experiment in
+electrocatalysis: insights into materials design. Science
+2017;355:eaad4998.
+[50] Sun YW, Xiao H, Li HB, He YZ, Zhang Y, Hu Y, et al. Nitrogen/
+oxygen Co-doped hierarchically porous carbon for high-
+performance potassium storage. Chem–Eur J
+2019;25:7359e65.
+international journal of hydrogen energy 48 (2023) 16949 e16957 16957

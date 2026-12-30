@@ -1,0 +1,39 @@
+
+--- page 1 ---
+1 
+ 
+Supplementary Material 
+ 
+Template-Sacrificing-Confined Construction of Highly Dispersed Iridium Oxide Nanocatalysts for 
+Efficient Oxygen Evolution Reaction 
+Wanlong Dinga, Guoliang Cuia1, Chao Yangb2 
+aWuhu Japhl Powertrain Systems Co.,Ltd. Wuhu 241000, P.R. China. 
+bSchool of Chemical and Environmental Engineering, Anhui Polytechnic University, Wuhu 241000, China 
+ 
+Electrochemical testing details 
+Linear sweep voltammetry (LSV) was recorded at a scan rate of 0.5 mV s-1 from 1.4-1.8 V vs. 
+H+/H. Chronopotentiometry was carried out at 10 mA cm -2. Electrochemical impedance 
+spectroscopy (EIS) was acquired with a 5 mV amplitude in the frequency range of 100000-0.1 Hz. 
+ 
+ 
+Figs.S1 TEM images of the TS-IrOX catalyst calcined at 450 °C 
+ 
+ 
+ 
+ 
+ 
+1 cuiguoliang@japhl.com.cn 
+2 yangchao@ahpu.edu.cn 
+
+
+--- page 2 ---
+2 
+ 
+Figs.S2 TEM images of the IrOX catalyst calcined at 450 °C 
+ 
+Figs.S3 XRD patterns of the IrOX and TS-IrOX catalysts calcined at 450 °C 
+ 
+ 
+Figs.S4 Zeta potential distributions of IrOX and TS-IrOX catalysts calcined at 450 °C 
+ 
+Figs.S5 OER polarization curves (LSV) of IrOX and TS-IrOX catalysts calcined at 450 °C 

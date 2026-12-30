@@ -1,0 +1,187 @@
+
+--- page 1 ---
+S1 
+ 
+Supporting Information 
+ 
+ 
+Amorphous Ir atomic clusters anchored on crystalline IrO2 
+nanoneedles for proton exchange membrane water oxidation 
+ 
+ 
+Jinkyu Lim,§ Gihun Kang,§ Jae Won Lee, Sun Seo Jeon, Hyeseong Jeon, Phil Woong Kang 
+and Hyunjoo Lee* 
+ 
+Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science 
+and Technology, Daejeon 34141, South Korea 
+ 
+ 
+ 
+Additional Data; 
+Figure S1-S15 
+Table S1 
+ 
+ 
+§ These authors contributed equally to this work. 
+
+--- page 2 ---
+S2 
+ 
+ 
+Figure S1. TEM images of (a) Ir ACs, (b) AC/NN-0, (c) AC/NN-s, (d) AC/NN-l, and (e) IrO2 
+prepared by Adams fusion method (Adams IrO2). 
+
+
+--- page 3 ---
+S3 
+ 
+ 
+Figure S2. Number distributions of ACs deposited on a NN for (a) AC/NN-s, (b) AC/NN-m, 
+and (c) AC/NN-l. 
+ 
+
+
+--- page 4 ---
+S4 
+ 
+ 
+Figure S3. (a) A HR-TEM image with corresponding fast Fourier transform pattern (inset) 
+and (b) size distribution for the amorphous Ir ACs.  
+
+
+--- page 5 ---
+S5 
+ 
+ 
+Figure S4. HR-TEM image of AC/NN-0. The surface of IrO2 NN was damaged by reducing 
+environment during the polyol step.  
+
+
+--- page 6 ---
+S6 
+ 
+ 
+Figure S5. XRD spectra of AC/NN-0, AC/NN-s, AC/NN-m, AC/NN-l, NN, Adams IrO2, and 
+AC. The reference pattern of rutile IrO2 crystal (PDF#00-015-0870) was displayed together. 
+ 
+
+
+--- page 7 ---
+S7 
+ 
+ 
+Figure S6. XPS spectra of (a) Ir 4f and (b) O 1s regions for AC/NN-0, AC/NN-s, AC/NN-m, 
+AC/NN-l, NN, Adams IrO2, and AC. On Ir 4f spectra, a red dotted line indicates Ir 4f5/2 peak 
+position of amorphous Ir ACs, while a blue dotted line indicates that of crystalline IrO2 NN 
+and Adams IrO2. The peak for AC/NN-m was located between the red and blue dotted lines. 
+On O 1s spectra, a red dotted line indicates O 1s peak position of amorphous Ir ACs and a 
+blue dotted line indicates that of lattice oxygen in crystalline IrO2 NN and Adams IrO2. 
+ 
+ 
+
+
+--- page 8 ---
+S8 
+ 
+ 
+Figure S7. Ir 4f XPS spectra of (a) AC/NN-0, (b) AC/NN-s, (c) AC/NN-m, (d) AC/NN-l, (e) 
+NN, (f) Adams IrO2, and (g) AC with deconvolution. The fractions of different oxidation 
+states are shown together. 
+ 
+
+
+--- page 9 ---
+S9 
+ 
+ 
+Figure S8. O 1s XPS spectra of (a) AC/NN-0, (b) AC/NN-s, (c) AC/NN-m, (d) AC/NN-l, (e) 
+NN, (f) Adams IrO2, and (g) AC with deconvolution. The fractions of three different oxygen 
+species are displayed together. 
+ 
+
+
+--- page 10 ---
+S10 
+ 
+ 
+Figure S9. Cyclic voltammograms of Ir ACs for 50 cycles. (Measurement conditions: 0.25 
+mgcatalyst·cm-2, Ar-saturated 1 M H2SO4(aq), 500 mV·s-1, GC RDE, 25 ℃) 
+ 
+
+
+--- page 11 ---
+S11 
+ 
+ 
+Figure S10. Correlation between the number of ACs on a NN and current density at 1.55 
+VRHE under a half-cell condition. A linear relation was observed and the slope was 0.25 
+mA·cm-2 per AC. 
+ 
+
+
+--- page 12 ---
+S12 
+ 
+ 
+Figure S11. Estimating double layer capacitance (CDL). (a-g) CV curves in the non-faradaic 
+current region at different scan rates, (black; 5 mV·s-1, violet; 10 mV·s-1, royal; 20 mV·s-1, 
+blue; 30 mV·s-1, green; 40 mV·s-1, yellow; 50 mV·s-1, orange; 60 mV·s-1, and red; 70 mV·s-1) 
+and (h-n) current-scan rate plots for AC, AC/NN-0, AC/NN-s, AC/NN-m, AC/NN-l, IrO2 NN 
+and Adams IrO2. The slopes of fitted lines was used for CDL estimation. 
+ 
+
+
+--- page 13 ---
+S13 
+ 
+Table S1. The electrochemical surface area (ECSA) values estimated from double layer 
+capacitance measurements. 
+Catalyst ECSA (m2·gcatalyst-1) 
+AC 255.4 
+AC/NN-0 146.1 
+AC/NN-s 166.2 
+AC/NN-m 180.0 
+AC/NN-l 166.2 
+IrO2 NN 150.8 
+Adams IrO2 143.1 
+ 
+
+--- page 14 ---
+S14 
+ 
+ 
+Figure S12. Electric conductivity of Adams IrO2, IrO2 NN, AC/NN-m, and AC/NN-0. The 
+conductivity was measured using a colinear four-point probe method at room temperature. 
+ 
+
+
+--- page 15 ---
+S15 
+ 
+ 
+Figure S13. Tafel plots of PEMWE polarization curves for various Ir catalysts. Measurement 
+conditions: 80 °C, 1.0 mgcatalysts·cm-2 on a Ti felt for anode, 0.1 mgPt·cm-2 of 40% Pt/C on a 
+carbon paper for cathode, Nafion 212 membrane, and 5 cm2 electrodes 
+ 
+
+
+--- page 16 ---
+S16 
+ 
+ 
+Figure S14. Dynamic durability test results simulating a transient operating condition of 
+PEM water electrolyzer. (a) A scheme of the operating protocol with square-wave cycling 
+between 1.55 V and 1.75 V. Each potential was held for a minute per a cycle. (b) PEM water 
+electrolysis j-V curves before and after the dynamic durability test for 50 h (1500 cycles).  
+ 
+ 
+
+
+--- page 17 ---
+S17 
+ 
+ 
+Figure S15. Characterization results of the AC/NN-m electrocatalyst after the dynamic 
+durability test. (a) A TEM image, (b) XRD pattern, (c) Ir 4f, and (d) O 1s XPS spectra of the 
+used AC/NN-m. 
+ 

@@ -1,0 +1,864 @@
+
+--- page 1 ---
+Electrochimica Acta 56 (2011) 10223– 10230
+Contents lists available at SciVerse ScienceDirect
+Electrochimica Acta
+jou  rn al hom  epa  ge:  www.elsevier.com/locate/electacta
+The physical–chemical properties and electrocatalytic performance of iridium
+oxide
+ in oxygen evolution
+Junyuan Xua,b, Meng Wanga,b, Gaoyang Liua,b, Jianling Lia,b, Xindong Wanga,b,∗
+a State Key Laboratory of Advanced Metallurgy, University of Science and Technology Beijing, 30 College Road, Beijing 100083, China
+b Department of Physical Chemistry, University of Science and Technology Beijing, 30 College Road, Beijing 100083, China
+a r t i c l e i n f o
+Article history:
+Received
+ 15 May 2011
+Received
+ in revised form 5 September 2011
+Accepted
+ 7 September 2011
+Available online 16 September 2011
+Keywords:
+SPE
+ water electrolysis
+Oxygen
+ evolution reaction
+Iridium
+ oxide
+Adams
+ method
+a b s t r a c t
+An IrO2 anode catalyst was prepared by using the Adams method for the application of a solid polymer
+electrolyte
+ (SPE) water electrolyzer. The effect of calcination temperature on the physical–chemical prop-
+erties
+ and the electrochemical performance of IrO2 were examined to obtain a low loading and a high
+catalytic
+ activity of oxygen evolution at the electrode. The physical–chemical properties were studied via
+thermogravimetry–differential
+ scanning calorimetry (TG–DSC), X-ray diffraction (XRD) and X-ray photo-
+electron
+ spectroscopy (XPS). The electrochemical activity was investigated by using cyclic voltammetry
+(CV),
+ electrochemical impedance spectroscopy (EIS), and chronopotentiometry in 0.1 mol L−1 H2SO4 at
+room
+ temperature. The optimum condition was found to be at the calcination temperature of 500 ◦C,
+where
+ the total polarization reached a minimum at high current densities (>200 mA cm−2). The optimized
+catalyst
+ was also applied to a membrane electrode assembly (MEA) and stationary current–potential
+relationships
+ were investigated. With an optimized catalytic IrO2 loading of 1.5 mg cm−2 and a 40% Pt/C
+loading
+ of 0.5 mg cm−2, the terminal applied potential difference was 1.72 V at 2 A cm−2 and 80 ◦C in a
+SPE
+ water electrolysis cell.
+© 2011 Elsevier Ltd. All rights reserved.
+1. Introduction
+Hydrogen is a clean and efﬁcient energy carrier, and with the
+advantages of being non-polluting, reproducible and easy to store,
+will be used more widely in the future [1,2]. How to produce and
+utilize hydrogen efﬁciently is an urgent problem that must be
+solved. Solid polymer electrolyte (SPE) water electrolysis has some
+advantages, such as higher efﬁciency and better safety and reliabil-
+ity, when compared with traditional alkali liquor water electrolysis.
+Moreover, the purity of the product gases from SPE water electroly-
+sis cells is greater than 99.99%; thus, it has garnered much attention
+in research [3–5]. However, the drawback of SPE water electrolysis
+is also obvious: the majority of the overpotential that causes energy
+loss is related to the electrochemical processes at the anode, where
+the oxygen evolution reaction (OER) takes place. Therefore, more
+efforts are needed to be made to ﬁnd efﬁcient anode catalysts.
+Since Henry B. Beer [6] invented dimensionally stable anodes
+(DSA), iridium and ruthenium oxides, which were traditionally
+prepared by the thermal decomposition of H2IrCl6 and RuCl3 on
+titanium substrates, have been utilized as anode catalysts. Pure
+RuO2 DSAs used as the anode catalysts for oxygen evolution had
+∗ Corresponding author. Tel.: +86 10 62332651; fax: +86 10 62332651.
+E-mail
+ address: echem@ustb.edu.cn (X. Wang).
+a very short lifetime due to the easy conversion of RuO2 into RuO4
+at high potentials [7,8]. Pure IrO2 was a better catalyst than RuO2.
+Therefore, in order to increase the stability and activity of the
+catalysts, some noble oxides such as Ta2O5 [9], TiO2 [10], SnO2
+[11], ZrO2 [12] and Sb2O5 [13], were added to form multiplex
+oxides. Moreover, the noble metal Pt was also added to Ir and Ru
+metal oxides system to increase conductivity [14–16]. However,
+this method was unsuitable for SPE water electrolysis due to the
+difﬁculty in making the contact between the catalyst layer and the
+membrane electrolyte. Although these catalysts could not be used
+in SPE water electrolysis, this previous work provided some ideas
+for the preparation of a powdered catalyst. The Adams method
+has been used to produce noble metal oxides, and is based on the
+thermo-decomposition of salt mixture precursors [17]. The prepa-
+ration process is divided into two parts: one is the calcination
+process of the precursor and the formation of a catalyst at a single
+temperature, and the other is the annealing process using different
+temperatures [18–20]. In the latter case, the annealing temperature
+only inﬂuenced the crystallinity and particle size of the catalyst.
+However, the calcination temperature of the precursor
+evidently inﬂuences the physical properties, such as the crys-
+tallographic structure, crystallinity, and morphology of IrO2 and
+RuO2 catalyst [21,22]. The physical properties of the catalyst were
+closely related to their oxygen evolution performance, speciﬁ-
+cally electrochemical active area, ohmic resistance, and charge
+0013-4686/$ – see front matter ©  2011 Elsevier Ltd. All rights reserved.
+doi:10.1016/j.electacta.2011.09.024
+
+--- page 2 ---
+10224 J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230
+transfer resistance [23]. For this reason, we systematically inves-
+tigated the preparation process of the catalyst and the calcination
+of the precursor at different temperatures. The aim of this work is
+to reveal the correlation between the physical–chemical properties
+and the electrocatalytic performance of iridium, and simultane-
+ously to enhance the performance of SPE water electrolysis.
+2.
+ Experimental
+2.1. Preparation of IrO2 oxides
+Metal precursors (H2Ir6Cl6·6H2O) (Analytically Pure, Beijing
+Nonferrous Metal Research Institute) and NaNO3 (Analytically Pure,
+Beijing Chemical Factory) were dissolved in distilled water to cre-
+ate a homogeneous mixture. The water was gradually evaporated
+from the solution by heating the mixture to 80 ◦C. The resulting salt
+mixture precursor was introduced into a mufﬂe furnace, heated at
+ﬁxed temperatures (340, 400, 450, 500 and 550 ◦C) for 30 min, and
+cooled to room temperature and washed with distilled water. The
+IrO2 oxides were ﬁnally obtained by drying the mixture at 80 ◦C in
+a vacuum oven for 12 h.
+2.2.
+ Preparation of thin-ﬁlm electrocatalyst layers and MEA
+IrO2 oxide was used as the oxygen electrocatalyst, and 40% Pt/C
+(Johnson Matthey) catalyst was used as the hydrogen electrocata-
+lyst. A homogeneous ink composed of IrO2 oxide, Naﬁon solution
+(5%, Dupont), PTFE emulsion (6%, Shanghai Organic Fluorine Mate-
+rial Research Institute) and isopropyl alcohol (Analytically Pure,
+Beijing Chemical Factory) was sprayed on PTFE sheets to form a
+thin anode catalyst layer. After being immersed in the sodium chlo-
+ride (Analytically Pure, Beijing Chemical Factory) solution for 2 h
+and annealed at 340 ◦C for 30 min, the anode catalyst layer was
+immersed in water for 2 h. A homogeneous ink composed of Pt/C
+catalyst, Naﬁon solution and isopropyl alcohol was sprayed on PTFE
+sheets to form a thin cathode catalyst layer. The Naﬁon loading in
+the catalyst layer was 25 wt% for both sides, and the catalyst load-
+ing was 0.5 mg cm−2 Pt/C for the hydrogen side and 1.5 mg cm−2
+IrO2 for the oxygen side.
+The pretreatment of Naﬁon 212 (Dupont) was accomplished
+by successive treatment with 5 wt% H2O2 solution (Analytically
+Pure, Beijing Chemical Factory), distilled water, 8 wt% H2SO4 solu-
+tion (Analytically Pure, Beijing Chemical Factory) and then distilled
+water, with each treatment being heated at 80 ◦C for 60 min. The
+catalyst-coated membrane (CCM) was obtained by transferring the
+catalyst ﬁlm from the PTFE ﬁlm to the pre-treated Naﬁon 212 by
+use of the decal method (135 ◦C, 75 kg cm−2 for 3 min). MEA (with
+a 1 cm2 active area) was fabricated by placing the CCM between
+two carbon cloths, which were then hot pressed at 135 ◦C and
+75 kg cm−2 for 3 min.
+2.3. Electrochemical studies
+The
+ electrochemical properties of the catalysts were character-
+ized using VMP2 electrochemical workstation (Princeton, USA) and
+analyzed by CV, EIS, and chronopotentiometry in 0.1 mol L−1 H2SO4
+solutions at room temperature. Due to the presence of the Naﬁon
+membrane in the SPE water electrolysis, 0.1 mol L−1 H2SO4 was
+chosen to evaluate the catalyst. The catalyst layer was deposited on
+an oxide coated substrate by the following method: a mixture con-
+taining 2 mL of isopropyl alcohol, 10 mg of IrO2 catalyst, 33 mg of
+Naﬁon solution and 27 mg of PTFE emulsion was homogenized for
+30 min in an ultrasonic bath. An aliquot of the mixture (200 /H9262L) was
+cast on the above substrate surface and dried at 70 ◦C. The electrode
+was immersed in the sodium chloride solution for 2 h. After that, the
+electrode was annealed at 340 ◦C for 30 min and then was dipped
+6005004003002001000
+96
+97
+98
+99
+100
+101
+IV
+III
+II
+DSC
+Weight loss / %
+Temperature / ºC
+TG
+I
+A
+-1
+0
+1
+2
+3
+4
+5
+Energy / mW mg-1
+Fig. 1. TG–DSC curves of the precursor.
+in water for 2 h. All measurements were carried out in a classical
+three-electrode cell. A platinum foil and a saturated calomel elec-
+trode (SCE vs. SHE 0.24 V) were utilized as the counter electrode and
+the reference electrode, respectively. The electrolyte was deaerated
+via bubbling with N2 prior to and during all measurements.
+The scan range of CV was from 0 to 1 vs. SCE/V and the scan
+rate was from 2 to 300 mV s−1. The scan range of the steady state
+polarization curve was from 1.2 to 1.8 vs. SCE/V, and the scan rate
+was 1 mV s−1. The chronopotentiometry test was conducted with a
+current density of 400 mA cm−2.
+The EIS measurement was conducted at 1.18, 1.20, 1.23 and 1.3
+vs. SCE/V for the frequencies in the range of 5 mHz to 99 kHz, and a
+10 mV amplitude of sinusoidal potential perturbation was utilized.
+The impedance data were modeled with ZSimpWin software.
+The single cell test was carried out with a SPE cell. The cell body
+was made of stainless steel, and two gold coated Ti plates were
+used as current collectors and ﬂow ﬁelds. The MEA was positioned
+between two gold coated Ti plates, and Teﬂon gaskets were placed
+between the MEA and each of the gold coated Ti plates. In water
+electrolysis, the cell was run at 80 ◦C and ambient pressure. Distilled
+water was fed to the anode and cathode at a ﬂow rate of 3 mL min−1.
+2.4.
+ Physical–chemical characteristics
+TG–DSC analysis of the precursor was carried out in an STA
+409C NETZSCH – Gerätebau GmbH Thermal Analyzer. The sample
+was heated from room temperature to 600 ◦C at a heating rate of
+5 ◦C min−1 under an air atmosphere. XRD analysis of the catalyst
+was performed with a Marcogroup diffractometer (MXP21 VAHF)
+with a Cu K/H9251 radiation source (/NAK = 1.54056 ˚A) to characterize the
+catalysts’ crystalline structure. The surface chemical composition
+of the catalyst was investigated by XPS. The measurement was per-
+formed using a Physical Electronics (PHI) 5800-01 spectrometer. A
+monochromatic Al K/H9251 X-ray source was used at a power of 350 W.
+3.
+ Results and discussion
+3.1. Physical–chemical analysis
+TG–DSC proﬁles for the Ir-oxide precursor are shown in Fig. 1.
+The ﬁrst weight loss, below 260 ◦C (I) was assigned to a phys-
+ical dehydration; whereas, the second weight loss, in the range
+of 270–330◦C (II), was attributed to chemical dehydration (peak
+A) and the formation of substoichiometric oxide (peak B) and
+a stoichiometric IrO2 phase (peak C). There was no weight loss
+
+--- page 3 ---
+J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230 10225
+100806040200
+(211)
+(101)
+(110)
+340ºC
+400ºC
+450ºC
+500ºC
+550ºC
+Intensity
+2-thea / Degrees
+Fig. 2. X-ray diffraction patterns of IrO2 prepared at different temperatures (340,
+400,
+ 450, 500 and 550 ◦C).
+in the third process (III). Nevertheless, a well-deﬁned endother-
+mic process occurred in the temperature range of 340–440◦C. No
+phase transition occurred up to 550 ◦C as conﬁrmed by subse-
+quent XRD analysis. Accordingly, this process was attributed to
+the fusing of NaNO3. There was no clear evidence of the endother-
+mic peak related to this process because of the overlap of another
+endothermic process (IV). The fourth process (IV) above 450 ◦C was
+characterized by a well-deﬁned weight loss and an endothermic
+process overlapping with the previously mentioned endothermic
+process at the lower temperatures. A loss of oxygen from the
+decomposition of NaNO3 occurred in this range. The latter aspect
+was favorable for the electrolysis process because the conversion
+of IrIII into IrIV for the main valence state of Ir was observed by
+subsequent XPS analysis. From the TG–DSC analysis, the formation
+of catalyst occurred in the range of 270–330◦C. To investigate the
+effect of decomposition temperature, the catalyst was prepared at
+ﬁxed temperatures (340, 400, 450, 500 and 550 ◦C) for 30 min.
+Fig. 2 shows XRD patterns of the IrO2 powders that were pre-
+pared at different temperatures for 30 min. As is shown in the ﬁgure,
+all peaks matched a rutile-structure as indexed. It was found that
+the crystallinity of the oxide increased along with the calcination
+temperature, as the crystallization temperature of IrO2 was approx-
+imately 330 ◦C [24].
+Fig. 3 shows the XPS spectroscopy of the catalysts prepared at
+340 and 500 ◦C. The peaks in Fig. 3A and B were assigned to the 4f5/2
+and 4f7/2, respectively. The results suggested that Ir, in the pure
+oxide, was present in both the IrIII and IrIV oxidation states. This
+was consistent with the TG–DSC analysis. M. Hara et al. [25] also
+indicated
+ IrIII and IrIV stably existed in the nano-powder of com-
+mercial IrO2. Semiquantitative analysis by Gaussian multi-peaks
+indicated that the ratio of IrIII to IrIV was 1.114 and 0.769 in the cat-
+alysts prepared at 340 and 500 ◦C, respectively. With the calcination
+temperature of the precursor increasing, the conversion of IrIII to
+IrIV for the main valence state of Ir was observed. This conversion
+beneﬁcial as improved the catalytic activity of catalysts.
+3.2.
+ Cyclic voltammetry measurements
+During the potential scan, the oxidation state of iridium may
+change, and thus, well-deﬁned current peaks can usually be iden-
+tiﬁed on IrO2 coated electrodes. The voltammetric curves of IrO2
+prepared at different temperatures at a 20 mV s−1 scan rate in
+0.1 mol L−1 H2SO4 solution at room temperature are shown in Fig. 4.
+The voltammograms of A and B showed the same redox process
+occurring on the surface of IrO2 prepared at 340 and 400 ◦C. In
+Fig. 4A and B, the peaks observed at 0.7 vs. SCE/V were attributed
+to the redox transitions of the IrIII/IrIV couple. In Fig. 4C, the peaks
+observed at 0.7 and 0.95 vs. SCE/V were attributed to the redox tran-
+sitions of IrIII/IrIV and IrIV/IrVI surface oxyiridium groups. In Fig. 4E,
+the peaks observed at 0.95 vs. SCE/V were attributed to the redox
+transitions of the IrIV/IrVI couple. As Fig. 4D shows, the voltam-
+metric curve of IrO2 prepared at 500 ◦C was similar to that of IrO2
+prepared at 450 ◦C, and the peaks at 0.7 and 0.95 vs. SCE/V were
+not obvious. From the analysis above, when the temperature was
+lowered, the precursors mainly produced Ir2O3. When the temper-
+ature was increased, IrO2 was the main product. This result was
+consistent with the XPS study.
+Generally, the ratio of Qa/Qc was used to characterize the
+reversibility of the redox process, which was attained by calculating
+the anode and cathode charge of the voltammogram between 0.16
+and 1.16 vs. SCE/V. These results show reversibility changes during
+the charging process [11,26]. In Fig. 5, the Qa/Qc ratios of catalysts
+prepared at different temperatures are shown, with scan rates of
+2–300 mV s−1. Only when the calcination temperature was 500 ◦C,
+the Qa/Qc ratio was close to 1 with the scan rates increasing, which
+conﬁrmed that the reversible behavior of surface redox transition
+was best.
+As was pointed out previously, the electrochemical activity
+area or the number of active sites of a noble oxide layer can be
+characterized by calculating the voltammetric charge (Q*) in the
+potential region between the hydrogen evolution reaction (HER)
+and the OER [27–29]. However, since the current was closely
+related to the scan rate, the voltampere charge varied with the
+scan rate. According to the research of S. Ardizzone et al. [30],
+the noble oxide layer doubled on the DSA anode. At the higher
+scan rates, the voltampere charge was a function of the scan rate
+7570656055
+0
+20000
+40000
+60000
+80000
+100000
+Ir 4f
+Intensity/a.u.
+Binding energy/ eV
+A
+7570656055
+0
+20000
+40000
+60000
+80000
+100000
+Ir 4f
+Intensity/a.u.
+Binding energy/ eV
+B
+Fig. 3. X-ray photoelectron spectra of the iridium 4f region for IrO2 prepared at 340 (A) and 500 ◦C (B).
+
+--- page 4 ---
+10226 J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230
+1.21.00.80.60.40.20.0
+-10
+-8
+-6
+-4
+-2
+0
+2
+4
+6
+8
+10 A
+Current density/mA cm2
+E vs SCE/V
+1.21.00.80.60.40.20.0
+-10
+-5
+0
+5
+10
+15
+E vs SCE/V
+Current density/mA cm2
+B
+1.21.00.80.60.40.20.0
+-15
+-10
+-5
+0
+5
+10
+15
+20
+25
+E vs SCE/V
+Current density/mA cm
+2
+C
+1.21.00.80.60.40.20.0
+-20
+-15
+-10
+-5
+0
+5
+10
+15
+20
+25
+E vs SCE/V
+Current density/mA cm2
+D
+1.21.00.80.60.40.20.0
+-30
+-20
+-10
+0
+10
+20
+Current density/mA cm2
+E vs SCE/V
+E
+Fig. 4. Cyclic voltammograms of IrO2 prepared at different temperatures (340, 400, 450, 500 and 550 ◦C) at 20 mV s−1 in 0.1 mol L−1 H2SO4.
+following the formula in EQ (1). As shown in EQ (1), it was possible
+to extrapolate to the charge at an inﬁnite scan rate, with Q∗O cor-
+responding to the outside surface charge. At the lower scan rates,
+the voltampere charge was a function of the scan rate following
+the formula in EQ (2). EQ (2) shows, it was possible to extrapolate
+to the charge at a scan rate of zero, with Q∗T corresponding to the
+electrode total charge. The former equation describes the outer and
+accessible active surface and the latter equation describes all active
+surfaces:
+Q∗(/ETB) = Q∗O + A ·
+( 1√/ETB ) (1)
+1
+Q∗(/ETB) = 1Q∗T + B · √/ETB (2)
+Fig.
+ 6A and B shows these plots for the different IrO2 electrodes.
+Fig. 6C manifests the values of total charge and the outer charge
+as a function of calcination temperature of the precursor. With
+the calcination temperature of the precursor increasing, the total
+charges and the outsider surface charges ﬁrst increased and then
+decreased. Among the catalysts, the catalyst prepared at 500 ◦C had
+the largest total charge and outside surface charge, which indicated
+considerable active area and surface activity.
+From the TG–DSC and XPS analyses, the ratio of the stoichio-
+metric IrO2 phase increased when the calcination temperature of
+the precursor increased, which led to a large increase in the active
+area. Also, the crystallinity of the oxide increased as the calcina-
+tion temperature increased; an affect which would contribute to
+the decrease in active area found here. Thus, the catalyst prepared
+at 500 ◦C had the largest active area.
+
+--- page 5 ---
+J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230 10227
+300250200150100500
+1.0
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+Qa/Qc
+Scan rate / mV s-1
+340ºC
+ 400ºC
+ 450ºC
+ 500ºC
+ 550ºC
+Fig. 5. Reversibility of pseudocapacitance processes for IrO2 prepared at different
+temperatures
+ (340, 400, 450, 500 and 550 ◦C).
+3.3. Electrochemical impedance spectroscopy measurements
+The typical Nyquist diagrams of electrochemical impedance
+behavior for the catalyst prepared at different calcination temper-
+atures were measured at 1.18 vs. SCE/V, which corresponded to the
+oxygen evolution region (Fig. 7). The impedance parameters shown
+in Table 1 were obtained from the experimental data using ZSimp-
+Win software. The equivalent circuit which matches the observed
+impedance diagrams could be represented by L R/DEL (R1Q1) (RctQd1),
+where L was high frequency inductance, R/DEL was the cell resistance
+of the SPE water electrolysis, and Rct was the charge transfer resis-
+tance of a faradic process occurring at the oxide/solution interface,
+302520151050
+0
+5
+10
+15
+20
+25
+30Z'' / ohm cm2
+Z' / ohm cm
+340ºC
+400ºC
+450ºC
+500ºC
+550ºC
+Fig. 7. Nyquist diagram of IrO2 prepared at different temperatures (340, 400, 450,
+500
+ and 550 ◦C) measured at 1.18 vs. SCE/V during oxygen evolution.
+Table 1
+Impedance
+ parameters obtained from ﬁtting the experimental data to the L R/DEL
+(R1 Q1) (Rct Qd1) circuit for IrO2 catalysts as a function of different preparation tem-
+peratures,
+ measured at 1.18 vs. SCE/V.
+Temperature L (/H9262H) R/DEL (/DEL cm2) Qd1 (mF cm−2) n Rct (/DEL cm2)
+340 2.167 0.17 108 0.9359 35.27
+400 2.14
+ 0.1452 149 0.8121  10.9
+450 1.826 0.1497 242 0.9704 8.273
+500
+ 1.273 0.1364 297 0.982 8.2036
+550
+ 1.561 0.1527 230 0.9159 8.364
+which was directly related to the OER. The capacitive elements were
+represented by Q, a constant phase element (CPE), which was often
+used to model depressed semicircles due to heterogeneities and
+rough surfaces. Here, Qd1 included both the double layer capaci-
+181614121086420
+0.002
+0.003
+0.004
+0.005
+0.006
+0.007
+1/Q* / ( mC)-1cm2
+V1/2  / (mV)1/2 s-1/2
+340ºC
+400ºC
+450ºC
+500ºC
+ 550ºC
+A
+0.80.70.60.50.40.30.20.10.0
+200
+300
+400
+500
+600
+700
+800
+900 340ºC
+400ºC
+450ºC
+500ºC
+ 550ºC
+Q* / mC cm-2
+V-1/2 / (mV)-1/2 s1/2
+B
+550500450400350300
+200
+300
+400
+500
+600
+700
+800Q* / mC cm-2
+t / ºC
+Q*T
+ Q*o
+C
+Fig. 6. (A) Extrapolation of the total charge for IrO2 electrodes from the representation of the reciprocal voltammetric charge (Q*)−1 vs. the square root of the voltammetric
+scan
+ rate (v1/2). (B) Extrapolation of the outer charge for the IrO2 electrodes from the representation of the voltammetric charge (Q*) vs. the reciprocal square root of the
+voltammetric
+ scan rate (v−1/2). (C) Total and outer charges for IrO2 electrodes as a function of the calcination temperature of the precursor.
+
+--- page 6 ---
+10228 J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230
+876543210
+-1
+0
+1
+2
+3
+4
+5
+6
+7
+8
+Z'' / ohm cm2
+Z' / ohm cm2
+ 1.18 vs SCE/V
+ 1.20 vs SCE/V
+ 1.23 vs SCE/V
+ 1.30 vs SCE/V
+Fig. 8. Nyquist diagram of IrO2 prepared at 500 ◦C measured at 1.18, 1.20, 1.23 and
+1.30
+ vs. SCE/V during oxygen evolution.
+tance and the pseudocapacitance. Generally, this type of model has
+been used in the literature to interpret the impedance data on dif-
+ferent noble metal oxides and their compositions, where the R1 Q1
+circuit had been attributed to different phenomena, e.g. diffusion
+of the reduced oxide sites [31] or the interlaying oxide layer on the
+titanium substrate [32,33].
+In Table 1, the R/DEL values were around 0.13 /DEL cm2, because IrO2
+was an excellent conductive oxide when it was annealed at high
+temperature. The impedance spectrum at low frequencies showed
+a well-formed semicircle related to the OER in Fig. 7. The diame-
+ter of the low frequency arc was a measure of the electrochemical
+polarization resistance and thereby of the catalytic activity of the
+water electrolysis. The catalytic activity of the anode was affected
+by the following: (1) with the calcination temperature of the pre-
+cursor increasing, the main valence state of Ir was IrIV, which was
+beneﬁcial to improve catalytic activity of the catalyst and (2) with
+the increase of calcination temperature, the increase of crystallinity
+resulted in the decrease of the active area of catalyst. According to
+Table 1, with the calcination temperature of precursor increasing,
+all of the Rct values showed a trend of ﬁrst decreasing and then
+increasing. The catalytic activity was close to Rct, which indicated
+that the catalysts prepared at 500 ◦C had the best catalytic activity.
+This was consistent with the CV measurements.
+The effect of the potential is shown in Fig. 8, with the catalyst
+prepared at 500 ◦C as the anodic catalyst. The impendence was mea-
+sured at 1.18, 1.20, 1.23 and 1.30 vs. SCE/V, which corresponds
+to the oxygen evolution region. The value of Qd1 corresponding
+to the different potentials were 320, 312, 305 and 297 mF cm−2,
+respectively. It was found that the value of Qd1 slightly decreased
+with the increase of the potential. This result was ascribed to the
+so-called ‘bubble effect’, which was found when oxygen evolution
+became intense. In this situation, the real surface area was reduced
+temporarily because gas bubbles temporarily stuck to the electro-
+catalyst surface or clogged the pores. Moreover, R/DEL also increased
+due to the bubble effect as bubbles adhered to the electrode surface.
+3.4. Chronopotentiometry measurements
+The chronopotentiometry results of different calcination tem-
+peratures are shown in Fig. 9. The current density was 400 mA cm−2.
+As shown in Fig. 9, calcination temperature had a big inﬂuence on
+the performance of the catalyst. With the calcination temperature
+increasing, the anode electrode potential ﬁrst decreased and then
+increased. The oxygen evolution potential of the catalyst prepared
+at 500 ◦C was the lowest and much less than that of catalysts made
+at other calcination temperatures. This result could suggests that
+the catalysts prepared at 500 ◦C had the best activity. This result
+550500450400350300
+1.30
+1.32
+1.34
+1.36
+1.38
+1.40
+1.42
+1.44
+1.46
+t / ºC
+E vs SCE/V
+Fig. 9. Chronopotentiometry curves of IrO2 prepared at different temperatures (340,
+400,
+ 450, 500 and 550 ◦C) at 400 mA cm−2 in 0.1 mol L−1 H2SO4.
+could be attributed to the lowest cell resistance and charge transfer
+resistance and was consistent with the CV and EIS measurements.
+3.5.
+ Possible mechanism of oxygen evolution on iridium oxides
+The study of the OER of the catalyst prepared at 500 ◦C in
+0.1 mol L−1 H2SO4 solution was performed by analyzing quasi-
+steady polarization curves at current densities higher than
+10 mA cm−2. The steady state polarization curve was corrected for
+IR compensation and recorded by stepping the potential anodically
+in 1 mV steps from 1.2 vs. SCE/V, with a holding time of 1 s, over
+which time the current density was observed to have stabilized.
+Tafel plots (Fig. 10) were used for evaluating the mechanism of the
+electrode towards the OER.
+There were several proposed mechanisms that can describe
+the OER in acidic media. Impedance data suggested that the oxy-
+gen evolution process consisted of two succeeding charge transfer
+steps. The combined results from the EIS and the Tafel curves
+indicated that the reaction mechanism of the oxygen electrode fol-
+lowed the ‘Electrochemical Oxide Path’ [34], where the ﬁrst step
+was a charge transfer step with the formation of an adsorbed
+hydroxy species on an active site S:
+S + H2O → S–OHads + H+ + e− (R1)
+0.50.0-0.5-1.0-1.5-2.0
+1.2
+1.3
+1.4
+1.5
+1.6
+1.7
+1.8
+B
+A
+502 mV dec
+-1
+102 mV dec
+-1
+log (j) / A cm-2
+Potential / V vs SCE
+Fig. 10. Tafel curves of IrO2 prepared at 500 ◦C in 0.1 mol L−1 H2SO4 during oxygen
+evolution.
+
+--- page 7 ---
+J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230 10229
+1.451.401.351.301.251.201.151.101.051.00
+0
+50
+100
+150
+200
+250
+300
+350Current density / mA cm-2  
+E vs SCE/V
+1
+3000
+7000
+10000
+Fig. 11. Polarization curves for the OER of IrO2 prepared at 500 ◦C after a certain
+number
+ of potential cycles between 1.0 and 1.4 vs. SCE/V in 0.1 mol L−1 H2SO4 at
+room
+ temperature.
+The next step was a second charge transfer step that deproto-
+nated the adsorbed hydroxy species:
+S–OHads → S–Oads + H+ + e− (R2)
+The
+ third step was then the formation of an oxygen molecule
+and the back formation of two active sites:
+2S–Oads → 2S + O2(g) (R3)
+If
+ every step of the above reaction mechanism determines
+the electrode catalysis process, the slopes would be 120, 40, and
+30 mV dec−1, respectively. Compared with the measured values,
+the rate-determining step was the electron charge transfer step not
+the formation of an oxygen molecule step. As shown in Fig. 10A,
+the rate-determining step was the second electron charge trans-
+fer step (deprotonation of the adsorbed hydrion species), and
+the cover degree of the hydrion species was 0.69. In Fig. 10 B,
+the rate-determining step was the ﬁrst electron charge transfer
+step (formation of the adsorbed hydroxy species on S), and the
+cover degree of the hydroxy species was 0.76. At high current
+densities, the OER became intense; thus, more active sites were
+needed to promote catalytic activity. However, such great adsorp-
+tion was extremely unfavorable towards OER, due to the decrease
+of active site. Therefore, adsorption of hydrion and hydroxy species
+immensely decreased the reaction rate and gave rise to the high
+overpotential at high current densities. The addition of a metal
+dopant which could remove the adsorption of hydrion and hydroxy
+species on As efﬁciently and release more active sites, was a good
+way to increase the activity and decrease the oxygen evolution
+overpotential. This method could be used to synthesize Ir-based
+bicomponent and multicomponent catalysts allowing oxygen evo-
+lution with lower noble metal loading and higher catalytic activity.
+Further investigation is in process.
+3.6. Stability test
+Electrocatalytic activity towards the OER was investigated using
+the electrochemical tests. The results indicated high activity could
+be obtained with the optimized catalyst in SPE water electrolysis.
+Thus, it was necessary to investigate the chemical and electrochem-
+ical stability of the optimized catalysts.
+To make a fast evaluation of the stability tests, the OER polariza-
+tion curves for the catalysts at 500 ◦C were obtained in 0.1 mol L−1
+H2SO4 at room temperature between 1.0 and 1.4 vs. SCE/V at
+50 mV s−1 after a certain number of cycles. Fig. 11 shows the initial
+polarization curves for the catalysts after 3000, 7000 and 10,000
+cycles, respectively. The curves were recorded using the same
+2000150010005000
+1.45
+1.50
+1.55
+1.60
+1.65
+1.70
+1.75
+ Applied potential difference / V
+Current density / mA cm-2
+Fig. 12. Applied potential difference of the SPE water electrolysis cell at 80 ◦C.
+electrolyte. As shown in Fig. 11, there was no decrease with the
+repetition of potential cycling.
+3.7.
+ Performance of a single cell
+Fig.
+ 12 shows the performance of a total SPE electrolysis cell
+based on an optimized IrO2 anode and a cathode with a Pt/C cat-
+alyst. It was interesting that no sign of transport hindrance was
+observed up to a current density of 2 A cm−2. The total noble metal
+loading was 1.7 mg cm−2, the temperature was 80 ◦C and applied
+potential difference of 1.72 V at 2 A cm−2 was obtained. This perfor-
+mance was much better than the results reported previously in the
+literature [18–20]. This diagram also includes the cathodic over-
+potential, because it was impossible to use the reference electrode
+due to the drying out of the protruding membrane lip at such high
+temperatures.
+4.
+ Conclusions
+A highly active oxygen evolution electrode was obtained by
+optimizing the preparation process of the catalyst. The catalytic
+performance of the catalyst varied considerably with the calcina-
+tion temperature. With the increase of calcination temperature,
+the conversion of IrIII into IrIV for the main valence state of Ir
+and an increase of crystallinity were observed by TG–DSC, XPS
+and XRD. The appropriate calcination temperature was found to
+be 500 ◦C, where the total polarization reached a minimum at
+high current densities (>200 mA cm−2). Polarization curves indi-
+cated that the catalyst prepared at 500 ◦C showed considerable
+stability in 0.1 mol L−1 H2SO4 solutions. Furthermore, the electro-
+chemical experimental results indicated the adsorption of hydrion
+and hydroxy species were the limiting factors of improving that
+the performance at high current densities (>200 mA cm−2). These
+systematic experimental data could be of great value in optimizing
+catalyst preparation conditions and synthesizing high activity and
+low loading catalysts for SPE water electrolysis.
+With the optimized catalyst IrO2 loading of 1.5 mg cm−2 and 40%
+Pt/C loading of 0.5 mg cm−2, the terminal applied potential differ-
+ence was 1.72 V at 2 A cm−2 and 80 ◦C in a SPE water electrolysis
+cell.
+Acknowledgements
+The
+ work described in this paper was fully supported by a grant
+from the National Research and Development Program of China
+(863Program, 2007AA05Z150) and the National Natural Science
+Foundation (91010002, 50874008).
+
+--- page 8 ---
+10230 J. Xu et al. / Electrochimica Acta 56 (2011) 10223– 10230
+References
+[1] L. Barreto, A. Makihira, K. Riahi, Int. J. Hydrogen Energy 28 (2003) 267.
+[2] R.M. Navarro, M.A. Pe˜na, J.L.G. Fierro, Chem. Rev. 107 (2007) 3952.
+[3] S. Stucki, G.G. Scherer, S. Schlagowski, E. Fischer, J. Appl. Electrochem. 28 (1998)
+1041.
+[4] S.A. Grigoriev, V.I. Porembsky, V.N. Fateev, Int. J. Hydrogen Energy 31 (2006)
+171.
+[5] J.F. McElroy, J. Power Sources 47 (1994) 369.
+[6] H.B. Beer, British Patent 1,147,442, 1969.
+[7] F.  Hine, M. Yasuda, T. Noda, T. Yoshida, J. Okuda, J. Electrochem. Soc. 126 (1979)
+1439.
+[8] G.  Lodi, E. Sivieri, A. de Battisti, S. Trasatti, J. Appl. Electrochem. 8 (1978) 135.
+[9] S. Ardizzone, C.L. Bianchi, G. Cappellrtti, M. Ionita, A. Minguzzi, S. Rondinini, A.
+Vertova, J. Electroanal. Chem. 589 (2006) 160.
+[10] L.A. da Silva, V.A. Alves, M.A.P. da Silva, S. Trasatti, J.F.C. Boodts, Electrochim.
+Acta 42 (1997) 271.
+[11] E.N. Balko, P.H. Nguyen, J. Appl. Electrochem. 21 (1991) 678.
+[12] A.  Benedetti, P. Riello, G. Battaglin, A. De Battisti, A. Barbieri, J. Electroanal.
+Chem. 376 (1994) 195.
+[13] G. Chen, X. Chen, P.L. Yue, J. Phys. Chem. B 106 (2002) 4364.
+[14] W.  Yao, J. Yang, J. Wang, Y. Nuli, Electrochem. Commun. 9 (2007) 1029.
+[15] H.M. Villullas, F.I. Mattos-Costa, P.A.P. Nascente, L.O.S. Bulhões, Chem. Mater.
+19 (2007) 5563.
+[16] T. Kawai, T. Sakata, Nature 286 (1980) 474.
+[17]
+ R. Adams, R. Shriner, J. Am. Chem. Soc. 45 (1923) 2171.
+[18] J.B. Cheng, H.M. Zhang, G.B. Chen, Y. Zhang, Electrochim. Acta 54 (2009)
+6250.
+[19] E. Rasten, G. Hagen, R. Tunold, Electrochim. Acta 48 (2003) 3945.
+[20] S.D. Song, H.M. Zhang, X.P. Ma, Z.G. Shao, Y.N. Zhang, B.L. Yi, Electrochem.
+Commun. 8 (2006) 399.
+[21] Y.Y. Hou, J.M. Hu, L.L.J.Q. Zhang, C.N. Cao, Electrochim. Acta 51 (2006) 6258.
+[22] C.C.  Chang, T.C. Wen, C.H. Yang, Y.D. Juang, Mater. Chem. Phys. 115 (2009) 93.
+[23] H.C. Ma, C.P. Liu, J.H. Liao, Y. Su, X.Z. Xue, W. Xing, J. Mol. Catal. A: Chem. 247
+(2006) 7.
+[24] A.T. Marshall, S. Sunde, M. Tsypkin, R. Tunold, Int. J. Hydrogen Energy 32 (2007)
+2320.
+[25] M. Hara, K. Asami, K. Hashimoto, Electrochim. Acta 28 (1983) 1073.
+[26] C.P.  De Pauli, S. Trasatti, J. Electroanal. Chem. 396 (1995) 161.
+[27] L. Quattara, T. Diaco, I. Duo, M. Panizza, G. Foti, C. Comninellis, J. Electrochem.
+Soc. 150 (2003) D41.
+[28] A.T. Marshalla, R.G. Haverkamp, Electrochim. Acta 55 (2010) 1978.
+[29] L.A.  Da Silva, V.A. Alves, S. Trasatti, J.F.C. Boodts, J. Electroanal. Chem. 427 (1997)
+97.
+[30] S.  Ardizzone, G. Fregonara, S. Tasatti, Electrochim. Acta 35 (1990) 263.
+[31] L.A.  daSilva, V.A. Alves, M.A.P. da Silva, S. Trasatti, J.F.C. Boodts, Electrochim.
+Acta 42 (1997) 271.
+[32] T.A.F. Lassali, J.F.C. Boodts, L.O.S. Buohões, Electrochim. Acta 44 (1999) 4203.
+[33] V.A. Alves, L.A. Da Silva, J.F.C. Boodts, J. Appl. Electrochem. 28 (1998) 899.
+[34] J.O’M. Bockris, J. Chem. Phys. 24 (1956) 817.

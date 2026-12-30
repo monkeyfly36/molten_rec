@@ -1,0 +1,1113 @@
+
+--- page 1 ---
+Highly Active and Durable Iridium Nickel Oxide Platelets for a
+Proton Exchange Membrane Water Electrolyzer with Low Iridium
+Loading
+Sun Seo Jeon,§ Hyeseong Jeon,§ Jaewon Lee, Robert Haaring, Wonjae Lee, Jeonghyun Nam,
+Sung June Cho,* and Hyunjoo Lee*
+Cite This: ACS Catal.2025,15,4963−4974
+ Read Online
+ACCESS
+ Metrics & More
+ Article Recommendations *sı Supporting Information
+ABSTRACT: Minimizing the use of iridium (Ir) in proton
+exchange membrane water electrolyzers (PEMWEs) is essential
+for hydrogen production without carbon emission. Herein, layered
+monoclinic iridium nickel oxide (IrNiOx) platelets were synthe-
+sized using the molten salt method and used for the oxygen
+evolution reaction (OER) in a PEMWE. The IrNiOx hexagonal
+platelets consist of the edge-sharing octahedral framework, in which
+Ni atoms replace Ir sites in the crystalline lattice. Thin IrNiOx
+platelets exhibited high OER activity with suppressed Ni
+dissolution from the bulk lattice in acidic media. When the
+platelets were applied in a membrane electrode assembly (MEA),
+they presented improved interconnectivity in the catalyst layer,
+facilitating electron transfer. Even at a low Ir loading of 0.2 mgIr
+cm−2, the platelets presented good performance with an initial cell voltage of 1.70 V at a current density of 1 A cm−2. Despite the use
+of a Ti porous transport layer (PTL) without Pt coating, the PEMWE operated stably for 150 h, exceeding the performance
+achievable by commercial Ir oxide and rutile IrO2. When a Pt-coated Ti PTL was used, the PEMWE could be operated stably for 500
+h. Incorporating earth-abundant transition metals into the Ir oxide lattice can be an effective way to minimize the use of Ir in
+PEMWEs.
+KEYWORDS: water electrolysis, oxygen evolution reaction, iridium, nickel, minimization
+1. INTRODUCTION
+The strong demand for reducing carbon dioxide emissions has
+driven the expansion of renewable energy.1 However, renew-
+able wind or solar energy is highly dependent on weather.2
+Their intrinsic intermittency results in problems related to the
+storage and transport of the overproduced electricity.3 The
+storage of surplus electricity in the form of H2 through water
+electrolysis has gained much attention.4 Among the various
+water electrolysis systems, proton exchange membrane water
+electrolyzers (PEMWEs) are particularly promising due to
+their short response time and high energy efficiency.5
+However, PEMWE requires Ir as an anode catalyst,
+significantly hindering the expansion of the PEMWE market.6
+Ir oxide is the only compound with sufficient activity and
+stability for the oxygen evolution reaction (OER) in
+PEMWEs.7 Unfortunately, Ir is the scarcest metal on earth,
+making its deficiency and high price bottlenecks in the
+commercialization of PEMWEs. The 2030 EU target of 40 GW
+of electrolyzers corresponds to 20 ton of Ir required for
+PEMWE, while the current Ir production rate is estimated to
+be around 7−8 ton per year.8 The current Ir loading of ∼2
+mgIr cm−2 should be reduced to 0.2 mgIr cm−2 to meet the
+2030 International Energy Agency (IEA) target.9
+Ir minimization is challenging because high surface area
+carbon supports, which are typically used in other electro-
+chemical devices, cannot be used for the OER due to their
+susceptibility to electrochemical oxidation.10 Metal oxide
+supports or non-Ir-based catalysts have been proposed,11−14
+but their performance has barely been tested in a membrane
+electrode assembly (MEA) setup, or they have mostly shown
+unsatisfactory performance in the PEMWE.15,16 Another way
+to decrease Ir use is to incorporate other elements into the
+lattice of the Ir oxide. Incorporating secondary elements often
+results in the transformation of rutile Ir oxide to other
+crystalline structures, such as perovskites or pyrochlores, with
+Received: January 6, 2025
+Revised: March 3, 2025
+Accepted: March 4, 2025
+Published: March 8, 2025
+ResearchArticlepubs.acs.org/acscatalysis
+©2025AmericanChemicalSociety
+4963
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 2 ---
+improved OER activity.17,18 Rojas et al. synthesized Sr2CaIrO6
+with a double perovskite structure, showing enhanced OER
+activity in acidic media.18 Schmidt et al. also reported that
+incorporating Y and Bi into Ir oxide results in pyrochlore-
+structured iridates possessing high intrinsic OER activity.19
+However, typically synthesized through a solid-state method,
+they exhibit low surface areas, which limits their applicability in
+the PEMWE.20−22 Additionally, the effect of a secondary
+element on the durability of the PEMWE has not been widely
+explored.
+In this work, monoclinic iridium nickel oxide (IrNiOx)
+platelets were synthesized by using a molten salt method. The
+degree of phase transition from the rutile to the monoclinic
+structure was controlled by adjusting the calcination temper-
+ature. When the surface Ni was slightly leached in acidic
+media, a disordered Ir-rich layer formed at the surface,
+resulting in enhanced OER activity. When the IrNiOx platelets
+were applied in PEMWE, the single cell exhibited high
+performance even at a low Ir loading because the platelet shape
+enabled the coverage of the entire geometric area in spite of a
+low Ir loading. Despite Ni use, the PEMWE with IrNiOx
+platelets operated stably, and the effect of the porous transport
+layer (PTL) on long-term operation was elucidated at a low Ir
+loading.
+2. METHODS
+2.1. Reagents. Iridium(III) chloride hydrate (Sigma-
+Aldrich), nickel(II) chloride hexahydrate (Sigma-Aldrich),
+sodium nitrate (99%, SAMCHUN), and cysteamine hydro-
+chloride (≥98%, Sigma-Aldrich) were used. 0.05 M sulfuric
+acid (Sigma-Aldrich) was used as the electrolyte in the half-cell
+test and in situ X-ray absorption fine structure (XAFS)
+analysis. Commercial iridium oxide (iridium(IV) oxide,
+Premion, 99.99% (metal basis), Ir 84.5% min, Alfa Aesar)
+was used for comparison. For the construction of the
+membrane electrode assembly (MEA), Ti felt (Bekaert) or
+Pt-coated Ti felt (Bekaert) was used as the anode porous
+transport layer (PTL), and carbon paper (Sigracet 39 BB,
+SGL) was used as the cathode PTL. 40% Pt/C (Alfa Aesar)
+was used as the hydrogen evolution reaction (HER) catalyst at
+the cathode. Nafion NR-212 (DuPont) was used as the proton
+exchange membrane. Nafion perfluorinated resin (5 wt % in
+lower aliphatic alcohols and water, Sigma-Aldrich) was used as
+a cation exchange ionomer for both the anode and the cathode.
+2.2. Catalyst Synthesis. IrCl3·xH2O 666.7 mg, NiCl2·
+6H2O 265.4 mg, cysteamine hydrochloride 500 mg, and
+NaNO3 20 g were dissolved in 300 mL of deionized water. The
+solution was stirred for 2 h at 90 °C and then dried at 80 °C.
+The resulting yellow powder was finely ground and calcined in
+a tube furnace. The calcination temperature and duration time
+were varied: 600 °C and 48 h for “IrNiOx-crystalline”, 500 °C
+and 1 h for “IrNiOx-500”, 575 °C and 1 h for “IrNiOx-575”,
+600 °C and 1 h for “IrNiOx-600”, and 650 °C and 1 h for
+“IrNiOx-650”. The calcined sample was washed with copious
+amounts of deionized water and ethanol. “IrO2-Adams” was
+synthesized under the same conditions without Ni precursor
+and cysteamine. The dried samples were calcined at 550 °C for
+1.5 h.
+2.3. Characterization. Transmission electron microscopy
+(TEM) and energy-dispersive spectroscopy (EDS) mapping
+were performed at 200 kV using Thermo Fisher Talos F200X
+and Spectra Ultra. Scanning electron microscopy (SEM)
+images were obtained using a Hitachi SU5000 instrument. A
+focused ion beam (FIB) was used for MEA cross-sectional
+imaging using FEI Helios G4. The Brunauer−Emmett−Teller
+(BET) surface area was measured using Tristar II 3020
+Micrometrics. X-ray photoelectron spectroscopy (XPS) was
+conducted using a Thermo VG Scientific K-Alpha instrument
+with an Al Kα X-ray source (1486.7 eV). Inductively coupled
+plasma mass spectrometry (ICP-MS) was performed using
+iCAP RQ.
+Ex situ and in situ X-ray absorption spectroscopy (XAS) was
+performed using the Pohang light source (PLS) 8C nanoprobe
+XAFS beamline. For the in situ XAS measurements, a custom-
+made electrochemical flow cell was used. Briefly, 0.05 M
+H2SO4 electrolyte was flowed into the flow cell at 10 mL min−1
+using a diaphragm pump, with a Pt coil serving as the counter
+electrode, and an Ag/AgCl electrode (BASi) as the reference
+electrode. The working electrode was prepared by depositing
+catalyst ink from half-cell measurements onto a strip of
+graphene sheets. The active area was 0.1964 cm2, and the
+catalyst loading was 0.25 mgcat cm−2. Both ex situ and in situ X-
+ray absorption spectroscopy (XAS) measurements were carried
+out in transmission mode to avoid self-absorption distortion
+from the fluorescence mode. In situ XAS measurements were
+first carried out under an open-circuit potential (OCP) with
+electrolyte flow. The second measurement was performed
+under an OCP after activation. The catalysts were activated
+using the same protocol as the half-cell test by repeating cyclic
+voltammetry (CV) from 0.05 to 1.55 VRHE at a scan rate of 200
+mV s−1 for 50 cycles. Subsequent measurements were taken at
+potentials of 1.30, 1.40, 1.45, and 1.50 VRHE in the indicated
+order. Each measurement was carried out for ∼20 min.
+2.4. Rietveld Refinement Analysis of the IrNiOx-
+Crystalline Structure. Structural analysis of IrNiOx crystal-
+line was conducted by collecting X-ray diffraction (XRD) data
+by using a Smartlab (Rigaku, Japan) system. The collected
+diffraction patterns were indexed using the DICVOL06
+algorithm within the FullProf suite.23,24 Initial structure
+modeling employed the charge flipping method from the
+JANA2006 package, following Le Bail refinement. 25,26
+Subsequent Rietveld refinements in JANA2006 refined the
+structure, including both the layer and guest species (Na),
+using a pseudo-Voigt function for peak shapes, microscopic
+broadening, and a manually interpolated background. The
+March-Dollase approach optimized the layer structure’s
+preferred orientation, and isotropic displacement parameters
+accounted for thermal motion in both the layer and guest
+species.27
+2.5. Analysis of XAFS Data for the IrNiOx-Crystalline
+Structure. The structural elucidation of IrNiOx utilized the
+Athena and Artemis software packages for XAFS spectrum
+analysis.28,29 Following IFEFFIT’s standard protocol, the
+procedures included calibration, averaging, pre-edge subtrac-
+tion, and postedge normalization, executed via the Athena
+module. Transformation of k3-weighted extended XAFS
+(EXAFS) oscillations to a radial distribution function occurred
+over a 3.0−14.0 Å−1 range through Fourier analysis. Fitting
+these data in the Artemis module employed the Feff8
+algorithm for concurrent X-ray absorption and electronic
+structure calculations via an ab initio self-consistent real-space
+multiple-scattering approach.30 The number of independent
+points of the data for curve fitting (Nidp) was determined to be
+larger than the number of variables (Nvar.) using Nyquist’s
+theorem to provide sufficient degrees of freedom. The
+scattering path in the model structure was obtained using
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4964
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 3 ---
+Feff. The many-body reduction factors for Ir and Ni were
+determined to be 0.90 based on the fitted XAFS spectrum of
+the standard foil. The statistical quality of the curve fit for the
+proposed models was determined using the R-factor and χ2
+functions available for refinement. Importantly, this study
+incorporated wavelet transforms (WT) alongside Fourier
+techniques to segregate waveform contributions across both
+k and R domains, enhancing the precision of structural
+parameter extraction from XAFS data by overcoming
+limitations associated with analyses confined to either R-
+space or k-space.31,32
+2.6. Electrochemical Measurements. Half-cell tests were
+performed in a conventional three-electrode setup with a Pt
+coil as the counter electrode, an Ag/AgCl electrode (BASi) as
+the reference electrode, and a glass carbon rotating disk
+electrode (PINE) as the working electrode. All electrochemical
+tests were conducted in 40 mL of N2-purged 0.05 M H2SO4
+solution at 1600 rpm, unless otherwise stated. The reference
+electrode was calibrated by using a reversible hydrogen
+electrode (Hydroflex, Gaskatel) prior to electrochemical
+measurements. A catalyst ink was prepared by dispersing 5.0
+mg of the catalyst in a solution comprising 1.25 mL of
+deionized water, 3.74 mL of isopropyl alcohol, and 10 μL of 5
+wt % Nafion resin solution. The resulting catalyst ink was
+ultrasonicated for 30 min and then drop-cast onto the working
+electrode. The catalyst loading was 0.05 mgcat cm−2. The
+catalysts were activated by repeating CV from 0.05 to 1.55
+VRHE at a scan rate of 200 mV s−1. The saturated CV was
+obtained at a scan rate of 50 mV s−1. Linear sweep
+voltammetry (LSV) data were obtained from 1.2 to 1.75
+VRHE at a scan rate of 1 mV s−1. The activity was reported by
+manual iR-correction using the Ohmic resistance obtained
+from electrochemical impedance spectroscopy (EIS) at 1.55
+VRHE. The dissolution rates of Ir and Ni during the OER were
+estimated by ICP-MS measurements of the electrolytes. To
+ensure sufficient ICP-MS signal, catalyst loading was increased
+to 0.2 mgcat cm−2.When the mass activity was estimated, Ir
+content was taken as 84.5% in Premion, 85.7 wt % in IrO2-
+Adams, and 73.5 wt % in IrNiOx catalysts.
+2.7. MEA Fabrication and PEMWE Operation. The
+MEAs were prepared by the catalyst-coated membrane (CCM)
+method, in which the cathode and anode catalysts were spray-
+coated directly onto each side of a Nafion 212 membrane.
+Uncoated and Pt-coated Ti felts, and carbon paper were used
+as the PTL for the anode and cathode, respectively. The
+catalyst loading was controlled at 0.2−0.8 mgIr cm−2 for the
+anode, and 40 wt % Pt/C catalyst was used with 0.1 mgPt cm−2
+for the cathode. The catalyst ink was prepared by dispersing
+40.0 mg of the catalyst in a solution comprising 1.25 mL of
+deionized water, 3.75 mL of isopropyl alcohol, and an
+appropriate amount of 5 wt % Nafion resin solution to achieve
+an ionomer content of 10 wt % for the anode and 30 wt % for
+the cathode. The MEA was fabricated without hot pressing. All
+PEMWE measurements were conducted at 80 °C. Deionized
+Figure 1. Structural characterization of IrNiOx-crystalline calcined at 600 °C for 48 h. (a) SEM, (b) TEM, and (c) STEM-EDS mapping images.
+(d) Rietveld refinement of the XRD pattern. The inset figure represents the structural model. Yellow/gray balls represent Ir/Ni atoms and red balls
+represent O atoms. Intercalated Na atoms are not shown. Fourier-transformed extended XAFS (FT-EXAFS) and fitting results for (e) Ir L3-edge
+and (f) Ni K edge. The phase shifts in the radial distribution functions of (e) and (f) were uncorrected.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4965
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 4 ---
+water preheated to 80 °C flowed into the anode chamber,
+while the cathode was operated under dry conditions. The
+MEA was activated using chronopotentiometry at 1 A cm−2
+until the performance was saturated. The I−V curves were
+obtained by holding at each current density for 10 s from 100
+mA cm−2 to 2 A cm−2 at 100 mA cm−2 intervals. EIS was
+carried out at 1.70 V by scanning from 100 kHz to 1 Hz, with a
+sinus amplitude of 25 mV. PEMWE durability was evaluated
+using chronopotentiometry at 1 A cm−2 for 150 h for Ti PTL
+and 500 h for Pt-coated Ti PTL, or until it reached a cutoff
+voltage of 2.0 V.
+3. RESULTS AND DISCUSSION
+3.1. Layered IrNiOx Platelets. IrNiOx was synthesized
+using a molten salt method modified from our previous work,
+in which IrO2 nanoneedles were synthesized in the absence of
+the Ni precursor.33 Briefly, IrCl3·xH2O and NiCl2·6H2O were
+dissolved in deionized water, together with cysteamine and
+excess NaNO3. The resulting solution was stirred, dried, and
+calcined at 600 °C in air. The duration of calcination was
+intentionally increased to 48 h to obtain IrNiOx with high
+crystallinity, which was denoted as IrNiOx-crystalline. Thick
+hexagonal platelets were synthesized as shown in the scanning
+electron microscopy (SEM) and transmission electron
+microscopy (TEM) images (Figure 1a,b). The particle size
+ranged from a few hundred nanometers up to a few
+micrometers, with a low Brunauer−Emmett−Teller (BET)
+surface area of 2.5 m2 g−1. Energy-dispersive spectroscopy
+(EDS) mapping revealed that Ir and Ni were finely distributed
+within the hexagonal platelets. The Ir to Ni atomic ratio
+measured from EDS mapping was 2:0.94, which is close to the
+precursor ratio of 2:1 (Figure 1c). Rietveld refinement of the
+X-ray diffraction (XRD) patterns of the IrNiOx-crystalline
+revealed that the newly formed structure had monoclinic
+symmetry with lattice parameters of a = 4.901 Å, b = 3.103 Å,
+and c = 5.374 Å, and a space group of P2/c (Figure 1d, Tables
+S1 and S2). The structural model calculated from Rietveld
+refinement is also illustrated, which shows closely packed edge-
+sharing [MO6] (M = Ir, Ni) octahedra in each metal oxide
+layer. A sharp peak located at 2θ = 19.37° indicates highly
+ordered stacking of the metal oxide sheets along the a-axis,
+demonstrating the characteristics of the layered material. When
+the synthesis was carried out under the same conditions
+without the Ni precursor, a larger particle without a hexagonal
+platelet shape was obtained (Figure S1b). The XRD pattern
+showed poor crystallinity with multiple phase impurities,
+indicating that Ni played a key role in directing the formation
+of the shaped monoclinic structure (Figure S1c).
+In order to gain more insight into the local coordination of
+Ir and Ni in the IrNiOx-crystalline, Fourier-transformed
+extended X-ray absorption fine structure (FT-EXAFS) spectra
+obtained from synchrotron X-ray absorption spectroscopy
+(XAS) measurements were fitted with the model crystal
+structure obtained from Rietveld refinement (Figure 1e,1f).
+The R-factors of fitting, which represent the relative error of
+the fit and data, were both below 0.05 for the Ir L3-edge and Ni
+K-edge EXAFS, indicating that the model is a good
+representation of the experimental data (Table S3). The first
+shell of the Ir L3-edge FT-EXAFS spectra indicates Ir−O single
+scattering, revealing the interatomic distance of Ir−O to be
+2.01 Å. The second shell is a combination of partially
+overlapping shells of Ir−Ir and Ir−Ni single scattering with
+interatomic distances of 3.09 and 3.14 Å, respectively (Figure
+1e). In the case of the Ni K-edge FT-EXAFS spectra, the first
+shell indicates Ni−O single scattering with an interatomic
+distance of 2.05 Å, and the second shell is a combination of
+shells of Ni−Ni and Ni−Ir single scatterings with interatomic
+distances of 3.09 and 3.11 Å, respectively (Figure 1f). It is
+important to note that the k3-weighted FT-EXAFS spectra of
+the Ir L3-edge and Ni−K-edge are plotted without phase
+Figure 2. Characterization of IrNiOx catalysts synthesized at various calcination temperatures, which are numbers (°C) of the sample names. The
+catalysts were calcined for 1 h at each temperature: (a) XRD and (b) Ir L3-edge FT-EXAFS. The intensity of the Ir foil reference in FT-EXAFS was
+reduced by 3 times. (c) BET surface areas and (d) Ir 4f/Ni 3p XPS data.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4966
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 5 ---
+correction, resulting in the distances from the plot appearing
+shorter than the presented interatomic values.34 Additional
+structural analysis using the k3-weighted wavelet transformed
+extended X-ray absorption fine structure (WT-EXAFS)
+showed that the local maxima from the contribution from
+Ir−Ir and Ir−Ni of the Ir L3-edge, represented as Ir−Ir(Ni),
+and the local maxima from the contribution from Ni−Ni and
+Ni−Ir of the Ni K-edge, represented as Ni−Ni(Ir), have an
+overlapping value in k-space (Figure S2a,b). This implies that
+the second shell of the EXAFS spectra of the Ir L3-edge and
+Ni−K-edge originated from the same single scattering. Also,
+the WT-EXAFS reconstructed and projected to k-space overlap
+well with the experimental EXAFS spectra, indicating that the
+WT-EXAFS data are a good structural representation of
+IrNiOx-crystalline (Figure S2c,d).
+3.2. IrNiOx Catalysts with Various Extents of Phase
+Transition. The formation of layered IrNiOx platelets was
+investigated by controlling the calcination temperature at a
+calcination duration of 1 h. The temperature is indicated by
+the name of the catalyst, denoted as “IrNiOx-(calcination
+temperature in °C)”. A typical rutile-phase IrO2 catalyst was
+synthesized using the Adams fusion method, which is denoted
+as IrO2-Adams, and compared with the IrNiOx catalysts. As the
+temperature increased from 500 to 650 °C, the phase of Ir
+oxide changed from the conventional rutile IrO2 phase to the
+layered monoclinic structure observed in the previous section
+(Figure 2a). The TEM images show that the particle shape also
+changed from nanoneedles to hexagonal platelets (Figure S3).
+At a calcination temperature of 500 °C, the XRD pattern of
+IrNiOx-500 matches with peak positions of rutile IrO2 and
+NiO, indicating that the sample is a physical mixture of the
+two. TEM-EDS mapping also shows that the nanoneedle is
+composed mostly of Ir, while the aggregated nanoparticles are
+composed of Ni (Figure S4a−c). At 575 °C, the monoclinic
+IrNiOx phase begins to evolve, as indicated by the appearance
+of a new peak at 2θ = 47.7° in the XRD patterns of IrNiOx-575
+and a thin sheet in the TEM image (Figure S3b). The absence
+of a peak at 2θ = 19.2° indicates the absence of ordered
+layering of the sheets along the a-axis. Additionally, the
+magnified view of the XRD patterns showed a distinct shift to
+higher 2θ values in the XRD pattern with increasing calcination
+temperature, particularly for the (101) peak of rutile-phase
+IrO2 (Figure S5). This shift indicates an increase in the extent
+of incorporation of Ni into the rutile lattice, leading to lattice
+contraction with the substitution of smaller Ni atoms for Ir
+atoms within the crystal lattice during calcination. At 600 °C,
+the intensities of the XRD peaks of the monoclinic IrNiOx
+phase increased, while those of rutile IrO2 and NiO peaks
+decreased significantly. Broad peaks appeared around 2θ =
+19.2°, indicating the initiation of ordered layering of the metal
+oxide platelets (Figure S3c). The EDS mapping images
+confirm that Ir and Ni are distributed evenly on the platelets
+Figure 3. Electrochemical analysis of IrNiOx catalysts in a half-cell. (a) Cyclic voltammogram of catalysts obtained after activation at a scan rate of
+50 mV s−1. Inset scale is 0.5 mA cm−2. (b) Geometric current density obtained by linear sweep voltammetry at a scan rate of 1 mV s−1. (c)
+Overpotentials obtained by the normalization of the OER current densities by the geometrical area of the working electrode, BET surface area, and
+Ir mass. Measurements were repeated three times, and the average value was reported with error bars indicating the minimum and maximum
+values. (d) Current density and amounts of Ir and Ni dissolved from the IrNiOx-600 catalyst during chronoamperometry at 1.6 VRHE.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4967
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 6 ---
+(Figure S4d−f). At 650 °C, the phase transition was complete
+with a monoclinic IrNiOx structure. The sharp peak at 2θ =
+19.2° indicates highly ordered stacking, which is also apparent
+in the TEM image (Figure S3d). Also, the SEM images clearly
+show the evolution and growth of the IrNiOx platelets, as the
+calcination temperature increased (Figure S6). The thickness
+of the IrNiOx platelets increased with the calcination
+temperature, with an average thickness of 9.76 nm for
+IrNiOx-575, increasing to 29.4 nm for IrNiOx-600 and 69.3
+nm for IrNiOx-650 (Figure S7). In the absence of cysteamine,
+a monoclinic structure was still observed with small NiO
+impurities but a hexagonal platelet shape was not obtained
+(Figure S8).
+k3-Weighted FT-EXAFS analysis was performed (Figure 2b).
+IrNiOx-500 and IrNiOx-575 resemble IrO2-Adams, while
+IrNiOx-600 and IrNiOx-650 show different spectra. The Ir−
+O interatomic distance increased, whereas the Ir−Ir(Ni)
+interatomic distance decreased, indicating a phase transition
+to layered monoclinic IrNiOx. BET surface areas were
+measured (Figure 2c). While IrO2-rutile has a surface area of
+59.9 m2 g−1, the surface areas of IrNiOx were 70.1, 44.7, 18.3,
+and 3.8 m2 g−1 for IrNiOx-500, IrNiOx-575, IrNiOx-600, and
+IrNiOx-650, respectively. When the calcination temperature
+was increased to 650 °C, the surface area decreased to a very
+small value due to layer stacking.
+The electronic states of the Ir surface atoms on the IrNiOx
+catalysts were analyzed by X-ray photoelectron spectroscopy
+(XPS). It should be noted that the analysis of the Ir 4f level in
+Ir-based metal oxides is controversial, with conflicting
+interpretations found in the literature.35−39 The binding
+energies reported for metallic Ir, Ir3+, Ir4+, and Ir in even
+higher oxidation states vary depending on the composition and
+crystallinity of the metal oxide, making the assignment of the
+peak positions to specific Ir species difficult.36,37 For this
+reason, deconvolution of the XPS spectra was not attempted in
+this work. The Ir 4f7/2 peak shifted from 61.9 eV in IrO2-
+Adams to 62.5 eV in IrNiOx-650 (Figure 2d). The white line
+intensity of the Ir L3-edge X-ray absorption near-edge structure
+(XANES) spectra increased significantly for IrNiOx-600 and
+IrNiOx-650, implying that the Ir species became more oxidic
+(Figure S9a). The changes in the Ni 2p XPS and O 1s XPS
+spectra are also evident with increasing calcination temper-
+ature. The ratio between peak 1 at 854 eV to peak 2 at 856 eV
+in Ni 2p XPS decreased as the calcination temperature
+increased, and the peak binding energy location of the O 1s
+XPS shifted from 529.8 to 530.6 eV (Figure S10). These
+concurrent changes are likely attributed to the more oxidized
+environment of the metal centers, induced by changes in the
+metal−oxygen coordination with the transition in the crystal
+structure (rutile to monoclinic) with an increase in the
+calcination temperature.
+3.3. Electrochemical Analysis of IrNiOx Catalysts in a
+Half-Cell. Electrochemical analysis of the IrNiOx catalysts was
+carried out in an N2-purged 0.05 M H2SO4 electrolyte in a
+three-electrode half-cell setup. For comparison, commercial Ir
+oxide (Premion), which is denoted as “Premion” below, and
+IrO2-Adams were also tested. The Premion is mostly
+amorphous, with a bulk Ir metal phase, while IrO2-Adams
+contains only the rutile IrO2 phase (Figure S11). The catalysts
+were first activated by cyclic voltammetry to remove unstable
+surface Ni atoms and NiO species. In the case of IrO2-Adams
+and IrNiOx-500, the cyclic voltammogram remained mostly
+unchanged with features of the crystalline rutile IrO2 phase.
+The Premion exhibited an unchanging large pseudocapacitance
+due to its amorphous nature. The other IrNiOx catalysts
+containing a layered monoclinic IrNiOx phase showed
+electrochemical signals related to Ni leaching from the lattice
+(Figure S12). The saturated cyclic voltammograms (CVs) of
+the IrNiOx catalysts differed with respect to the degree of
+phase transition (Figure 3a). While IrO2-Adams and IrNiOx-
+500 showed small peaks corresponding to Ir3+/Ir4+ transition,
+IrNiOx-575 presented much larger peaks for Ir3+ /Ir 4+
+transition, with an appearance of an additional peak at a
+higher potential of ∼1.25 VRHE.40−42 This additional peak was
+more prominent in IrNiOx-600 and IrNiOx-650. The origin of
+this peak is controversial and classically debated to the
+formation of high-valent Ir species (Ir4+/Ir5+ transition).43
+Recent spectroscopy evidence indicates that this peak results
+from the oxidation of adsorbed OH species to electrophilic O−
+that catalyzes the OER through O−O bond formation.44 These
+features are often ascribed to the enhanced activity of
+amorphous Ir oxides relative to their crystalline counterparts.37
+This redox transition is indicative of possible OER enhance-
+ment on the IrNiOx platelet induced by Ni leaching.
+The OER activity of the IrNiOx catalysts was measured by
+linear sweep voltammetry (LSV) at a low scan rate of 1 mV s−1
+to minimize the capacitive current arising from the redox
+features and the electrochemical double layer (Figure 3b). The
+LSVs of IrNiOx-575 and IrNiOx-600 nearly overlap with the
+highest activity. The OER onset potentials measured at 1 mA
+cm−2 were 1.52, 1.55, 1.53, 1.51, 1.51, and 1.53 VRHE for
+Premion, IrO2-Adams, IrNiOx-500, 575, 600, and 650,
+respectively. The electrochemically active surface areas
+(ECSA) of the IrNiOx catalysts are difficult to estimate due
+to the absence of a nonfaradaic potential region, which
+prevents the double-layer capacitance measurement and the
+existence of multiple metal sites. Thus, the specific current
+density was obtained by normalizing the BET surface area
+instead (Figure S13). From the comparison of the over-
+potentials at the same geometric, specific, and mass current
+densities, IrNiOx-600 catalysts with thin monoclinic platelets
+exhibited the highest activity (Figure 3c).
+The dissolution behavior of Ir and Ni for IrNiOx-600 was
+evaluated for 24 h during chronoamperometry at 1.6 VRHE
+(Figure 3d). Ni was mainly dissolved during activation and the
+initial 2 h of the OER, while Ir dissolved slowly in a linear
+relation with respect to the duration of the OER. Based on the
+quantification of the dissolved Ir and Ni amounts using ICP-
+MS, the initial Ir-to-Ni ratio of 2:1 changed to 2:0.81 after
+activation, which further changed to a final Ir-to-Ni ratio of
+2:0.72 after 24 h at 1.6 VRHE. Chronopotentiometry at 10 mA
+cm−2 was also conducted for Premion, IrNiOx-575, and
+IrNiOx-600 (Figure S14). IrNiOx-600 showed a similar level of
+Ir dissolution as Premion but exhibited much lower Ir and Ni
+dissolution than IrNiOx-575, which indicates improved
+stability due to its optimal thickness and well-defined
+crystalline structure. From this observation, it is expected
+that a Ni-depleted IrOx layer is formed on the surface of the
+IrNiOx-600 catalyst. Once unstable Ni is rapidly dissolved, the
+stable Ir-rich surface would act as an active site for the OER,
+while bulk IrNiOx remains underneath the platelet surface. To
+confirm this hypothesis, high-angle annular dark field-scanning
+transmission electron microscopy (HAADF-STEM) images
+were obtained for IrNiOx-crystalline before and after the OER
+at 1.6 VRHE for 6 h. IrNiOx-crystalline was chosen instead of
+IrNiOx-600 due to its phase purity and higher crystallinity,
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4968
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 7 ---
+which would allow for a clearer interpretation of changes in the
+images. Before the OER, the IrNiOx-crystalline material
+showed high crystallinity even at the outermost surface of
+the particle, as evidenced by the fast Fourier transform (FFT)
+patterns (Figure 4a). However, IrNiOx-crystalline formed a
+disordered layer with a thickness of around 3 nm after the
+OER (Figure 4b). The poor symmetry in the FFT pattern
+indicates surface reconstruction from a long-range ordered
+oxide layer to a disordered Ir-rich oxide layer. HAADF-STEM
+energy-dispersive spectroscopy (EDS) mapping images show
+that Ni is well retained within the crystalline bulk of the
+particles, with partial depletion of Ni at the surface (Figure
+S15).
+The ability of IrNiOx to suppress Ni leaching from the bulk
+oxide lattice can be explained by the type of connectivity of the
+[IrO6] framework. Chung et al. reported that the leaching of
+the secondary element is highly correlated with the type of
+connectivity of the [IrO6] framework.45 For example, BaIrO3
+with face-sharing [IrO6] and SrIr2O6 with edge-sharing [IrO6]
+showed much better retainment of OER activity, compared to
+Ba4Ir3O10 and Sr2IrO4 with weak corner-sharing [IrO6].45,46 Ir-
+based oxide with face- and edge-sharing [IrO6] formed a thin
+Ir-rich amorphous layer upon anodic cycling, while the
+secondary element was nearly completely dissolved from Ir-
+based oxide with corner-sharing [IrO6], subsequently inducing
+Ir dissolution. The monoclinic IrNiOx platelets are connected
+by edge-sharing [MO6] (M = Ir, Ni) octahedra, which explains
+the formation of an Ir-rich layer at the surface of the particles
+and the suppression of Ni leaching from the bulk lattice.
+The nature of the Ir sites formed by Ni leaching was
+investigated by in situ XAS measurements of IrNiOx-600 using
+a custom-made flow cell. To avoid possible self-absorption
+distortion from the fluorescence mode, measurements were
+carried out in the transmission mode. After the catalyst was
+activated, the Ir L3-edge XANES data obtained at the open-
+circuit potential (OCP) showed that the Ir oxidation state
+increased, as evidenced by the shift of the white line peak
+position to higher energy and an increase in the white line
+intensity (Figure 4c). The potential was then incremented
+from an OER-inactive region of 1.3 VRHE to an OER-active
+region of 1.5 VRHE. As the potential increased, the Ir oxidation
+state increased slightly. The measurement at higher potentials
+was hindered by the excessive evolution of oxygen bubbles. In
+FT-EXAFS spectra of the Ir L3-edge, the change in the
+interatomic distance of Ir−O was not apparent, but the peak
+intensities of the Ir−Ir and Ir−Ni shells were clearly decreased,
+indicating a decrease in crystallinity from Ni leaching (Figure
+4d).
+The enhancement of the OER activity of surface Ni-leached
+Ir(Ni) oxide catalysts has been reported previously.47,48
+Strasser et al. reported that upon electrochemical Ni leaching,
+the vacancy sites are filled by OH, which deprotonates at a
+higher potential to form electrophilic O− sites, that catalyze the
+OER through O−O bond formation.44,48 Similarly, electro-
+philic O− sites have been reported for surface-leached
+Ca2−xIrO4 and Ca2Y0.2Ir0.8O4.49,50 In good agreement with
+these previous works, a more oxidic Ir-rich amorphous layer at
+the surface resulted in higher OER activity for IrNiOx platelets.
+Figure 4. Surface amorphization of IrNiOx surface. HAADF-STEM images and FFT patterns of the selected regions of IrNiOx-crystalline (a)
+before and (b) after the OER performed at 1.6 VRHE for 6 h. In situ Ir L3-edge (c) XANES and (d) EXAFS of IrNiOx-600 after various
+electrochemical treatments.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4969
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 8 ---
+3.4. IrNiOx Catalysts Applied for the PEMWE. Premion,
+IrO2-Adams, and IrNiOx catalysts were tested as anode
+catalysts in the PEMWE. MEAs were prepared using the
+catalyst-coated membrane (CCM) method. The Ir and 40 wt
+% Pt/C catalysts were spray-coated onto a Nafion 212
+membrane as an anode and a cathode catalyst, respectively.
+A Pt loading of 0.1 mgPt cm−2 was used as the cathode in all
+cases.
+The cell performances were compared for various catalyst
+loadings. Premion showed particular enhancement in cell
+performance with an increase in Ir loading, with the cell
+voltages at 1 A cm−2 as 2.45, 1.85, 1.74, and 1.73 V for loadings
+of 0.2, 0.4, 0.6, and 0.8 mgIr cm−2, indicating that the interfacial
+contact resistance becomes less dominant only at higher Ir
+loading (Figure 5a). In the case of IrO2-Adams, the cell
+voltages at 1 A cm−2 were 1.80, 1.72, 1.70, and 1.70 V for
+loadings of 0.2, 0.4, 0.6, and 0.8 mgIr cm−2, respectively (Figure
+5b). The cell voltage increased significantly as Ir loading
+decreased. In IrNiOx-600, however, the cell voltages at 1 A
+cm−2 were 1.70, 1.69, 1.68, and 1.67 V for loadings of 0.2, 0.4,
+0.6, and 0.8 mgIr cm−2, respectively, with much smaller voltage
+changes (Figure 5c).
+Electrochemical impedance spectroscopy (EIS) performed
+at 1.7 V for MEAs with Premion in contact with Ti PTL
+showed larger high frequency resistance (HFR) (∼0.180 Ω
+cm2) as compared to MEA with IrO2-Adams or IrNiOx-600 in
+contact with Ti PTL (∼0.095 Ω cm2) despite sufficiently high
+loading of 0.8 mgIr cm−2 (Figure S16). The high HFR values of
+Premion are attributed to the interfacial contact resistance
+between the Premion layer and the passivating TiOx layer
+formed on the Ti PTL. Bulk Ir metal with amorphous IrOx in
+contact with the native TiOx layer would result in a metal−
+semiconductor junction, inducing a Schottky barrier for
+electron transfer.51 This phenomenon is especially prominent
+at low loading (0.2 mgIr cm−2), with the cell voltage at 1 A
+cm−2 being 1.70 V for IrNiOx-600 and 1.80 V for IrO2-Adams,
+with abnormally poor performance for Premion of >2.2 V
+(Figure S17). The appearance of an additional semicircle in the
+EIS signal for Premion at low loading also indicated a buildup
+of charge (capacitance) at the interface, indicating a barrier for
+electron transfer (Figure S18). An identical problem was
+reported by Bender et al., even at a higher Ir loading of 0.37
+mgIr cm−2, which was mitigated through Pt coating on the Ti
+PTL.52 When Pt-coated PTL was used, the PEMWE
+performance was enhanced in all the catalysts with a
+particularly large enhancement in Premion (Figures S19 and
+S20). However, Pt is also a precious metal with high cost;
+therefore, its use should be avoided considering commercial-
+ization on a large scale.
+The differences in cell performance at low Ir loadings can
+also be explained by the interconnectivity between the particles
+in the catalyst layer of the MEA. It has been reported that
+Figure 5. PEMWE performance with Premion, IrO2-Adams, and IrNiOx-600 as anode catalysts using a Ti PTL. I−V curves of (a) Premion, (b)
+IrO2-Adams, and (c) IrNiOx-600 at various Ir loadings. Top-view SEM images of (d) Premion, (e) IrO2-Adams, and (f) IrNiOx-600 catalyst layer
+spray-coated onto the Nafion 212 membrane at 0.2 mgIr cm−2. (g) Schematic illustrating catalyst layer homogeneity and differences in electron
+transport at the interface between the catalyst and Ti PTL at low Ir loading. The yellow arrow indicates the electron transfer path, the blue arrow
+indicates the proton transport pathway, and the red arrow indicates the evolved oxygen gas molecule pathway. The dark region on the Ti PTL
+represents native TiOx formed at the surface. The yellow arrow indicates sluggish electron transfer at the interface between amorphous Premion
+and native TiOx on the Ti PTL. The white region of IrO2-Adams indicates electrically isolated inactive domains.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4970
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 9 ---
+PEMWE performance degrades rapidly as the Ir loading
+decreases. Millet et al. showed that the cell voltage at 1 A cm−2
+increased from 1.71 V at 0.61 mgIr cm−2 to 1.82 V for 0.20 mgIr
+cm−2.53 Gasteiger et al. explained that for very thin anode
+electrodes with a thickness <2 μm with Ir loading <0.5 mgIr
+cm−2, the cell performance decreases drastically due to the
+inhomogeneous character of thin catalyst layers, resulting in
+poor anode catalyst utilization.54 In the MEA composed of
+IrO2-Adams, the particle agglomerates were unable to cover
+the membrane completely, losing in-plane contacts between
+the particles at 0.2 mgIr cm−2 (Figure 5e). The regions of
+electrically isolated “dead” particles became electrochemically
+inactive, lowering Ir utilization.55 On the other hand, IrNiOx-
+600 with platelet morphology allowed effective coverage of the
+membrane with good interconnectivity between the platelets
+(Figures 5f and S21). The platelet morphology contributed to
+enhancing Ir utilization by facilitating electron transport to the
+Ti PTL without having to rely on a Pt coating. The schemes in
+Figure 5g clarify the differences between Premion, IrO2-
+Adams, and IrNiOx-600 at low Ir loadings with a Ti PTL. The
+cell performance achieved using IrNiOx-600 with low Ir use is
+comparable to the state-of-the-art results, as summarized in the
+Supporting Information (Table S4).
+Other IrNiOx catalysts were also tested in a PEMWE
+instrument with an Ir loading of 0.2 mgIr cm−2 (Figure 6a).
+The SEM images of the catalyst layers are shown in Figure S22.
+IrNiOx-575 demonstrated a slightly better performance of 1.79
+V at 1 A cm−2 than IrO2-Adams at 1.80 V. Poor cell
+performance was obtained for IrNiOx-500 and IrNiOx-650 due
+to the large amount of NiO impurities and the low surface area,
+respectively.
+The durability of the MEAs fabricated with IrNiOx-575,
+IrNiOx-600, and IrO2-Adams using a Ti PTL was evaluated at
+an Ir loading of 0.2 mgIr cm−2 by performing chronopotenti-
+ometry at 1 A cm−2 for 150 h (Figure 6b). Despite the Ni use
+in the catalyst, the PEMWE fabricated with IrNiOx-600
+operated with good durability for 150 h with a marginal
+increase in potential. The MEA cell fabricated with IrNiOx-575
+deteriorated rapidly, reaching a cutoff voltage of 2 V in 24 h.
+When the catalyst layer was observed using SEM-EDS after 24
+h, the Ni composition decreased significantly from Ir2Ni1.09 to
+Ir2Ni0.33, implying that severe Ni leaching from under-
+developed platelets would cause poor durability (Figure 6c).
+On the other hand, when IrNiOx-600 was observed after 150 h
+of the durability test, the Ni composition decreased only
+slightly from Ir2Ni1.05 to Ir2Ni0.85 (Figure 6d). The platelet
+shape was mostly maintained. The TEM-EDS mapping images
+also showed that the platelet shape was preserved, and Ni was
+finely distributed in the platelets after the durability test
+(Figure S23). XPS data obtained after the durability test
+showed that the Ir oxidation state was barely changed (Figure
+S24). The XRD pattern could not be obtained for the catalyst
+on the MEA. In order to check the changes in the crystalline
+structure, IrNiOx-600 was deposited on carbon paper with an
+Figure 6. PEMWE performance using IrNiOx catalysts at a low Ir loading of 0.2 mgIr cm−2. (a) I−V curve of IrNiOx catalysts. (b) Durability tests
+of IrO2-Adams, IrNiOx-575, and IrNiOx-600 performed at 1 A cm−2 using a Ti PTL as the anode. Top-view SEM images of (c) IrNiOx-575 and (d)
+IrNiOx-600 before and after the durability test. The atomic ratios of Ir and Ni obtained from SEM-EDS were also noted. (e) Durability test of
+Premion and IrNiOx-600 performed at 1 A cm−2 using Pt-coated Ti PTL as the anode.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4971
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 10 ---
+Ir loading of 0.2 mgIr cm−2. The OER proceeded at 1.7 V for
+40 h, and then the XRD patterns were compared before and
+after the OER (Figure S25). The patterns showed no
+difference, confirming that the IrNiOx crystalline structure
+was not deformed during the OER. IrO2-Adams exhibited
+poorer durability than IrNiOx-600, most probably due to poor
+contact between the catalyst particles. Whereas MEAs made of
+IrO2-Adams and IrNiOx-600 on the Ti PTL initially showed
+almost identical Ohmic resistance, and the Ohmic resistance
+increased significantly with IrO2-Adams after the durability test
+for 150 h (Figure S26).
+The durability of IrNiOx and Premion was further tested
+using a Pt-coated Ti PTL at 1 A cm−2 for 500 h (Figure 6e).
+Premion presented a better initial performance, but it rapidly
+degraded and reached 2 V in 104 h. IrNiOx could be operated
+stably on the Pt-coated Ti PTL for 500 h compared to 150 h
+on bare Ti PTL, benefitting from the mitigated passivation of
+PTL. TEM-EDS mapping images were obtained for a cross
+section of the MEA after the durability test (Figure S27). Ir
+and Ni were still evenly distributed at the anode, and no
+significant Ni signals were observed within the membrane. The
+use of Pt coating, however, significantly increased the capital
+cost of the PEMWE system.52 The catalyst should be
+developed to perform well with passivating PTL at low Ir
+loading, and IrNiOx-600 provides a good example for this
+purpose.
+4. CONCLUSIONS
+Iridium nickel oxide (IrNiOx) platelets were synthesized by
+using the molten salt method. The addition of Ni induced the
+formation of a unique shape and crystalline structure. As the
+calcination temperature increased, the mixture of the rutile
+IrO2 and NiO phases was converted to a layered monoclinic
+IrNiOx phase. The newly formed crystalline structure consisted
+of closely packed edge-sharing [MO6] (M = Ir or Ni)
+octahedra, in which Ni replaced the Ir site. The thickness of
+the platelets was further controlled by fine-tuning the
+calcination temperature. When the temperature was 600 °C
+(IrNiOx-600), the platelets had a well-defined shape with a
+moderate surface area. Higher temperatures led to low surface
+areas with thick platelets, while lower temperatures resulted in
+insufficient phase transitions. In acidic media, Ni leaching
+occurred only at the surface and not in the bulk lattice,
+inducing a thin disordered Ir-rich layer with high OER activity.
+IrNiOx-600 was successfully applied to PEMWE. Particularly,
+when Ir loading was reduced to 0.2 mgIr cm−2, IrNiOx-600
+exhibited cell performance superior to those of commercial Ir
+oxide (Premion) and IrO2-Adams, even with the use of
+passivating Ti PTL. The platelet shape enables the catalyst
+layer to have efficient contact between the particles, even at
+low Ir loading. When the durability was tested at 1 A cm−2 with
+a low Ir loading of 0.2 mgIr cm−2, IrNiOx-600 exhibited
+excellent durability for 150 h despite the use of passivating Ti
+PTL. This work provides valuable insights into the develop-
+ment of highly active and durable OER catalysts with minimal
+use of precious metals.
+■ASSOCIATED CONTENT
+*sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acscatal.5c00014.
+Refinement data; atomic coordinates and displacement
+parameters; molecular geometry; powder profile of
+IrNiOx-crystalline (CIF)
+Additional crystallographic data, characterization, and
+electrochemical data for the synthesized and commercial
+catalysts (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Sung June Cho − Department of Chemical Engineering,
+Chonnam National University, Gwangju 61186, South
+Korea;
+ orcid.org/0000-0002-0030-9409; Email: sjcho@
+chonnam.ac.kr
+Hyunjoo Lee − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea;
+ orcid.org/
+0000-0002-4538-9086; Email: azhyun@kaist.ac.kr
+Authors
+Sun Seo Jeon − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea;
+ orcid.org/
+0000-0002-1073-1371
+Hyeseong Jeon − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea
+Jaewon Lee − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea
+Robert Haaring − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea;
+ orcid.org/
+0009-0006-2186-255X
+Wonjae Lee − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea;
+ orcid.org/
+0009-0009-9279-551X
+Jeonghyun Nam − Department of Chemical and Biomolecular
+Engineering, Korea Advanced Institute of Science and
+Technology, Daejeon 34141, South Korea
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acscatal.5c00014
+Author Contributions
+§S.S.J. and H.J. equally contributed to this work. S.S.J., H.J.,
+and H.L. conceived the project and wrote the manuscript.
+S.S.J. and H.J. synthesized and characterized the catalysts. S.S.J.
+performed electrochemical measurements using an RDE half-
+cell and in situ XAS analysis. H.J. performed electrochemical
+measurements using an MEA single cell. S.J.C. performed the
+Rietveld refinement and XAS analyses. J.L., R.H., W.L., and
+J.N. helped in the characterization of the catalysts.
+Notes
+The authors declare the following competing financial
+interest(s): S. S. Jeon, H. Jeon, and H. Lee have submitted
+patent applications for the synthesis of iridium nickel oxide
+catalysts for PEMWE.
+■ACKNOWLEDGMENTS
+This work was financially supported by the National Research
+Foundation of Korea (NRF-2021R1A3B1076715 and RS-
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4972
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 11 ---
+2024-00466554) funded by the Ministry of Education, Science
+and Technology, Republic of Korea, and Hyundai Motors.
+■REFERENCES
+(1) Das, P.; Mathur, J.; Bhakar, R.; Kanudia, A. Implications of
+short-term renewable energy resource intermittency in long-term
+power system planning. Energy Strategy Rev. 2018, 22, 1−15.
+(2) Yekini Suberu, M.; Wazir Mustafa, M.; Bashir, N. Energy storage
+systems for renewable energy power sector integration and mitigation
+of intermittency. Renewable Sustainable Energy Rev. 2014, 35, 499−
+514.
+(3) Barton, J. P.; Infield, D. G. Energy storage and its use with
+intermittent renewable energy. IEEE Trans. Energy Convers. 2004, 19
+(2), 441−448.
+(4) Kojima, H.; Nagasawa, K.; Todoroki, N.; Ito, Y.; Matsui, T.;
+Nakajima, R. Influence of renewable energy power fluctuations on
+water electrolysis for green hydrogen production. Int. J. Hydrogen
+Energy 2023, 48 (12), 4572−4593.
+(5) Lagadec, M. F.; Grimaud, A. Water electrolysers with closed and
+open electrochemical systems. Nat. Mater. 2020, 19 (11), 1140−
+1150.
+(6) Clapp, M.; Zalitis, C. M.; Ryan, M. Perspectives on current and
+future iridium demand and iridium oxide catalysts for PEM water
+electrolysis. Catal. Today 2023, 420, No. 114140.
+(7) Lettenmeier, P.; Wang, R.; Abouatallah, R.; Helmly, S.;
+Morawietz, T.; Hiesgen, R.; Kolb, S.; Burggraf, F.; Kallo, J.; Gago,
+A. S.; Friedrich, K. A. Durable membrane electrode assemblies for
+proton exchange membrane electrolyzer systems operating at high
+current densities. Electrochim. Acta 2016, 210, 502−511.
+(8) Minke, C.; Suermann, M.; Bensmann, B.; Hanke-Rauschenbach,
+R. Is iridium demand a potential bottleneck in the realization of large-
+scale PEM water electrolysis? Int. J. Hydrogen Energy 2021, 46 (46),
+23581−23590.
+(9) Riedmayer, R.; Paren, B. A.; Schofield, L.; Shao-Horn, Y.;
+Mallapragada, D. Proton exchange membrane electrolysis perform-
+ance targets for achieving 2050 expansion goals constrained by
+iridium supply. Energy Fuels 2023, 37 (12), 8614−8623.
+(10) Ashton, S. J.; Arenz, M. A DEMS study on the electrochemical
+oxidation of a high surface area carbon black. Electrochem. Commun.
+2011, 13 (12), 1473−1475.
+(11) Han, B.; Risch, M.; Belden, S.; Lee, S.; Bayer, D.; Mutoro, E.;
+Shao-Horn, Y. Screening oxide support materials for OER catalysts in
+acid. J. Electrochem. Soc. 2018, 165 (10), F813.
+(12) Jo, S.; Kim, M.-C.; Lee, K. B.; Choi, H.; Zhang, L.; Sohn, J. I.
+Nonprecious high-entropy chalcogenide glasses-based electrocatalysts
+for efficient and stable acidic oxygen evolution reaction in proton
+exchange membrane water electrolysis. Adv. Energy Mater. 2023, 13
+(35), No. 2301420.
+(13) Chong, L.; Gao, G.; Wen, J.; Li, H.; Xu, H.; Green, Z.; Sugar, J.
+D.; Kropf, A. J.; Xu, W.; Lin, X.-M.; Xu, H.; Wang, L.-W.; Liu, D.-J.
+La- and Mn-doped cobalt spinel oxygen evolution catalyst for proton
+exchange membrane electrolysis. Science 2023, 380 (6645), 609−616.
+(14) Bernsmeier, D.; Bernicke, M.; Schmack, R.; Sachse, R.; Paul, B.;
+Bergmann, A.; Strasser, P.; Ortel, E.; Kraehnert, R. Oxygen evolution
+catalysts based on Ir−Ti mixed oxides with templated mesopore
+structure: impact of Ir on activity and conductivity. ChemSusChem
+2018, 11 (14), 2367−2374.
+(15) Mazúr, P.; Polonský, J.; Paidar, M.; Bouzek, K. Non-conductive
+TiO2 as the anode catalyst support for PEM water electrolysis. Int. J.
+Hydrogen Energy 2012, 37 (17), 12081−12088.
+(16) Puthiyapura, V. K.; Mamlouk, M.; Pasupathi, S.; Pollet, B. G.;
+Scott, K. Physical and electrochemical evaluation of ATO supported
+IrO2 catalyst for proton exchange membrane water electrolyser. J.
+Power Sources 2014, 269, 451−460.
+(17) Seitz, L. C.; Dickens, C. F.; Nishio, K.; Hikita, Y.; Montoya, J.;
+Doyle, A.; Kirk, C.; Vojvodic, A.; Hwang, H. Y.; Norskov, J. K.;
+Jaramillo, T. F. A highly active and stable IrOx/SrIrO3 catalyst for the
+oxygen evolution reaction. Science 2016, 353 (6303), 1011−1014.
+(18) Retuerto, M.; Pascual, L.; Torrero, J.; Salam, M. A.; Tolosana-
+Moranchel, Á.; Gianolio, D.; Ferrer, P.; Kayser, P.; Wilke, V.; Stiber,
+S.; Celorrio, V.; Mokthar, M.; Sanchez, D. G.; Gago, A. S.; Friedrich,
+K. A.; Peña, M. A.; Alonso, J. A.; Rojas, S. Highly active and stable
+OER electrocatalysts derived from Sr2MIrO6 for proton exchange
+membrane water electrolyzers. Nat. Commun.2022, 13 (1), No. 7935.
+(19) Lebedev, D.; Povia, M.; Waltar, K.; Abdala, P. M.; Castelli, I. E.;
+Fabbri, E.; Blanco, M. V.; Fedorov, A.; Copéret, C.; Marzari, N.;
+Schmidt, T. J. Highly active and stable iridium pyrochlores for oxygen
+evolution reaction. Chem. Mater. 2017, 29 (12), 5182−5191.
+(20) Grimaud, A.; Demortière, A.; Saubanère, M.; Dachraoui, W.;
+Duchamp, M.; Doublet, M.-L.; Tarascon, J.-M. Activation of surface
+oxygen sites on an iridium-based model catalyst for the oxygen
+evolution reaction. Nat. Energy 2017, 2 (1), No. 16189.
+(21) Yang, L.; Yu, G.; Ai, X.; Yan, W.; Duan, H.; Chen, W.; Li, X.;
+Wang, T.; Zhang, C.; Huang, X.; Chen, J.-S.; Zou, X. Efficient oxygen
+evolution electrocatalysis in acid by a perovskite with face-sharing
+IrO6 octahedral dimers. Nat. Commun. 2018, 9 (1), No. 5236.
+(22) Chen, Y.; Li, H.; Wang, J.; Du, Y.; Xi, S.; Sun, Y.; Sherburne,
+M.; Ager, J. W.; Fisher, A. C.; Xu, Z. J. Exceptionally active iridium
+evolved from a pseudo-cubic perovskite for oxygen evolution in acid.
+Nat. Commun. 2019, 10 (1), No. 572.
+(23) Boultif, A.; Louër, D. Powder pattern indexing with the
+dichotomy method. J. Appl. Crystallogr. 2004, 37 (5), 724−731.
+(24) Rodríguez-Carvajal, J. Recent advances in magnetic structure
+determination by neutron powder diffraction. Phys. B 1993, 192 (1),
+55−69.
+(25) Petr ̌íček, V.; Dušek, M.; Palatinus, L. Crystallographic
+computing system JANA2006: general features. Z. Kristallogr. -
+Cryst. Mater. 2014, 229 (5), 345−352.
+(26) Le Bail, A.; Duroy, H.; Fourquet, J. L. Ab-initio structure
+determination of LiSbWO6 by X-ray powder diffraction. Mater. Res.
+Bull. 1988, 23 (3), 447−452.
+(27) Dollase, W. A. Correction of intensities for preferred
+orientation in powder diffractometry: application of the March
+model. J. Appl. Crystallogr. 1986, 19 (4), 267−272.
+(28) Ravel, B.; Newville, M. ATHENA, ARTEMIS, HEPHAESTUS:
+data analysis for X-ray absorption spectroscopy using IFEFFIT. J.
+Synchrotron Radiat. 2005, 12, 537−541.
+(29) Newville, M. Larch: an analysis package for XAFS and related
+spectroscopies. J. Phys.: Conf. Ser. 2013, 430, No. 012007.
+(30) Lavrentyev, A. A.; Nikiforov, I. Y.; Dubeiko, V.; Gabrelian, B.;
+Rehr, J. The use of the FEFF8 code to calculate the XANES and
+electron density of states of some sulfides. J. Synchrotron Radiat. 2001,
+8 (2), 288−290.
+(31) Muñoz, M.; Argoul, P.; Farges, F. Continuous Cauchy wavelet
+transform analyses of EXAFS spectra: A qualitative approach. Am.
+Mineral. 2003, 88 (4), 694−700.
+(32) Fornasini, P.; Grisenti, R. On EXAFS Debye-Waller factor and
+recent advances. J. Synchrotron Radiat. 2015, 22 (5), 1242−1257.
+(33) Lim, J.; Park, D.; Jeon, S. S.; Roh, C.-W.; Choi, J.; Yoon, D.;
+Park, M.; Jung, H.; Lee, H. Ultrathin IrO2 nanoneedles for
+electrochemical water oxidation. Adv. Funct. Mater. 2018, 28 (4),
+No. 1704796.
+(34) Gao, J.; Xu, C.-Q.; Hung, S.-F.; Liu, W.; Cai, W.; Zeng, Z.; Jia,
+C.; Chen, H. M.; Xiao, H.; Li, J.; Huang, Y.; Liu, B. Breaking long-
+range order in iridium oxide by alkali ion for efficient water oxidation.
+J. Am. Chem. Soc. 2019, 141 (7), 3014−3023.
+(35) Kahk, J. M.; Poll, C. G.; Oropeza, F. E.; Ablett, J. M.; Céolin,
+D.; Rueff, J. P.; Agrestini, S.; Utsumi, Y.; Tsuei, K. D.; Liao, Y. F.;
+Borgatti, F.; Panaccione, G.; Regoutz, A.; Egdell, R. G.; Morgan, B. J.;
+Scanlon, D. O.; Payne, D. J. Understanding the electronic structure of
+IrO2 using hard-X-ray photoelectron spectroscopy and density-
+functional theory. Phys. Rev. Lett. 2014, 112 (11), No. 117601.
+(36) Pfeifer, V.; Jones, T. E.; Velasco Vélez, J. J.; Massué, C.; Arrigo,
+R.; Teschner, D.; Girgsdies, F.; Scherzer, M.; Greiner, M. T.; Allan, J.;
+Hashagen, M.; Weinberg, G.; Piccinin, S.; Hävecker, M.; Knop-
+Gericke, A.; Schlögl, R. The electronic structure of iridium and its
+oxides. Surf. Interface Anal. 2016, 48 (5), 261−273.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4973
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 12 ---
+(37) Pfeifer, V.; Jones, T. E.; Velasco Vélez, J. J.; Massué, C.;
+Greiner, M. T.; Arrigo, R.; Teschner, D.; Girgsdies, F.; Scherzer, M.;
+Allan, J.; Hashagen, M.; Weinberg, G.; Piccinin, S.; Hävecker, M.;
+Knop-Gericke, A.; Schlögl, R. The electronic structure of iridium
+oxide electrodes active in water splitting. Phys. Chem. Chem. Phys.
+2016, 18 (4), 2292−2296.
+(38) Freakley, S. J.; Ruiz-Esquius, J.; Morgan, D. J. The X-ray
+photoelectron spectra of Ir, IrO2 and IrCl3 revisited. Surf. Interface
+Anal. 2017, 49 (8), 794−799.
+(39) Weber, D.; Schoop, L. M.; Wurmbrand, D.; Nuss, J.; Seibel, E.
+M.; Tafti, F. F.; Ji, H.; Cava, R. J.; Dinnebier, R. E.; Lotsch, B. V.
+Trivalent iridium oxides: layered triangular lattice iridate
+K0.75Na0.25IrO2 and oxyhydroxide IrOOH. Chem. Mater. 2017, 29
+(19), 8338−8345.
+(40) Cherevko, S.; Geiger, S.; Kasian, O.; Mingers, A.; Mayrhofer, K.
+J. J. Oxygen evolution activity and stability of iridium in acidic media.
+Part 1. − Metallic iridium. J. Electroanal. Chem. 2016, 773, 69−78.
+(41) Cherevko, S.; Geiger, S.; Kasian, O.; Mingers, A.; Mayrhofer, K.
+J. J. Oxygen evolution activity and stability of iridium in acidic media.
+Part 2. − Electrochemically grown hydrous iridium oxide. J.
+Electroanal. Chem. 2016, 774, 102−110.
+(42) Steegstra, P.; Busch, M.; Panas, I.; Ahlberg, E. Revisiting the
+redox properties of hydrous iridium oxide films in the context of
+oxygen evolution. J. Phys. Chem. C 2013, 117 (40), 20975−20981.
+(43) Minguzzi, A.; Lugaresi, O.; Achilli, E.; Locatelli, C.; Vertova, A.;
+Ghigna, P.; Rondinini, S. Observing the oxidation state turnover in
+heterogeneous iridium-based water oxidation catalysts. Chem. Sci.
+2014, 5 (9), 3591−3597.
+(44) Pfeifer, V.; Jones, T. E.; Velasco Vélez, J. J.; Arrigo, R.; Piccinin,
+S.; Hävecker, M.; Knop-Gericke, A.; Schlögl, R. In situ observation of
+reactive oxygen species forming on oxygen-evolving iridium surfaces.
+Chem. Sci. 2017, 8 (3), 2143−2149.
+(45) Song, C. W.; Lim, J.; Bae, H. B.; Chung, S.-Y. Discovery of
+crystal structure−stability correlation in iridates for oxygen evolution
+electrocatalysis in acid. Energy Environ. Sci. 2020, 13 (11), 4178−
+4188.
+(46) Wang, L.; Shi, L.; Liu, Q.; Huang, Y.; Yan, W.; Liang, X.; Zhao,
+X.; Chen, H.; Zou, X. Structurally robust honeycomb layered
+strontium iridate as an oxygen evolution electrocatalyst in acid. ACS
+Catal. 2023, 13 (11), 7322−7330.
+(47) Alia, S. M.; Shulda, S.; Ngo, C.; Pylypenko, S.; Pivovar, B. S.
+Iridium-based nanowires as highly active, oxygen evolution reaction
+electrocatalysts. ACS Catal. 2018, 8 (3), 2111−2120.
+(48) Nong, H. N.; Reier, T.; Oh, H.-S.; Gliech, M.; Paciok, P.; Vu,
+T. H. T.; Teschner, D.; Heggen, M.; Petkov, V.; Schlögl, R.; Jones, T.;
+Strasser, P. A unique oxygen ligand environment facilitates water
+oxidation in hole-doped IrNiOx core−shell electrocatalysts. Nat.
+Catal. 2018, 1 (11), 841−851.
+(49) Liu, Y.; Cai, L.; Ji, Q.; Wang, C.; Liu, Z.; Lv, L.; Tang, B.; Duan,
+H.; Hu, F.; Wang, H.; Li, N.; Sun, Z.; Yan, W. Operando
+identification of dual active sites in Ca2IrO4 nanocrystals with yttrium
+substitutions boosting acidic oxygen evolution reaction. ACS Energy
+Lett. 2022, 7 (11), 3798−3806.
+(50) Li, N.; Cai, L.; Gao, G.; Lin, Y.; Wang, C.; Liu, H.; Liu, Y.;
+Duan, H.; Ji, Q.; Hu, W.; Tan, H.; Qi, Z.; Wang, L.-W.; Yan, W.
+Operando direct observation of stable water-oxidation intermediates
+on Ca2−xIrO4 nanocrystals for efficient acidic oxygen evolution. Nano
+Lett. 2022, 22 (17), 6988−6996.
+(51) Doo, G.; Park, J.; Park, J.; Heo, J.; Jung, J.; Lee, D. W.; Bae, H.;
+Hyun, J.; Oh, E.; Kwen, J.; Kim, K. M.; Kim, H.-T. Contact problems
+of IrOx anodes in polymer electrolyte membrane water electrolysis.
+ACS Energy Lett. 2023, 8 (5), 2214−2220.
+(52) Liu, C.; Wrubel, J. A.; Padgett, E.; Bender, G. Impacts of PTL
+coating gaps on cell performance for PEM water electrolyzer. Appl.
+Energy 2024, 356, No. 122274.
+(53) Rozain, C.; Mayousse, E.; Guillet, N.; Millet, P. Influence of
+iridium oxide loadings on the performance of PEM water electrolysis
+cells: Part II − Advanced oxygen electrodes. Appl. Catal., B2016, 182,
+123−131.
+(54) Bernt, M.; Siebel, A.; Gasteiger, H. A. Analysis of voltage losses
+in PEM water electrolyzers with low platinum group metal loadings. J.
+Electrochem. Soc. 2018, 165 (5), F305.
+(55) Chung, D. Y.; Park, S.; Lopes, P. P.; Stamenkovic, V. R.; Sung,
+Y.-E.; Markovic, N. M.; Strmcnik, D. Electrokinetic analysis of poorly
+conductive electrocatalytic materials. ACS Catal. 2020, 10 (9), 4990−
+4996.
+ACS Catalysis pubs.acs.org/acscatalysis ResearchArticle
+https://doi.org/10.1021/acscatal.5c00014
+ACS Catal.2025,15,4963−4974
+4974
+Downloaded from pubs.​acs.​org/​accacs/​article-pdf/​15/​6/​4963/​41222260/​cs5c00014.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026

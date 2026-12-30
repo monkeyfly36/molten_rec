@@ -1,0 +1,447 @@
+
+--- page 1 ---
+1 
+ 
+Supporting Information for 
+Hard Lewis acid induced chloride repulsion for durable neutral seawater electrolysis 
+Suyang Fenga#, Gai Lib#, Qingyi Weia#, Tianjiao Wanga, Yingjie Huab, Jing Lia*, Wenyu Wanga, Peng Linga, 
+Daoxiong Wua, Yuliang Yuana, Xinlong Tiana*, and Zhenye Kanga* 
+aSchool of Marine Science and Engineering, State Key Laboratory of Marine Resource Utilization in South 
+China Sea, Hainan University, Haikou 570228, China 
+bKey Laboratory of Electrochemical Energy Storage and Energy Conversion of Hainan Province, School of 
+Chemistry and Chemical Engineering, Hainan Normal University, Haikou 571158, Hainan, China 
+*Corresponding authors : daoxiong@hainanu.edu.cn (D. Wu) ; tianxl@hainanu.edu.cn (X. Tian) ; 
+zkang@hainanu.edu.cn (Z. Kang)  
+#S. Feng, G. Li and Q. Wei contributed equally to this work. 
+ 
+
+--- page 2 ---
+2 
+ 
+1. Experimental 
+1.1 Materials 
+All chemicals were analytical grade, including , RuCl3·3H2O (AR, 99%), C6H12O6 (AR, 99%), and 
+C4H4NNbO9·nH2O (AR, 98%) which were used as purchased without any treatments in the experiments. The 
+seawater was collected from the local coast in Haikou City, pH ≈ 7.8. Nafion solution (5 wt.%) was purchased 
+from Sinopharm Chemical Reagent. Commercial RuO2 were obtained from Johnson Matthey. 
+1.2 Preparation of catalysts 
+First, 1.0 mmol RuCl3·3H2O, 1.0 mmol C4H4NNbO9·nH2O, and 1.0 mmol C6H12O6 were mixed with 40 
+ml water to form a homogeneous solution. Further, the mixture was added uniformly to the KCl salt using a 
+syringe and stirred thoroughly, dried. Then, the resulting mixture was annealed with air under 550°C for 1 h. 
+Finally, the product was washed with DI water (KCl removed), then filtered and dried at 60°C for further 
+characterization. For comparison, RuO 2 was synthesized according to a similar protocol without adding 
+C4H4NNbO9·nH2O; Nb2O5 was synthesized according to a similar protocol without adding RuCl3·3H2O. 
+1.3 Structural and microstructure characterization 
+The morphology of the catalysts was analyzed using scanning electron sicroscope (SEM, FEI Nova), 
+transmission electron microscope  (TEM, JEM-2100), aberration corrected s canning transmission electron 
+microscope (AC-STEM, FEI Theims Z ), atomic force microscopy (AFM, Bruker Dimension Icon ), energy 
+dispersive spectrometer (EDS, Nano SEM 450). X-ray diffraction patterns carried out using a Rigaku D/Max-
+2200 diffractometer with Cu Ka radiation (λ = 1.5418 Å). ICP-MS instrument type was Agilent 720ES. X-ray 
+Photoelectron Spectroscopy (XPS, PHI5000 Versaprobe-II) was used for analyzing surface binding energy. 
+Specific surface area and pore distribution were measured by brunauer-emmett-teller derived from nitrogen 
+adsorption-desorption (Micromeritics ASAP 2460 3.01). Thermogravimetry analysis (TG) measurements was 
+tested on a NETZSCH STA 449F3. 
+X-ray absorption spectroscopy (XAS) measurements were carried out at the XAS Beamline at the 
+Australian Synchrotron (ANSTO) in Melbourne. Australia using a set of liquid nitrogen-cooled Si (1 1 1&3 1 
+1) monochromator crystals. The electron beam energy is 3.0 GeV. With the associated beamline optics (Si -
+coated collimating mirror and Rh -coated focusing mirror), the harmonic content of the incident X -ray beam 
+was negligible. Data was collected by using transmission mode, and the energy was calibrated using a Ru foil. 
+
+--- page 3 ---
+3 
+ 
+The beam size was about 1 × 1 mm. 
+1.4 Electrochemical measurements 
+The prepared catalytic materials were used as working electrodes in an electrochemical workstation 
+recorded on Autolab (a three-electrode system). A conventional three-electrode system in which an L-shaped 
+glassy carbon electrode (GC, 5 mm inner diameter, 0.196 cm2) was used as the working electrode, an Ag/AgCl 
+electrode as the reference electrode for the neutral system and acid system, and a Carbon rod as the counter 
+electrode. In addition, stability was tested on 1cm 2 carbon paper. The reference electrode is corrected (Fig. 
+S3). Potential correction CV curve of Ag/AgCl electrode under neutral seawater (1): 
+E (RHE) = E (Ag/AgCl) + 0.754 V. 
+The RuO2@Nb2O5 catalyst solution was prepared by mixing 5 mg of catalyst uniformly into the ethanol 
+(0.990 mL) and Nafion solution (0.010 mL) mixture, and the mixed solution was sonicated for 2 h to obtain a 
+homogeneous catalyst ink. Finally, 5 μL of ink was dropped onto the GC working electrode and allowed to 
+dry naturally. All catalysts were activated by 20 cycles of cyclic voltammetry (CV) prior to electrochemical 
+tests. 
+To evaluate the activity of each electrocatalyst, linear sweep voltammetry (LSV) at a scan rate of 5 mV 
+s−1, and the linear portion of the Tafel polarization curve was fitted according to the following Tafel Eq. (2): 
+[1] 
+η = a + blog |j|                               
+where ƞ is the overpotential, b is the Tafel slope, and j indicates the current density. 
+Through CV, electric double-layer curves were obtained from open circuit potential (OCP) ± 0.05 V. The 
+corresponding current density was estimated using Eq. (3): [2] 
+j = 1/2 (ja + jc) 
+The j parameter and the scan rate linear slope were used to calculate electrochemical double-layer capacitance, 
+Cdl. The ECSA was calculated using the Eq. (4): 
+ECSA = Cdl/Cs cm2ESCA, 
+where, Cs = 40 μF cm−2 (speciﬁc capacitance of ﬂat surface) [3] 
+To calculate jECSA of catalysts, we normalized the measured current by the ECSA from Eq. (5): 
+jECSA =i/ECSA (mA cm−2) 
+
+--- page 4 ---
+4 
+ 
+The electrochemical impedance spectra (EIS) were recorded at an overpotential of 10 mA cm −2 in the 
+frequency range from 10 −1 to 105 Hz [4]. The long-term stability of the catalyst was tested through the 
+chronoamperometric curve. 
+1.5 Calibration of by-product (ClO⁻) concentration after electrolysis 
+Solutions with varying yellow intensities were prepared by mixing o -Tolidine dissolved in 1.0 mol L⁻1 
+HCl, 0.5 mol L⁻1 H₂SO₄, and NaClO of different concentrations. Subsequently, the color changes of NaClO at 
+different concentrations were analyzed using UV -Vis spectroscopy, yielding samples with varying peak 
+intensities. A linear relationship between ClO⁻ concentration and peak intensity was established using NaClO 
+standard samples (Fig. S9a). The same method was employed to measure the ClO ⁻ concentration in the 
+electrolyte after 1 hour of electrolysis at a current density of 500 mA cm⁻ ² using RuO₂@Nb₂O₅ and RuO₂ 
+catalysts (Fig. S9b). The ClO⁻ concentration generated during electrolysis was determined based on the linear 
+relationship between ClO⁻ concentration and peak intensity. 
+1.6 Electrochemical in-situ Raman 
+Electrode preparation: Drop 100 μL of catalyst slurry onto 1 cm² of carbon paper as the working electrode. 
+Experimental conditions: Reference electrode: Ag/AgCl ; Counter electrode: Platinum wire ; Electrolyte: 
+Neutral seawater; Laser wavelength: 532 nm ; Collected wavenumber range: 100 -2000 cm⁻¹; Specific 
+operation process and data collection points: Before introducing the electrolyte, test the original Raman data 
+of a set of samples. 
+Then introduce the neutral seawater electrolyte and test another set of Raman data (obtaining two sets of 
+Raman data before the electrochemical test). Subsequently, within the voltage window (OCP)-(1.6 V) vs. RHE, 
+test the i-t curve and collect in-situ Raman spectral data at 200 s intervals [5]. 
+1.7 In situ fourier transform infrared spectroscopy (In-situ FT-IR) 
+Electrode preparation: Apply 100 μL of catalyst slurry onto a gold-plated silicon crystal as the working 
+electrode. Testing conditions: Reference electrode: Ag/AgCl; Counter electrode: Platinum wire; Electrolyte: 
+Neutral seawater; Testing mode: ATR internal reflection; Infrared wavenumber range: 600-4000 cm⁻¹; Specific 
+operation process and data collection points: 
+    Background interference: Background interference due to impurities in sample preparation or the testing 
+environment needs to be addressed through appropriate background subtraction.  Testing potential: Measure 
+
+--- page 5 ---
+5 
+ 
+nine data points within the potential range from (OCP)-(1.6 V) vs. RHE. Impedance measurement is performed 
+at the beginning of each experiment, with the internal resistance (usually around 100 Ω) actively corrected 
+throughout all experiments. 
+1.8 Computational Details 
+The DFT calculations were performed using the Perdew-Burke-Ernzerhof (PBE) [6]. functional and the 
+projector augmented wave (PAW) [6, 7] potential as implemented in the Vienna Ab Initio Simulation Package 
+(VASP) [8, 9]. The VASPKIT code [10] and VESTA software [11] were used for calculation pre-processing 
+and post-processing. A 3×2×1 supercell for RuO2 (110) with the bottom layer fixed  was employed as RuO2 
+slab model. The RuO2@Nb2O5 model are based on 1×1×1 unit cell for Nb2O5 (010) with the bottom layer 
+fixed. The thickness of the vacuum layer was 20 Å. An energy cutoff of 400 eV and a convergence criterion 
+of 10-5 eV for self-consistent calculations was used. All structures were relaxed until the total force on each 
+atom was less than 0.05 eV/Å. A 3×2×1 and 2×2×1 gamma-centered k-point sampling was adopted for RuO2 
+and RuO2@Nb2O5 slab, respectively. The DFT-D3 method with Becke-Jonson damping is used to add vdW 
+dispersion correction [12]. The solvent effect was included by using the implicit solvation model as 
+implemented in the VASPsol code [13, 14]. The Ueff = U – J = 2.00 eV were applied to Ru_d, respectively 
+[15]. 
+The Gibbs free energy diagrams for OER were calculated using the computational hydrogen electrode 
+(CHE) model [16]. Specifically, the Gibbs free energy of molecules and related adsorbates was calculated by 
+G = E DFT + ZPE – TS, where E DFT, ZPE, and S were the DFT energy, zero -point energy, and entropy, 
+respectively, and temperature T was adopted as 298.15 K. The OER process involves a four-electron pathway, 
+as follows. 
+a) * + H2O → OH* + e- + H+,             ΔG1 = ΔGOH* 
+b) OH* → O* + e– + H+,                 ΔG2 = ΔGO* – ΔGOH* 
+c) O* + H2O → OOH* + e– + H+,          ΔG3 = ΔGOOH* – ΔGO* 
+d) OOH* → * + O2 + e– + H+,             ΔG4 = 4.92 – ΔGOOH*  
+The ΔGOH*, ΔGO*, and ΔGOOH* were calculated according to the following equations. 
+
+--- page 6 ---
+6 
+ 
+e) ΔGOH* = G(OH*) – G(*) – G(H2O) + 1/2 G(H2) 
+f) ΔGO* = G(O*) – G(*) – G(H2O) + G(H2)  
+g) ΔGOOH* = G(OOH*) – G(*) – 2G(H2O) + 3/2 G(H2)  
+The theoretical overpotential at equilibrium potential was determined according to ηOER = max{ΔG1, ΔG2, 
+ΔG3, ΔG4}/e –1.23. 
+ 
+
+--- page 7 ---
+7 
+ 
+Figures and Tables 
+ 
+Fig. S1 SEM images of RuO2@Nb2O5. 
+ 
+
+
+--- page 8 ---
+8 
+ 
+ 
+Fig. S2 (a and b) TEM images of Nb2O5. 
+ 
+
+
+--- page 9 ---
+9 
+ 
+ 
+Fig. S3 FT-EXAFS fitting models. 
+ 
+ 
+
+
+--- page 10 ---
+10 
+ 
+ 
+ 
+Fig. S4 Potential correction CV curve of Ag/AgCl electrode under neutral seawater. 
+ 
+-0.85 -0.80 -0.75 -0.70 -0.65 -0.60
+-0.2
+-0.1
+0.0
+0.1
+0.2
+0.3
+Current  (mA)
+Potential (V vs. Ag/AgCl)
+-0.754 V
+Hydrogen evolution 
+Hydrogen oxidation
+
+--- page 11 ---
+11 
+ 
+ 
+Fig. S5 (a) Activity comparison between with iR and without iR compensation. Electrolyte: neutral seawater. 
+The catalytic activity of different catalysts in consistent-nation the LSV with 95% iR compensation. (b) Tafel 
+plots with linear fitting. (c) LSV curves normalized by ECSA. 
+
+
+--- page 12 ---
+12 
+ 
+ 
+Fig. S6 (a to c) CVs recorded in a non -faraday region of different catalysts in neutral seawater. (d) The 
+estimation of Cdl. 
+ 
+
+
+--- page 13 ---
+13 
+ 
+ 
+Fig. S7 (a to c) Corrosion polarization curves of the RuO2@Nb2O5, m-RuO2, and c-RuO2 catalysts in neutral 
+seawater. 
+ 
+
+
+--- page 14 ---
+14 
+ 
+ 
+Fig. S8 (a and b) XPS survey spectrum Cl 2p and Ru 3p after v-t testing. 
+ 
+
+
+--- page 15 ---
+15 
+ 
+ 
+Fig. S9 (a) UV-vis spectra for o-Tolidine test solutions and inset of the corresponding solutions. (b) The linear 
+relationship between ClO− concentration and UV-vis spectra peak intensity. 
+ 
+
+
+--- page 16 ---
+16 
+ 
+ 
+Fig. S10 (a) The polarization curves for OER of RuO2 in neutral seawater with different pH. ( b) pH 
+dependence of RuO2 on the OER potential. 
+ 
+
+
+--- page 17 ---
+17 
+ 
+ 
+Fig. S11 (a and b) In-situ Raman spectra of RuO2@Nb2O5 and RuO2 recorded in neutral seawater from OCP 
+to 1.60 V. 
+ 
+
+
+--- page 18 ---
+18 
+ 
+ 
+Fig. S12 (a) Nb₂O₅ slab configuration. (b) Nb₂O₅ adsorbing H₂O. (c) Transition state of H₂O decomposition 
+on Nb₂O₅. (d) H₂O decomposes into H* and OH* on Nb₂O₅. (e) Desorption of OH* on Nb₂O₅. (f) Nb₂O₅ slab 
+configuration. 
+ 
+
+
+--- page 19 ---
+19 
+ 
+Table. S1 ICP-MS analysis of prepared RuO2@Nb2O5. 
+Element Element content 
+(mg/L) 
+Dilution multipe Element content 
+(ug/kg) 
+Element fraction 
+Ru 
+Nb 
+25.0 
+25.0 
+1000 
+1000 
+200921465.3 
+307942782.2 
+20.09% 
+30.79% 
+ 
+ 
+
+--- page 20 ---
+20 
+ 
+Table. S2 Performance comparison between RuO2@Nb 2O5 catalyst and the reported highly active 
+catalysts in neutral solutions. 
+Catalyst    Electrolyte  (mV) Loading  
+(mg cm-2) 
+Stability test Reference 
+ 
+RuO2@Nb 2O5    neutral seawater 318 0.31 100 h@1 00 mA cm−2 This work  
+RuO2@C 1.0 M PBS 269 0.76 -- [17] 
+PdP2/C 1.0 M PBS 277 0.28 10 h@10 mA cm−2 [18] 
+Ir-NSGa 1.0 M PBS 307 0.30 4.2 h@1.4 V  [19] 
+IrRu@ Teb 1.0 M PBS 309 0.60 -- [20] 
+NiCoFeP  0.50 M KHCO3 330 0.39 100 h@10 mA cm−2 [21] 
+Ru-RuO2/C3N4 1.0 M PBS 342 0.14 5.5 h @10 mA cm−2 [22] 
+RuO2/CoOx 1.0 M PBS 242 0.25 200 h@10 mA cm−2 [23] 
+Ru/RuO2NB/C 1.0 M PBS 330 0.11 20 h@10 mA cm−2 [24] 
+Co3–xPdxO4 
+NiFeWO4@WO3/NF 
+MgO/NiCo2S4 
+Ir-Co3O4/NF 
+0.5 M NaCl and 1 MPBS  
+1.0 M PBS 
+1.0 M PBS 
+Natural seawater 
+370 
+235 
+145 
+370 
+-- 
+-- 
+-- 
+-- 
+10 h@10 mA cm−2 
+200 h@10 mA cm−2 
+40 h@10 mA cm−2 
+11 h@step potential  
+[25] 
+[26] 
+[27] 
+[28] 
+aIr nanoclusters dispersed on N,  S-doped graphene.  bIrRu intermetallic nanoclusters  loaded on tellurium 
+nanoparticle  support. 
+ 
+
+
+--- page 21 ---
+21 
+ 
+ 
+Table. S3 EIS simulating parameters of equivalent circuit element in neutral seawater. 
+Type Rs ()  Rct () Chi squared 
+RuO 2@Nb 2O5  12.8 6.5 1.9×10-4 
+m-RuO 2 
+c-RuO 2 
+Nb2O5 
+17.8 
+16.2 
+17.9 
+38.2 
+47.3 
+97.6 
+2.8×10-4 
+5.1×10-4 
+2.9×10-4 
+ 
+ 
+
+--- page 22 ---
+22 
+ 
+References 
+[1] X. Wang, J. Wang, B. Yu, W. Jiang, J. Wei, B. Chen, R. Xu, L. Yang, Facile synthesis MnCo 2O4.5@C 
+nanospheres modifying PbO2 energy-saving electrode for zinc electrowinning, J. Hazard. Mater.,428 (2022) 
+128212. 
+[2] S. Feng, J. Wang, W. Wang, X. Wang, Y. Zhang, A. Ju, J. Pan, R. Xu, The Ni -Mo-S Catalyst@Copper 
+Foams with Excellent Stability and 1.5 V Drive Electrolytic Water, Adv Mater Interfaces,8 (2021) 2100500. 
+[3] G. Bahuguna, A. Cohen, B. Filanovsky, F. Patolsky, Electronic Structure Engineering of Highly-Scalable 
+Earth-Abundant Multi-Synergized Electrocatalyst for Exceptional Overall Water Splitting in Neutral Medium, 
+Adv. Sci.,9 (2022) 2203678. 
+[4] X. Wang, J. Wang, W. Jiang, C. Chen, B. Yu, R. Xu, Facile synthesis MnCo2O4 modifying PbO2 composite 
+electrode with enhanced OER electrocatalytic activity for zinc electrowinning, Sep Purif Technol,272 (2021) 
+118916. 
+[5] Z. Zhang, Z. Zhang, C. Chen, R. Wang, M. Xie, S. Wan, R. Zhang, L. Cong, H. Lu, Y. Han, Single-atom 
+platinum with asymmetric coordination environment on fully conjugated covalent organic framework for 
+efficient electrocatalysis, Nat. Commun.,15 (2024) 2556. 
+[6] P.E. Blöchl, Projector augmented-wave method, Phy rev B,50 (1994) 17953. 
+[7] G. Kresse, D. Joubert, From ultrasoft pseudopotentials to the projector augmented-wave method, Phy rev 
+B,59 (1999) 1758. 
+[8] G. Kresse, J. Furthmüller, Efficient iterative schemes for ab initio total-energy calculations using a plane-
+wave basis set, Phy rev B,54 (1996) 11169. 
+[9] G. Kresse, J. Furthmüller, Efficiency of ab-initio total energy calculations for metals and semiconductors 
+using a plane-wave basis set, Comput. Mater. Sci.,6 (1996) 15-50. 
+[10] V. Wang, N. Xu, J.-C. Liu, G. Tang, W.-T. Geng, VASPKIT: A user-friendly interface facilitating high-
+throughput computing and analysis using VASP code, Comput. Phys. Commun.,267 (2021) 108033. 
+[11] J. Frank, Three -dimensional electron microscopy of macromolecular assemblies: visualization of 
+biological molecules in their native state, Oxford university press2006. 
+[12] S. Grimme, S. Ehrlich, L. Goerigk, Effect of the damping function in dispersion corrected density 
+functional theory, J. Comput. Chem.,32 (2011) 1456-1465. 
+
+--- page 23 ---
+23 
+ 
+[13] X.-X. Ji, H.-F. Wang, P.-J. Hu, First principles study of Fenton reaction catalyzed by FeOCl: reaction 
+mechanism and location of active site, Rare Met.,38 (2019) 783-792. 
+[14] K. Mathew, V. Kolluru, S. Mula, S.N. Steinmann, R.G. Hennig, Implicit self-consistent electrolyte model 
+in plane-wave density-functional theory, J. Chem. Phys.,151 (2019). 
+[15] Q. Liang, A. Bieberle-Hütter, G. Brocks, Anti-ferromagnetic RuO2: a stable and robust OER catalyst over 
+a large range of surface terminations, J. Phys. Chem. C,126 (2022) 1337-1345. 
+[16] J.K. Nørskov, J. Rossmeisl, A. Logadottir, L. Lindqvist, J.R. Kitchin, T. Bligaard, H. Jonsson, Origin of 
+the overpotential for oxygen reduction at a fuel-cell cathode, J. Phys. Chem. B,108 (2004) 17886-17892. 
+[17] H.-S. Park, J. Yang, M.K. Cho, Y. Lee, S. Cho, S. -D. Yim, B.-S. Kim, J.H. Jang, H. -K. Song, RuO2 
+nanocluster as a 4-in-1 electrocatalyst for hydrogen and oxygen electrochemistry, Nano Energy,55 (2019) 49-
+58. 
+[18] F. Luo, Q. Zhang, X. Yu, S. Xiao, Y. Ling, H. Hu, L. Guo, Z. Yang, L. Huang, W. Cai, Palladium phosphide 
+as a stable and efficient electrocatalyst for overall water splitting, Angew Chem Int Edit.,57 (2018) 14862-
+14867. 
+[19] Q. Wang, C. -Q. Xu, W. Liu, S. -F. Hung, H. Bin Yang, J. Gao, W. Cai, H.M. Chen, J. Li, B. Liu, 
+Coordination engineering of iridium nanocluster bifunctional electrocatalyst for highly efficient and pH -
+universal overall water splitting, Nat. Commun.,11 (2020) 4246. 
+[20] J. Xu, Z. Lian, B. Wei, Y. Li, O. Bondarchuk, N. Zhang, Z. Yu, A. Araujo, I. Amorim, Z. Wang, Strong 
+electronic coupling between ultrafine iridium–ruthenium nanoclusters and conductive, acid-stable tellurium 
+nanoparticle support for efficient and durable oxygen evolution in acidic and neutral media, ACS Catal.,10 
+(2020) 3571-3579. 
+[21] X. Zheng, B. Zhang, P. De Luna, Y. Liang, R. Comin, O. Voznyy, L. Han, F.P. García de Arquer, M. Liu, 
+C.T. Dinh, Theory-driven design of high-valence metal sites for water oxidation confirmed using in situ soft 
+X-ray absorption, Nat. Chem.,10 (2018) 149-154. 
+[22] B. Jiang, X. Fan, Q. Dang, F. Liao, Y. Li, H. Lin, Z. Kang, M. Shao, Functionalization of metal oxides 
+with thiocyanate groups: A general strategy for boosting oxygen evolution reaction in neutral media, Nano 
+Energy,76 (2020) 105079. 
+[23] K. Du, L. Zhang, J. Shan, J. Guo, J. Mao, C.-C. Yang, C.-H. Wang, Z. Hu, T. Ling, Interface engineering 
+
+--- page 24 ---
+24 
+ 
+breaks both stability and activity limits of RuO 2 for sustainable water oxidation, Nat. Commun.,13 (2022) 
+5448. 
+[24] J.-L. Chen, S.-Y. Feng, C.-J. Lu, J.-F. Huang, Janus Ru/RuO2 nano-boomerangs on carbon as pH-universal 
+electrocatalysts with bifunctional activity toward the hydrogen/oxygen evolution reaction, Chem. Eng. J.,468 
+(2023) 143761. 
+[25] N. Wang, P. Ou, S.F. Hung, J.E. Huang, A. Ozden, J. Abed, I. Grigioni, C. Chen, R.K. Miao, Y. Yan, 
+Strong‐proton‐adsorption Co‐based electrocatalysts achieve active and stable neutral seawater splitting, Adv. 
+Mater.,35 (2023) 2210057. 
+[26] S. Zhao, Y. Wang, Y. Hao, L. Yin, C.H. Kuo, H.Y. Chen, L. Li, S. Peng, Lewis acid driving asymmetric 
+interfacial electron distribution to stabilize active species for efficient neutral water oxidation, Adv. Mater.,36 
+(2024) 2308925. 
+[27] W.-Z. Chen, M. Zhang, Y. Liu, X.-M. Yao, P.-Y. Liu, Z. Liu, J. He, Y.-Q. Wang, RETRACTED: Super-
+hydrophilic MgO/NiCo2S4 heterostructure for high-efficient oxygen evolution reaction in neutral electrolytes, 
+Appl Catal B-Environ.,312 (2022) 121432. 
+[28] S. Li, X. Qiu, X. An, E. Li, X. Li, G. Wang, P. Li, C. Shi, Y. Liu, G. Guan, Metal -organic framework 
+derived spinel tricobalt tetroxide with trifle iridium sites for near-pH-neutral seawater electrolysis, Chem. Eng. 
+J.,491 (2024) 151924. 
+ 

@@ -1,0 +1,251 @@
+
+--- page 1 ---
+Materials Letters 424 (2026) 141514
+Available online 25 August 2026
+0167-577X/© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Template-sacrificing-confined construction of highly dispersed iridium 
+oxide Nanocatalysts for efficient oxygen evolution reaction
+Wanlong Ding a, Guoliang Cui a, Chao Yang b,*
+a Research and Development Center, Wuhu Japhl Powertrain Systems Co., Ltd., Wuhu 241000, PR China
+b School of Chemical and Environmental Engineering, Anhui Polytechnic University, Wuhu 241000, China
+ARTICLE INFO
+Keywords:
+Iridium oxide
+ZnO sacrificial template
+Adams molten salt method
+Oxygen evolution reaction
+PEMWE
+ABSTRACT
+A highly dispersed, self-supported iridium oxide (IrOx) catalyst with small primary particle size and high 
+dispersion was successfully fabricated via the Adams molten salt method using ZnO nanoparticles as a sacrificial 
+template. Comprehensive electrochemical characterization demonstrated that TS-IrOx delivered outstanding 
+oxygen evolution reaction (OER) performance, including a low overpotential, a small Tafel slope, and excellent 
+long-term durability. This work presents a facile and effective strategy for the rational design of high- 
+performance anode catalysts for proton exchange membrane water electrolysis (PEMWE).
+1. Introduction
+Compared with conventional alkaline water electrolysis, proton ex-
+change membrane water electrolysis (PEMWE) offers the ability to 
+generate high-purity hydrogen under elevated pressure and high current 
+density, while also demonstrating excellent adaptability to the dynamic 
+output characteristics of renewable energy sources such as wind and 
+solar power [1,2]. However, the highly acidic and strongly oxidizing 
+environment of the PEMWE anode severely restricts the choice of OER 
+catalysts to a narrow class of precious metal oxides [3,4]. In particular, 
+micro- and nanoscale IrOx is currently considered the benchmark OER 
+catalyst for PEMWE due to its superior balance of activity and stability. 
+Despite this, iridium is one of the scarcest elements in the earth's crust, 
+with a global annual production of only 8–10 tons. The resulting high 
+cost of iridium represents a major barrier to the large-scale deployment 
+of PEMWE technology, making the reduction of iridium loading an 
+imperative research objective. [5]
+To minimize iridium usage in membrane electrodes while main-
+taining high performance, the development of IrOx nanoparticles with 
+small particle sizes and high dispersion has emerged as a central 
+research focus. Compared with supported catalysts, which can reduce 
+iridium content but often suffer from limited operational lifetime [6], 
+unsupported IrOx nanoparticles offer the advantage of maximizing the 
+specific surface area and active site density [6,7]. However, achieving 
+simultaneously small particle size, high crystallinity, and a favorable Ir 
+(IV)/Ir(III) ratio remains a significant challenge [8]. The primary 
+obstacle lies in the calcination process: while elevated temperatures 
+promote Ir oxidation and improve IrOx crystallinity, they inevitably 
+drive particle sintering and agglomeration, leading to a substantial 
+reduction in specific surface area and a deterioration of catalytic per-
+formance [9–11]. Consequently, developing strategies to suppress par-
+ticle growth during high-temperature calcination is critical for achieving 
+an optimal balance between activity and stability in PEMWE OER cat-
+alysts [12,13].
+Motivated by these considerations, this study introduces a sacrificial 
+ZnO template strategy integrated with the classic Adams molten salt 
+method to synthesize small-sized, unsupported IrOx nanoparticles. In 
+this approach, IrOx nanoparticles nucleate and grow as discrete, 
+sparsely distributed islands on the ZnO surface during calcination. After 
+calcination, the ZnO template is dissolved by acid etching, releasing the 
+isolated IrOx nanoparticles. The results demonstrate that, under iden-
+tical synthesis conditions, this sacrificial template approach yields a 
+catalyst with significantly reduced particle size and markedly improved 
+OER performance compared with the template-free counterpart.
+2. Experimental
+2.1. Materials preparation
+IrOX: 2.0 g of IrCl3 and 20.0 g of NaNO3 were placed in a mortar and 
+ground thoroughly until a homogeneous mixture was obtained. The 
+mixture was then transferred into a crucible and calcined in a muffle 
+* Corresponding author.
+E-mail addresses: cuiguoliang@japhl.com.cn (G. Cui), yangchao@ahpu.edu.cn (C. Yang). 
+Contents lists available at ScienceDirect
+Materials Letters
+journal homepage: www.elsevier.com/locate/matlet
+https://doi.org/10.1016/j.matlet.2026.141514
+Received 4 June 2026; Received in revised form 28 July 2026; Accepted 23 August 2026  
+
+--- page 2 ---
+Materials Letters 424 (2026) 141514
+2
+furnace and calcined at 380 ◦C or 450 ◦C for 1.0 h. The final IrOx sample 
+was collected after successive washing and drying.
+TS-IrOX: 2.0 g of IrCl3, 10.0 g ZnO and 20.0 g of NaNO3 were placed 
+in a mortar and ground thoroughly until a homogeneous mixture was 
+obtained. The mixture was then transferred into a crucible and calcined 
+in a muffle furnace and calcined at 380 ◦C or 450 ◦C for 1.0 h. The 
+product was subjected to repeated acid pickling, DI water washing and 
+drying to afford the final product TS-IrOX; a small sample taken after 
+initial acid pickling was labeled Dissolving ZnO@IrOx.
+2.2. Material characterization
+XRD were performed on Bruker D8 diffractometer. TEM were ac-
+quired using a JEOL TEM–F200. Zeta potentials were measured by 
+Malvern Zetasizer Nano ZS90. Particle size analysis was performed using 
+a Winner801 particle size analyzer.
+2.3. Electrochemical test
+CHI660D electrochemical workstation was used to test cyclic vol-
+tammetry using a three electrodes system where Glassy Carbon Elec-
+trode (GCE) was used as the working electrode, the Pt sheet was used as 
+the counter, and the Hg/Hg2SO4 electrode was used as the reference 
+electrode. The 0.5 M H2SO4 was used as electrolyte.
+3. Results and discussions
+3.1. Morphology and structure
+The TS-IrOx catalyst was synthesized using rod-shaped ZnO nano-
+particles as a sacrificial template, as schematically illustrated in Fig. 1
+(a). TEM characterization of the ZnO@IrOx precursor, shown in Fig. 1(b- 
+d), confirms that the sample retains the rod-like morphology of the ZnO 
+template, with IrOx nanoparticles sparsely and discretely distributed 
+across the ZnO surface without evidence of continuous shell formation 
+or large-scale agglomeration. HAADF-STEM imaging and EDS elemental 
+mapping in Fig. 1(f) provide further insight into the spatial distribution 
+of elements: Zn is uniformly distributed throughout the interior of the 
+rod-like structure, while Ir is discretely localized at scattered points on 
+the outer surface. The distribution of oxygen across both the Zn- and Ir- 
+containing regions is consistent with the presence of both ZnO and IrOx 
+phases. Following acid etching to selectively dissolve the ZnO template, 
+the TEM image in Fig. 1(e) reveals that the original rod-like morphology 
+has been replaced by a porous assembly of well-dispersed IrOx nano-
+particles. Notably, when the calcination temperature is increased to 
+450 ◦C, the primary particles obtained even via the sacrificial template 
+method become significantly larger, accompanied by a marked increase 
+in crystallinity (Figs. S1 and S2). This is attributed to the considerably 
+enhanced activity of the NaNO3 molten salt at elevated temperatures, 
+which intensifies mass diffusion and thereby promotes more pro-
+nounced particle growth and crystallization during calcination.
+The structural evolution of the catalyst during template removal was 
+examined by XRD. As shown in Fig. 2(a), the diffraction patterns of 
+ZnO@IrOx and Dissolving ZnO@IrOx are dominated by the 
+Fig. 1. (a) Schematic illustration of the synthesis of TS-IrOx. (b-d) TEM images of ZnO@ IrOX precursor and (e)TS- IrOX. (f) HAADF-STEM image and corresponding 
+EDS elemental mappings of Ir, Zn, and O in ZnO@IrOx.
+W. Ding et al.                                                                                                                                                                                                                                    
+
+--- page 3 ---
+Materials Letters 424 (2026) 141514
+3
+characteristic peaks of ZnO, reflecting its high proportion and good 
+crystallinity in the precursor. The absence of discernible IrOx diffraction 
+peaks at this stage is consistent with the sparse, nanoscale distribution of 
+IrOx on the ZnO surface, which limits the coherent scattering volume of 
+the IrOx phase. A marked decrease in ZnO peak intensity is observed 
+after once acid leaching, confirming progressive dissolution of the ZnO 
+template. Fig. 2(b) compares the XRD patterns of TS-IrOx, from which 
+the ZnO template has been completely removed, and IrOx prepared 
+without the sacrificial template. Both samples exhibit the characteristic 
+diffraction pattern of IrOx; however, the peak intensities of TS-IrOx are 
+noticeably weaker, which is consistent with its lower crystallinity 
+resulting from the spatial confinement imposed by the ZnO template 
+during calcination. Upon increasing the calcination temperature to 
+450 ◦C, the peak intensities of both materials increase significantly and 
+Fig. 2. (a, b) XRD patterns, (c, d) Particle size distributions and (e, f) Zeta potential distributions of IrOX and TS-IrOX catalysts, respectively.
+Fig. 3. (a) OER polarization curves (LSV); (b) corresponding Tafel plots; (c) chronopotentiometry curve; (d) Nyquist plots (EIS); (e) photograph of the in-house PEM 
+electrolyzer test setup; (f) polarization curves of the PEM electrolyzer assembled with the catalysts.
+W. Ding et al.                                                                                                                                                                                                                                    
+
+--- page 4 ---
+Materials Letters 424 (2026) 141514
+4
+converge to comparable levels, as shown in Fig. S3.
+The particle size distributions of TS-IrOx and IrOx are presented in 
+Figs. 2(c) and 2(d), respectively. TS-IrOx exhibits a markedly narrower 
+and smaller size distribution, with D50 and D90 values of 159 nm and 
+366 nm, respectively, compared with 625 nm and 2004 nm for IrOx. 
+This substantial reduction in particle size directly reflects the effec-
+tiveness of the ZnO spacer in preventing inter-particle contact and 
+suppressing secondary particle growth during calcination. Comple-
+mentary zeta potential measurements in Figs. 2(e, f) reveal that TS-IrOx 
+possesses a substantially higher absolute zeta potential than IrOx, 
+indicative of stronger inter-particle electrostatic repulsion and superior 
+colloidal stability in suspension. Both values decrease markedly when 
+the calcination temperature is raised to 450 ◦C, as shown in Fig. S4, 
+consistent with the observed particle coarsening at elevated 
+temperatures.
+3.2. Electrochemical performance
+The LSV polarization curves in Fig. 3(a) clearly demonstrate that TS- 
+IrOx delivers superior catalytic activity, requiring a lower applied po-
+tential than IrOx at any given current density. This reduced over-
+potential is attributed to the smaller particle size and higher dispersion 
+of TS-IrOx. These structural advantages are a direct consequence of the 
+spatial isolation of IrOx particles by the ZnO template during calcina-
+tion, which effectively suppressed sintering and secondary particle 
+growth. In contrast, increasing the calcination temperature to 450 ◦C led 
+to a significant deterioration in OER activity, attributable to particle 
+coarsening and the loss of the dispersion advantage conferred by the 
+template, as shown in Fig. S5.
+In Fig. 3(b), the Tafel slope of IrOx is 50.6 mV/Dec, whereas that of 
+TS-IrOx is reduced to 44.0 mV/Dec, indicating faster intrinsic OER ki-
+netics and lower kinetic polarization [14]. In Fig. 3(c), TS-IrOx main-
+tains a consistently lower working potential throughout the test, in 
+agreement with its smaller particle size and superior dispersion. Elec-
+trochemical impedance spectroscopy results in Fig. 3(d) reveal that the 
+charge transfer resistance at the TS-IrOx electrode/electrolyte interface 
+is significantly lower than that of IrOx, confirming more facile interfa-
+cial charge transfer kinetics.
+The practical applicability of TS-IrOx was further validated in a full 
+PEMWE cell, as shown in Fig. 3(e). Cell performance was evaluated at 
+60 ◦C under atmospheric pressure, and the polarization curves are 
+presented in Fig. 3(f). At a current density of 1.0 A/cm2, the voltage of 
+the TS-IrOx-based electrolyzer is 1.64 V, compared with 1.68 V for the 
+IrOx-based cell. At 2.0 A/cm2, the corresponding values are 1.79 V and 
+1.85 V, respectively. The consistently lower cell voltages achieved with 
+TS-IrOx across the entire current density range are in excellent agree-
+ment with the half-cell electrochemical results, confirming the practical 
+performance advantage of the sacrificial template-derived catalyst.
+4. Conclusions
+In summary, a sacrificial ZnO template strategy was successfully 
+integrated with the Adams molten salt method to synthesize self- 
+supported IrOx nanoparticles with well-controlled dispersion. As a 
+result, TS-IrOx demonstrated markedly superior OER activity and 
+durability in both half-cell and full PEMWE cell evaluations. These 
+findings highlight the potential of template-sacrificing-confined syn-
+thesis as a versatile structural engineering strategy offers a promising 
+pathway toward the development of high-performance catalysts for 
+PEMWE systems.
+CRediT authorship contribution statement
+Wanlong Ding: Visualization, Resources, Funding acquisition, 
+Formal analysis, Conceptualization. Guoliang Cui: Writing – original 
+draft, Data curation. Chao Yang: Writing – review & editing, Visuali-
+zation, Validation.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgement
+This work was supported by the Anhui Provincial Key Research and 
+Development Plan (NO. 2023t07020022).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.matlet.2026.141514.
+Data availability
+Data will be made available on request.
+References
+[1] S. Shiva Kumar, V. Himabindu, Mater. Sci. Energy Technol. 2 (2019) 442–454.
+[2] M. Carmo, D.L. Fritz, J. Mergel, et al., Int. J. Hydrog. Energy 38 (2013) 4901–4934.
+[3] L. Jiang, C. Wang, Z. Shao, et al., Adv. Nanocomposit. 3 (2026) 149–179.
+[4] S. Cherevko, A.R. Zeradjanin, A.A. Topalov, et al., ChemCatChem 6 (2014) 
+2219–2223.
+[5] J. Burlakovs, Z. Vincevica-Gaile, M. Krievans, et al., Minerals 10 (2020) 558.
+[6] C. Daiane Ferreira da Silva, F. Claudel, V. Martin, et al., ACS Catal. 11 (2021) 
+4107–4116.
+[7] M. Elmaalouf, M. Odziomek, S. Duran, et al., Nat. Commun. 12 (2021) 3935.
+[8] D. Clauss, V. Martin, J. Nelayah, et al., ACS Catal. 15 (2025) 2654–2665.
+[9] T. Binninger, R. Mohamed, K. Waltar, et al., Sci. Rep. 5 (2015) 12167.
+[10] S. Geiger, O. Kasian, M. Ledendecker, et al., Nat. Catal. 1 (2018) 508–515.
+[11] S. Czioska, A. Boubnov, D. Escalera-L´opez, et al., ACS Catal. 11 (2021) 
+10043–10057.
+[12] D.F. Abbott, D. Lebedev, K. Waltar, et al., Chem. Mater. 28 (2016) 6591–6604.
+[13] D. Escalera-L´opez, S. Czioska, J. Geppert, et al., ACS Catal. 11 (2021) 9300–9316.
+[14] M. Malinovic, P. Paciok, E.S. Koh, et al., Adv. Energy Mater. 13 (2023) 2301450.
+W. Ding et al.                                                                                                                                                                                                                                    

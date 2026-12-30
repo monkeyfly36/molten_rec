@@ -1,0 +1,792 @@
+
+--- page 1 ---
+The influence of RuO2 crystal morphology on the conductivity of glass 
+melts during vitrification process
+Xilei Duan a,b, Qiang Zhang a,b, Xueyang Liu a,b, Zhenghua Qian a,b, Kui Zhang a,b,  
+Guanyu Zhu a,b, Xiaofeng Liu c, Zhanglian Xu d, Yanbo Qiao a,b,*
+a Shanghai Institute of Applied Physics, Chinese Academy of Sciences, Shanghai 201800, PR China
+b University of Chinese Academy of Sciences, Beijing 100049, PR China
+c School of Materials Science and Engineering, Zhejiang University, Hangzhou 310027, PR China
+d School of Nuclear Science and Technology, School of Energy and Power Engineering, Xi’an Jiaotong University, Xi’an 710049, PR China
+HIGHLIGHTS
+• A novel molten salt synthesis method was used to synthesize RuO2 crystals.
+• A combination of experimental and theoretical research methods was used.
+• The role of RuO2 micromorphology on glass conductivity is emphasized.
+ARTICLE INFO
+Keywords:
+Nuclear waste
+Platinum group metals
+Morphology
+Conductivity
+ABSTRACT
+In this work, we investigate the effects of acicular and granular RuO2 crystals on the conductivity of nuclear glass 
+melts. Acicular RuO2 (RuO2#a) and granular RuO2 (RuO2#g) were prepared by molten salt synthesis (MSS). 
+RuO2#a appears as acicular crystals up to several tens of micrometers in length, while RuO2#g appears as 
+clusters of nanoparticles. Both crystals have the same elemental compositions and cell structures. RuO2#a is 
+more effective in forming a continuous conduction network within the nuclear glass, leading to a greater 
+improvement in the conductivity of nuclear waste glass melts. Electrochemical impedance spectroscopy (EIS) 
+analysis shows that the base glass and the low RuO2 nuclear waste glass behave as ionic conductors, while the 
+high RuO2 waste glass (x>0.4 vol%) exhibits metal-like conduction below the glass transition temperature (Tg). 
+The critical volume fractions (Xc) calculated using the generalized effective medium (GEM) equation are 0.1 vol 
+% for RuO2#a and 0.65 vol% for RuO2#g. While both acicular and granular RuO2 crystals improve the electrical 
+conductivity of the nuclear glass melts, the RuO2#a crystals have a significantly greater effect.
+1. Introduction
+High-level liquid waste (HLLW) is a highly radioactive liquid pro-
+duced during the extraction of uranium and plutonium from spent nu-
+clear fuel. Currently, the most widely adopted method for treating HLLW 
+is vitrification technique using a joule heating ceramic furnace. Joule 
+heating ceramic furnace is favored for its long service life, high reli-
+ability, and substantial waste treatment capacity. In vitrification pro-
+cess, HLLW is combined with glass beads in the furnace to form a stable 
+nuclear waste glass that effectively isolates radioactivity from the 
+environment. Borosilicate glass is the predominant matrix used for this 
+method, as it can dissolve a majority of fission products. However, 
+platinum group metals (PGM), such as ruthenium, rhodium, and palla-
+dium, exhibit extremely low solubility in glass [1]. Our prior research 
+has explored the precipitation mechanisms and deposition behavior of 
+RuO2 crystals in nuclear waste glass [2,3]. Ruthenium typically forms 
+RuO2 crystals, while palladium and rhodium form spherical Pd-Rh-Te 
+alloys [4–6], all of which are present as agglomerates in the nuclear 
+glass melts [7]. Given its abundance and potential influence, ruthenium 
+warrants special attention.
+RuO2 can significantly alter the electrochemical properties of nuclear 
+waste glass melts due to their higher conductivity [8]. At room tem-
+perature, RuO2 acts as a metallic conductor, exhibiting a conductivity (σ 
+= 2.5 × 104 Ω-1⋅cm-1), significantly surpassing that of the glass matrix (σ 
+* Corresponding author at: Shanghai Institute of Applied Physics, 2019 Jialuo Highway, Shanghai, PR China.
+E-mail address: qiaoyanbo@sinap.ac.cn (Y. Qiao). 
+Contents lists available at ScienceDirect
+Journal of Nuclear Materials
+journal homepage: www.elsevier.com/locate/jnucmat
+https://doi.org/10.1016/j.jnucmat.2025.156068
+Received 20 January 2025; Received in revised form 29 May 2025; Accepted 28 July 2025  
+Journal of Nuclear Materials 616 (2025) 156068 
+Available online 28 July 2025 
+0022-3115/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies. 
+
+--- page 2 ---
+= 10–7–1 Ω-1⋅cm-1, the value varies with the composition of the glass 
+matrix and the measurement conditions) [9–11]. The heterogeneous 
+distribution of RuO2 in the glass can create short-range, low-resistance 
+conduction pathways, imparting metal-like properties to the nuclear 
+waste glass [12]. Therefore, even small amounts of RuO2 can lead to a 
+substantial increase in the conductivity of glass melts once exceeding the 
+percolation threshold [13–16]. This alteration can disrupt current den-
+sity distribution, potentially causing issues such as electrode 
+short-circuiting or even damage to the furnace, with acicular RuO2 
+significantly enhancing conductivity and viscosity compared to granular 
+forms [17]. Because of these properties, "RuO2-glass" composites are 
+widely used in thick film resistors [18–21]. Consequently, understand-
+ing the electrical properties of RuO2-containing nuclear waste glass 
+(PGM-glass) is essential for optimizing the vitrification process.
+Simonnet [9,10,13,22] have systematically examined the conduc-
+tivity of the PGM-glass system using the four-electrode method. This 
+technique avoids low-frequency electrode polarization effects and al-
+lows for conductivity measurements across a broad range of materials, 
+from solid to molten glass. Their findings indicate that the temperature 
+dependence of conductivity can be fitted using Arrhenius law (T < Tg) 
+and VFT law (T > Tg) in glass matrix without PGM. In contrast, 
+PGM-glass behave as mixed ionic and electronic conductors. When the 
+PGM content is below the percolation threshold (X < Xc), ionic con-
+ductivity predominates, whereas electronic conductivity becomes sig-
+nificant when the content exceeds the threshold (X > Xc) [11]. The 
+percolation threshold for RuO2-glass is approximately 1 vol %, much 
+lower than the geometrical percolation threshold of 16 vol % [23]. 
+Dissolved ruthenium and the restructuring of RuO2 particles to form a 
+lattice network are crucial for minimizing the percolation threshold 
+[24]. The shape and size of RuO2 particles markedly influence the 
+electrical conductivity of glass melts, with particles exhibiting larger 
+aspect ratios correlating with lower percolation thresholds due to the 
+formation of continuous conducting chains [25,26].
+Although the effect of PGM on the conductivity of nuclear waste 
+glass has been reported, little attention has been given to how different 
+morphologies of PGM particles affect these properties. In this study, we 
+use molten salt synthesis (MSS) to prepare acicular RuO2 crystals 
+(RuO2#a) and granular RuO2 crystals (RuO2#g). The RuO2#a and 
+RuO2#g are mixed with glass powders and then melted to form RuO2- 
+glass identified as R-B#ax and R-B#gx, respectively, with x denoting the 
+RuO2vol fraction. Conductivity tests were carried out in specially 
+designed crucibles combined with theoretical calculations to explore the 
+effect of different morphologies of RuO2 crystals on the conductivity of 
+the glass.
+2. Materials and methods
+2.1. Materials
+The silicon dioxide, boracic acid, sodium carbonate, aluminum 
+oxide, calcium carbonate, zinc oxide, lithium carbonate, lithium chlo-
+ride, and potassium chloride were purchased from Sinopharm Chemical 
+Reagent Co., Ltd., and the ruthenium chloride trihydrate was purchased 
+from Energy Chemical Co., Ltd. All reagents were used as received 
+without purification, and the purity of the reagents is shown in Table S1.
+2.2. Preparation of base glass
+The components used to prepare the base glass in this study are listed 
+in Table S2. Firstly, the raw materials were thoroughly mixed in an 
+alumina crucible according to the specified ratios. And the crucible was 
+then placed in a muffle furnace for the heating process. The temperature 
+was initially raised from room temperature to 850◦C at a rate of 10◦C/ 
+min and maintained for 3 h to ensure complete decomposition of the 
+carbonates in the raw materials. Following this, the temperature was 
+increased from 850◦C to 1250◦C at a rate of 5◦C/min and maintained for 
+2 h to ensure complete melting of the glass material. Finally, the molten 
+glass was poured onto a steel plate and quenched to obtain the base 
+glass.
+2.3. Synthesis of RuO2#a and RuO2#g by the MSS
+We followed the MSS procedure outlined in Fig. 1 to synthesise 
+RuO₂#a and RuO₂#g crystals [27]. The first step was to prepare the 
+chloride salt mixture by thoroughly mixing LiCl and KCl in a molar ratio 
+of 0.59:0.41. This mixture was then mixed with RuCl3⋅3H2O in a mortar 
+at a molar ratio of 20:1 and then heated in a muffle furnace to 700◦C at a 
+heating rate of 10◦C/min and held for 1 hour. Secondly, the cooled 
+mixture was dissolved in deionized water and washed several times (6–8 
+times) to remove residual chloride salts. In the third step, the resulting 
+RuO2 crystals were dispersed in a suspension by ultrasonic agitation to 
+ensure uniform distribution. The suspension was then allowed to stand 
+for 5 min, during which time the majority of the RuO2#g remained 
+suspended in the upper layer of the solution, while the RuO2#a settled to 
+the bottom. The suspended RuO2#g was then carefully extracted from 
+the top layer using a pipette gun. This process was repeated several times 
+to ensure effective separation of the RuO2#a and RuO2#g. The sepa-
+rated RuO2 crystals were then washed and filtered and dried in an oven 
+at 80◦C for 2 hours. Finally, the RuO2#a and RuO2#g were mixed with 
+base glass powders to prepare nuclear waste glass named R-B#ax and 
+R-B#gx, respectively.
+2.4. Characterizations
+X-ray Diffraction (XRD) (D8 Advance; Bruker AXS, Germany) was 
+used to identify the crystalline phase in the samples using the following 
+experimental parameters: Cu–Ka ray, 2θ angle scanning range: 0–90 ◦, 
+and scanning step size: 0.0167 ◦
+Scanning electron microscopy–energy dispersive X-ray spectroscopy 
+(SEM–EDS) (Merlin compact; Zeiss) was used to investigate the surface 
+morphology of the samples and to establish the elemental composition 
+of the samples. The following experimental parameters were used: sec-
+ondary electronic resolution: 0.8 nm (15 kV), magnification: 
+12–2000,000 ×, acceleration voltage: 20 V–30 kV, detection current: 
+5–20 nA, and elemental analysis range: 4Be–92U
+X-ray Photoelectron Spectroscopy (XPS) (K-Alpha+; Thermo Fisher 
+Scientific, USA) was considered using an analytical chamber working at 
+a pressure of approximately 3 × 10  7 mba, and a monochromatized Al 
+Kα source was used as the X-ray source, with an energy of 1486.6 eV, 6 
+mA × 12 kV, and a spot size of 400 μm. The scanning modes allows for 
+the analysis of binding energy, with a full-spectrum scanning fluence of 
+100 eV in 1 eV steps and a narrow-spectrum scanning fluence of 50 eV in 
+0.05 eV steps. Surface-contaminated C 1 s (284.8 eV) was used as the 
+standard for correction.
+Transmission electron microscopy (TEM) (JEM–F200; JEOL, Japan) 
+with an acceleration voltage of 200 kV and selected area electron 
+diffraction (SAED) equipped with an EDS (JED–2300T; JEOL, Japan) 
+were used to examine the particle sizes, particle morphologies, and 
+structure features. Before the observation, the sample was dispersed in 
+ethanol and a drop of the dispersion was deposited and dried on a 
+carbon-coated copper grid for the observation.
+2.5. Conductivity tests
+The high-temperature impedance measurement system consists of an 
+impedance analyzer and a temperature-controlled heating device con-
+nected to it. The heating system (DMS1000; BALAB Technologies, 
+China) utilizes resistance wire as a heating element and is outfitted with 
+K-type thermocouples for precise temperature monitoring. It can ach-
+ieve a maximum temperature of 1000◦C with a control accuracy of ±
+0.5◦C and a heating rate adjustable between 0 and 10◦C per minute. The 
+impedance analyzer (WK65100; Wayne Kerr, UK) operates within a 
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+2 
+
+--- page 3 ---
+frequency range of 0.1 Hz–10 MHz, with a frequency resolution of 1 
+mHz. It features a high-frequency LCR meter that enables simultaneous 
+measurement of impedance (Z, Z’, Z’’), resistance (R), and other pa-
+rameters. For this study, measurements were initiated at 100◦C, with 
+data points recorded at an interval of 40◦C. Impedance spectral mea-
+surements at each temperature point covered the 100 kHz to 10 MHz 
+frequency range, using a setup of 20 frequency points per ten-octave 
+range, with a single sample at each frequency point, for a total of 100 
+frequency response data. To facilitate impedance measurement, a 
+specialized test element was designed. These electrode slices are con-
+nected to the high-temperature heating system, ensuring accurate and 
+reliable data acquisition. The specifications of the measurement element 
+and the platinum sheets can be found in Fig. S1.
+3. Results
+3.1. Structural analysis of the RuO2#a and RuO2#g
+Fig. 2a shows the XRD patterns for both RuO2#a and RuO2#g. The 
+diffraction peaks of these crystals closely match those of the tetragonal 
+rutile RuO2 crystals (PDF#04–006–7401 and PDF#04–009–7482) 
+without any additional peaks. Further analysis of the lattice parameters 
+for both RuO2#a and RuO2#g, as shown in Table S3, indicates that 
+RuO2#a has a larger lattice parameter but a smaller particle size 
+compared to RuO2#g. The average particle size of RuO2 crystals along 
+the direction of this crystal plane was calculated by the diffraction peak 
+(2θ = 29.19◦) of the (110) crystal plane family in the XRD pattern using 
+Scherrer’s equation. In the rutile structure of RuO2 crystal, each Ru 
+cation is coordinated with six oxygen anions, forming an octahedral 
+configuration as shown in Fig. 2b The XPS analysis of RuO2#a and 
+RuO2#g, shown in Fig. 2c, confirms that both samples consist only of 
+ruthenium and oxygen. The high resolution Ru 3d spectra show spin- 
+orbit peaks at 280.70 eV of RuO2#a and 280.63 eV of RuO2#g, indic-
+ative of Ru 3d5/2 for Ru4+ in the RuO2 compound [28]. In addition, weak 
+intensity peaks at 282.58 eV and 286.78 eV for RuO2#a, and at 282.52 
+eV and 284.83 eV for RuO2#g, are attributed to satellite peaks. In 
+particular, three distinct peaks with binding energies of 284.38, 286.50, 
+and 288.22 eV for RuO2#a, and 284.34, 286.86, and 288.63 eV for 
+RuO2#g are attributed to C-C, C-O-C, and C-O=C bonds, respectively.40 
+The Ru 3p spectra for RuO2#a show two spin-orbit peaks at 462.38 eV 
+and 484.28 eV, related to Ru 3p3/2 and Ru 3p1/2 of Ru4+ [30]. In 
+RuO2#g, similar binding energies of 462.32 eV and 484.22 eV are 
+observed, further emphasizing the structural similarity between the two 
+samples.
+The results obtained from SEM–EDS and optical microscopy provide 
+further insight into the morphology of the RuO2 crystals. As shown in 
+Fig. 2d, RuO2#a is an acicular crystal with lengths of up to 100 μm or 
+more. In contrast, RuO2#g appears as large agglomerated clusters with 
+sizes ranging from 200 to 300 μm, but the size of individual particles 
+within these clusters is on the nanoscale. Whilst some traces of RuO2#a 
+are present within the RuO2#g sample, the predominant material re-
+mains RuO2#g, ensuring that this presence does not significantly affect 
+the experimental results. EDS measurements show a concentrated dis-
+tribution of ruthenium and oxygen elements, with no other elements 
+detected apart from Au due to the gold coating applied during sample 
+preparation. The combined results of the XRD (Fig. 2a) and XPS (Fig. 2c) 
+analyses suggest that both samples are pure RuO2.
+The microscopic morphology of the RuO2 crystals incorporated into 
+the glass remains stable throughout the experiment. However, the dis-
+tribution of RuO2 within the glass matrix varies with changes in RuO2 
+content. Fig. 4 shows images of the glass composite at different RuO2 
+concentrations as observed by SEM–EDS. Fig. 4(a–c) depict the distri-
+bution of RuO2#a in the glass matrix and the distribution of RuO2#g in 
+the glass matrix were shown in Fig. 4(d–f). The number of RuO2 crystals 
+observed in the Fig. is more numerous as the RuO2 content increases. 
+Both crystals are present as clusters in the glass matrix, However, 
+RuO2#a tends to be head-to-tail due to its specialized shape.
+Fig. 1. Schematic diagram of the preparation of RuO2#a and RuO2#g by the MSS.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+3 
+
+--- page 4 ---
+3.2. Effect of RuO2#a and RuO2#g on the conductivity of nuclear waste 
+glass melts
+EIS measurements of composite samples provide insight into the 
+different electrochemical behaviors exhibited by these materials. The 
+densities of RuO2#a, RuO2#g and glass were measured using an elec-
+tronic densitometer (MDS-300) with alcohol as the measuring medium, 
+and the densities of the three were 6.9, 6.5 and 2.5 g/cm3, respectively, 
+and the experimental samples with different volume fractions of RuO2 
+were subsequently designed based on the densities. Fig. 5 displays the 
+electrochemical impedance spectroscopy (EIS) spectra for samples base 
+glass, R-B#ax and R-B#gx (x=0, 0.4, 0.8, 1.2, or 3.0). To facilitate 
+observation, we present only the EIS spectra measured at selected 
+temperatures (100, 180, 380, 580, 780, and 980 ◦C). Some data that 
+cannot be visualized due to scale issues are placed in Figs. S3-S10.
+The base glass (Fig. 5a) and R-B#g0.4 (Fig. 5d) show typical features 
+of ionic conductors, where the curve in the high-frequency region ex-
+hibits semicircular arcs at lower temperatures and the diameter of the 
+arcs decreases progressively with increasing temperature (Fig. S3 and 
+Fig. S6) [10]. Due to the lower frequency limit, no inclined straight lines 
+related to the ion diffusion process were observed on the right side of the 
+plot (low-frequency region). Notably, the overall impedance of the 
+samples decreased substantially with increasing temperature, reflecting 
+a strong temperature dependence of the samples’ impedance [31].
+Prior to 580 ◦C, the impedance values of R-B#gx (Fig. 5b, Fig. 5f and 
+Fig. 5h, x ≥ 0.8 vol %) and R-B#ax (Fig. 5c, Fig. 5e and Fig. 5g) increase 
+slightly with rising temperature, indicative of metal-like conductor 
+behavior where electron transport constitutes the dominant conduction 
+mechanism. Notably, a marked decrease in impedance is observed with 
+increasing temperature, signifying a transition to ionic conduction as the 
+primary charge transport mechanism. It is worth noting that although 
+the RuO2-glass composites undergo an ionic-electronic conductivity 
+transition at a temperature close to the glass transition temperature (Tg), 
+this transition is not related to the glass transition phenomenon itself, 
+but refers to the fact that the ionic conductivity exceeds the electronic 
+conductivity at elevated temperatures (and vice versa at lowered tem-
+peratures), which may be mainly related to the content and morphology 
+of RuO2.
+The Zviwe2 software was utilised to analyse the data and determine 
+the resistance (R) of the glass samples. The conductivity was then 
+calculated using the following equation: 
+σ= dA R (1) 
+where d represents the thickness of the glass, and A indicates the contact 
+area between the glass and the electrode. The resistance obtained from 
+the fit corresponds closely to the value at the high-frequency intersec-
+tion of the polarization semicircle with the Z’ axis. The results are pre-
+sented in Fig. 6, which shows a plot of the logarithm of the sample 
+conductivity versus 10,000/T. Furthermore, the relationship between 
+conductivity and temperature for both the base glass and R-B#g0.4 can 
+be approximated using the VTF equation [22,32–34] along with the 
+Arrhenius equation [35], as described in Eq. 2–3: 
+σ= AVFT
+T exp
+(   EVFT
+R(T  T0)
+) 
+T> Tg
+)
+(2) 
+Fig. 2. (a) XRD patterns and (b) crystal structure rutile-type RuO2; (c) XPS profiles of RuO2#a and RuO2#g (Left: C 1s and Ru 3d Middle: Ru 3p Right: O 
+1s); SEM images, metallurgical microscopy images and elemental distribution of (d) RuO2#a and (e) RuO2#gTEM observation was carried out to understand 
+the morphological characteristics and structural details of the crystals of RuO2 crystals. Fig. 3(a–b) shows a TEM image of RuO2#a, the crystals are acicular structures 
+with local lengths up to 500 nm. In contrast, Fig. 3(i–j) shows an image of granular RuO2#g, characterized by large agglomerates approximately of about 50 nm in 
+diameter. A high-resolution TEM (HRTEM) image further elucidates the crystal structure. Fig. 3c and 3k show the lattice patterns for RuO2#a and RuO2#g, 
+respectively. The lattice spacing for RuO2#a is measured to be 0.318 nm (Fig. S2a), which correlates with the (110) crystallographic plane of RuO2 
+(PDF#04–006–7401). For RuO2#g, the lattice spacing is 0.258 nm (Fig. S2b), corresponding to the (101) crystallographic plane (PDF#04–009–7482). In the SAED 
+pattern shown in Fig. 3d, a single crystal pattern associated with the [001] crystal orientation of RuO2#a is observed, corresponding to the (200), (310), and (110) 
+crystallographic planes of the tetragonal RuO2 crystal. Similarly, in Fig. 3l, a SAED pattern along the [100] crystal orientation corresponding to the (011), (002), and 
+(011) crystallographic planes of RuO2#g. Fig. 3h and 3p illustrate the lattice orientations associated with the diffraction patterns of RuO2#a and RuO2#g, 
+respectively. In addition, the high-angle annular dark-field scanning transmission electron microscope (HAADF–STEM) images in Fig. 3e and 3m, along with the 
+corresponding elemental distribution profiles in Fig. 3(f–g) and Fig. 3(n–o), confirm the uniform distribution of ruthenium and oxygen in both samples.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+4 
+
+--- page 5 ---
+σ= AT exp(  EaRT)  T< Tg) (3) 
+where A and AVFT are preexponential factor, E is the activation energy, 
+and T0 is the ideal glass transition temperature (usually lower than the 
+actual Tg). The fitting results for these equations are depicted as green 
+and red lines in Fig. 6a. It is important to note that Eq. 2 and Eq. 3
+become inapplicable for samples exhibiting metal-like conductivity 
+characteristics.
+4. Discussion
+4.1. Analysis and characterization of RuO2 crystals synthesized by MSS
+RuO2#a and RuO2#g were synthesized using the MSS method. 
+Fig. 2a illustrates the patterns of XRD of the two crystals. Variations in 
+the intensities of the diffraction peaks correspond to distinct differences 
+in the crystal size and shape of the two types of RuO2. In particular, the 
+XRD pattern for RuO2#a shows higher intensity peaks associated with 
+the (110) crystal plane, suggesting a preferential orientation and a 
+greater tendency to grow along the c-axis [27,36,37]. Negative 
+Fig.Fig. 3. (a) Low-magnification, (b) high-magnification TEM images, (c) HRTEM image, and (d) SAED patterns of RuO2#a. (e) HAADF–STEM image and elemental 
+mapping of (f) Ru and (g) O of RuO2#a. (h) Lattice vectors along the [001] direction in RuO2#a. (i) Low-magnification, (j) high-magnification TEM images, (k) 
+HRTEM image, and (l) SAED patterns of RuO2#g. (m) HAADF–STEM image and elemental mapping of (n) Ru and (o) O of RuO2#g. (p) Lattice vectors along the [100] 
+direction in RuO2#g.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+5 
+
+--- page 6 ---
+correlation between grain size and lattice parameters calculated by 
+Scheller’s equation can be attributed to the size effects associated with 
+nanoscale transition metal particles [38]. In the XPS patterns shown in 
+Fig. 2c, the binding energies corresponding to the Ru 3d5/2 orbitals in 
+RuO2#a and RuO2#g are 280.70 eV and 280.63 eV, respectively. The 
+slight shift in peak positions suggests differences in the crystal structures 
+Fig. 4. SEM and EDS images of (a) R-B#a0.4, (b) R-B#a1.2, (c) R-B#a3.0, (d) R-B#g0.4, (e) R-B#g1.2, and (f) R-B#g3.0 observed at 50x magnification.
+Fig. 5. EIS analyses for the base glass and glass with different RuO2 content: (a) base glass, (b) R-B#g0.8, (c) R-B#a0.4, (d) R-B#g0.4, (e) R-B#a1.2, (f) R-B#g1.2, (g) 
+R-B#a3.0 and (h) R-B#g3.0.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+6 
+
+--- page 7 ---
+of the two samples. In addition, the observed spin-orbit splitting for the 
+main Ru peaks is approximately 4.20 eV for both RuO2#a and RuO2#g, 
+in agreement with reference data [39]. The fitting of the O 1 s spectra 
+shows the presence of three oxygen species. The peaks at 529.21 eV for 
+RuO2#a and 529.14 eV for RuO2#g are indicative of Ru-O bonding. 
+Peaks at 530.31 eV (RuO2#a) and 530.64 eV (RuO2#g) indicate the 
+presence of C=O associated with oxidation of the outer carbon. Finally, 
+peaks at 532.69 eV (RuO2#a) and 532.15 eV (RuO2#g) are attributed to 
+physically or chemically adsorbed water [29,40]. Overall, the close 
+binding energy values for RuO2#a and RuO2#g highlight their similar 
+valence states and compositions.
+The distribution of RuO2 in the glass matrix was observed using EDS. 
+It is worth noting that the RuO2#a content in Fig. 4c is significantly 
+higher than that in Fig. 4a, allowing it to be examined at low magnifi-
+cation (50x). This difference in concentration reveals distinct patterns in 
+the distribution of RuO2 within the glass. The RuO2#a crystals, as shown 
+in Fig. 2d, measure up to 100–200 μm in length. In Fig. 4c, however, 
+there are numerous crystals measuring in the tens of microns in size, 
+probably due to the fragmentation of larger RuO2#a crystals during the 
+testing process. This is further supported by the traces amounts of 200 
+μm RuO2 crystals still visible in Fig. 4c. As the RuO2#g content in-
+creases, denser clusters are formed, while their sizes remain consistent 
+with those shown in Fig. 2e. From these observations, it can be 
+concluded that the sizes of neither RuO2#a nor RuO2#g changed 
+significantly during the experiment. A direct comparison indicates that 
+undissolved RuO2#a is more abundant than undissolved RuO2#g at 
+equivalent RuO2 concentrations, suggesting that RuO2#a has a lower 
+solubility in the glass matrix compared to RuO2#g. This reduced solu-
+bility may be due to the larger size of RuO2#a crystals, which may 
+hinder their dissolution. In contrast, although RuO2#g clusters are 
+similar in size, the smaller particles within these clusters increase their 
+solubility in the matrix. In addition, we observed that RuO2#a tends to 
+form more head-to-tail contacts more frequently in the glass matrix, 
+whereas the clusters of RuO2#g remain separated by the surrounding 
+glass.
+4.2. Relationship between RuO2 morphology and Xc obtained based on 
+generalized effective medium equation (GEM) equation
+The conductivity of RuO2-glass composites increases with the in-
+crease of RuO2 content. The base glass and R-B#g0.4 showed a signifi-
+cant ionic conductivity. It’s worth noting that R-B#ax exhibited lower 
+impedance values in comparison to R-B#gx, despite equivalent RuO2 
+contents. It was found that R-B#a0.4 exhibited conductivity akin to that 
+of a metal-like conductor. This finding indicates that the RuO2vol frac-
+tion necessary for R-B#ax to transition from an ionic to a metal-like 
+conductor lies within the range of 0 to 0.4 vol %. In order to refine 
+our understanding of the volume fraction of RuO2 at which R-B#gx 
+underwent a shift in conductive properties, a sample R-B#g0.8 was 
+designed. This sample also exhibited metal-like conductive properties, 
+suggesting that the transition of R-B#ax from an ionic conductor to a 
+metal-like conductor occurs within a RuO2vol fraction range of 0.4 vol % 
+to 0.8 vol %.
+In Fig. 6b, it is observed that all samples from the R-B#ax series 
+demonstrate typical metal-like conductivity at temperatures below Tg. 
+In a similar manner, the samples from the R-B#gx series, with the 
+exception of R-B#g0.4, exhibit comparable metal-like conductivity, 
+thereby confirming our earlier findings. A notable observation is that the 
+conductivity of the composite samples containing acicular RuO2 crystals 
+is approximately an order of magnitude higher than that of the samples 
+with granular RuO2. This finding suggests that R-B#ax samples are more 
+susceptible to the transition from ionic to electronic conduction.
+In order to determine precisely the threshold at which the electron- 
+ion conductivity of the sample occurs, we fitted the conductivity data 
+using non-linear curve fitting with Origin software and utilised the GEM 
+proposed by McLachlan [41–45] as shown in Eq. 4: 
+f σ
+1
+t
+l   σ
+1
+tm
+σ
+1
+t
+l + Aσ
+1
+tm
++(1  f) σ
+1
+t
+h  σ
+1
+tm
+σ
+1
+t
+h+ Aσ
+1
+tm
+= 0 (4) 
+where f is the volume fraction of the low-conducting phase, σl is the 
+conductivity of the low-conducting phase, σh is the conductivity of the 
+high-conducting phase, the constant A= fc1  fc (fc is the critical volume 
+fraction), and t is an adjustable exponent with respect to the shape and 
+orientation of the inclusions. The GEM equation is an empirical formu-
+lation derived from Bruggeman’s asymmetric and symmetric models 
+and characterizes an intermediate state where neither phase completely 
+occupies the medium nor completely encapsulates the other [46]. For 
+our analysis, we have taken the volume fraction of the highly conductive 
+RuO2 phase as the independent variable. As a result, Eq. 4 can be 
+rewritten as Eq. 5: 
+X σ
+1
+t
+R  σ
+1
+t
+total
+σ
+1
+t
+R+
+(
+1  Xc
+Xc
+)
+σ
+1
+t
+total
++(1  X) σ
+1
+s
+G  σ
+1
+s
+total
+σ
+1
+s
+G+
+(
+1  Xc
+Xc
+)
+σ
+1
+s
+total
+= 0 (5) 
+where σR is the conductivity of the RuO2 phase, σG is the conductivity of 
+the underlying glass phase, Xc is the critical volume fraction (percolation 
+threshold), and the parameters s and t appearing in the equation are 
+related to the power-law conductivity index, which determine the way 
+of approaching the percolation threshold as a function of the 
+Fig. 6. Dependence of the logarithm of the electrical conductivity on the inverse temperature for (a) all samples, (b) R-B#ax and (c) R-B#gx.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+7 
+
+--- page 8 ---
+conductivity from the conductive (t, when X > Xc) or the insulating (s, 
+when X > Xc) [15]. In this case, the conducting medium is RuO2, while 
+the insulating medium is a glass matrix.
+When the RuO2 concentration reaches a critical volume fraction, 
+there is an exponential increase in conductivity. Fig. 7b and Fig. 7c show 
+the relationship between conductivity and RuO2 content for the R-B#ax 
+and R-B#gx samples respectively. These relationships have been derived 
+by fitting the data to the GEM equation, which gives highly accurate 
+results (R²>0.999). The parameter t is related to the morphology of the 
+inclusions; in general, a higher aspect ratio of the inclusions correlates 
+with a higher value of t [46]. For our analysis, we set t to 1.51 for the 
+R-B#ax samples and 1.40 for the R-B#gx samples. The parameter s, 
+shown in Fig. 7d, represents the magnitude of the change in conductivity 
+during the transition from insulating to conducting states in samples 
+where (X < Xc). As the temperature increases, the change in conduc-
+tivity for these insulating samples slows down, resulting in a decrease in 
+s. As shown in Fig. 7b and Fig. 7c, there is a rapid increase in conduc-
+tivity once the RuO2 content reaches the critical threshold labelled in the 
+figure.
+Fig. 7e shows the corresponding values for both sets of samples, 
+revealing two significant observations. Firstly, the R-B#ax samples 
+exhibit an exceptionally low percolation threshold of about 0.1 vol %, 
+while the R-B#gx samples exhibit a threshold of about 0.65 vol %. Both 
+values are significantly lower than the 1 vol % threshold reported in 
+previous researches [11,13,15] and well below the theoretical geometric 
+percolation limit of 15 vol % [47]. We attribute this observation to the 
+size of the RuO2 crystals. In the R-B#ax samples, the larger and elon-
+gated RuO2 crystals are more likely to contact neighboring crystals 
+within the glass matrix, facilitating the formation of a continuous 
+conductive pathway. And in the R-B#gx samples, smaller RuO2 clusters 
+aggregate into larger clusters, increasing the likelihood of contact, while 
+the finer RuO2 particles can dissolve in the glass matrix and act as "relay 
+stations" between the clusters [48]. This mechanism effectively reduces 
+the amount of RuO2 necessary to develop conductivity. Secondly, we 
+found that Xc is largely independent of temperature and is primarily 
+influenced by the morphology and size of the RuO2 crystals. Fig. 7f il-
+lustrates the effect of the phase conductivities on the total conductivity, 
+showing that the conductivity of the glass matrix (σG) increases with 
+temperature, highlighting its thermal dependence. In contrast, the fitted 
+(σG values remain relatively constant with temperature, resembling the 
+behavior of a metallic conductor. Notably, σG decreases by several or-
+ders of magnitude compared to the conductivity of pure RuO2, sug-
+gesting the presence of interparticle contact resistance [15].
+5. Conclusions
+An examination of the preparation of acicular and granular RuO2 
+crystals through MSS, was conducted to assess their effects on the con-
+ductivity of nuclear waste glass melts. It was observed that both RuO2#a 
+and RuO2#g manifest a congruent crystal structure and elemental 
+composition. RuO2#a manifests as acicular crystals with a length of 100 
+μm, while RuO2#g comprises nanoparticles several nanometers in size, 
+which typically aggregate into clusters. The low solubility of RuO2 in the 
+glass matrix leads to the predominance of undissolved RuO2 crystals, 
+irrespective of their morphology.
+Impedance measurements of the samples revealing that both the base 
+glass and R-B#g0.4 demonstrate ionic conductor characteristics. Con-
+ductivity of both samples increased with an increase in temperature. The 
+relationship between conductivity and temperature during vitrification 
+can be accurately described by the VFT equation for temperatures above 
+Tg and by the Arrhenius equation for temperatures below Tg. In contrast, 
+both R-B#ax and R-B#gx (for x>0.4 vol %) exhibited properties typical 
+of metal-like conductors, indicating that their conductivity remained 
+largely unchanged with temperatures below Tg. The relationship 
+Fig. 7. (a) Distribution of RuO2#g and RuO2#a in the glass matrix. The data, obtained through fitting the GEM equation, reveal the following: (b) the relationship 
+between RuO2 content and conductivity of (b) R-B#ax and (c) R-B#gx, (d) the power-law conductivity exponents s, (e) the critical fraction Xc, and (f) the RuO2 and 
+glass matrix conductivities.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+8 
+
+--- page 9 ---
+between conductivity and the morphology and content of RuO2 within 
+the inhomogeneous RuO2-glass composite system is effectively fitted by 
+the GEM equation. The studies indicate a critical volume fraction of 
+RuO2 at approximately 0.1 vol % for the ionic-electronic conduction 
+transition in the R-B#ax composite sample, while for the R-B#gx sam-
+ple, this fraction is around 0.65 vol %. The Xc is exclusively dictated by 
+the morphology of RuO2, remaining unaffected by both the quantity of 
+RuO2 and the prevailing temperature. Consequently, it can be deduced 
+that the acicular RuO2 structure is more conducive to forming a 
+continuous conductive network, thereby enhancing its permeability.
+CRediT authorship contribution statement
+Xilei Duan: Resources, Data curation, Writing – review & editing, 
+Methodology, Formal analysis, Conceptualization, Writing – original 
+draft, Validation. Qiang Zhang: Methodology, Conceptualization, Re-
+sources, Supervision. Xueyang Liu: Conceptualization, Resources. 
+Zhenghua Qian: Resources, Conceptualization. Kui Zhang: Resources. 
+Guanyu Zhu: Resources. Xiaofeng Liu: Writing – review & editing, 
+Methodology. Zhanglian Xu: Methodology. Yanbo Qiao: Methodology, 
+Supervision, Project administration, Conceptualization, Funding 
+acquisition.
+Declaration of competing interest
+We declare that we have no financial and personal relationship with 
+other people or organizations that can in appropriately influence our 
+work, there is no professional or other personal interest of any nature or 
+kind in any product, service and company that could be construed as 
+influencing the position presented in, or the review of, the manuscript 
+entitled.
+Acknowledgments
+Special thanks to Dr Rafael B. Nuernberg for his guidance on the 
+fitting of the GEM equation. This work was supported by the National 
+Natural Science Foundation of China (No. 52370155).
+Supplementary materials
+Supplementary material associated with this article can be found, in 
+the online version, at doi:10.1016/j.jnucmat.2025.156068.
+Data availability
+Data will be made available on request.
+References
+[1] T. Akai, J. Nishii, M. Yamashita, H. Yamanaka, Chemical behavior of platinum- 
+group metals in oxide glasses, J. Non-Cryst. Solids 222 (1997) 304–309, https:// 
+doi.org/10.1016/S0022-3093(97)90128-9.
+[2] X. Duan, X. Liu, Z. Qian, Q. Zhang, M. Jiang, L. Li, K. Zhang, Y. Qiao, Revealing the 
+growth mechanism of ruthenium oxide in glass melt: the effects of alkali metals on 
+crystal growth, J. Radioanal. Nucl. Chem. 334 (2025) 343–355, https://doi.org/ 
+10.1007/s10967-024-09730-0.
+[3] X. Duan, X. Liu, Z. Qian, Q. Zhang, L. Li, K. Zhang, Y. Qiao, Controlled growth of 
+ruthenium dioxide nanostructures in borosilicate glass melts, J. Nucl. Mater. 603 
+(2025) 155436, https://doi.org/10.1016/j.jnucmat.2024.155436.
+[4] Ch. Krause, B. Luckscheiter, Properties and behavior of the platinum group metals 
+in the glass resulting from the vitrification of simulated nuclear fuel reprocessing 
+waste, J. Mater. Res. 6 (1991) 2535–2546, https://doi.org/10.1557/ 
+JMR.1991.2535.
+[5] P.B. Rose, D.I. Woodward, M.I. Ojovan, N.C. Hyatt, W.E. Lee, Crystallisation of a 
+simulated borosilicate high-level waste glass produced on a full-scale vitrification 
+line, J. Non-Cryst. Solids 357 (2011) 2989–3001, https://doi.org/10.1016/j. 
+jnoncrysol.2011.04.003.
+[6] G. Roth, S. Weisenburger, Vitrification of high-level liquid waste: glass chemistry, 
+process chemistry and process technology, Nucl. Eng. Des. 202 (2000) 197–207, 
+https://doi.org/10.1016/S0029-5493(00)00358-7.
+[7] K. Uruga, T. Usami, T. Tsukada, S. Komamine, E. Ochi, Viscoplasticity of simulated 
+high-level radioactive waste glass containing platinum group metal particles, 
+J. Nucl. Mater. 452 (2014) 419–424, https://doi.org/10.1016/j. 
+jnucmat.2014.05.062.
+[8] X. Zhao, Y. Wang, P. Lin, L. Li, L. Jiao, Z. Wu, Z. Guo, G. Luo, M. Lin, Dissolution 
+behavior of palladium and rhodium in glass melts: implications for the viscosity 
+and electrical conductivity of high-temperature melts, Prog. Nucl. Energy 164 
+(2023) 104886, https://doi.org/10.1016/j.pnucene.2023.104886.
+[9] C. Simonnet, A. Grandjean, J. Phalippou, Electrical behavior of platinum-group 
+metals in glass-forming oxide melts, J. Nucl. Mater. 336 (2005) 243–250, https:// 
+doi.org/10.1016/j.jnucmat.2004.09.019.
+[10] C. Simonnet, A. Grandjean, Mixed ionic and electronic conductivity of RuO2–glass 
+composites from molten state to glassy state, J. Non-Cryst. Solids 351 (2005) 
+1611–1618, https://doi.org/10.1016/j.jnoncrysol.2005.04.049.
+[11] R.B. Nuernberg, N.M.P. Machado, D. Jouglard, L. del Campo, The origin of 
+hysteresis in the electrical behavior of RuO2-glass composite melts, J. Non-Cryst. 
+Solids 557 (2021) 120596, https://doi.org/10.1016/j.jnoncrysol.2020.120596.
+[12] H. Kamat, B.I. Arias-Serrano, A. Yaremchenko, A. Goel, Ruthenium solubility and 
+its impact on the crystallization behavior and electrical conductivity of MoO3- 
+containing borosilicate-based model high-level nuclear waste glasses, J. Non-Cryst. 
+Solids 549 (2020) 120356, https://doi.org/10.1016/j.jnoncrysol.2020.120356.
+[13] C. Simonnet, Mixed ionic and electronic conductivity of oxides from molten state to 
+glassy state: application to RuO2-glass composites, Solid. State Ion. 175 (2004) 
+695–698, https://doi.org/10.1016/j.ssi.2004.08.026.
+[14] D. Jouglard, M. Neyret, L. Del Campo, M. Malki, Electrical property investigations 
+and microstructure characterization of a nuclear borosilicate glass ceramic, J. Nucl. 
+Mater. 510 (2018) 27–37, https://doi.org/10.1016/j.jnucmat.2018.07.053.
+[15] R.B. Nuernberg, N.M.P. Machado, M. Malki, M. Neyret, Electrical behavior of 
+RuO2-glass composites: the effect of RuO2 particle size on the percolation 
+threshold, J. Nucl. Mater. 546 (2021) 152777, https://doi.org/10.1016/j. 
+jnucmat.2020.152777.
+[16] W. Grünewald, G. Roth, W. Tobie, et al., The role of the platinum group elements 
+ruthenium, rhodium, and palladium in the vitrification of radioactive high level 
+liquid waste using joule heated ceramic lined waste glass melters, Glass Tech.: Eur. 
+J. Glass Sci. Technol. A 49 (2008) 266–278.
+[17] J. Puig, C. Hanotin, M. Neyret, P. Marchal, High temperature rheological study of 
+borosilicate glasses containing platinum group metal particles by means of a mixer- 
+type rheometer, J. Nucl. Mater. 469 (2016) 112–119, https://doi.org/10.1016/j. 
+jnucmat.2015.11.053.
+[18] K. Adachi, S. lida, K. Hayashi, Ruthenium clusters in lead-borosilicate glass in thick 
+film resistors, J. Mater. Res. 9 (1994) 1866–1878, https://doi.org/10.1557/ 
+JMR.1994.1866.
+[19] A. Kusy, Classical percolation threshold and resistance versus temperature 
+behaviour of RuO2-glass films, Phys. B 240 (1997) 226–241, https://doi.org/ 
+10.1016/S0921-4526(97)00426-2.
+[20] Y.-M. Chiang, L.A. Silverman, R.H. French, R.M. Cannon, Thin glass film between 
+ultrafine conductor particles in thick-film resistors, J. Am. Ceram. Soc. 77 (1994) 
+1143–1152, https://doi.org/10.1111/j.1151-2916.1994.tb05386.x.
+[21] O. Abe, Y. Taketa, Electrical conduction in thick film resistors, J. Phys. D: Appl. 
+Phys. 24 (1991) 1163–1171, https://doi.org/10.1088/0022-3727/24/7/022.
+[22] C. Simonnet, J. Phalippou, M. Malki, A. Grandjean, Electrical conductivity 
+measurements of oxides from molten state to glassy state, Rev. Sci. Instrum. 74 
+(2003) 2805–2810, https://doi.org/10.1063/1.1564272.
+[23] R. Pflieger, L. Lefebvre, M. Malki, M. Allix, A. Grandjean, Behaviour of ruthenium 
+dioxide particles in borosilicate glasses and melts, J. Nucl. Mater. 389 (2009) 
+450–457, https://doi.org/10.1016/j.jnucmat.2009.02.034.
+[24] R. Pflieger, M. Malki, Y. Guari, J. Larionova, A. Grandjean, Electrical conductivity 
+of RuO2-borosilicate glasses: effect of the synthesis route, J. Am. Ceram. Soc. 92 
+(2009) 1560–1566, https://doi.org/10.1111/j.1551-2916.2009.03088.x.
+[25] J. Vilˇc´akov´a, P. S´aha, O. Quadrat, Electrical conductivity of carbon fibres/polyester 
+resin composites in the percolation threshold region, Eur. Polym. J. 38 (2002) 
+2343–2347, https://doi.org/10.1016/S0014-3057(02)00145-3.
+[26] A. Piarristeguy, R. Nuernberg, D. Jouglard, M. Ramonda, R. Arinero, A. Pradel, 
+M. Neyret, High-resolution electrical characterization of RuO2-borosilicate glass 
+composites, J. Alloys. Compd. 876 (2021) 160123, https://doi.org/10.1016/j. 
+jallcom.2021.160123.
+[27] Q. Zhang, Z. Qian, Y. Wei, X. Liu, P. Zhang, Y. Gao, Y. Qiao, X. Liu, Molten salt- 
+derived RuO2 nanocrystals and nanowires: unveiling correlations of morphology, 
+microstructure, and electrocatalytic performance, Inorg. Chem. 62 (2023) 
+18257–18266, https://doi.org/10.1021/acs.inorgchem.3c02866.
+[28] I. Kajan, H. Lasseson, I. Persson, C. Ekberg, Interaction of ruthenium tetroxide with 
+surfaces of nuclear reactor containment building, J. Nucl. Sci. Technol. 53 (2016) 
+1397–1408, https://doi.org/10.1080/00223131.2015.1120245.
+[29] L. Zhang, Z. Lang, Y. Wang, H. Tan, H. Zang, Z. Kang, Y. Li, Cable-like Ru/WNO@C 
+nanowires for simultaneous high-efficiency hydrogen evolution and low-energy 
+consumption chlor-alkali electrolysis, Energy Environ. Sci. 12 (2019) 2569–2580, 
+https://doi.org/10.1039/C9EE01647C.
+[30] T. Wang, Z. Li, H. Jang, M.G. Kim, Q. Qin, X. Liu, Interface engineering of oxygen 
+vacancy-enriched Ru/RuO2–Co3O4 heterojunction for efficient oxygen evolution 
+reaction in acidic media, ACS Sustain. Chem. Eng. 11 (2023) 5155–5163, https:// 
+doi.org/10.1021/acssuschemeng.2c07322.
+[31] G.D.L.K. Jayasinghe, M.A.K.L. Dissanayake, P.W.S.K. Bandaranayake, J.L. Souquet, 
+D. Foscallo, Electronic to ionic conductivity of glasses in the Li2O–V2O5–TeO2 
+system, Solid. State Ion. 121 (1999) 19–23, https://doi.org/10.1016/S0167-2738 
+(98)00336-1.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+9 
+
+--- page 10 ---
+[32] H. Vogel, The temperature dependence law of the viscosity of fluids, Phys. Z. 22 
+(1921) 645–646, https://doi.org/10.1063/1.1702361.
+[33] G.S. Fulcher, Analysis of recent measurements of the viscosity of glasses, J. Am. 
+Ceram. Soc. 8 (1925) 339–355, https://doi.org/10.1111/j.1151-2916.1925. 
+tb16731.x.
+[34] G. Tammann, W. Hesse, Die abh¨angigkeit der viscosit¨at von der temperatur bie 
+unterkühlten flüssigkeiten, Zeitschrift Für Anorganische und Allgemeine Chemie 
+156 (1926) 245–257, https://doi.org/10.1002/zaac.19261560121.
+[35] S. Arrhenius, Über die reaktionsgeschwindigkeit bei der inversion von Rohrzucker 
+durch S¨auren, Zeitschrift für Physikalische Chemie 4U (1889) 226–248, https:// 
+doi.org/10.1515/zpch-1889-0416.
+[36] S. Chen, H. Huang, P. Jiang, K. Yang, J. Diao, S. Gong, S. Liu, M. Huang, H. Wang, 
+Q. Chen, Mn-doped RuO2 nanocrystals as highly active electrocatalysts for 
+enhanced oxygen evolution in acidic media, ACS. Catal. 10 (2020) 1152–1160, 
+https://doi.org/10.1021/acscatal.9b04922.
+[37] M. Inoue, I. Hirasawa, The relationship between crystal morphology and XRD peak 
+intensity on CaSO4⋅2H2O, J. Cryst. Growth 380 (2013) 169–175, https://doi.org/ 
+10.1016/j.jcrysgro.2013.06.017.
+[38] Y. Teraoka, Y. Tabata, Crystal size dependence of the lattice constant in transition 
+metals with a nearly half-filled d-band, Surf. Sci. 271 (1992) 308–320, https://doi. 
+org/10.1016/0039-6028(92)90887-C.
+[39] J.F. Moulder, W.F. Stickle, P.E. Sobol, K.D. Bomben, Handbook of X-ray 
+Photoelectron spectroscopy, Perkin-Elmer Corporation Physical Electronics 
+Division, USA, 1993.
+[40] G. Li, H. Jang, S. Liu, Z. Li, M.G. Kim, Q. Qin, X. Liu, J. Cho, The synergistic effect 
+of Hf-O-Ru bonds and oxygen vacancies in Ru/HfO2 for enhanced hydrogen 
+evolution, Nat. Commun. 13 (2022) 1270, https://doi.org/10.1038/s41467-022- 
+28947-9.
+[41] D.S. McLachlan, G. Sauti, The AC and DC conductivity of nanocomposites, 
+J. Nanomater. 2007 (2007) 030389, https://doi.org/10.1155/2007/30389.
+[42] D.S. McLachlan, M. Blaszkiewicz, R.E. Newnham, Electrical resistivity of 
+composites, J. Am. Ceram. Soc. 73 (1990) 2187–2203, https://doi.org/10.1111/ 
+j.1151-2916.1990.tb07576.x.
+[43] D.S. McLachlan, Measurement and analysis of a model dual-conductivity medium 
+using a generalised effective-medium theory, J. Phys. C: Solid State Phys. 21 
+(1988) 1521, https://doi.org/10.1088/0022-3719/21/8/025.
+[44] D.S. McLachlan, An equation for the conductivity of binary mixtures with 
+anisotropic grain structures, J. Phys. C: Solid State Phys. 20 (1987) 865, https:// 
+doi.org/10.1088/0022-3719/20/7/004.
+[45] D.S. McLachlan, R. Rosenbaum, A. Albers, G. Eytan, N. Grammatica, G. Hurvits, 
+J. Pickup, E. Zaken, The temperature and volume fraction dependence of the 
+resistivity of granular Al-Ge near the percolation threshold, J. Phys.: Condens. 
+Matter 5 (1993) 4829–4842, https://doi.org/10.1088/0953-8984/5/27/027.
+[46] M. Naseri, A. Peters, W. Durner, S.C. Iden, Effective hydraulic conductivity of stony 
+soils: general effective medium theory, Adv. Water. Resour. 146 (2020) 103765, 
+https://doi.org/10.1016/j.advwatres.2020.103765.
+[47] P.J.S. Ewen, J.M. Robertson, A percolation model of conduction in segregated 
+systems of metallic and insulating materials: application to thick film resistors, 
+J. Phys. D: Appl. Phys. 14 (1981) 2253–2268, https://doi.org/10.1088/0022- 
+3727/14/12/015.
+[48] G.E. Pike, C.H. Seager, Electrical properties and conduction mechanisms of Ru- 
+based thick-film (cermet) resistors, J. Appl. Phys. 48 (1977) 5152–5169, https:// 
+doi.org/10.1063/1.323595.
+X. Duan et al.                                                                                                                                                                                                                                    Journal of Nuclear Materials 616 (2025) 156068 
+10 

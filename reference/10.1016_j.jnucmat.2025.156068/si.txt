@@ -1,0 +1,88 @@
+
+--- page 1 ---
+ 
+Figure S1. (a) Crucible for impedance measurements. (b) Specification of platinum 
+electrode sheets 
+ 
+ 
+Figure S2. (a) The d-spacings of the (110) plane, as derived from the HRTEM images 
+shown in Figure 3c. (b) The d -spacings of the (101) plane, as determined from the 
+HRTEM images presented in Figure 3k 
+ 
+ 
+ 
+ 
+
+
+--- page 2 ---
+ 
+Figure S3. EIS profiles of base glass measured at 380, 580, 780 and 980 ℃ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure S4. EIS profiles of R-B#g0.8 measured at 100, 180, 380, 780 and 980 ℃ 
+ 
+
+
+--- page 3 ---
+ 
+Figure S5. EIS profiles of R-B#a0.4 measured at 780 and 980 ℃ 
+ 
+ 
+ 
+Figure S6. EIS profiles of R-B#g0.4 measured at 380, 580, 780 and 980 ℃ 
+ 
+ 
+
+
+--- page 4 ---
+ 
+Figure S7. EIS profiles of R-B#a1.2 measured at 100, 180, 380, 780 and 980 ℃ 
+ 
+ 
+ 
+ 
+ 
+Figure S8. EIS profiles of R-B#g1.2 measured at 780 and 980 ℃ 
+ 
+
+
+--- page 5 ---
+ 
+Figure S9. EIS profiles of R-B#a3.0 measured at 100, 180, 380, 780 and 980 ℃ 
+ 
+ 
+ 
+ 
+ 
+Figure S10. EIS profiles of R-B#g3.0 measured 980 ℃ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 6 ---
+Table S1. Purity of reagents in this study 
+SiO2 99% CaO 99% 
+H3BO3 99% ZnO 99% 
+Na2CO3 99% Li2O 99% 
+Al2O3 99% LiCl 99% 
+KCl 99% RuCl3·3H2O 98% 
+ 
+Table S2. Percentage by weight of each component of the base glass (wt %) 
+SiO2 B2O3 Na2O Al2O3 CaO ZnO Li2O 
+59.0 18.0 4.5 7.0 3.5 4.0 4.0 
+ 
+Table S3. Lattice parameters of RuO2 with different morphologies 
+ a b c α β γ 
+Particle 
+size 
+RuO2#a 4.49391 4.49391 3.10834 90.000 90.000 90.000 176 Å 
+RuO2#g 4.49023 4.49023 3.10535 90.000 90.000 90.000 232 Å 
+ 

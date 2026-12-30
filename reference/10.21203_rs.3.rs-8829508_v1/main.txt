@@ -1,0 +1,883 @@
+
+--- page 1 ---
+High-stability K0.25Ir0.5Ru0.5O2 Anode Catalyst
+for Proton Exchange Membrane Water Electrolysis
+under Industrial Operation Conditions
+Deren Yang 
+North China Electric Power University https://orcid.org/0000-0002-2133-8612
+Yue Yang 
+North China Electric Power University
+Yufeng Qin 
+North China Electric Power University
+Yubo Liu 
+North China Electric Power University
+Kang Hua 
+North China Electric Power University
+Gang Wang 
+North China Electric Power University
+Jianguo Liu 
+North China Electric Power University
+Article
+Keywords:
+Posted Date: March 2nd, 2026
+DOI: https://doi.org/10.21203/rs.3.rs-8829508/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.  
+Read Full License
+Additional Declarations: There is NO Competing Interest.
+
+--- page 2 ---
+ 
+ 
+ 
+1 
+High-stability K 0.25Ir0.5Ru0.5O2 Anode Catalyst for Proton 
+Exchange Membrane Water Electrolysis under Industrial 
+Operation Conditions 
+Deren Yang1*, Yang Y ue1, Y ufeng Qin1, Y ubo Liu1, Kang Hua1, Gang Wang1 and Jianguo Liu1* 
+1 Beijing Laboratory of New Energy Storage Technology, Institute of Energy Power Innovation, 
+North China Electric Power University, Beijing 102206, P. R. China. 
+*E-mail: yangderen@ncepu.edu.cn; jianguoliu@ncepu.edu.cn. 
+Abstract 
+While reducing Ir with Ru has emerged as a prominent research trend in anod e catalysts for 
+cost reduction and activity enhancement, achieving long-term durability in proton-exchange 
+membrane (PEM) water electrolyzer (PEMWE) technology remains a significant challenge. 
+Here, we develop a 1D K0.25Ir0.5Ru0.5O2 nanowire as anode catalyst for oxygen evolution 
+reaction (OER). Comprehensive characterization confirms that K0.25Ir0.5Ru0.5O2 possesses a 
+novel crystal structure in which K⁺ intercalated between Ir and Ru atomic colu mns provides 
+sufficient stabilization in neighboring bimetallic sites. Synergy bet ween bimetallic atomic 
+columns in this Ru-rich catalyst reduces the Gibbs free energy and weakens O* adsorp tion in 
+the Ir-like AEM pathway. Therefore, the K0.25Ir0.5Ru0.5O2 catalyst exhibits exceptional OER 
+activity, achieving an ultralow overpotential of 184 mV at 10 mA cm geo-2 in a three-electrode 
+system and a low cell voltage of 1.775 V at 3.0 A cmgeo-2 in a PEMWE system. The long-term 
+stability of the Ru-rich structure in this potassium-metal oxides is further demonstrated under 
+both steady-state operation (>6500 h) and simulated dynamic power inputs (> 2800 h). By 
+synergistically merging Ru-like activity with Ir-like durability, K 0.25Ir0.5Ru0.5O2 holds great 
+
+--- page 3 ---
+ 
+ 
+ 
+2 
+potential to bridge the gap between fundamental research and industrial PEMWE application 
+for Ru-based catalysts. 
+Introduction 
+H2, recognized as a key energy carrier in low-carbon transitions, offers a series of  application 
+advantages through its high energy density and inherent recyclability. The decarbonization 
+potential of H 2 critically depends on the large-scale production of green hydrogen via proton 
+exchange membrane water electrolysis (PEMWE) powered by intermittent renewable 
+electricity from solar, wind, and hydropower sources1. While this integration pathway presents 
+a feasible strategy for achieving global carbon neutrality goals, its current developm ent faces 
+fundamental challenges in electrocatalytic materials science. The sluggish oxygen evolution 
+reaction (OER) kinetics of anode electrocatalysts limits the overall PEMWE efficiency2,3. 
+Current US Department of Energy (DOE) 2026 technical benchmarks establish a basic 
+operational guideline for OER electrocatalysts—achieving 3 A cmgeo-2 at ≤1.80 V cell voltage4. 
+This performance standard starkly contrasts with the predominantly reported OER 
+electrocatalysts, which typically exhibit ultralow overpotentials in three-el ectrode system but 
+relatively high cell voltages in PEM WE system. More importantly, obvious activity decay is 
+commonly observed within 300 hours, even at low current densities (<50 mA cmgeo-2) in three-
+electrode tests 5. This current research gap between industrial operational standards and lab-
+synthesized catalyst performances poses a huge technical barrier to PEMWE application4.  
+To date, high-cost IrO2 remains the best anodic catalyst for OER due to its balanced activity-
+stability advantage. Although RuO2 electrocatalysts usually exhibit the highest intrinsic OER 
+
+--- page 4 ---
+ 
+ 
+ 
+3 
+activity, their inadequate durability at acidic electrolytes under industrial operating conditions, 
+particularly under renewable power fluctuations, limits their practical applic ations6,7. In order 
+to maximize the stability, strategies such as doping 8-11, support integration 12-14, and 
+morphological control15,16 have been extensively developed to synthesize a series of novel Ru-
+rich materials. Nevertheless, most Ru-rich crystal structures remain insuf ficient to meet the 
+stability requirements of industrial PEMWE operation 10,11. Addressing these limitations 
+requires urgent breakthroughs in Ru-based anode electrocatalyst that simultaneously achieve 
+high activity and stability at industry-level current densities (≥1 A cm-2), which is essential for 
+developing a stable Ru-rich material system for sustainable hydrogen economies 8,17. AxMyOz 
+catalysts usually demonstrate high activity and stability during the OER process , which 
+provides a pathway to overcome the inherent instability of traditional Ru-rich structures18,19. 
+Utilizing Ru atomic column to replace M (Ir) and introducing K + interlayer as A to construct 
+Ru-rich crystal may address above challenges through three synergistic structural advantages: 
+(1) Ru atomic columns and adjacent Ir will maximize the synergistic cata lytic effect through 
+combining the high activity of Ru with the superior stability of Ir 20,21, (2) bimetallic structure 
+in this potassium-metal oxides can simultaneously lower activation energy barriers a nd 
+optimize oxygen intermediate adsorption energetics 21 and (3) K + intercalation acts as a 
+protective buffer that inhibits structural degradation and dissolution of Ru an d Ir atomic 
+columns in the acidic OER environment 19. Therefore, this 1D K 0.25Ir0.5Ru0.5O2 crystal holds 
+great promise in the simultaneous enhancement of catalytic activity and stability in both three-
+electrode and PEM systems.  
+In this study, we successfully synthesized 1D K 0.25Ir0.5Ru0.5O2 nanowires (N Ws) as a highly 
+
+--- page 5 ---
+ 
+ 
+ 
+4 
+stable anode catalyst for the industry-level PEMWE applications under various operating 
+conditions. The synergistic effect between Ru and Ir atomic columns substantially enhances the 
+intrinsic activity, while the intervening K⁺ intercalation layer and adjacent Ir stabilizes Ru-rich 
+structure. K0.25Ir0.5Ru0.5O2 demonstrates an ultralow overpotential of 184 mV at 10 mA cmgeo-2 
+for OER in a three-electrode cell, and its anode achieves a low Ecell of 1.775 V@3 A cmgeo-2 in 
+a PEM device. Remarkably, PEM electrolyzer using K 0.25Ir0.5Ru0.5O2 as anode catalyst has 
+sustained stable operation for 6500 h at a constant 1.5 A cm geo-2, and for an additional 2800 h 
+under dynamic load cycling, demonstrating practical viability for use with interm ittent 
+renewable electricity.  
+Results 
+1 Characterization of 1D K0.25IrO2 NR 
+ 
+ 
+Fig. 1 Atomic structure and elemental distribution of 1D K 0.25Ir0.5Ru0.5O2 NW. a TEM 
+
+
+--- page 6 ---
+ 
+ 
+ 
+5 
+image of 1D K 0.25Ir0.5Ru0.5O2 NW. b STEM elemental mapping of 1D K 0.25Ir0.5Ru0.5O2 NW. 
+K(purple), Ir(red), Ru(gold). c SAED pattern of K 0.25Ir0.5Ru0.5O2 surface. d Atomic-resolution 
+aberration-corrected high angle annular dark field-scanning transmission electron microscopy 
+(AC-HAADF-STEM) image of 1D K 0.25Ir0.5Ru0.5O2 NW. The inset shows Ir and Ru atomic 
+columns, highlighted by gold and red rectangles, respectively. e Atomic-resolution aberration-
+corrected high-angle annular dark-field ( AC-HAADF-STEM) image of the surface. The red 
+and gold rectangles indicate Ir and Ru atoms, respectively. f The corresponding intensity profile 
+along the right rectangle in c. The scale bars in a, c, d and e are 50 nm, 5 nm-1, 10 nm and 1 nm, 
+respectively.  
+1D ultrathin K0.25Ir0.5Ru0.5O2 NWs were successfully synthesized using a novel pyrrole-induced 
+engineering strategy. As shown in Fig. 1a, as-prepared K 0.25Ir0.5Ru0.5O2 nanocrystal exhibits a 
+1D ultrathin nanowire structure with an average width of 10 nm. STEM elemental map ping 
+further reveals a uniform distribution of K, Ir, and Ru elements across the nanowire (Fig. 1b). 
+To gain more crystal information, we collected the HRTEM image and the corresponding 
+selective-area electron diffraction (SAED) pattern on the surface (Fig. 1 c). SAED image 
+confirms its polycrystalline structure with the presence of (200), (002) and (20-2) facets along 
+the zone axis of [0 -1 0]. The high crystallinity is further evidenced by the high-resolution TEM 
+(HRTEM) image taken from individual K 0.25Ir0.5Ru0.5O2 nanocrystal (Fig. 1d ). The well-
+resolved lattice spacing of 0.4954 nm is in accordance with the (200 ) facet. Each Ir and Ru 
+atomic columns are clearly separated, with the intervening K⁺ ions invisible at atomic resolution 
+(Inset in Fig. 1d).  Atomic-resolution aberration-corrected high angle annular dark field-
+scanning transmission electron microscopy (AC-HAADF-STEM) measurements were further 
+performed to investigate the atomic structure and distribution in K0.25Ir0.5Ru0.5O2 NWs (Fig. 1e). 
+Due to the difference in atomic number between Ir and Ru, a distinct contrast  is observed in 
+
+--- page 7 ---
+ 
+ 
+ 
+6 
+AC-HAADF-STEM images. The brighter spots within the atomic columns correspond to Ir 
+atoms with a higher atomic mass, while the darker spots correspond to Ru atoms with low er 
+atomic mass 22 (Supplementary Fig. 1 and 2). The AC- HAADF-STEM image thus directly 
+visualizes the ordered arrangement of Ir and Ru atomic columns, highlighted by red and yellow 
+rectangles, respectively. And the line scan intensity profile reveals the distinct signal intensities 
+originating from each Ir and Ru atom along the atom column in the right rectangle (Fig. 1f).  
+ 
+Fig. 2 Spectroscopic characterization of 1D K 0.25Ir0.5Ru0.5O2 NW. a XRD curves, b Ir 4f  
+XPS spectra, c Ru 3p XPS spectra and d O 1s XPS spectra of  1D K 0.25Ir0.5Ru0.5O2 NW. e 
+Nitrogen adsorption-desorption isotherms and f Raman spectra of 1D K0.25Ir0.5Ru0.5O2 NWs and 
+its counterparts. 
+Both K 0.25Ir0.5Ru0.5O2 NWs and its counterparts (K 0.25IrO2 and K 0.25RuO2) can be directly 
+synthesized by a pyrrole-assisted fusion method. Compared with the X-ray diffraction (XRD) 
+patterns of K 0.25IrO2 and K 0.25RuO2, K0.25Ir0.5Ru0.5O2 nanocrystal presents a similar hollandite 
+structure with major (-112) and (103) facets (Fig. 2a and Supplementary Fig. 3). Thus, the co-
+addition of Ir and Ru salts does not change the original crystal growth behavior, and no metallic 
+
+
+--- page 8 ---
+ 
+ 
+ 
+7 
+nanoparticles are formed. 
+As different crystal structures are known to possess distinct properties and performance, X-ray 
+photoelectron spectroscopy (XPS) was employed to investigate these structura l differences at 
+the electronic level. As depicted in Supplementary Fig.4 and 5, K 0.25IrO2 and K 0.25RuO2 only 
+exhibit strong Ir 4f and Ru 3p characteristic peaks, respectively. As expected, both Ir 4f and Ru 
+3p characteristic peaks were detected in K0.25Ir0.5Ru0.5O2. The Ir 4f spectra can be deconvoluted 
+into nine peaks, corresponding to two spin-orbit doublets for Ir 4+ and Ir 3+, along with five 
+satellite peaks (Fig. 2b) 23,24. Interestingly, an obvious negative shift of 0.15 eV is observed in 
+both the Ir 4f5/2 and Ir 4f7/2 binding energy of K0.25Ir0.5Ru0.5O2 compared to K0.25IrO2, suggesting 
+a stronger electron-withdrawing effect of Ir atomic column in K0.25Ir0.5Ru0.5O2 (Supplementary 
+Table 1)23,25. The corresponding positive shift of 0.15 eV is also observed in the Ru 3p spectra, 
+confirming that the electron gain of Ir originates from the adjacent R u atomic columns (Fig. 
+2c)26. According to Fig. 2d, the O 1s XPS spectra were deconvoluted into three peaks, assigned 
+to lattice oxygen (M-O), unsaturated oxygen (O vacancy), and adsorbed oxygen (O adsorbed)11,21,27. 
+The M-O binding energy in K 0.25Ir0.5Ru0.5O2 is intermediate between those in K 0.25RuO2 and 
+K0.25IrO2, shifting by approximately +0.30 eV and -0.10 eV , respectively. This indicates an 
+average oxidation state for the Ir/Ru cations that is between those in the single-metal analogues. 
+All these XPS results demonstrate that K0.25Ir0.5Ru0.5O2 inherently possesses distinct electronic 
+structure due to the synergistic interaction between Ir and Ru atomic columns. 
+Raman spectroscopy was employed to gain new insight into the microscopic structure of 
+K0.25Ir0.5Ru0.5O2. In Fig. 2e, the Raman spectra of K 0.25IrO2, K 0.25RuO2, IrO 2 and RuO2 are 
+presented for comparison. The Raman spectrum of K0.25Ir0.5Ru0.5O2 exhibits three characteristic 
+
+--- page 9 ---
+ 
+ 
+ 
+8 
+vibrational modes ( Eg, A1g and B2g) at 515, 579, and 700 cm -1, respectively (Supplementary 
+Table 2)21,28. Notably, all these peaks are systematically located between those of K0.25IrO2 and 
+K0.25RuO2. For instance, the Eg mode (M-O-M stretch vibrations) of K 0.25Ir0.5Ru0.5O2 is 
+intermediate to its counterparts in the two reference samples. This systematic sh ift is 
+characteristic of a homogeneous solid solution. The ordered distribution of Ir and Ru on 
+equivalent crystallographic sites creates an averaged local bonding environment. The resulting 
+Ir-O-Ru bonds possess a force constant intermediate between that of Ir-O-Ir  and Ru-O-Ru 
+bonds, leading to the observed intermediate vibrational frequencies. This finding direct ly 
+demonstrates the formation of a uniform Ir-O-Ru network with a disti nct electronic structure, 
+consistent with our XPS analysis. Furthermore, the 1 D ultrathin nanowire nanostructure 
+delivers a high specific surface area of 101.3 m 2 g -1, which is almost 4 times and 13 times 
+greater than that of commercial RuO2 (23.3 m 2 g -1) and commercial IrO 2 (7.7 m 2 g -1), 
+respectively. As depicted in Fig. 2f, the N 2 adsorption-desorption isotherm of 1D 
+K0.25Ir0.5Ru0.5O2 NWs can be classified as type IV with a distinct hysteresis loop 
+(Supplementary Fig. 6).  
+ 
+
+--- page 10 ---
+ 
+ 
+ 
+9 
+ 
+Fig. 3 Structure representations of 1D K 0.25Ir0.5Ru0.5O2 NW. a XANES spectra and b FT-
+EXAFS spectra of K 0.25Ir0.5Ru0.5O2, K0.25IrO2, IrO2 and Ir foil at Ir L 3-edge. c The Ir L 3-edge 
+FT-EXAFS r space fitting curve of K0.25Ir0.5Ru0.5O2. d XANES spectra and e FT-EXAFS spectra 
+of K0.25Ir0.5Ru0.5O2, K0.25RuO2, RuO2 and Ru foil at Ru K-edge. Inset shows the adsorption edge 
+of XANES spectra. f The Ru K-edge FT-EXAFS r space fitting curve of K 0.25Ir0.5Ru0.5O2. g 
+Corresponding wavelet transforms of K0.25Ir0.5Ru0.5O2, K0.25IrO2, IrO2 NP and Ir foil for the k2-
+weighted Ir L3-edge EXAFS signals. h Corresponding wavelet transforms of K0.25Ir0.5Ru0.5O2,  
+K0.25RuO2 NR, RuO2 and Ru foil for the k2-weighted Ru K-edge EXAFS signals.  
+
+
+--- page 11 ---
+ 
+ 
+ 
+10 
+X-ray absorption spectroscopy (XAS) measurements at the Ir L 3-edge and Ru K-edge were 
+conducted to gain a comprehensive insight into the local electronic and geometric structure of 
+the K0.25Ir0.5Ru0.5O2 crystal (Supplementary Table 3). As revealed by the X-ray absorption near-
+edge spectroscopy (XANES) results in Fig. 3a, the white-line peak of K0.25Ir0.5Ru0.5O2 exhibits 
+a distinct negative shift of 1.99 and 0.50 eV relative to IrO2 and K 0.25IrO2 references, 
+respectively. The low-energy shift indicates a lower oxidation state of Ir bel ow +4, which is 
+consistent with the above XPS results 25. The Fourier-transform (FT) k2-weighted extended X-
+ray absorption fine-structure (EXAFS) spectra of K0.25Ir0.5Ru0.5O2, K0.25IrO2, IrO2 and Ir foil are 
+presented in Fig. 3b. The absence of Ir-Ir scattering path confirms that Ir atoms are not metallic 
+but are periodically arranged within the atomic columns of K 0.25Ir0.5Ru0.5O2. The Ir-L3 edge 
+EXAFS spectra of IrO2, K0.25Ir0.5Ru0.5O2 and K0.25IrO2 show a prominent peak at 1.56, 1.60 and 
+1.63 Å, respectively, which can be clearly attributed to the Ir-O bonds16,18. As for K0.25IrO2, the 
+intercalation of K+ affects the original crystal structure of IrO2, contributing to the increase in 
+Ir-O bond length from 1.56 to 1.63 Å. A notable contraction of the average Ir-O bond length 
+from 1.63 ¯ to 1.60 ¯ is further observed within the K0.25Ir0.5Ru0.5O2 structure. The smaller 
+length of Ir-O bond is attributed to the compressive strain due to the sm aller atomic radius of 
+Ru compared to Ir. Thus, model-based EXAFS fits of K0.25Ir0.5Ru0.5O2 were performed and 
+perfectly reproduced by the experimental FT-EXAFS data, demonstrating a schematic cr ystal 
+model of K0.25Ir0.5Ru0.5O2 presented in Fig. 3c. 
+The chemical states and the atomic coordination structures of Ru in the K0.25Ir0.5Ru0.5O2 crystal 
+were further studied based on Ru K-edge XAFS analysis. Although K0.25Ir0.5Ru0.5O2 exhibits a 
+similar Ru K-edge XANES spectr um to K 0.25RuO2 reference in Fig. 3d, the position of 
+
+--- page 12 ---
+ 
+ 
+ 
+11 
+its absorption edge shifts to higher energy with increasing oxidation state 16,22. This oxidation 
+state significantly above +4 suggests strong electron transfer from Ru to neighboring Ir atoms, 
+a finding fully consistent with the XPS results discussed above.  The FT-EXAFS spectrum of 
+K0.25Ir0.5Ru0.5O2 shows a main peak assigned to a Ru-O shell with a bond distance of 1.44  ¯, 
+and no Ru-Ru scattering is discovered 16,22. The slightly shorter bond length than the 1.53 ¯ 
+distance in K0.25RuO2 can be attributed to the compressive strain (Fig. 3e)29. As revealed in Fig. 
+3f, a model-based Ru K-edge  EXAFS fit of K0.25Ir0.5Ru0.5O2 was also performed and the 
+overlapped curves confirm the proposed crystal structure and structure paramet ers30. The 
+crystal structure of K 0.25Ir0.5Ru0.5O2 was further investigated by the wavelet transform (WT)-
+EXAFS analysis, which exhibits a first shell domain for Ir-O scattering  with an intensity 
+maximum at R=1.60 ¯ and k=7.25 ¯-1 (Fig. 3g). Another intensity maximum at R=1.44 ¯ and 
+k=6.25 ¯ -1 is observed for Ru-O scattering ( Fig. 3k )31. Additionally, WT-EXAFS analysis 
+highlights the absence of Ir-Ir and Ru-Ru coordination shells, which dem onstrates the high 
+structural ordering of the crystal. Based on the above  structural characteristics  using XAS 
+techniques, we conclude that Ir and Ru atoms are homogeneously and periodically dispersed 
+within the K0.25Ir0.5Ru0.5O2 crystal, forming a homogeneous solid solution. 
+3 OER performance in three-electrode cell 
+
+--- page 13 ---
+ 
+ 
+ 
+12 
+ 
+Fig. 4 Electrochemical OER properties in three-electrode cell. a Linear sweep voltammetry 
+(LSV) curves of K0.25Ir0.5Ru0.5O2, K0.25IrO2, K0.25RuO2, C-IrO2 and C-RuO2 in 0.5 M H2SO4 at 
+a scanning rate of 5 mV s -1. b Tafel plots. c Overpotentials of typical current density. d 
+Comparison of the mass activities normalized to Ir+Ru mass. e EIS Nyquist plots of samples. f 
+Chronopotentiometric measurements at 10 mA cmgeo-2, where K0.25Ir0.5Ru0.5O2 performs 500 h 
+stability.  
+The OER performances of K0.25Ir0.5Ru0.5O2 and reference samples in 0.5 M H2SO4 were tested 
+on glassy carbon electrode (GCE) by a standard three-electrode system. All measured potentials 
+in this study were calibrated to the reversible hydrogen electrode (RHE) scale. Figur e 4a and 
+4b present the linear sweep voltammetry (LSV) curves and corresponding Tafel slopes f or 
+K0.25Ir0.5Ru0.5O2, K 0.25IrO2, K 0.25RuO2, C-IrO2 and C-RuO2 in 0.5 M H 2SO4, respectively. As 
+expected, K 0.25Ir0.5Ru0.5O2 displays the highest OER activity among all studied samples, 
+delivering a Ru-like overpotentials of 184 mV at 10 mA cm -2 (Supplementary Table 4). 
+Furthermore, its outstanding OER kinetics are also reflected by the smallest Tafel slope of 51.70 
+mV dec-1 compared to that of K 0.25IrO2 (69.96 mV dec-1), K0.25RuO2 (57.80 mV dec-1), C-IrO2 
+
+
+--- page 14 ---
+ 
+ 
+ 
+13 
+(76.51 mV dec-1) and C-RuO2 (67.30 mV dec-1). The evaluation of an electrocatalyst system is 
+generally presented by two key factors: overpotentials of typical current densit y and the mass 
+activity. As depicted in Fig. 4c, K 0.25Ir0.5Ru0.5O2 exhibits the lowest overpotential of 184 (η 10) 
+and 252 mV (η 100) in comparison with other references. By normalizing the OER current to 
+Ru+Ir loading at 1.44 V , K0.25Ir0.5Ru0.5O2 achieves the highest mass activity of 188.57 mA 
+mgIr+Ru-1, nearly 2.6, 14.0, 97.7 and 294.6 times higher than those of K 0.25RuO2 (71.70 mA 
+mgIr+Ru-1) and K0.25IrO2 (13.43 mA mgIr+Ru-1), C-IrO2 (1.93 mA mgIr+Ru-1) and C-RuO2 (0.64 mA 
+mgIr+Ru-1) (Fig. 4d)30. The ultrahigh mass activity reveals the remarkable synergistic effect and 
+economic efficiency of Ir/Ru atomic columns for OER 32. Electrochemical impedance 
+spectroscopy (EIS) measurements were also carried out to determine charge transfer rate in the 
+OER process (Supplementary Table 5). As shown in Fig. 4e and Supplementary Fig. 7 , 
+K0.25Ir0.5Ru0.5O2 shows the lowest charge transfer resistance (Rct) of 8.698 Ω among all studied 
+samples. In addition to activity, durability is another critical criterion f or evaluating the Ru-
+based catalysts. As shown in Fig. 4f and Supplementary Fig. 9- 11, K0.25Ir0.5Ru0.5O2 maintains 
+stable activity and structure beyond 500 h at 10 mA cm -2, while significant activity loss is 
+observed on both commercial catalysts and as-synthesized references after only several hours, 
+further confirming its Ir-like stability. S-numbers for Ir and Ru in K0.25Ir0.5Ru0.5O2 are calculated 
+to be 1.26×106 and 6.07×105, respectively, which represent nearly 10-fold and 100-fold stability 
+improvements over the Ir-based and Ru-based references, respectively (Supplementary Table 6 
+and 7). It is reasonable to infer that K + intercalation significantly stabilizes both Ru and Ir 
+atomic columns. And Ir columns synergistically stabilize adjacent Ru columns, thereby 
+enhancing the stability of the Ru-rich structure by two orders of magnitude to meet the industrial 
+
+--- page 15 ---
+ 
+ 
+ 
+14 
+requirements. 
+5 OER performance in PEM cell 
+While state-of-the-art Ru-based OER catalysts have evolved from macro- compositional to 
+nano-architectural design, their practical application remains fundamentally limited by RuO42- 
+dissolution in acidic, oxidizing environments33-35. Although several recently reported Ru-based 
+catalysts may demonstrate acceptable durability (>100 h) in laboratory -scale three-electrode 
+systems, their rapid degradation in membrane electrode assemblies (MEAs) represents a huge 
+gap between fundamental research and industrial application 8,32,36,37. To bridge this gap, next-
+generation Ru-based catalysts must meet the stringent technical targets for m odern PEM 
+electrolyzers: operating at 3.00 A cm -2 with Ecell ≤1.80 V, maintaining ultralong-term stability 
+at industrial current densities, and exhibiting low voltage decay rate   
+ 
+
+
+--- page 16 ---
+ 
+ 
+ 
+15 
+Fig. 5 Electrochemical OER performance in PEM device under various operating 
+conditions. a Schematic diagram of the PEM cell. H (white), O (red). b Cell voltage (Ecell) with 
+respect to the current density with the anode loading o f 0.2 mgIr+Ru cmgeo-2 and the cathode 
+loading of 0.2 mg Pt cmgeo-2. c Ecell at 0.5, 1.0 and 1.5 A  cm-2. d Electrolysis durability test of 
+low-loading MEAs (0.2 mgIr+Ru cmgeo-2) under steady-state condition. e Comparison of PEM 
+performance in this work with those in previous studies. f Electrolysis durability test of 
+K0.25Ir0.5Ru0.5O2 under simulated fluctuating condition. PEM devices were carried out at 80 °C 
+and ambient pressure. 
+In order to evaluate the commercial potential of the K0.25Ir0.5Ru0.5O2 electrocatalyst, we 
+fabricated catalyst-coated membranes (CCMs) and validated their perfo rmance in industry-
+level PEMWE devices. As illustrated in Fig. 5a, the CCMs were prepared by spray-depositing 
+the anode (K0.25Ir0.5Ru0.5O2, 0.20 or 1.50 mgIr+Ru cmgeo-2) and cathode (60 wt% Pt/C, 0.2 mgPt 
+cmgeo-2) ink onto a Nafion 115 membrane. As-prepared membrane electrode assemblies (MEAs) 
+were then assembled into a 6.25 cm 2 single-cell PEM electrolyzer. Finally, all PEMWE tests 
+were conducted at 80 °C and ambient pressure with an ultrapure water flow rate of 10 mL min-
+1, providing a comprehensive evaluation of technical viability under varied operating conditions.  
+To address the critical challenge of lowering metal loading for scalable application, we directly 
+fabricated MEAs with an ultralow Ir+Ru loading of 0.20 mg Ir+Ru cm-2. Remarkably, this low-
+loading MEA achieves an Ecell of 1.79 V at the benchmark current density of 2.00 A cm-2 (Fig. 
+5b), a performance that competes with state-of-the-art PEMWEs that require 5-10 times higher 
+Ir loadings (1-2 mgIr cm-2)18,27,29. The ultralow Ecell at the ultralow loading represents an overall 
+PEMWE improvement over that of all reference electrocatalysts at t he same current density, 
+which indicates the superior activity and cost-effectiveness of K0.25Ir0.5Ru0.5O232. As directly 
+
+--- page 17 ---
+ 
+ 
+ 
+16 
+compared in Fig. 5c, the MEA using K0.25Ir0.5Ru0.5O2 further demonstrates the highest 
+performance in PEM water electrolysis, achieving the lowest E cell of 1.52, 1.62 and 1.71 V at 
+the benchmark current density of 0.50, 1.00 and 1.50 A cm-2, respectively. Operating at 3.00 A 
+cm-2, the K0.25Ir0.5Ru0.5O2 (0.4 mgIr+Ru cmgeo-2) catalyst enables the PEM electrolyzer to operate 
+well below the key U.S. DOE target, with a cell voltage of only 1.775 V (Suppl ementary Fig. 
+12).  
+For Ru-based catalysts in PEMWEs, achieving long-term stability presents an even greater 
+challenge than attaining high activity 38,39. The stability of most Ru-based electrocatalysts is 
+evaluated in laboratory-scale three-electrode systems at low current densi ties below100 mA 
+cm-2, which remains far from industrial operating conditions —particularly under dynamic 
+conditions simulating renewable power fluctuations or at ultralow metal load ings. These 
+stability gaps explain why numerous high-performance electrocatalysts devel oped in 
+laboratories seldom progress to industrial application. We first conduc ted a steady-state test 
+using the K0.25Ir0.5Ru0.5O2 MEA with an ultralow loading of 0.20 mg Ir+Ru cm -2 at a constant 
+current density of 1.50 A cm-2. The low-loading MEA exhibits high operational stability beyond 
+6500 hours, without apparent performance degradation (voltage decay rate: 19.00 μV h-1, Fig. 
+5d). By contrast, both commercial and lab-synthesized references suffer rap id performance 
+decay within 200 hours at an ultralow metal loading. As summarized in Fig. 5e an d 
+Supplementary Table 8, K0.25Ir0.5Ru0.5O2 simultaneously meets the three critical criteria: low 
+operating voltage, high current capability, and outstanding durability. The refore, 
+K0.25Ir0.5Ru0.5O2 not only positions the material ahead of most recently reported Ru-based OER 
+electrocatalysts, but also holds great promise for the commercialization of PEM devices 
+
+--- page 18 ---
+ 
+ 
+ 
+17 
+according to the key U.S. DOE technical targets. Further testing under dynamic conditions was 
+conducted to study the stability of the K0.25Ir0.5Ru0.5O2 MEA (0.20 mg Ir+Ru cm-2). We used the 
+square-wave current modulation between 0.34 and 2.10-2.50 A cm -2 (1 min intervals) to 
+simulate the fluctuating nature of renewable wind/solar power. As shown in Fig. 5f, th e 
+K0.25Ir0.5Ru0.5O2 MEA exhibits no measurable decay in voltage efficiency during dynamic 
+current cycling. Above measurements under both steady-state and dynamic operation highlight 
+the ultrahigh durability and applicability of Ru-based OER electr ocatalysts for industrial 
+PEMWE systems. 
+4 Mechanistic insights  
+ 
+Fig. 6 Theoretical analysis of the OER for K 0.25Ir0.5Ru0.5O2. a Schematic diagram of the 
+catalytic models for K 0.25IrO2, K0.25RuO2 and K 0.25Ir0.5Ru0.5O2. The K, Ir, Ru, O, and H atoms 
+
+
+--- page 19 ---
+ 
+ 
+ 
+18 
+are represented with the purple, red, silver, golden, and pink circles, respectively. b Operando 
+ATR-SEIRAS IR analyses of K0.25Ir0.5Ru0.5O2 under applied stepwise voltages. c AEM pathway 
+on K0.25Ir0.5Ru0.5O2. d Activity-stability comparision of OER. e The Gibbs free energy profiles of 
+OER process at the applied potentials of 0 V . f The calculated d-band centers and g PDOS plots 
+of K0.25Ir0.5Ru0.5O2 and K0.25IrO2. 
+K0.25Ir0.5Ru0.5O2 electrocatalyst exhibits outstanding OER activity and stability in both thr ee-
+electrode and PEM systems, which is distinctly different from its monometall ic analogues 
+(Figure 6a). Therefore, we infer that the bimetallic structure in K 0.25Ir0.5Ru0.5O2 may possess a 
+unique catalytic mechanism. To theoretically elucidate the advantages of K 0.25Ir0.5Ru0.5O2, we 
+systematically investigated its catalytic mechanism using in situ infr ared spectroscopy and 
+density functional theory (DFT) calculations. Figure 6b presents the operando ATR-SEIRAS 
+IR spectra of K0.25Ir0.5Ru0.5O2 electrocatalyst under applied stepwise voltages. Upon reaching 
+the OER region, a distinct absorption peak emerges at approximately 1110 cm -1, which is 
+attributed to the formation of *OOH intermediates along an adsorbate evolution mec hanism 
+(AEM) pathway (Fig. 6c)40,41. Despite its Ru-rich structure, K0.25Ir0.5Ru0.5O2 follows an Ir-like 
+AEM pathway, distinct from the conventional lattice-oxygen-mediated (LOM) pathway 
+observed in Ru-based catalysts42,43. Based on this identification of adsorbed *OOH species, we 
+subsequently computed the Gibbs free energies (ΔG) of oxygen intermediates ( *OH, *O, 
+and *OOH) along the AEM pathway to quantitatively compare adsorption energetics. Since its 
+rate-determining step maintains a same energy barrier of 2.18 eV to that of K0.25RuO2, 
+K0.25Ir0.5Ru0.5O2 exhibits Ru-like high activity while retains Ir-like stability. Thus , the Ru-rich 
+structure achieves an optimal balance between activity and stability (Figure 6d). As illustrated 
+in Figure 6e, the OER pathways over K0.25Ir0.5Ru0.5O2 and K0.25IrO2 identify the oxidation of 
+
+--- page 20 ---
+ 
+ 
+ 
+19 
+*OH to *O as the rate-determining step (RDS, Step 2 in the AEM), while the RDS is the O-O 
+coupling step (*O + *OH → *OOH) on K0.25RuO2 (Step 3 in the AEM). The Gibbs free energy 
+profile for OER on the K0.25Ir0.5Ru0.5O2 surface exhibits the lowest energy barrier in the RDS 
+(2.18 eV at U=0 V), confirming that the Ru-rich structure of the potassium-metal oxides is more 
+favorable for OER than the monometallic analogues. To further study the interaction strength 
+between adsorbed intermediates and catalyst facets, d-band center analysis was conducted. 
+Projected density of states (PDOS) calculations reveal that Ir atoms in K0.25Ir0.5Ru0.5O2 exhibit 
+a d-band center positioned at -3.74 eV, lower than that of K0.25IrO2 at -3.66 eV and IrO2 at -3.57 
+eV (Fig. 6f). Thus, the K⁺ intercalation between Ru and Ir atomic columns synergistically drives 
+a downward trend in the d-band center toward the Fermi level, which weakens intermediate 
+binding by increasing the occupation of anti-bonding orbitals (Fig. 6g) 11,44. This electronic 
+effect finally optimizes the adsorption/desorption energetics and accelerat es OER kinetics on 
+K0.25Ir0.5Ru0.5O2, thereby overcoming the inherent limitations of RuO 2 (low stability) and IrO 2 
+(low activity)45. 
+Discussion 
+In summary, we develop K0.25Ir0.5Ru0.5O2 nanocrystal that possesses Ru-like high activity and 
+Ir-like high stability towards industry-level PEM application. All material  characterizations 
+confirm that K0.25Ir0.5Ru0.5O2 exhibits a one-dimensional ultrathin nanostructure, with K + ions 
+intercalated into the atomic columns of Ir and Ru. K0.25Ir0.5Ru0.5O2 achieves an ultralow 
+overpotential of 184 mV at 1 0 mA cm geo-2 in a three-electrode system . In a proton exchange 
+membrane electrolyzer, an ultralow E cell of 1.775 V @3 A cmgeo-2 has been achieved on the 
+
+--- page 21 ---
+ 
+ 
+ 
+20 
+K0.25Ir0.5Ru0.5O2 anode, much lower than that of all references. Nanostructure characterization, 
+in-situ characterization and theoretical analysis reveal that, despite i ts Ru-rich structure, the 
+synergistic effect between bimetallic atomic columns lowers the Gibbs free energy and O* 
+adsorption energy in the AEM pathway. The intercalation of K⁺ ions, along with the adjacent 
+Ir atomic columns, provides a protective effect for Ru atomic colu mns, thereby ensuring the 
+long-term stability of the Ru-based catalyst in industrial PEM electrolyzers under both steady-
+state and dynamic operating conditions. This study not only introduces an effect m ethod to 
+construct highly stable Ru-rich structure in the potassium-metal oxides, but also reveals its Ru-
+like OER activity and Ir-like stability, which demonstrates its great potential for industrial PEM 
+electrolyzer applications under both steady‑state and fluctuating operating conditions.  
+Methods 
+Chemicals.  
+Dipotassium hexachloroiridate (K2IrCl6, 99.9%) were sourced from Alfa Aesar Co. Iridium(IV) 
+oxide (IrO 2, 99%) was obtained from Alfa Aesar and Umicore Co. Ir Black (Ir, 99.9%) was 
+purchased from Apinno Co. Pt/C catalyst was purchased from TKK  Co., Ltd . Isopropanol, 
+Pyrrole(≥99.7%) and Ammonium hydroxide (NH 3·H2O, 25.0 -30.0%) was purchased from 
+Beijing InnoChem Science & Technology Co., Ltd. Sulphuric acid (H 2SO4, 95.0-98.0%) and 
+Potassium nitrate (KNO3, ≥99.0) were obtained from Sinopharm Chemical Reagent Co. A 5 
+wt %Nafion solution and Nafion N115 membrane was  supplied by DuPont Co. Ti felt was 
+obtained from Bekaert Co., Ltd . Other chemicals were analytical grade and used without 
+additional purification. Deionized water was produced using a Thermo Scientific Smart2Pure 
+
+--- page 22 ---
+ 
+ 
+ 
+21 
+6 UV Water Purification System and used throughout the experiments. The PEM electrolysis 
+cell was obtained from China Titanium Guochuang (Qingdao) Technology Co. 
+ 
+Synthesis. 
+The synthesis of K0.25Ir0.5Ru0.5O2 was conducted in a muffle furnace. 120 mg of K2IrCl6,100 mg 
+of K2RuCl6, 1.87 g of Pyrrole and 6.373 g of NH3·H2O of were completely dissolved in 40 mL 
+deionized water. The mixture was sonicated at 25 °C for 3 h, followed by the addition of 4.848 
+g of KNO3 under stirring for 1 h. The solution was then heated at 80 °C with magnetic agitation 
+until most of the water evaporated. The solid precursor was transferred to a quar tz boat and 
+calcined in static air at 450 °C (ramp rate: 5 °C min-1) for 50 min. After natural cooling to room 
+temperature, the product was collected by filtration, washed repeatedly with deionize d water, 
+and finally dried overnight in a vacuum oven at 60 °C to obtain 1D K0.25Ir0.5Ru0.5O2 Nanowires. 
+K0.25RuO2 were synthesized under identical conditions but only with ruthenium salt. K0.25IrO2 
+was synthesized using iridium salt alone. In addition to this difference in precursors, a higher 
+calcination temperature (550°C) and a longer reaction time (2 hours) were applied compared to 
+the synthesis of potassium iridium ruthenate. 
+Characterization.  
+X-ray diffraction (XRD) was performed on a D8 Advance diffractometer with Cu Kα radiation 
+operated at 40 kV and 40 mA. Samples were mounted on glass slides for analysis. Transmission 
+electron microscopy (TEM) and energy-dispersive X-ray spectroscopy (EDS) were carried out 
+on a JEOL JEM-F200 microscope at 200 kV . For TEM observation, powders were dispersed in 
+
+--- page 23 ---
+ 
+ 
+ 
+22 
+ethanol and deposited onto carbon-coated copper grids. EDX analysis was carried out with the 
+same microscope using a silicon drift detector (Oxford Instruments, X-MaxN 80T, 150 mm2). 
+The XPS results were obtained with a Thermo Fisher ESCALAB 250Xi X-ray photoelect ron 
+spectrometer using an operation voltage of 12.5 kV and a filament current of 16 mA. The 
+samples were prepared by placing the powders onto stainless steel substrates and securing them 
+with double-sided adhesive. The excitation source used was Al K α rays (hv=1486.8 eV). The 
+full spectrum scan pass energy was 150 eV with a step size of 1 eV , and the narrow scan pass 
+energy was 30 eV with a step size of 0.1 eV . Binding energies were referenced to the C 1s peak 
+at 284.8 eV . The BET specific surface areas and pore size distributions were determined by N₂ 
+adsorption–desorption using a Micromeritics 3Flex (Version 5.00) analyzer. Prior to 
+measurement, samples were degassed at 120°C under vacuum for 6 h. Raman spectra were 
+recorded on a R enishaw inVia confocal Raman microscope with a 532 nm laser. X -ray 
+fluorescence (XRF) analysis was conducted on a Thermo Fisher Scientific spectromet er 
+equipped with a rhodium anode X -ray source operated at 50 kV and 25 mA. For each 
+measurement point, the Ir L α (9.17 keV) and Pt L α (9.44 keV) emission lines were collected 
+for 60 seconds using a 1 mm beam spot. 
+Ir L3-edge XAFS analyses experiments were performed at the 1W1B beamline of the Beijing 
+Synchrotron Radiation Facility (BSRF) in transmission mode. Incident photon energy was  
+selected using a Si(111) double-crystal monochromator. During measurements, the storage ring 
+operated at 2.5 GeV with a beam current of ~200 mA. For Ir L3-edge detection, beam intensity 
+was monitored by an ionization chamber filled with 25% Ar and 75% N 2 gas mixture. Energy 
+calibration was referenced to an Ir foil measured under the same transmission geometry. Powder 
+
+--- page 24 ---
+ 
+ 
+ 
+23 
+samples were evenly dispersed on a sample holder for data collection.  Ru K-edge XAFS 
+analyses were performed with Si(111) crystal monochromators at the BL14W Beam line at the 
+Shanghai Synchrotron Radiation Facility (SSRF) (Shanghai, China). Before the analysis at the 
+beamline, samples were placed into aluminum sample holders a nd sealed using Kapton tape 
+film. The XAFS spectra were recorded at room temperature using a 4 -channel Silicon Drift 
+Detector (SDD) Bruker 5040. Ru K-edge extended X-ray absorption fine structure (EXAFS) 
+spectra were recorded in transmission/fluorescence mode. Negligible changes in the line-shape 
+and peak position of Ru K-edge XANES spectra were observed between two scans taken for a 
+specific sample. The XAFS spectra of these standard samples were recorded in tr ansmission 
+mode. EXAFS data analysis was conducted using the ATHENA and ARTEMIS modules 
+(version 0.9.26) of the IFEFFIT software. The obtained EXAFS signals were Fourier -
+transformed to R -space with a k -weight of 2 over the k -range of 3.16 –12.40 Å-1, applying a 
+Hanning window with dk=1.0 Å-1. 
+Electrochemical measurements. 
+Electrochemical measurements were conducted with a CHI760E workstation (CH Instruments 
+Co., Ltd.). A three -electrode configuration was employed, consisting of a glassy carbon 
+working electrode (GCE, 0.196 cm 2), a saturated calomel reference electrode (SCE), and a 
+platinum gauze counter electrode. Oxygen evolution reaction (OER) tests were p erformed in 
+O2-saturated 0.5 M H 2SO4 electrolytes. Prior to OER measurements, the reference electrode 
+was calibrated in an H 2-saturated electrolyte using a Pt foil as the  working electrode, with the 
+SCE as the reference and Pt gauze as the counter. All reported potentials were converted to the 
+reversible hydrogen electrode (RHE) scale by averaging the open -circuit potentials obtained 
+
+--- page 25 ---
+ 
+ 
+ 
+24 
+from cyclic voltammetry scans.  For iR -corrected measurements, R referred to the ohmic 
+resistance arising from the electrolyte/contact resistance of the setup.  Linear sweep 
+voltammetry (LSV) was carried out from 1. 34 to 1.8 V vs. RHE at a scan rate of 2.00 mV s -1. 
+Tafel plots were derived from polarization data in the range of 1. 2-1.6 V vs. RHE. 
+Electrochemical impedance spectroscopy (EIS) was recorded between 10 Hz and 100 kHz, and 
+the resulting spectra were fitted with equivalent circuits using ZSimpWin sof tware. 
+Chronopotentiometry (CP) tests were conducted at constant current densities of 10 mA cm-2.  
+For electrode preparation, catalyst ink was made by ultrasonically dispersing 4.0 mg of catalyst 
+in a mixture of 800  μL isopropanol, 200  μL deionized water, and 40  μL of 5 wt% Nafion 
+solution. A 10 μL aliquot was drop -cast onto the GCE and dried naturally.  In stability tests, 
+Carbon paper (area: 1×1 cm 2) served as the working electrode. The corresponding ink was 
+prepared by mixing 5.0 mg catalyst with 500 μL isopropanol, 500 μL water, and 10 μL Nafion, 
+and 200 μL of the ink was coated onto the Ti felt. Mass  activities and ECSA -based specific 
+activities were normalized to the Ir loading and electrochemically active s urface area, 
+respectively.  
+For the PEM electrolysis tests, the anode catalyst ink was formulated by dispersing 10 mg of 
+K0.25Ir0.5Ru0.5O2 in a solvent mixture containing 108 μL deionized water, 1327 μL isopropanol, 
+and 44.4 μL of 5 wt% Nafion solution. The cathode ink was similarly prepared using 10 mg of 
+Pt/C catalyst, 128 μL deionized water, 1528 μL isopropanol, and 95.3 μL Nafion solution. Both 
+inks were homogenized by sequential ultrasonication and cell disruption, followed by 
+continuous stirring for more than 24 h. The well-dispersed ink was then sprayed uniformly onto 
+the central 2.5×2.5 cm2 region of a Nafion N115 membrane at 90 °C using an ultrasonic spray 
+
+--- page 26 ---
+ 
+ 
+ 
+25 
+coater. The catalyst-coated membrane was subsequently hot -pressed at 140 °C under 450 kg 
+pressure for 10 min, with carbon paper and titanium felt serving as gas diffusion layers on the 
+cathode and anode sides, respectively.  
+The membrane electrode assembly (MEA) was integrated into a single cell with PTFE gaskets 
+and titanium bipolar plates. During operation, deionized water was circulated through the cell 
+at 18.2 mL min-1, while the cell temperature was maintained at 80 °C using a programmable 
+NGI DC power supply. Polarization curves were acquired by stepping the current density from 
+0 to 3 A cm-2 across 25 intervals, each held for 30 s. Steady-state durability tests were performed 
+at a constant current density of 1.5 A cm -2. To evaluate dynamic performance, a square -wave 
+current profile alternating between 0.56 and 2.1 A cm-2 (1 min per step) was applied. 
+The ECSAs of the K0.25Ir0.5Ru0.5O2 were calculated from double layer capacitance ( CDL) and 
+specific capacitance (CS) using the relationship (Supplementary Fig. 8): 
+ 
+ECSA= CDL CS⁄  
+The electrochemical double-layer capacitance (CDL) was derived from cyclic voltammetry (CV) 
+measurements conducted within a non‑Faradaic potential window (0.89-0.99 V vs. RHE). CV 
+scans were performed at varying rates (5, 10, 20, 30, 40, 50, 60, and 70 mV s -1), and the 
+capacitive current was plotted against scan rate to obtain  electrochemical double -layer 
+capacitance (CDL). 
+A standard CS value of 0.036 mF cm -2 was adopted. The CDL values of K0.25Ir0.5Ru0.5O2, 
+K0.25RuO2, K0.25IrO2, C-RuO2 and C-IrO2 were estimated from the CV curves in Figure S8. 
+DFT calculations 
+
+--- page 27 ---
+ 
+ 
+ 
+26 
+Density functional theory (DFT) calculations were performed by the spin unrestric ted DFT 
+method as implemented in DMol3 code of the Materials Studio package. The generali zed 
+gradient approximation with the Perdew-Burke-Ernzerhof was adopted as the exc hange-
+correlation functional, and double numerical plus polarization (DNP) basis set was adopted.  
+The convergence criterion for the electronic self-consistent field (SCF) loop was set t o 2×10-5 
+eV atom -1. To account for long-range van der Waals interactions, Grimme’s D2 dispersion 
+correction was implemented. The crystal structures of K 0.25IrO2 and K 0.25RuO2 were used to 
+construct slab models for the electrocatalytic study. Periodic slab models of the K0.25IrO2(211) 
+and K 0.25RuO2(211) facets were constructed using 2×1 surface supercells, respectively, 
+comprising four metal-oxide layers. The integration of the Brillouin zone is c onducted using 
+4×3×1 Monkhorst-Pack K-point sampling. The bottom layer was constrained to maintain bulk-
+like properties. A vacuum space of 15 Å was introduced between the slab to avoi d periodic 
+interactions. The K0.25Ir0.5Ru0.5O2 model was constructed by substituting Ir atoms with Ru atoms 
+on the surface of the K 0.25IrO2 model  to evaluate the activity of the electrocatalysts, we 
+calculated the free energy diagram using the following equation: 
+ΔG=ΔE+ΔZPE-TΔS 
+where ΔG is the change in Gibbs free energy, ΔE represents the total energy change derived 
+from DFT calculations, ΔZPE is the change in zero-point energy, ΔS denotes the entropy 
+change, and T is the temperature (298.15 K). 
+Data availability.  
+
+--- page 28 ---
+ 
+ 
+ 
+27 
+The data that support the plots within this paper and other finding of t his study are available 
+within the article, Supplementary Information, Source Data, and from the corresponding author 
+upon reasonable request. Source data are provided with this paper. The source data generated 
+in this study have been deposited in the Figshare database at 
+Received: ((will be filled in by the editorial staff)) 
+Published online: ((will be filled in by the editorial staff)) 
+References 
+1 Liu, R.- T. et al.  Recent advances in proton exchange membrane water 
+electrolysis. Chemical Society Reviews  52, 5652-5683, 
+doi:10.1039/D2CS00681B (2023). 
+2 Song, J.  et al.  A review on fundamentals for designing oxygen evolution 
+electrocatalysts. Chemical Society Reviews  49, 2196-2214, 
+doi:10.1039/C9CS00607A (2020). 
+3 Suen, N.- T. et al.  Electrocatalysis for the oxygen evolution reaction: recent 
+development and future perspectives. Chemical Society Reviews  46, 337-365, 
+doi:10.1039/C6CS00328A (2017). 
+4 Tao, H. B.  et al.  The gap between academic research on proton exchange 
+membrane water electrolysers and industrial demands. Nature Nanotechnology 
+19, 1074-1076, doi:10.1038/s41565-024-01699-x (2024). 
+5 Knöppel, J. et al. On the limitations in assessing stability of oxygen evolution 
+catalysts using aqueous model electrochemical cells. Nature Communications 
+12, 2231, doi:10.1038/s41467-021-22296-9 (2021). 
+6 Li, L.  et al.  Lanthanide-regulating Ru-O covalency optimizes acidic oxygen 
+evolution electrocatalysis. Nature Communications  15, 4974, 
+doi:10.1038/s41467-024-49281-2 (2024). 
+7 Zuo, S. et al. Local compressive strain-induced anti-corrosion over isolated Ru-
+decorated Co3O4 for efficient acidic oxygen evolution. Nature 
+Communications 15, 9514, doi:10.1038/s41467-024-53763-8 (2024). 
+8 Wang, H. et al.  Atomic Ga triggers spatiotemporal coordination of oxygen 
+radicals for efficient water oxidation on crystalline RuO2. Nature 
+Communications 16, 1-13 (2025). 
+9 Zhang, D. et al.  Construction of Zn-doped RuO2 nanowires for efficient and 
+stable water oxidation in acidic media. Nature Communications 14, 2517 (2023). 
+10 Zhang, J.  et al.  Tantalum-stabilized ruthenium oxide electrocatalysts for 
+industrial water electrolysis. Science 387, 48-55 (2025). 
+11 Shen, Y . et al.  Cr dopant mediates hydroxyl spillover on RuO2 for high-
+
+--- page 29 ---
+ 
+ 
+ 
+28 
+efficiency proton exchange membrane electrolysis. Nature Communications 15, 
+7861 (2024). 
+12 Hao, Y . et al.  Switching the oxygen evolution mechanism on atomically 
+dispersed Ru for enhanced acidic reaction kinetics. Journal of the American 
+Chemical Society 145, 23659-23669 (2023). 
+13 Hao, Y . et al.  Designing neighboring-site activation of single atom via tunnel 
+ions for boosting acidic oxygen evolution. Nature Communications 15, 8015 
+(2024). 
+14 Cao, L. et al. Dynamic oxygen adsorption on single-atomic Ruthenium catalyst 
+with high performance for acidic oxygen evolution reaction. Nature 
+Communications 10, 4849 (2019). 
+15 Chen, G.  et al.  A long ‐range disordered RuO2 catalyst for highly efficient 
+acidic oxygen evolution electrocatalysis. Angewandte Chemie International 
+Edition 63, e202411603 (2024). 
+16 Zhu, W. et al.  Stable and oxidative charged Ru enhance the acidic oxygen 
+evolution reaction activity in two-dimensional ruthenium-iridium oxide. Nature 
+Communications 14, 5365, doi:10.1038/s41467-023-41036-9 (2023). 
+17 Chen, F.-Y ., Wu, Z.-Y ., Adler, Z. & Wang, H. Stability challenges of 
+electrocatalytic oxygen evolution reaction: From mechanistic understanding to 
+reactor design. Joule 5, 1704-1731 (2021). 
+18 Li, Z. et al. KIr4O8 Nanowires with Rich Hydroxyl Promote Oxygen Evolution 
+Reaction in Proton Exchange Membrane Water Electrolyzer. Advanced 
+Materials 36, 2402643, doi:https://doi.org/10.1002/adma.202402643 (2024). 
+19 Kang, J. et al.  Active and Stable Layered Alkali Iridates Efficiently Catalyze 
+Oxygen Electroevolution in Low-Ir Proton-Exchange Membrane (PEM) Water 
+Electrolyzers. Journal of the American Chemical Society  147, 45230-45239 
+(2025). 
+20 Park, Y . et al. Atomic-level Ru-Ir mixing in rutile-type (RuIr) O2 for efficient 
+and durable oxygen evolution catalysis. Nature communications 16, 579 (2025). 
+21 Zhao, L.  et al.  Wrinkle ‐Induced Strain Activates a Rapid Deprotonation 
+Pathway in Ru2IrOx for Efficient Acidic Water Electrolysis. Advanced 
+Functional Materials, e15512 (2025). 
+22 Wang, H. et al.  Boosting electrocatalytic ethylene epoxidation by single atom 
+modulation. Angewandte Chemie International Edition 63, e202402950 (2024). 
+23 Freakley, S. J., Ruiz ‐Esquius, J. & Morgan, D. J. The X ‐ray photoelectron 
+spectra of Ir, IrO2 and IrCl3 revisited. Surface and Interface Analysis 49, 794-
+799 (2017). 
+24 Pfeifer, V . et al.  The electronic structure of iridium oxide electrodes active in 
+water splitting. PCCP 18, 2292-2296 (2016). 
+25 Yang, D. et al. Single-faceted IrO2 monolayer enabling high-performing proton 
+exchange membrane water electrolysis beyond 10,000 h stability at 1.5 A cm-2. 
+Nature Communications 16, 7236 (2025). 
+26 Morgan, D. J. Resolving ruthenium: XPS studies of common ruthenium 
+materials. Surface and Interface Analysis 47, 1072-1079 (2015). 
+
+--- page 30 ---
+ 
+ 
+ 
+29 
+27 Zhang, T. et al. Atomically thin high-entropy oxides via naked metal ion self-
+assembly for proton exchange membrane electrolysis. Nature Communications 
+16, 1037 (2025). 
+28 He, W. et al.  Grain ‐Boundary‐Rich RuO2 Porous Nanosheet for Efficient 
+and Stable Acidic Water Oxidation. Angew. Chem. 136, e202405798 (2024). 
+29 Hu, C. et al. Misoriented high-entropy iridium ruthenium oxide for acidic water 
+splitting. Science Advances 9, eadf9144 (2023). 
+30 Zhu, Y . et al. Iridium single atoms incorporated in Co3O4 efficiently catalyze 
+the oxygen evolution in acidic conditions. Nature Communications 13, 7754 
+(2022). 
+31 Meng, G.  et al.  Strain regulation to optimize the acidic water oxidation 
+performance of atomic‐layer IrOx. Advanced materials 31, 1903616 (2019). 
+32 Qiu, C. et al. Low-iridium stabilized ruthenium oxide anode catalyst for durable 
+proton-exchange membrane water electrolysis. Nature Nanotechnology , 1-9 
+(2025). 
+33 Cherevko, S.  et al.  Dissolution of noble metals during oxygen evolution in 
+acidic media. ChemCatChem 6, 2219-2223 (2014). 
+34 Hodnik, N. et al. New insights into corrosion of ruthenium and ruthenium oxide 
+nanoparticles in acidic media. The Journal of Physical Chemistry C 119, 10140-
+10147 (2015). 
+35 Shi, Z. et al. Customized reaction route for ruthenium oxide towards stabilized 
+water oxidation in high-performance PEM electrolyzers. Nature 
+Communications 14, 843 (2023). 
+36 Zheng, W. et al. Heteroatom dopants overcome the activity-stability trade-off in 
+RuO2 for acidic oxygen evolution. Nature Communications 16, 6716 (2025). 
+37 Tang, J. et al.  Undoped ruthenium oxide as a stable catalyst for the acidic 
+oxygen evolution reaction. Nature Communications 16, 801 (2025). 
+38 Yu, J. et al. Recent advances and prospective in ruthenium-based materials for 
+electrochemical water splitting. Acs Catalysis 9, 9973-10011 (2019). 
+39 Li, W., Wang, C. & Lu, X. Breaking the bottleneck of activity and stability of 
+RuO2-based electrocatalysts for acidic oxygen evolution. Nano Lett. 24, 11779-
+11792 (2024). 
+40 Zheng, W. et al. Heteroatom dopants overcome the activity-stability trade-off in 
+RuO2 for acidic oxygen evolution. Nature Communications  16, 6716, 
+doi:10.1038/s41467-025-62036-x (2025). 
+41 Ma, P. et al.  Site-specific synergy in heterogeneous single atoms for efficient 
+oxygen evolution. Nature Communications 16, 2573, doi:10.1038/s41467-025-
+57864-w (2025). 
+42 Lu, Q. et al. Breaking the Activity-Stability Trade-Off of RuO2 via Metallic Ru 
+Bilateral Regulation for Acidic Oxygen Evolution Reaction. Angewandte 
+Chemie International Edition  64, e202503733, 
+doi:https://doi.org/10.1002/anie.202503733 (2025). 
+43 Ji, Q. et al. Operando identification of the oxide path mechanism with different 
+dual-active sites for acidic water oxidation. Nature Communications 15, 8089 
+
+--- page 31 ---
+ 
+ 
+ 
+30 
+(2024). 
+44 Wu, H. et al. Engineering high-density microcrystalline boundary with V-doped 
+RuO2 for high-performance oxygen evolution in acid. Nature Communications 
+16, 4482, doi:10.1038/s41467-025-59472-0 (2025). 
+45 Qin, Y . et al. In Situ Construction of IrOx Nanofilm on TiOx for Boosting Low-
+Ir Catalysis in Practical PEM Electrolyze. Advanced Energy Materials  15, 
+2405636, doi:https://doi.org/10.1002/aenm.202405636 (2025). 
+ 
+Acknowledgements 
+This work was supported by the National Natural Science Foundation of China (22575083 and 
+22205061), Hebei Province Outstanding Youth Fund (B2024502007), Interdisciplinary 
+Innovation Program of North China Electric Power University, the Double First -class 
+University Construction Project of North China Electric Power University (XM2412302) and 
+the Fundamental Research Funds for the Central Universities (JB2024087). DFT calculation is 
+supported by High-performance Computing Platform of North China Electric Power University. 
+Material characterizations are supported by Analytical Instrumentation Center of North China 
+Electric Power University. 
+Author contributions 
+D.Y. conceived and designed the study, guided synthetic process, performed data analysis and 
+wrote the manuscript. Y.Y. synthesized the catalysts, performed all measurements and revised 
+the manuscript. Y.Q. performed DFT calculation and analysis. Y.L., K.H. and G.W. contributed 
+to the electrochemical measurements. J.L. led the whole project. 
+Competing interests 
+The authors declare no competing interests. 
+
+--- page 32 ---
+ 
+ 
+ 
+31 
+Additional information 
+Supplementary Information is available for this paper. 
+Reprints and permissions information is available. 
+Correspondence and requests for materials should be addressed to D.Y. or J.L. 
+Publisher’s note:  Springer Nature remains neutral with regard to jurisdictional claims in 
+published maps and institutional affiliations. 
+
+--- page 33 ---
+Supplementary Files
+This is a list of supplementary ﬁles associated with this preprint. Click to download.
+SupportingInformation.docx

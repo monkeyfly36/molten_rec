@@ -1,0 +1,180 @@
+
+--- page 1 ---
+Supporting information for 
+ 
+High-temperature thermal shock synthesis of low-iridium high-
+entropy oxide nanosheets for robust acidic water oxidation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- page 2 ---
+ 
+Fig. S1. SEM image of IrRuCoMnNdOx. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. S2. TEM image of IrRuCoMnNdOx. 
+ 
+ 
+ 
+
+
+--- page 3 ---
+ 
+ 
+ 
+Fig. S3. EDX spectrum of IrRuCoMnNdOx and corresponding atomic percentages of 
+each metal element. 
+ 
+ 
+ 
+ 
+ 
+Fig. S4. XPS survey spectrum of IrRuCoMnNdOx. 
+ 
+ 
+ 
+ 
+
+
+--- page 4 ---
+ 
+Fig. S5. CV curves recorded with (a) IrRuCoMnNdOx, (b) IrOx and (c) Com-IrO2 in 
+the potential region of 1.122-1.222 V vs. RHE at various scan rates. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table S1. Fitted EIS parameters derived from Fig. 4d for IrRuCoMnNdOx, IrOx, and 
+Com-IrO2. 
+Sample IrRuCoMnNdOx IrOx Com-IrO2 
+Rs (ohm) 4.85 4.99 4.04 
+Rct (ohm) 1.76 14.68 48.26 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 5 ---
+Table S2. Comparison of OER performances in 0.5 M H2SO4 of IrRuCoMnNdOx with 
+literature-reported Ir-based OER electrocatalysts. 
+Electrocatalysts Electrolyte η @10 mA cm-2 (mV) References 
+IrRuCoMnNdOx 
+0.5 M H2SO4 
+188 This work 
+T-0.24Ni/IrO2 190 S1 
+Re0.03Ir0.97O2  193 S2 
+IrCAEN-1000-6 250 S3 
+RuIr-Co3O4 220 S4 
+Ta@IrOx 223 S5 
+AM-IrO2 230 S6 
+HEA@Ir-MEO 243 S7 
+IrO2-9La 245 S8 
+Ir0.7Ru0.25Nb0.05O2 250 S9 
+Ir-Mn/TiO2 NWs 179 S10 
+H-IrOx FPs 262 S11 
+Mn0.1Ir0.9O2 269 S12 
+Ru0.8Ir0.2Ox 189 S13 
+IrO2/S-450 276 S14 
+IrRux@Ir 288 S15 
+IrRuMnOx 200 S16 
+ 
+ 
+References 
+[1] M. Liu, X. Zhong, X. Chen, et al. Unraveling compressive strain and oxygen 
+vacancy effect of iridium oxide for proton-exchange membrane water 
+electrolyzers. Adv. Mater. 23 (2025) 2501179. 
+[2] W. Zhu, M. Ma, D. Gao, et al. Establishing the link between oxygen vacancy and 
+activity enhancement in acidic water oxidation of trigonal iridium oxide. Angew. 
+Chem. Int. Ed. 64 (2025) e202423353 
+[3] S. Zhang, B. Ji, K. Ding, et al. Confined atom escape and nucleation delivering 
+iridium-based nanoparticles with ultrahigh mass activity for acidic water oxidation. 
+Adv. Energy Mater. 15 (2025) e03229. 
+[4] F.T. Dajan, Y. Wang, M.G. Sendeku, et al. Dual doping of ruthenium and iridium in 
+octahedral sites of spinel Co3O4 nanoflowers for enhanced PEM water electrolysis. 
+Small 21 (2025) e09147. 
+[5] N. Zhang, J. Du, N. Zhou, et al. High‐valence metal‐doped amorphous IrO x as 
+active and stable electrocatalyst for acidic oxygen evolution reaction . Chin. J. 
+
+--- page 6 ---
+Catal. 53 (2023) 134-142. 
+[6] H. Yu, F. Liao, W. Zhu, et al. Two-dimensional amorphous iridium oxide for acidic 
+oxygen evolution reaction. ChemCatChem 15 (2023) e202300737. 
+[7] L. Yao, F. Zhang, S. Yang, et al. Sub-2 nm IrRuNiMoCo high-entropy alloy with 
+iridium-rich medium-entropy oxide shell to boost acidic oxygen evolution. Adv. 
+Mater. 36 (2024) 2314049. 
+[8] B. Zhou, X. Liu, L. Li, et al. Hydroxylation of IrO2 via La doping enhances oxygen 
+evolution reaction performance for PEM water electrolysis . Chem. Eng. J. 521 
+(2025) 166886. 
+[9] H. Wang, Y. Chen, T. Wen, et al. Stabilizing bulk lattice oxygen via the enhancement 
+of Ir/Ru-O bonds for stable oxidation catalysts in acidic media . Appl. Catal. B 
+Environ. 371 (2025) 125219 
+[10] X. Duan, X. Yu, Y. Wang, et al. Iridium- and oxophilic-manganese-doped TiO2 
+nanowires enable lattice oxygen activation and regeneration for efficient acidic 
+water oxidation. Appl. Catal. B Environ. 393 (2026) 126793. 
+[11] Z. Xie, H. Chen, X. Wang, et al. Honeycomb-structured IrOx foam platelets as the 
+building block of anode catalyst layer in PEM water electrolyzer. Angew. Chem. 
+Int. Ed. 64 (2024) e202415032 
+[12] H. Gao, C. Song, R. Chen, et al. Activation of iridium site based on IrO2 catalysts 
+towards highly stable PEM water electrolyzer. Chem. Eng. Sci. 302 (2025) 120912. 
+[13] Y. Yuan, H. Fang, K. Chen, et al. Engineering high-density grain boundaries in 
+Ru0.8Ir0.2Ox solid-solution nanosheets for efficient and durable OER 
+electrocatalysis. Adv. Mater. 37 (2025) 2501607. 
+[14] C. Yang, Y. Zhu, F. Zhang, et al. Sulfur-doped IrO2 enable pathway switch to lattice 
+oxygen mechanism with enhanced stability for low iridium PEM water electrolysis. 
+Adv. Mater. 37 (2025) 2507560. 
+[15] Y. Zheng, F. Zhang, G. Wang, et al. CO induced phase-segregation to construct 
+robust and efficient IrRu x@Ir core-shell electrocatalyst towards acidic oxygen 
+evolution. J. Power Sources 528 (2022) 231189. 
+[16] R. Deng, F. Liu, S. Gao, et al. Rational design of β‑MnO2 via Ir/Ru Co-substitution 
+for enhanced oxygen evolution reaction in acidic media. ACS Catal. 15 (2025) 
+1782-1794. 
+ 
+ 
+ 

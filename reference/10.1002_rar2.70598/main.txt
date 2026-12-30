@@ -1,0 +1,649 @@
+
+--- page 1 ---
+Rare Metals 
+ |
+-
+ORIGINAL ARTICLE
+Synergistic Cobalt and Ytterbium Co‐Doping Enables 
+Robust and Active IrRuOx for Acidic Oxygen Evolution 
+Reaction
+Hang‐Xing Ren1,2,3 | Yue‐Tao Sun2 | Zhen Hao2,3 | Shao‐Bo Guo2,3 | Xiao‐Yu Meng2,3 | Dong‐Hui Feng2 | Xuan Yang4 | 
+Chen‐Fei Xu4 | Xiao‐Yang Wang4 | Xin Liu5 | Wen‐Jiang Ding1
+1Center of Hydrogen Science, School of Materials Science and Engineering, Shanghai Jiao Tong University, Shanghai, China | 2Purification Equipment 
+Research Institute of CSSC, Handan, China | 3PERIC Hydrogen Technologies Co. Ltd., Handan, China | 4State Key Laboratory of Precious Metal Functional 
+Materials, School of Materials Science and Engineering, Tianjin University, Tianjin, China | 5State Key Laboratory of Engines, School of Mechanical 
+Engineering, Tianjin University, Tianjin, China
+Correspondence: Hang‐Xing Ren (renhx92@sjtu.edu.cn) | Xiao‐Yang Wang (xywang53@tju.edu.cn) | Xin Liu (pdxinliu@tju.edu.cn) | Wen‐Jiang Ding 
+(wjding@sjtu.edu.cn)
+Received: 12 May 2026 | Revised: 2 July 2026 | Accepted: 6 July 2026
+Keywords: dual‐doping | high‐temperature thermal shock | IrRu oxides | oxygen evolution reaction | PEM water electrolysis
+ABSTRACT
+Balancing low iridium dosage and robust anodic stability remains a critical hurdle for practical proton exchange membrane 
+water electrolysis (PEMWE). Although IrRuOx offers a cost‐effective alternative, current systems still suffer from the dual 
+dilemma of excessive noble‐metal reliance and inadequate long‐term durability. Herein, we developed a cobalt and ytterbium 
+co‐doped IrRuOx electrocatalyst (IrRuCoYbOx) via a high‐temperature thermal shock (HTS)‐assisted strategy. The Co and Yb 
+dual‐doping not only induces favorable lattice defects but also optimizes the electronic structure of the Ir/Ru sites. Benefiting 
+from these modulations, the IrRuCoYbOx exhibits exceptional acidic oxygen evolution reaction (OER) performance, requiring 
+an ultralow overpotential of 171 mV at 10 mA cm−2. Furthermore, a PEMWE cell‐integrating IrRuCoYbOx achieves an in-
+dustrial current density of 1.0 A cm−2 at a low cell voltage of 1.68 V, sustaining continuous electrolysis for over 200 h. This work 
+effectively overcomes the performance bottleneck of IrRu‐based catalysts, providing a highly promising strategy for designing 
+efficient, low‐iridium anodes toward practical PEMWE applications.
+1 | Introduction
+Proton exchange membrane water electrolysis (PEMWE) is 
+recognized as a leading technology for converting intermittent 
+renewable energy into green hydrogen, distinguished by its high 
+current density, high gas purity, and rapid response capabilities 
+[1–4]. Despite these advantages, the technology is hampered by 
+the sluggish kinetics of the oxygen evolution reaction (OER) and 
+severe catalyst degradation under strongly oxidizing conditions 
+[5, 6]. Currently, iridium dioxide (IrO2) stands as the sole practical 
+anode electrocatalyst for PEMWE owing to its exceptional 
+corrosion resistance and robust activity [7, 8]. Unfortunately, the 
+scarcity and prohibitive cost of iridium present a critical bottle-
+neck to the large‐scale commercialization of this technology.
+Ruthenium dioxide (RuO2) is a highly active and cost‐effective 
+alternative to IrO2; however, its practical application in 
+PEMWE is hindered by severe over‐oxidation and dissolution in 
+acidic media [9–11]. Although formulating IrRu bimetallic ox-
+ides (IrRuOx) partially balances activity and stability, current 
+IrRuOx catalysts still suffer from high noble metal reliance and 
+inadequate long‐term durability [12–15]. Heteroatom doping 
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the 
+original work is properly cited.
+© 2026 The Author(s). Rare Metals is copyright © Youke Publishing Co., Ltd.
+Rare Metals, 2026; 45:e70598 1 of 9
+https://doi.org/10.1002/rar2.70598
+
+
+--- page 2 ---
+provides a robust strategy to overcome these limitations by 
+tailoring the electronic structure and optimizing the binding 
+energies of oxygen intermediates [16]. Specifically, cobalt (Co) 
+doping mitigates the over‐oxidation of Ir/Ru active sites, 
+whereas the large ionic radius of ytterbium (Yb) disrupts long‐ 
+range crystalline order to modulate local coordination envi-
+ronments [17–20]. Consequently, a dual‐doping strategy inte-
+grating Co and Yb is anticipated to induce a combined effect 
+that transcends the performance limitations of conventional 
+IrRuOx catalysts, satisfying the rigorous durability and activity 
+standards required for practical PEMWE.
+Beyond compositional design, the synthesis methodology criti-
+cally dictates the morphology and defect structure of electro-
+catalysts. The conventional Adams fusion method often requires 
+prolonged calcination, which leads to severe nanoparticle ag-
+gregation and a reduced active surface area [21]. Recently, high‐ 
+temperature thermal shock (HTS) has emerged as a promising 
+technique to overcome these limitations [22]. By creating an 
+extreme nonequilibrium environment through ultrahigh heat-
+ing rates and rapid quenching, HTS kinetically constrains 
+crystal growth to prevent extensive overgrowth, thereby 
+“freezing” the particles in an ultrafine state while simulta-
+neously inducing abundant lattice defects and structural strain 
+[23, 24]. Therefore, coupling the Adams fusion method with the 
+HTS technique presents an innovative and highly efficient 
+route. This synergistic strategy exploits the molten salt envi-
+ronment to further mitigate agglomeration, successfully 
+enabling the synthesis of ultrafine and homogeneously doped 
+multimetallic oxide electrocatalysts.
+Herein, we successfully developed a cobalt and ytterbium co‐ 
+doped IrRuOx electrocatalyst (IrRuCoYbOx) via a modified 
+Adams fusion method combined with high‐temperature ther-
+mal shock (HTS). Structural characterizations confirm that the 
+incorporation of Co and Yb not only induces favorable lattice 
+defects to expose abundant active sites, but also optimizes the 
+electronic structure of the host metals through strong electronic 
+interactions. By systematically comparing its electrochemical 
+performance with a series of control samples (IrRuOx, IrRu-
+CoOx, and IrRuYbOx), we unambiguously demonstrate the co‐ 
+regulatory effect of the Co and Yb dual‐doping strategy in 
+simultaneously boosting OER activity and stability. Conse-
+quently, the PEMWE cell assembled with the IrRuCoYbOx 
+anode achieves 1.0 A cm−2 at a low cell voltage of 1.68 V, sus-
+taining continuous electrolysis for over 200 h with negligible 
+decay. This work highlights the synergistic advantages of het-
+eroatom co‐doping, providing a highly promising pathway for 
+designing practical and robust PEMWE anode catalysts.
+2 | Experimental
+2.1 | Synthesis of IrRuCoYbOx
+A series of IrRu‐based oxide catalysts were synthesized using 
+a modified Adams fusion method assisted by HTS treatment. In a 
+typical synthesis for the co‐doped sample, 48 mg of H2IrCl6•xH2O, 
+24.5 mg of RuCl3•xH2O, 8.6 mg of Co(NO3)2•6H2O, and 8.2 mg 
+of YbCl3 were dissolved in deionized water containing 1.78 g 
+of NaNO3. The mixture was stirred continuously at 80°C until 
+the solvent was completely evaporated. The resulting solid pre-
+cursor was finely ground and subsequently calcined at 550°C for a 
+short duration of 30 s in an air atmosphere using a commercial 
+HTS device (Shenzhen Zhongkejingyan Co. Ltd.). Finally, the 
+product was washed extensively with deionized water to remove 
+excess salts and dried overnight. The obtained co‐doped sample is 
+denoted as IrRuCoYbOx. To systematically investigate the com-
+bined effects of dual‐doping, three control samples—namely, Co‐ 
+only doped (IrRuCoOx), Yb‐only doped (IrRuYbOx), and undoped 
+(IrRuOx) counterparts—were prepared following an identical 
+protocol by omitting the respective metal precursors.
+2.2 | Material Characterizations
+Bruker D8 Advance X‐ray diffractometer (Cu Kα radiation, 
+λ = 1.54056 Å) as the X‐ray source was used to profile the powder 
+X‐ray diffraction (XRD) patterns. To characterize the morphology 
+of the as‐prepared samples, field‐emission scanning electron 
+microscopy (FE‐SEM, FE‐JSM‐7800F, JEOL, Japan), trans-
+mission electron microscopy (TEM, JEM‐2100F, JEOL, Japan), 
+and high‐resolution scanning transmission electron microscopy 
+(HR‐STEM, JEM‐ARM200F, JEOL, Japan) were used. X‐ray 
+photoelectron spectroscopy (XPS) measurements were per-
+formed on a spectrometer (ESCALAB 250XI, Thermo Fisher) by 
+adopting the C 1s peak (284.48 eV) as a reference for calibration.
+2.3 | Electrochemical Measurements
+The OER performance of electrocatalysts was measured with a 
+three‐electrode system using a CHI 660e electrochemical station. 
+The catalyst ink was prepared by weighing 2 mg samples into a 
+mixed solvent with 50 μL deionized water, 450 μL ethanol, and 
+10 μL of 5 wt% Nafion, which was sonicated for 30 min. And 15 μL 
+of the ink was dripped on the pre‐polished glass carbon electrode 
+(diameter: 5 mm), which worked as a working electrode. Pt foil 
+and Hg/Hg2SO4 electrode (saturated potassium sulfate solution) 
+were used as counter electrode and reference electrode, respec-
+tively. The electrolyte is 0.5 M H2SO4. All potentials are corrected 
+to the reversible hydrogen electrode according to the Nernst 
+equation: E (RHE) = E (Hg/Hg2SO4) + 0.652 + 0.059 pH. Linear 
+sweep voltammetry (LSV) curves were recorded at a scan rate of 
+5 mV s−1 at room temperature, with 85% iR compensation 
+automatically applied by the electrochemical workstation. Elec-
+trochemical impedance spectroscopy (EIS) was measured with 
+frequencies ranging from 100 kHz to 0.01 Hz, and the amplitude 
+of the applied voltage was 5 mV. Electrochemical active surface 
+area (ECSA) was estimated from the double‐layer capacitance 
+(Cdl). The Cdl value was determined from cyclic voltammetry 
+(CV) measurements performed at different scan rates (20, 40, 60, 
+80, and 100 mV s−1) within the potential range of 1.122–1.222 V 
+vs. RHE. Chronopotentiometry (CP) test was performed at a 
+constant current density of 200 mA cmgeo−2 using catalyst‐coated 
+carbon paper as the working electrode for all catalysts to inves-
+tigate catalyst stability.
+2.4 | PEMWE Measurement
+The membrane electrode assemblies (MEAs) for PEMWE mea-
+surements were fabricated using a Nafion 115 membrane without 
+any pretreatment. As‐prepared catalysts and commercial Pt/C 
+2 of 9 Rare Metals, 2026
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 3 ---
+(60 wt%) were used as anode catalysts and cathode catalysts, 
+respectively. To prepare the catalyst ink, 4 mg of catalysts were 
+dispersed in a mixture of isopropanol and distilled water with a 
+ratio of 4:1. Then, 30 μL Nafion solution (5 wt%) was added; the 
+catalyst concentration was controlled at 4 mg mL−1. After ul-
+trasonic dispersion for 1 h, a uniform catalyst ink was obtained. 
+The MEA was prepared by spraying with a manual spray gun; 
+the anode and cathode catalysts were directly air‐sprayed on the 
+two sides of the Nafion 115 membrane. The mass loadings of 
+Pt/C and IrRuCoYbOx/IrO2 were controlled to be 0.4 and 
+2 mg cm−2. The membrane with electrocatalysts coated and two 
+unplatinized Ti‐fiber felts (0.25 mm thickness, 65% porosity, 
+Suzhou Sinero Technology Co., Ltd) were hot pressed together 
+to establish the MEA under 130°C with a pressure of 2 MPa for 
+5 min. To construct the PEM electrolyzer for performance 
+evaluation, the assembly pressure of the fixture is set to 4 N m. 
+The effective area of the electrode is measured to be 1 cm2, and 
+60°C pure water was fed to the anode at a rate of 30 mL min−1. 
+Finally, steady‐state polarization curves were recorded between 
+1.3 and 2 V at a step of 50 mV. To assess the long‐term catalytic 
+stability of the IrRuCoYbOx‐based electrolyzer, CP measure-
+ment was continuously conducted at a constant current 
+(1 A cm−2) for over 250 h.
+3 | Results and Discussion
+3.1 | Synthesis and Characterizations
+As illustrated in Scheme 1, a modified HTS‐assisted Adams 
+fusion strategy was developed to synthesize highly active 
+IrRuCoYbOx electrocatalysts. Briefly, multimetallic precursors 
+and an excess of NaNO3 were homogeneously mixed in an 
+aqueous solution, followed by solvent evaporation to yield a 
+solid precursor. Subsequently, this mixture underwent an ul-
+trafast HTS calcination at 550°C in air for merely 30 s to produce 
+the final catalyst. During this transient process, the molten 
+NaNO3 functioned both as a highly oxidizing reaction medium 
+and as a spatial confining agent [25]. The morphology and 
+element distribution of IrRuCoYbOx catalysts were investigated 
+by TEM. As shown in Figure 1A, the IrRuCoYbOx catalyst ex-
+hibits a typical nanosheet‐like morphology with a rough surface. 
+The magnified scanning TEM (STEM) image (Figure 1B) reveals 
+that these nanosheets are composed of densely aggregated ul-
+trafine nanoparticles. A statistical analysis of 150 randomly 
+selected nanoparticles demonstrates a highly narrow size dis-
+tribution, with an average diameter of merely 1.01 nm 
+(Figure 1B, inset). Furthermore, the electron energy loss spec-
+troscopy (EELS) spectrum (Figure 1C) acquired from the red 
+dashed‐box region in Figure 1B displays two distinct white‐line 
+peaks at 780 and 1524 eV, which correspond to Co and Yb, 
+respectively. This firmly confirms the successful incorporation 
+of Co and Yb into the catalyst.
+In addition, no obvious lattice fringes are observed in the high‐ 
+resolution TEM (HRTEM) image, which can be primarily attrib-
+uted to the ultrasmall size and relatively low crystallinity of the 
+IrRuCoYbOx nanoparticles. The fast Fourier transform (FFT) and 
+inverse FFT (IFFT) processing were applied to the red‐circled 
+region of the HRTEM lattice image shown in Figure 1D. The 
+resulting IFFT image (Figure 1E) clearly reveals the presence of 
+abundant lattice defects within the IrRuCoYbOx structure, as 
+highlighted by the yellow circles [26]. Furthermore, geometric 
+phase analysis (GPA) was employed to evaluate the strain dis-
+tribution along the crystal face of (200) [27, 28]. As shown in 
+Figure 1F, significant lattice strain—primarily induced by the 
+mismatch in atomic radii among the constituent elements [29]— 
+is highly localized in these defect‐rich areas, which is further 
+indicated by the corresponding white boxes in Figure 1E,F. In 
+addition, STEM image and the corresponding energy‐dispersive 
+X‐ray spectroscopy (EDX) elemental mappings (Figure 1G) 
+confirm that all four metal elements alongside oxygen are ho-
+mogeneously distributed throughout the catalyst, with no evident 
+SCHEME 1 | Schematic illustration of the synthetic process of IrRuCoYbOx.
+Rare Metals, 2026 3 of 9
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 4 ---
+elemental segregation or phase separation. Finally, the overall 
+metal composition determined by the EDX spectrum (Figure 1H) 
+reveals that the atomic percentages of Ir, Ru, Co, and Yb are 
+36.96%, 38.76%, 11.34%, and 12.94%, respectively.
+XRD was then employed to further elucidate the crystal struc-
+ture of IrRuCoYbOx (Figure 2A). The obtained XRD pattern 
+exhibits characteristic peaks that align well with those of typical 
+rutile‐phase IrO2 (PDF#15‐0870) and RuO2 (PDF#43‐1027). 
+Notably, no additional diffraction peaks corresponding to Co‐ 
+and/or Yb‐based oxides are detected. The absence of such sec-
+ondary phases further confirms that these two dopant elements 
+are homogeneously dispersed within the host crystal lattice, 
+without the formation of any isolated impurity phases. XPS 
+measurements were performed to investigate the surface 
+elemental composition and chemical states of the IrRuCoYbOx 
+catalyst. Compared to the undoped IrRuOx, the XPS survey 
+spectrum of IrRuCoYbOx (Supporting Information S1: Figure 
+S1) clearly exhibits the characteristic peaks of Co and Yb, 
+further corroborating the successful incorporation of these two 
+dopants. For IrRuOx, the high‐resolution Ir 4f XPS spectrum can 
+be deconvoluted into two sets of doublets located at 61.8/64.9 eV 
+and 63.4/66.5 eV (Figure 2B), which are assigned to Ir4+ species 
+and the corresponding shake‐up satellite (“Sat.”) peaks, 
+respectively [30]. Upon the introduction of Co and Yb, the Ir 4f 
+peaks of IrRuCoYbOx shift toward higher binding energies 
+relative to those of IrRuOx. This positive shift explicitly indicates 
+the presence of electron transfer between the Ir sites and the 
+doped heteroatoms [31]. Besides, the high‐resolution Ru 3p3/2 
+XPS spectra (Figure 2C) reveal that Ru exists in both Ru4+ and 
+Ru3+ oxidation states in both samples [32]. Consistent with the 
+trend observed for the Ir element, the fitted Ru peaks in IrRu-
+CoYbOx also undergo a positive shift to higher binding energies.
+The high‐resolution O 1s XPS spectra, as illustrated in 
+Figure 2D, are deconvolved into three distinct peaks at 530.1, 
+531.8, and 533.5 eV, which correspond to lattice oxygen, oxygen 
+vacancies, and surface‐adsorbed oxygen species, respectively 
+FIGURE 1 | Morphological and compositional characterization of IrRuCoYbOx. (A) TEM image. (B) Magnified STEM image. Inset: nanoparticle 
+size distribution histogram. (C) EELS spectrum of the red‐boxed region in b and corresponding enlarged spectra for Co and Yb. (D) HRTEM image. 
+(E) IFFT and FFT (inset) images of (200) plane derived from the red circle in d, exhibiting numerous lattice distortions marked with yellow circles. 
+(F) Strain distribution along exy. (G) STEM image and corresponding EDX elemental mappings. (H) Atomic percentages of each metal element.
+4 of 9 Rare Metals, 2026
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 5 ---
+[33]. As for Co 2p high‐resolution XPS spectrum (Figure 2E), the 
+deconvoluted two peaks around 779.6 and 796.8 eV are attrib-
+uted to the featured 2p3/2 and 2p1/2 peaks for Co3+, and another 
+two peaks at 781.4 and 801.9 eV are ascribed to the character-
+istic 2p3/2 and 2p1/2 peaks for Co2+ [34, 35]. Finally, the high‐ 
+resolution Yb 4d XPS spectrum exhibits five fitted peaks at 
+185.7, 189.6, 193.8, 199.3, and 207.5 eV (Figure 2F), which are 
+assigned to the featured 4d5/2/4d3/2 peaks for Yb3+ species and 
+satellite peaks, respectively [36]. Collectively, these analytical 
+results clearly demonstrate the strong electronic interactions 
+between the host Ir/Ru atoms and the dopant Co/Yb atoms 
+within IrRuCoYbOx. It should be clarified that in this multi‐ 
+metal doped system, the Ir and Ru atoms serve as the primary 
+catalytically active sites for the OER, whereas the incorporated 
+Co and Yb function primarily as critical electronic and struc-
+tural modulators. Specifically, the Co and Yb dopants trigger a 
+pronounced charge redistribution through the oxygen‐bridged 
+network and induce localized lattice distortions due to their 
+different atomic radii. The dual‐doping modulation effectively 
+optimizes the local coordination environment and the valence 
+states of the Ir and Ru active centers, thereby tailoring their 
+binding energies with key oxygenated intermediates to boost the 
+intrinsic catalytic activity [37].
+3.2 | Electrocatalytic OER Performance
+The electrocatalytic OER performance of the as‐prepared IrRu-
+CoYbOx catalyst was evaluated using a standard three‐electrode 
+system in 0.5 M H2SO4 solution at room temperature. To sys-
+tematically verify the co‐regulatory effects of Co and Yb co‐doping 
+on the electrocatalytic behavior, control samples (IrRuOx, IrRu-
+CoOx, and IrRuYbOx) along with commercially available IrO2 
+(denoted as Com‐IrO2) were concurrently tested for comparison. 
+Figure 3A presents the iR‐compensated LSV curves of the five 
+catalysts recorded at a scan rate of 5 mV s−1 (the corresponding 
+uncompensated curves are provided in Supporting Information 
+S1: Figure S2). As observed, the OER catalytic activity follows the 
+descending order of IrRuCoYbOx > IrRuCoOx > IrRuYbOx >
+IrRuOx > Com‐IrO2. Evidently, the dual‐doped IrRuCoYbOx 
+catalyst exhibits a definitive advantage in driving the OER. For a 
+more intuitive comparison, the specific overpotentials required 
+by each catalyst to reach target current densities are summarized 
+in Figure 3B. Notably, IrRuCoYbOx requires ultralow over-
+potentials of merely 171 and 218 mV to deliver current densities of 
+10 and 100 mA cm−2, respectively. These values are significantly 
+lower than those of IrRuCoOx (187 and 249 mV), IrRuYbOx (194 
+and 281 mV), IrRuOx (266 and 397 mV), and Com‐IrO2 (315 and 
+472 mV). Furthermore, the OER reaction kinetics were assessed 
+by the Tafel slopes derived from the corresponding polarization 
+curves (Figure 3C). IrRuCoYbOx shows a Tafel slope of 
+45.26 mV dec−1, which is markedly lower than those of the con-
+trol samples and Com‐IrO2. This finding explicitly indicates that 
+the dual‐doping strategy of Co and Yb leads to a significant 
+enhancement in the OER kinetics.
+Subsequently, EIS was conducted to investigate the charge‐ 
+transfer kinetics at the electrode/electrolyte reaction interface. 
+As depicted in Supporting Information S1: Figure S3, the Nyquist 
+plots of all catalysts display typical semicircular profiles. The 
+trend of the charge‐transfer resistance (Rct) is highly consistent 
+with the LSV activity results (Supporting Information S1: Table 
+S1), indicating that IrRuCoYbOx possesses a much faster charge‐ 
+transfer rate and, consequently, superior catalytic kinetics during 
+the OER process. Furthermore, the ECSA, which directly reflects 
+the number of exposed active sites, was evaluated by measuring 
+the Cdl [38]. As shown in Supporting Information S1: Figure S4, 
+FIGURE 2 | Structural characterization. (A) XRD pattern of IrRuCoYbOx. High‐resolution (B) Ir 4f, (C) Ru 3p3/2, and (D) O 1s XPS spectra of 
+IrRuCoYbOx and IrRuOx. High‐resolution (E) Co 2p and (F) Yb 4d XPS spectra of IrRuCoYbOx.
+Rare Metals, 2026 5 of 9
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 6 ---
+cyclic voltammetry (CV) curves were recorded at various scan 
+rates within the non‐Faradaic potential region to determine the 
+respective Cdl values. IrRuCoYbOx exhibits a significantly larger 
+Cdl than the other samples (Supporting Information S1: Figure 
+S5), suggesting an abundance of accessible active sites that 
+contribute to its exceptional catalytic activity.
+Beyond catalytic activity, long‐term durability serves as another 
+vital evaluation metric for practical electrocatalysts. The stabil-
+ity of the five catalysts was assessed via chronopotentiometry at 
+a large current density of 200 mA cm−2 (Figure 3D). Impres-
+sively, the IrRuCoYbOx catalyst exhibits negligible voltage decay 
+after 40 hours of continuous OER operation. In stark contrast, 
+the control samples and Com‐IrO2 suffer from a sharp voltage 
+increase within just 10 hours under the same stringent condi-
+tions. Although strong electronic interactions with the Co and 
+Yb dopants slightly elevate the initial valence states of Ru in 
+IrRuCoYbOx compared to undoped IrRuOx, this pronounced 
+coupling effectively anchors the host metals. As a result, the 
+energy barrier for their over‐oxidation into soluble RuO42‐ spe-
+cies is significantly raised. This effectively suppresses rapid 
+metal leaching, allowing IrRuCoYbOx to satisfy the stringent 
+durability demands at high current densities. To provide a ho-
+listic view, a radar chart (Figure 3E) comprehensively visualizes 
+the outstanding overall OER performance of the Co/Yb dual‐ 
+doped IrRuCoYbOx catalyst under acidic conditions from mul-
+tiple perspectives. Finally, Figure 3F compares the overpotential 
+(at 10 mA cm−2) and the Tafel slope of IrRuCoYbOx with those 
+of other recently reported Ir‐based OER catalysts (see details in 
+Supporting Information S1: Table S2). The results demonstrate 
+that its catalytic activity far surpasses that of numerous high‐ 
+performance benchmarks, positioning it as an ideal candidate 
+for industrial water electrolysis applications.
+3.3 | PEMWE Performance
+Given the remarkable acidic OER performance and exceptional 
+durability of the IrRuCoYbOx in the conventional three‐electrode 
+system, a laboratory‐scale PEMWE cell was assembled to evaluate 
+its feasibility for practical industrial applications. The internal 
+architecture of the fabricated PEMWE cell is schematically 
+illustrated in Figure 4A. MEAs were constructed utilizing a 
+FIGURE 3 | Electrochemical performance of IrRuCoYbOx, control samples (IrRuCoOx, IrRuYbOx, and IrRuOx), and commercial IrO2 for OER in 
+0.5 M H2SO4 solution. (A) OER polarization curves with iR correction. (B) Histograms of the overpotentials at 10 and 100 mA cm−2. (C) Tafel plots. 
+(D) Chronopotentiometry stability measurements at 200 mA cm−2. (E) Radar diagram of some major OER performance metrics. (F) Comparison of 
+the overpotentials at 10 mA cm−2 and Tafel slopes of IrRuCoYbOx with other noble‐metal‐based electrocatalysts in acid media.
+6 of 9 Rare Metals, 2026
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 7 ---
+Nafion 115 membrane via the catalyst‐coated membrane (CCM) 
+method. For the respective electrodes, commercial Pt/C was 
+applied as the cathode catalyst, whereas the prepared IrRuCoY-
+bOx and Com‐IrO2 were comparatively evaluated as anode cata-
+lysts. SEM characterization (Figure 4B) demonstrates that the 
+IrRuCoYbOx is homogeneously dispersed across the CCM anode 
+surface. Additionally, the corresponding cross‐sectional analysis 
+(Figure 4B inset) confirms the formation of a well‐defined, com-
+pacted anode catalyst layer with a thickness of 7.3 μm. The cell 
+performance was subsequently evaluated by recording steady‐ 
+state polarization curves at 60°C. As shown in Figure 4C, the 
+PEMWE cell integrating the IrRuCoYbOx anode exhibits superior 
+water electrolysis performance compared to the baseline device 
+using Com‐IrO2. Notably, the IrRuCoYbOx‐based cell requires a 
+low cell voltage of only 1.68 V to achieve an industrially relevant 
+current density of 1.0 A cm−2. Under identical operating condi-
+tions, the Com‐IrO2‐based cell requires a significantly higher 
+voltage of 1.81 V to reach the same current density. In addition to 
+exceptional catalytic activity, long‐term operational durability 
+under high current densities serves as a pivotal criterion for the 
+practical deployment of PEMWE electrocatalysts. To assess this, 
+CP measurements were performed on the IrRuCoYbOx‐based 
+electrolyzer at a constant current density of 1.0 A cm−2 
+(Figure 4D). The device exhibited robust operational stability, 
+sustaining continuous electrolysis for over 200 h with negligible 
+voltage decay. Such outstanding durability highlights the 
+immense potential of the IrRuCoYbOx catalyst as a highly viable 
+anode material for efficient and scalable green hydrogen 
+production.
+4 | Conclusions
+In summary, a cobalt and ytterbium co‐doped IrRuOx electro-
+catalyst (IrRuCoYbOx) was successfully synthesized via the HTS‐ 
+assisted Adams fusion method. Systematic characterizations 
+reveal that the dual‐doping of Co and Yb not only induces 
+favorable lattice defects and strain to maximize active site expo-
+sure but also optimizes the electronic structure of the Ir/Ru sites 
+through strong electronic interactions. Benefiting from these 
+combined modulations, the IrRuCoYbOx catalyst exhibits 
+exceptional acidic OER performance, requiring an ultralow 
+overpotential of 171 mV at 10 mA cm−2 and operating stably for 
+40 h at a high current density of 200 mA cm−2 with negligible 
+decay. Furthermore, a PEMWE cell integrating the IrRuCoYbOx 
+anode achieves an industrial current density of 1.0 A cm−2 at a low 
+cell voltage of 1.68 V, sustaining stable electrolysis for over 200 h. 
+This work effectively overcomes the activity‐stability trade‐off of 
+IrRu‐based catalysts, providing a highly promising strategy for 
+designing efficient anode materials toward practical PEMWE 
+applications.
+Author Contributions
+Hang‐Xing Ren: data curation, methodology, writing – original draft. 
+Yue‐Tao Sun: project administration. Zhen Hao: conceptualization. 
+Shao‐Bo Guo: methodology. Xiao‐Yu Meng: formal analysis. Dong‐ 
+Hui Feng: conceptualization. Xuan Yang: data curation, formal anal-
+ysis. Chen‐Fei Xu: methodology, writing – original draft. Xiao‐Yang 
+FIGURE 4 | Performance of the PEMWE device based on IrRuCoYbOx. (A) Schematic diagram of the PEMWE device. (B) Surface SEM image of 
+the anode side of the CCM. Inset: cross‐sectional SEM image of the CCM. (C) Polarization curves of the PEMWE devices using IrRuCoYbOx and Com‐ 
+IrO2 as anode catalysts at 60°C. (D) Chronopotentiometry curve of the IrRuCoYbOx‐based PEMWE operated at 1.0 A cm−2.
+Rare Metals, 2026 7 of 9
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 8 ---
+Wang: investigation, supervision, writing – review and editing. Xin 
+Liu: methodology, resources. Wen‐Jiang Ding: conceptualization, 
+resources.
+Acknowledgments
+This study was financially supported by the Handan Municipal 
+Science and Technology Research and Development Program (Grant No. 
+2211211090), the National Natural Science Foundation of China (Grant 
+Nos. 52373084 and 22005214), and the State Key Laboratory of Intelligent 
+Green Vehicle and Mobility (Grant No. KFZ2401).
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+The data that support the findings of this study are available from the 
+corresponding author upon reasonable request.
+References
+1. T. Xue, Z. Huang, H. Gu, and H. Zhang, “Recent Progress on High‐ 
+Entropy Nanoalloy for Electrocatalytic Applications,” Chinese Journal of 
+Rare Metals 48, no. 1 (2024): 90–104, https://doi.org/10.13373/j.cnki.cjr 
+m.XY23040001.
+2. Y. Liu, S. N. Liu, Q. H. Yu, Z. Q. Dong, L. Hao, and J. Mi, “Progress in 
+Porous Transport Layer for Hydrogen Production via Proton Exchange 
+Membrane Water Electrolysis,” Rare Metals 44, no. 9 (2025): 5933–5956, 
+https://doi.org/10.1007/s12598‐025‐03379‐8.
+3. W. Jia, L. Miao, X. Cao, et al., “Manganese‐Containing Electro-
+catalysts for Sustainable Acidic Oxygen Evolution,” eScience 6, no. 1 
+(2026): 100427, https://doi.org/10.1016/j.esci.2025.100427.
+4. M. Sun, J. Dang, W. Zhang, Z. Liu, and S. Yun, “ZIF‐8/ZIF‐67 
+Derived Sea Urchin‐Like Co,N Co‐Modified Carbon Dodecahedrons as 
+Efficient Counter ElectrodeCatalysts for Photovoltaics,” Chinese Journal 
+of Rare Metals 48, no. 2 (2024): 288–295, https://doi.org/10.13373/j.cnki. 
+cjrm.XY21040044.
+5. P. P. Wang, B. B. Chi, W. F. Yang, X. F. Zhao, G. F. Long, and Z. P. 
+Yu, “Interfacial Electrolyte Effects on Electrocatalytic Oxygen Evolution 
+Reaction,” Rare Metals 44, no. 11 (2025): 8328–8355, https://doi.org/10.1 
+007/s12598‐025‐03505‐6.
+6. T. Zhang and H. J. Fan, “Grafted Superstructure Renders Catalyst 
+Stability in Alkaline Water Oxidation,” cScience 1 (2025): e70000, 
+https://doi.org/10.1002/csc3.70000.
+7. L. H. Qu, D. Liu, K. Liu, et al., “Design Strategies of Iridium‐Based 
+Electrocatalysts for Proton Exchange Membrane Water Electrolysis,” 
+Rare Metals 44, no. 11 (2025): 8133–8160, https://doi.org/10.1007/s1259 
+8‐025‐03480‐y.
+8. J. Ge, X. Wang, H. Tian, H. Wan, W. Ma, and J. Qu, “Iridium‐Based 
+Catalysts for Oxygen Evolution Reaction in Proton Exchange Membrane 
+Water Electrolysis,” Chinese Chemical Letters 36, no. 5 (2025): 109906, 
+https://doi.org/10.1016/j.cclet.2024.109906.
+9. H. Zhang, J. Li, H. Yan, X. Chen, and H. Fu, “Engineering of Sta-
+bilized Ru‐Based Proton Exchange Membrane Water Electrolysis,” 
+Advanced Materials 38, no. 7 (2026): e16207, https://doi.org/10.1002/ad 
+ma.202516207.
+10. Y. Duan, L. L. Wang, W. X. Zheng, et al., “Oxyanion Engineering on 
+RuO2 for Efficient Proton Exchange Membrane Water Electrolysis,” 
+Angewandte Chemie International Edition 63, no. 47 (2024): e202413653, 
+https://doi.org/10.1002/anie.202413653.
+11. J. Gao, Z. Sun, X. Chen, et al., “Recent Advances in Ru/Ir‐Based 
+Electrocatalysts for Acidic Oxygen Evolution Reaction,” Applied Catal-
+ysis B: Environment and Energy 343 (2024): 123584, https://doi.org/10.10 
+16/j.apcatb.2023.123584.
+12. Q. Wu, R. Zhou, Z. Yao, T. Wang, and Q. Li, “Effective Approaches 
+for Enhancing the Stability of Ruthenium‐Based Electrocatalysts To-
+wards Acidic Oxygen Evolution Reaction,” Chinese Chemical Letters 35, 
+no. 10 (2024): 109416, https://doi.org/10.1016/j.cclet.2023.109416.
+13. Q. Lu, J. Liu, X. Zou, et al., “Breaking the Activity‐Stability Trade‐ 
+Off of RuO2 via Metallic Ru Bilateral Regulation for Acidic Oxygen 
+Evolution Reaction,” Angewandte Chemie International Edition 64, no. 
+12 (2025): e202503733, https://doi.org/10.1002/anie.202503733.
+14. T. Huang, Z. N. Bian, C. Wei, et al., “Ruthenium‐Iridium Alloyed 
+Oxides With Remarkable Catalytic Stability for Proton Exchange 
+Membrane Water Electrolysis at Industrial Current Density,” Rare 
+Metals 44, no. 2 (2025): 1139–1146, https://doi.org/10.1007/s12598‐024‐0 
+3004‐0.
+15. Y. Wang, H. Yan, and H. Fu, “Recent Advances and Modulation 
+Tactics in Ru‐ and Ir‐Based Electrocatalysts for PEMWE Anodes at 
+Large Current Densities,” eScience 5, no. 3 (2025): 100323, https://doi. 
+org/10.1016/j.esci.2024.100323.
+16. Y. Wei, L. Yi, R. Wang, et al., “A Unique Etching‐Doping Route to 
+Fe/Mo Co‐Doped Ni Oxyhydroxide Catalyst for Enhanced Oxygen 
+Evolution Reaction,” Small 37, no. 19 (2023): 2301267, https://doi.org/1 
+0.1002/smll.202301267.
+17. X. Song, M. Ayyob, P. Su, et al., “Switchable Reaction Pathway on 
+RuO2 via Atomic Co Doping Toward Oxygen Evolution in Acidic Me-
+dia,” Small 21, no. 32 (2025): 2503357, https://doi.org/10.1002/smll.2025 
+03357.
+18. J. Sun, R. Zhao, X. Niu, et al., “In‐Situ Reconstructed Hollow 
+Iridium‐Cobalt Oxide Nanosphere for Boosting Electrocatalytic Oxygen 
+Evolution in Acid,” Electrochimica Acta 432, no. 10 (2022): 141199, 
+https://doi.org/10.1016/j.electacta.2022.141199.
+19. H. W. Lv, H. B. Zhao, X. Y. Peng, et al., “Rhenium‐Boosted Elec-
+trocatalytic Activity and Durability of Pyrolytic IrO2 for Acidic Oxygen 
+Evolution,” Rare Metals 43, no. 12 (2024): 6758–6764, https://doi.org/10. 
+1007/s12598‐024‐02830‐6.
+20. C. Ma, W. Sun, W. Q. Zaman, et al., “Lanthanides Regulated the 
+Amorphization‐Crystallization of IrO2 for Outstanding OER Perfor-
+mance,” ACS Applied Materials & Interfaces 12, no. 31 (2020): 
+34980–34989, https://doi.org/10.1021/acsami.0c08969.
+21. H. Li, Y. Pan, L. Wu, et al., “Highly Active and Stable IrO2 and IrO2‐ 
+Ta2O5 Catalysts for Oxygen Evolution Reaction,” International Journal 
+of Hydrogen Energy 48, no. 67 (2023): 26021–26031, https://doi.org/10.10 
+16/j.ijhydene.2023.03.360.
+22. Y. Chen, K. Fu, S. Zhu, et al., “Reduced Graphene Oxide Films With 
+Ultrahigh Conductivity as Li‐Ion Battery Current Collectors,” Nano 
+Letters 16, no. 6 (2016): 3616–3623, https://doi.org/10.1021/acs.nanolett. 
+6b00743.
+23. C. Liu, Y. Shen, J. Zhang, et al., “Multiple Twin Boundary‐Regulated 
+Metastable Pd for Ethanol Oxidation Reaction,” Advanced Energy Ma-
+terials 12, no. 8 (2022): 2103505, https://doi.org/10.1002/aenm.20210 
+3505.
+24. S. Liu, Y. Shen, Y. Zhang, et al., “Extreme Environmental Thermal 
+Shock Induced Dislocation‐Rich Pt Nanoparticles Boosting Hydrogen 
+Evolution Reaction,” Advanced Materials 34, no. 2 (2021): 2106973, 
+https://doi.org/10.1002/adma.202106973.
+25. C. Felix, B. J. Bladergroen, V. Linkov, B. G. Pollet, and S. Pasupathi, 
+“Ex‐Situ Electrochemical Characterization of IrO2 Synthesized by A 
+Modified Adams Fusion Method for the Oxygen Evolution Reaction,” 
+Catalysts 9, no. 4 (2019): 318, https://doi.org/10.3390/catal9040318.
+8 of 9 Rare Metals, 2026
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 9 ---
+26. P. Liu, X. Zhang, J. Fei, et al., “Frank Partial Dislocations in 
+Coplanar Ir/C Ultrathin Nanosheets Boost Hydrogen Evolution Reac-
+tion,” Advanced Materials 36, no. 11 (2024): 2310591, https://doi.org/10. 
+1002/adma.202310591.
+27. S. Liu, Z. Hu, Y. Wu, et al., “Dislocation‐Strained IrNi Alloy 
+Nanoparticles Driven by Thermal Shock for the Hydrogen Evolution 
+Reaction,” Advanced Materials 32, no. 48 (2020): 2006034, https://doi. 
+org/10.1002/adma.202006034.
+28. X. Cui, Y. Liu, X. Wang, et al., “Rapid High‐Temperature Liquid 
+Shock Synthesis of High‐Entropy Alloys for Hydrogen Evolution Reac-
+tion,” ACS Nano 18, no. 4 (2024): 2948–2957, https://doi.org/10.1021/acs 
+nano.3c07703.
+29. J. Fan, X. Xiang, Y. Liu, et al., “Defect‐Rich High‐Entropy Spinel 
+Oxide as an Efficient and Robust Oxygen Evolution Catalyst for 
+Seawater Electrolysis,” SusMat 5, no. 3 (2025): e70010, https://doi.org/1 
+0.1002/sus2.70010.
+30. X. Wang, Z. Fu, P. Fang, et al., “Kinetically Constrained Semi-
+crystallization of IrO2 With Balanced Activity and Stability for Acidic 
+Oxygen Evolution Reaction,” Nano Letters 26, no. 15 (2026): 5195–5204, 
+https://doi.org/10.1021/acs.nanolett.6c00628.
+31. Y. Wang, Y. Qin, R. Wen, L. Wang, M. Dou, and F. Wang, “High‐ 
+Performance Low‐Iridium Catalyst for Water Oxidation: Breaking 
+Long‐Ranged Order of IrO2 by Neodymium Doping,” Small 20, no. 42 
+(2024): 2401964, https://doi.org/10.1002/smll.202401964.
+32. W. Zheng, Y. Zhao, K. Jiang, et al., “Heteroatom Dopants Overcome 
+the Activity‐Stability Trade‐Off in RuO2 for Acidic Oxygen Evolution,” 
+Nature Communications 16, no. 1 (2025): 6716, https://doi.org/10.1038/s 
+41467‐025‐62036‐x.
+33. X. Wang, Z. Fu, Z. Luo, et al., “Simultaneously Achieving Ultrahigh 
+Loading and Ultrasmall Particle Size of Pt/C Catalysts,” Chinese Journal 
+of Catalysis 74 (2025): 425–437, https://doi.org/10.1016/S1872‐2067(25)6 
+4673‐0.
+34. Z. Y. Li, D. L. Wang, C. Zhang, et al., “Core‐Shell CoPt@C 
+Assembled Hierarchical Catalysts via CH4‐Deposition Strategy for Effi-
+cient Overall Water Splitting,” Rare Metals 44, no. 9 (2025): 6232–6245, 
+https://doi.org/10.1007/s12598‐025‐03345‐4.
+35. Y. Wang, S. Liu, Y. Qin, et al., “Chromium Promotes Phase 
+Transformation to Active Oxyhydroxide for Efficient Oxygen Evolu-
+tion,” ACS Catalysis 14, no. 18 (2024): 13759–13767, https://doi.org/10.1 
+021/acscatal.4c03974.
+36. J. Luo, W. Li, X. Wang, et al., “Ytterbium Induced Surface Polari-
+zation of Graphitic Carbon Nitride With N Vacancies Towards 
+Enhanced Photocatalytic Decomposition of Tetracycline,” Applied Sur-
+face Science 644 (2024): 158743, https://doi.org/10.1016/j.apsusc.2023.15 
+8743.
+37. X. Wang, Z. Luo, B. Cui, et al., “Continuous High‐Temperature 
+Rapid Nanomanufacturing of Electrocatalysts,” Nano Research 18, no. 
+1 (2025): 94907056, https://doi.org/10.26599/NR.2025.94907056.
+38. C. H. Li, C. Z. Yuan, X. Huang, et al., “Tailoring the Electron 
+Redistribution of RuO2 by Constructing a Ru‐O‐La Asymmetric 
+Configuration for Efficient Acidic Oxygen Evolution,” eScience 5, no. 1 
+(2025): 100307, https://doi.org/10.1016/j.esci.2024.100307.
+Supporting Information
+Additional supporting information can be found online in the Sup-
+porting Information section.
+Supporting Information S1: rar270598-sup-0001-suppl-data.docx.
+Rare Metals, 2026 9 of 9
+ 18677185, 2026, 10, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/rar2.70598 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

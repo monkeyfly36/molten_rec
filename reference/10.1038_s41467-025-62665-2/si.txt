@@ -1,0 +1,700 @@
+
+--- page 1 ---
+Single-faceted IrO 2 monolayer enabling high -performing 
+proton exchange membrane water electrolysis beyond 
+10,000 h stability at 1.5 A cm-2 
+1 Beijing Laboratory of New Energy Storage Technology, Institute of Energy Power Innovation, 
+North China Electric Power University, 2 Beinong Road, Beijing 102206, P. R. China.  
+2Beijing Synchrotron Radiation Facility, Institute of High Energy Physics, Chinese Academy 
+of Sciences, Beijing 100049, P. R. China.  
+Deren Yang1*, Chunyang Zhang 1, Yufeng Qin 1, Yang Yue 1, Yubo Liu1, Xiaoyun Shi 1, Kang 
+Hua1, Xuemin An 1, Louyu Jin 1, Yipeng Zhang 1, Shouwei Zuo 2*, Aidong Tan 1* and Jianguo 
+Liu1* 
+*E-mail: yangderen@ncepu.edu.cn; zuoshouwei16@mails.ucas.ac.cn; tanad@ncepu.edu.cn; 
+jianguoliu@ncepu.edu.cn. 
+  
+
+--- page 2 ---
+ 
+Supplementary Fig. 1 Optimized structures of OER intermediates for four reaction 
+mechanism on IrO2 (110) facet.  
+  
+
+
+--- page 3 ---
+ 
+Supplementary Fig. 2 Optimized structures of OER intermediates for four reaction 
+mechanism on IrO2 (200) facet.  
+ 
+  
+
+
+--- page 4 ---
+ 
+Supplementary Fig. 3 Optimized structures of OER intermediates for four reaction 
+mechanism on IrO2 (101) facet.  
+ 
+  
+
+
+--- page 5 ---
+ 
+Supplementary Fig. 4 The LOM reaction pathways over the (a) (110), (b) (200) and 
+(c) (101) facets, respectively.  
+  
+a 
+ b 
+ c (110) facet (200) facet (101) facet 
+
+--- page 6 ---
+ 
+Supplementary Fig. 5 The DOCM reaction pathways over the (a) (110), (b) (200) 
+and (c) (101) facets, respectively.  
+  
+a 
+ b 
+ c (110) facet (200) facet (101) facet 
+
+--- page 7 ---
+ 
+Supplementary Fig. 6 The PT reaction pathways over the (a) (110), (b) (200) and (c) 
+(101) facets, respectively.  
+  
+a 
+ b 
+ c (110) facet (200) facet (101) facet 
+
+--- page 8 ---
+ 
+ 
+Supplementary Fig. 7  The Gibbs free energy profiles of OER process on different 
+facets at the applied potentials of 1.23 V via the (a) DOCM and (b) PT pathways, 
+respectively.  
+  
+a b 
+
+--- page 9 ---
+ 
+Supplementary Fig. 8 The PDOS plots of the exposed Ir atoms in the (110), (200) 
+and (101) facets, respectively.  
+  
+
+
+--- page 10 ---
+ 
+Supplementary Fig. 9 XRD patterns of IrO2 synthesized with 0 g, 3.2 g, 6.4 g and 12.8 
+g ammonia, respectively. 
+  
+
+
+--- page 11 ---
+ 
+  
+Supplementary Fig. 10 TEM images of IrO2 synthesized with (a) 0 g, (b) 3.2 g, (c) 6.4 
+g and (d) 12.8 g ammonia, respectively. 
+  
+a b 
+c d 
+200 nm 200 nm 
+200 nm 500 nm 
+
+--- page 12 ---
+ 
+Supplementary Fig. 11 XRD patterns of IrO 2 synthesized at different calcination 
+temperatures. 
+  
+
+
+--- page 13 ---
+   
+Supplementary Fig. 12 TEM images of IrO2 synthesized at (a) 350 ℃, (b) 450 ℃ 
+and (c) 550 ℃. 
+  
+500 nm 500 nm 
+a b c 
+200 nm 
+
+--- page 14 ---
+   
+  
+Supplementary Fig. 13 TEM images of 2D IrO2(101) monolayer. 
+  
+200 nm 50 nm 
+100 nm 100 nm 
+
+--- page 15 ---
+   
+Supplementary Fig. 14 (a) STEM image of IrO2(101) monolayer. (b) Distribution of 
+Ir, O and N along the blue line in (a). 
+  
+a b 
+Ir 
+O 
+N 
+
+--- page 16 ---
+    
+Supplementary Fig. 15 (a) EDX spectrum of IrO2(101) monolayer. (b) The region of 
+IrO2(101) monolayer measured by EDX spectrum. 
+  
+50 nm 
+a b 
+K 
+Ir 
+
+--- page 17 ---
+  
+Supplementary Fig. 16 3D AFM image of IrO2(101) monolayer on a mica substrate. 
+  
+IrO2(101) monolayer 
+
+--- page 18 ---
+ 
+Supplementary Fig. 17 Refined XRD pattern of IrO2(101) monolayer. 
+ 
+  
+
+
+--- page 19 ---
+ 
+Supplementary Fig. 18 Photos taken by IrO 2(101) monolayer, IrO2 NP, Comm IrO2-
+Alfa (Alfa Aesar Co., Ltd. Catalog No. 043396 ) and Comm IrO2-Umicore (Umicore 
+Co., Ltd. Catalog No. 0685/29NB3) on weighing paper. 
+  
+IrO2(101) monolayer 
+ IrO2 NP 
+Comm IrO2-Alfa 
+ Comm IrO2-Umicore 
+
+--- page 20 ---
+ 
+Supplementary Fig. 19 (a) Ir 4f XPS spectra of IrO2 NP. (b) The proportion of IrⅣ and 
+IrⅢ for IrO2(101) monolayer. 
+  
+
+
+--- page 21 ---
+ 
+Supplementary Fig. 20 Pore diameter distribution of  IrO2(101) monolayer, IrO2 NP 
+and Comm IrO2. Inset shows the pore diameter distribution from 2 to 8 nanometers. 
+  
+Comm IrO2 
+
+--- page 22 ---
+ 
+Supplementary Fig. 21 (a) and (b) TEM images with mesoporous pores of IrO 2(101) 
+monolayer. 
+  
+50 nm 
+ 50 nm 
+a 
+ b 
+
+--- page 23 ---
+ 
+Supplementary Fig. 2 2 The first derivatives of the Ir L3 -edge for 2D IrO 2 
+monolayer and Comm IrO2. 
+  
+
+
+--- page 24 ---
+   
+Supplementary Fig. 23 Comparison of overpotential at (a) 10 mA cm-2 and (b) 50 mA 
+cm-2 for IrO2(101) monolayer, IrO2 NP, Comm IrO2, Comm IrOX and Comm Ir black. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+a b 
+
+--- page 25 ---
+  
+Supplementary Fig. 2 4 EIS curves of IrO2(101) monolayer, IrO 2 NP, Comm IrO 2, 
+Comm IrOX and Comm Ir black in O2-saturated 0.1 M HClO4 electrolyte. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+
+
+--- page 26 ---
+ 
+Supplementary Fig. 2 5 Adhesion test of membrane electrodes to bubbles with ( a) 
+IrO2(101) monolayer, (b) IrO2 NP and Comm IrO2, bubbles contact membrane electrode 
+at position 1, are compressed to maximum extent at position 2, and are detached from 
+membrane electrode at position 3. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+a b 
+
+--- page 27 ---
+  
+Supplementary Fig. 2 6 Comparison of (a) geometric activities, (b) ECSA -based 
+activities at 1.50 V vs. RHE for IrO2(101) monolayer, IrO 2 NP, Comm IrO 2, Comm 
+IrOX and Comm Ir black.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+a b 
+
+--- page 28 ---
+ 
+Supplementary Fig. 27 Non-iR corrected CV curves at different sweep speeds  of (a) 
+IrO2(101) monolayer and (c) Clean GC, CDL fitting curves of (b) IrO2(101) monolayer 
+and (d) Clean GC in O2-saturated 0.5 M H2SO4 electrolyte. (R=4.74±0.01 ohm; GCE 
+area: 0.196 cm2) 
+a b 
+c d 
+
+--- page 29 ---
+ 
+Supplementary Fig. 28 Non-iR corrected CV curves at different sweep speeds  of (a) 
+IrO2 NP, (c) Comm IrO2 and (e) Comm Ir black, CDL fitting curves of (b) IrO2 NP, (d) 
+Comm IrO2 and (f) Comm Ir black in O2-saturated 0.5 M H2SO4 electrolyte. (R=4.74±
+0.01 ohm; GCE area: 0.196 cm2) 
+a b 
+c d 
+e f 
+Comm IrO2 
+ Comm IrO2 
+
+--- page 30 ---
+ 
+Supplementary Fig. 29 (a) LSV curves, (b) Tafel plots, (c) Mass activities at 1.5 V vs 
+RHE and (d) EIS curves of IrO2(101) monolayer, IrO2 NP, Comm IrO2 (Alfa Aesar), 
+Comm IrO X and Comm Ir black in O 2-saturated 0.5 M  H2SO4 electrolyte with iR -
+correction.  
+  
+
+
+--- page 31 ---
+ 
+Supplementary Fig. 30 (a) LSV curves, (b) Tafel plots of IrO2 synthesized with 0 g 
+3.2 g, 6.4 g and 12.8  g ammonia in O 2-saturated 0.1 M HClO 4 electrolyte with iR -
+correction. 
+  
+
+
+--- page 32 ---
+ 
+Supplementary Fig. 31 (a) LSV curves, (b) Tafel plots of IrO2 synthesized at 350 ℃, 
+450 ℃ and 550 ℃ in O2-saturated 0.1 M HClO4 electrolyte with iR-correction. 
+  
+
+
+--- page 33 ---
+  
+Supplementary Fig. 32 Chronopotentiometric measurements of IrO2(101) monolayer, 
+IrO2 NP, Comm IrO 2 at a high constant current density of 50 mA cm geo-2, where 
+IrO2(101) monolayer performs 910 h stability. Inset shows LSV curves of IrO 2(101) 
+monolayer before and after stability test. 
+ 
+  
+Comm IrO2 
+
+--- page 34 ---
+ 
+Supplementary Fig. 33 Durability test of IrO2(101) monolayer at 200 mA cm-2 in O2-
+saturated 0.1 M HClO4 electrolyte.  
+ 
+  
+
+
+--- page 35 ---
+   
+   
+ 
+Supplementary Fig. 3 4 Cyclic voltammetry. CV curves for  IrO2(101) monolayer of 
+the first and 10000th CV cycles between (a) 0.3-1.5 V and (b) 1.2-1.8 V . CV curves for 
+(c) Comm IrO2 and (d) Comm IrOX of the first and 10000th CV cycles between 0.3-1.5 
+V. (e) CV curves of Clean Ti felt. 
+  
+a b 
+c d 
+ e 
+IrIII/ IrIV 
+IrIII/ IrIV 
+IrIII/ IrIV 
+IrIII/ IrIV 
+
+--- page 36 ---
+    
+  
+Supplementary Fig. 35 LSV curves at different cycles between (a) 0.3-1.5V and (c) 
+1.2-1.8V . Overpotential at 10 and 50 mA cm-2 at different cycles between (b) 0.3-1.5V 
+and (d) 1.2-1.8V in O2-saturated 0.1 M HClO4 electrolyte. 
+  
+a b 
+c d 
+
+--- page 37 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Supplementary Fig. 36 (a) TEM image, (b) HRTEM image and (c) HRTEM image of 
+IrO2(101) monolayer and the corresponding intensity profile along the blue rectangle 
+after durability test at 50 mA cm-2 in O2-saturated 0.1 M HClO4 electrolyte. 
+  
+a 
+5 nm 
+b 
+c 
+
+--- page 38 ---
+ 
+Supplementary Fig. 37 Comparison of XRD before and after durability test at 50 mA 
+cm-2 in O2-saturated 0.1 M HClO4 electrolyte for IrO2(101) monolayer. 
+  
+
+
+--- page 39 ---
+ 
+Supplementary Fig. 38 Comparison of XPS spectra before and after durability test at 
+50 mA cm-2 in O2-saturated 0.1 M HClO4 electrolyte for IrO2(101) monolayer. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 40 ---
+ 
+Supplementary Fig. 39 Photo of the PEM electrolyzer. 
+  
+
+
+--- page 41 ---
+ 
+Supplementary Fig. 40 Cell voltage with respect to the current density of 0 -5 A cm-2 
+with the anode loading of 1.5 mgIr cm geo-2 and the cathode loading of 0.3 mgPt cm geo-2. 
+  
+
+
+--- page 42 ---
+ 
+Supplementary Fig. 4 1 TEM image of IrO 2(101) monolayer after PEM durability 
+testing under fluctuating operating condition. 
+  
+
+
+--- page 43 ---
+ 
+Supplementary Fig. 4 2 Electrolysis durability test of IrO 2(101) monolayer at a 
+constant 3.0 A cm-2. PEM devices were carried out at 80 °C and ambient pressure. 
+ 
+  
+
+
+--- page 44 ---
+Supplementary Table 1 Calculated free energy values for AEM on IrO2 (110), (200), 
+and (101) facets. 
+Reaction coordinate 
+Free energy (eV vs. *) 
+(110) facet (200) facet (101) facet 
+*OH -0.1058 0.1921 0.3337 
+*O 1.4406 1.4435 2.0906 
+*OOH 2.9734 3.0530 3.2951 
+* + O2 4.92 4.92 4.92 
+ 
+  
+
+--- page 45 ---
+Supplementary Table 2 Calculated free energy values for LOM on IrO2 (110), (200), 
+and (101) facets. 
+Reaction coordinate 
+Free energy (eV vs. *) 
+(110) facet (200) facet (101) facet 
+*OH -0.1058 0.1921 0.3337 
+*O 1.4406 1.4435 2.0906 
+* + Olat-H + O2 5.1231 3.5789 3.8261 
+* 4.92 4.92 4.92 
+  
+
+--- page 46 ---
+Supplementary Table 3 Calculated free energy values for DOCM on IrO2 (110), 
+(200), and (101) facets. 
+Reaction coordinate 
+Free energy (eV vs. *) 
+(110) facet (200) facet (101) facet 
+*OH -0.1058 0.1921 0.3337 
+*O 1.4406 1.4435 2.0906 
+* + Olat-H + O2 5.1231 3.5789 3.8261 
+* 4.92 4.92 4.92 
+  
+
+--- page 47 ---
+Supplementary Table 4 Calculated free energy values for PT on IrO2 (110), (200), 
+and (101) facets. 
+Reaction coordinate 
+Free energy (eV vs. *) 
+(110) facet (200) facet (101) facet 
+*OH -0.1058 0.1921 0.3337 
+*O 1.4406 1.4435 2.0906 
+*OO + OlatH 2.2953 2.8245 3.4134 
+* + O2 4.92 4.92 4.92 
+ 
+ 
+  
+
+--- page 48 ---
+Supplementary Table 5 EDX result of IrO2(101) monolayer. 
+Element (keV) Mass% Counts Sigma Atom% K 
+N K 0.392 2.58 322.21 0.16 12.15 0.6898 
+O K 0.525 14.38 2493.78 0.36 59.33 0.4971 
+Ir M 1.977 83.05 7161.16 1.48 28.52 1.0000 
+Total  100.00   100.00  
+ 
+  
+
+--- page 49 ---
+Supplementary Table 6 Binding energy of signal peak in XPS spectra. 
+Catalyst Ir(IV)-O 4f5/2 Ir(IV)-O 4f7/2 μ1-O μ2-O μ3-O Ovacancy Oabsorbed 
+IrO2(101) monolayer 64.82 61.83 531.41 530.12 529.70 532.64 533.98 
+IrO2 NP 64.15 61.33 531.56 530.14 529.57 532.64 533.98 
+Comm IrO2 64.70 61.67 531.63 530.18 529.48 532.64 533.98 
+  
+
+--- page 50 ---
+Supplementary Table 7 Frequency of signal peaks in Raman spectra. 
+ 
+  
+Catalyst Eg A1g 
+IrO2(101) monolayer 540.09 —— 
+IrO2 NP 543.55 714.50 
+Comm IrO2 547.71 712.47 
+
+--- page 51 ---
+Supplementary Table 8 Average pore diameter of IrO2(101) monolayer, IrO2 NP and 
+Comm IrO2. 
+Catalyst Average pore diameter (nm) 
+IrO2(101) monolayer 3.29 
+IrO2 NP 4.90 
+Comm IrO2 9.19 
+ 
+  
+
+--- page 52 ---
+Supplementary Table 9 EXAFS parameters  
+                                                                                        
+Catalyst Shell N σ2 R R factor (%) 
+IrO2(101) monolayer Ir-O 5.9 0.003 2.00 0.14 
+Comm IrO2 Ir-O 6.0 0.002 2.00 0.07 
+Ir foil Ir- Ir 12.0 0.003 2.71 0.63 
+ 
+  
+
+--- page 53 ---
+Supplementary Table 10 Charge transfer resistance (RCT) calculated by fitting EIS of 
+IrO2(101) monolayer, IrO2 NP, Comm IrO2 and Comm Ir black. 
+ 
+Catalyst RCT (ohm) 
+IrO2(101) monolayer 10.32 
+IrO2 NP 109.60 
+Comm IrO2 88.49 
+Comm IrOX 25.25 
+Comm Ir black 18.06 
+ 
+  
+
+--- page 54 ---
+Supplementary Table 11 Comparison of activity and stability of various advanced Ir-
+based catalysts on half-cell. 
+Catalysts Substrate Ir Loading  (mg cm-2) Overpotential@10 mA cm-2 
+(mV) 
+Stability 
+(h@mA cm-2) S-number 
+IrO2(101) 
+monolayer GC/Ti felt 0.2 227 910@50 165@200 4.48×106 
+KIr4O8 GC 0.281 266 100 —— 
+Ti-IrOX/Ir GC 0.35 254 24@10 1.02×105 
+Rutile IrO2 GC 0.85 340 3@250 1.8×106 
+IrW@IrWB —— 0.0789 291 120@100 2.49×105 
+O-IrVMn/IrOX GC 0.00934 279 45@10 4.55×104 
+IrRu-NBs GC —— 204 71@10 —— 
+IrOX-MoO3 Ti felt 0.28 200 130@10 —— 
+Ir-Co3O4 GC 0.018 236 30@10 —— 
+IrMnO GC 0.25 198 100@200 ~1×107 
+HXIrO3 NSs GC 0.255 277 10@12 —— 
+IrNi2 GC 0.024 315 —— —— 
+NiWIrOX Ti felt 0.63 180 312@300 3.9×105 
+Ultrathin IrO2 
+nanoneedles GC 0.25 313 12@10 —— 
+Porous IrOX 
+nanoclusters GC 0.4 290 —— —— 
+Li-IrOX GC 0.0204 290 10@10 —— 
+La3IrO7 GC 0.467 296 16.7@10 —— 
+6H-SrIrO3 GC 0.284 248 30@10 —— 
+IrCoNi GC 0.01 309 1000 cycles —— 
+  
+
+--- page 55 ---
+Supplementary Table 12 Inductively coupled plasma test of iridium dissolved in 
+HClO4 electrolyte after durability test at 1.6 V vs RHE. 
+Catalyst Label 193 (KED) [ppb] 
+IrO2(101) monolayer 
+1 192.164 
+2 193.328 
+3 201.548 
+Mean: 195.680 
+IrO2 NP 
+1 60.617 
+2 68.384 
+3 61.298 
+Mean: 63.433 
+Comm IrO2 
+1 107.036 
+2 101.534 
+3 111.318 
+Mean: 106.630 
+Comm IrOX 
+1 167.465 
+2 183.412 
+3 179.649 
+Mean: 176.842 
+Comm Ir black 
+1 71.911 
+2 73.948 
+3 66.361 
+Mean: 70.740 
+  
+
+--- page 56 ---
+Supplementary Table 13 S-number of IrO2(101) monolayer, IrO2 NP, Comm IrO2, 
+Comm IrOX and Comm Ir black. 
+Catalyst nO2(mol) nIr(mol) S-number 
+IrO2(101) monolayer 0.22804 5.09×10-8 4.48×106 
+IrO2 NP 0.00665 1.65×10-8 4.02×105 
+Comm IrO2 0.00294 2.77×10-8 1.06×105 
+Comm IrOX 0.02436 4.60×10-8 5.30×105 
+Comm Ir black 0.00913 1.84×10-8 4.95×105 
+ 
+  
+
+--- page 57 ---
+Supplementary Table 14 The PEMWE stability of various advanced Ir-based 
+catalysts. 
+Catalysts 
+Current 
+density  
+(mA cm-2) 
+Stability (h) Ir Loading (mg cm-2) Membrane 
+IrO2(101) monolayer 1.5 10,217 1.5 N115 
+IrO2(101) monolayer 1.5 2,040 0.2 N115 
+IrO2 NP 1.5 408 1.5 N115 
+IrO2/TiO2 1.5 480 1.4 N212 
+Umicore IrO2 1.5 338 1.5 N115 
+IrO2@TiO2 1.5 200 1.2 N212 
+Nanosized IrO2 0.46 20 3.0 N115 
+IrOX/W-TiO2 1.0 450 0.11 N117 
+IrO2 nanoneedles 2.0 200 4.0 N117 
+Ir0.1Ru0.9O2 1.0 1,000 1.0 N117 
+RuO2@IrOX 1.0 300 2.5 N117 
+Ir/WXTi1-XO2 1.5 1,200 0.4 N115 
+M-RuIrFeCoNiO2 1.0 540 2.0 N212 
+Alfa IrO2 1.5 3,000 1.5 N115 
+GB-Ta0.1Tm0.1Ir0.8O2 1.0 500 0.2 N117 
+Ru-IrO2 1.0 100 2.5 N117 
+ 

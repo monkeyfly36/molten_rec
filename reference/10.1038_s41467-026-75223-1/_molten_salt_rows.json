@@ -1,0 +1,40 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "IrO2 nanoparticles",
+    "DOI": "10.1038/s41467-026-75223-1",
+    "Journal": "Nature Communications",
+    "Publication_date": "2026",
+    "Application": "OER",
+    "Base_precursor": "[\"IrCl3·H2O\",1.169]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"NaNO3\",1.1]]",
+    "Temperature": "350",
+    "Time": "60",
+    "Product": "IrO2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"PEMWE\",\"Electrolyte\":\"Pure_Water\",\"Temp_C\":80}",
+    "Overpotential": "[[1000,1600],[4200,2000]]",
+    "Stability": "[[1000,3100],[2000,5250]]"
+  },
+  {
+    "uid": "TMP-1",
+    "Structure": "IrO2 nanoparticles",
+    "DOI": "10.1038/s41467-026-75223-1",
+    "Journal": "Nature Communications",
+    "Publication_date": "2026",
+    "Application": "OER",
+    "Base_precursor": "[\"IrCl3·H2O\",1.169]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"NaNO3\",1.1]]",
+    "Temperature": "350",
+    "Time": "60",
+    "Product": "IrO2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"PEMWE\",\"Electrolyte\":\"Pure_Water\",\"Temp_C\":60}",
+    "Overpotential": "[[2000,1750]]",
+    "Stability": "[[2000,500]]"
+  }
+]

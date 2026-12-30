@@ -1,0 +1,40 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "RuO2-CoWO4 heterostructure",
+    "DOI": "10.1021/acsanm.6c00758",
+    "Journal": "ACS Applied Nano Materials",
+    "Publication_date": "2026",
+    "Application": "OER",
+    "Base_precursor": "[\"RuCl3·xH2O\",null]",
+    "Dopant_precursor": "[[\"Na2WO4·2H2O\",null],[\"Co(NO3)2·6H2O\",null]]",
+    "Elements": "[\"W\",\"Co\"]",
+    "Salt": "[[\"NaNO3\",5]]",
+    "Temperature": "450",
+    "Time": "120",
+    "Product": "WQ-RCWO",
+    "Is_pure": "false",
+    "condition": "{\"Platform\":\"Three-Electrode\",\"Electrolyte\":\"0.5M_H2SO4\",\"Temp_C\":null}",
+    "Overpotential": "[[10,197]]",
+    "Stability": "[[10,1000]]"
+  },
+  {
+    "uid": "TMP-2",
+    "Structure": "RuO2-CoWO4 heterostructure",
+    "DOI": "10.1021/acsanm.6c00758",
+    "Journal": "ACS Applied Nano Materials",
+    "Publication_date": "2026",
+    "Application": "OER",
+    "Base_precursor": "[\"RuCl3·xH2O\",null]",
+    "Dopant_precursor": "[[\"Na2WO4·2H2O\",null],[\"Co(NO3)2·6H2O\",null]]",
+    "Elements": "[\"W\",\"Co\"]",
+    "Salt": "[[\"NaNO3\",5]]",
+    "Temperature": "450",
+    "Time": "120",
+    "Product": "FC-RCWO",
+    "Is_pure": "false",
+    "condition": "{\"Platform\":\"Three-Electrode\",\"Electrolyte\":\"0.5M_H2SO4\",\"Temp_C\":null}",
+    "Overpotential": "[[10,223]]",
+    "Stability": "null"
+  }
+]

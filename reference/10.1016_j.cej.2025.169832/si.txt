@@ -1,0 +1,280 @@
+
+--- page 1 ---
+Supporting Information
+Asymmetric Ru–O–Cr Active Units Trigger Oxygen Radical
+Coupling for Efficient Oxygen Evolution Reaction Across the
+Entire pH Range
+XinTeng1,Xiao-kuanWu1,XiaoXu1,XiuzhangLan1,HongyuZhang1,ZuoboYang1*,
+ZexuBai1,HongZhao1*,JimmyYun2,andJieZhang1
+1StateKeyLaboratoryofChemicalResourceEngineering,BeijingUniversityof
+ChemicalTechnology,Beijing100029,China
+2 Qingdao Chuangqi New Energy Catalysis Technology Co., Ltd, Qingdao,
+266100,China
+*Correspondingauthor
+Emailaddresses:zhaohong@mail.buct.edu.cn;2021400052@buct.edu.cn;
+
+--- page 2 ---
+Figure S1.XRDpatternsofRuxCr1−xO2(x=0.5,0.9)solidsolutionoxideswithdifferentCr
+dopinglevels.
+Figure S2.Low-Resolution(a)andhigh-resolution(b)SEMimagesofRu0.7Cr0.3O2.
+
+--- page 3 ---
+Figure S3.(a)Low-resolutionTEMimage(b)High-resolutionTEMimage(c)HADDF-STEM
+imageofRu0.7Cr0.3O2.
+Figure S4.TEMimagesofcontrolsamples(a)Home.RuO2,(b)Ru0.9Cr0.1O2,and(c)Ru0.5Cr0.5O2.
+
+--- page 4 ---
+Figure S5.XPSfullspectraofRu0.7Cr0.3O2andHome.RuO2.
+Figure S6.High-resolutionO1sspectraofRu0.7Cr0.3O2andHome.RuO2.
+
+--- page 5 ---
+Figure S7.RuK-edgeEXAFSfittingcurvesinRspacefor(a)Ru0.7Cr0.3O2and(b)
+Rufoil.
+Figure S8.(a)RuK-edgeEXAFScurvesinKspaceforRu0.7Cr0.3O2,RuFoilandRuO2.RuK-
+edgeEXAFSfittingcurvesinKspacefor(b)Ru0.7Cr0.3O2(c)Rufoil.
+
+--- page 6 ---
+Figure S9.CrK-edgeEXAFSfittingcurvesinRspacefor(a)Ru0.7Cr0.3O2and(b)
+Crfoil.
+Figure S10.(a) CrK-edgeEXAFScurvesinKspaceforRu0.7Cr0.3O2,CrFoil,Cr2O3andCrO2.
+CrK-edgeEXAFSfittingcurvesinKspacefor(b)Ru0.7Cr0.3O2and(c)Rufoil.
+
+--- page 7 ---
+Figure S11.WaveletTransformImagesoftheCrK-edgefor(a)CrFoil,(b)Cr2O3,(c)CrO2,and
+(d)Ru0.7Cr0.3O2.
+Figure S12.(a)AsymmetricActiveSingle-AtomRu−O−CrSiteinRu0.7Cr0.3O2and(b)
+CrystallineStructureModelofRu−O−RuinRuO2.
+
+--- page 8 ---
+Figure S13. LSVcurvesofthecatalystindifferentelectrolyteswithoutiR-corrected(a)0.1M
+HClO4,(b)1MKOHand(c)1MPBS.
+Figure S14.EIScurvesofRu0.7Cr0.3O2andcontrolsamplesin0.1MHClO4electrolyte.
+
+--- page 9 ---
+Figure S15.(a)CdlofRu0.7Cr0.3O2andothercontrolsamplesin0.1MHClO4electrolyte.CV
+curvesinthenon-Faradaicregionatdifferentscanratesforvariouscatalysts:(b)Ru0.9Cr0.1O2,(c)
+Ru0.7Cr0.3O2,(d)Ru0.5Cr0.5O2,(e)Home.RuO2,and(f)Com.RuO2.
+
+--- page 10 ---
+Figure S16.MorphologyandsurfacestructuralcharacteristicsofRu0.7Cr0.3O2afteran800h
+stabilitytestat10mAcm−1in0.1MHClO4electrolyte.
+
+--- page 11 ---
+Figure S17.XPScharacterizationofRu0.7Cr0.3O2beforeandafteran800hstabilitytestat10mA
+cm−1in0.1MHClO4electrolyte:(a)XPSspectra;high-resolutionspectraof(b)O1s,(c)Ru3p,
+and(d)Cr2p.
+Figure S18.StabilitytestofCom.RuO2in0.1MHClO4electrolyte.
+
+--- page 12 ---
+Figure S19.(a)Overpotential,(b)Tafelslope,and(c)EIScurvesofRu0.7Cr0.3O2andothercontrol
+samplesin1MKOHelectrolyte.
+Figure S20.(a)CdlofRu0.7Cr0.3O2andothercontrolsamplesin1MKOHelectrolyte.CVcurves
+inthenon-Faradaicregionatdifferentscanratesforvariouscatalysts:(b)Ru0.9Cr0.1O2,(c)
+Ru0.7Cr0.3O2,(d)Ru0.5Cr0.5O2,(e)Home.RuO2,and(f)Com.RuO2.
+
+--- page 13 ---
+Figure S21.StabilitytestofRu0.7Cr0.3O2in1MKOHelectrolyte.
+Figure S22.(a)Overpotential,(b)Tafelslope,and(c)EIScurvesofRu0.7Cr0.3O2andothercontrol
+samplesin1MPBSelectrolyte.
+
+--- page 14 ---
+Figure S23.(a)CdlofRu0.7Cr0.3O2andothercontrolsamplesin1MPBSelectrolyte.CVcurvesin
+thenon-Faradaicregionatdifferentscanratesforvariouscatalysts:(b)Ru0.9Cr0.1O2,(c)
+Ru0.7Cr0.3O2,(d)Ru0.5Cr0.5O2,(e)Home.RuO2,and(f)Com.RuO2.
+
+--- page 15 ---
+Figure S24.ActualpictureoftheATR-SEIRASFTIRdevice
+Figure S25.ActualpicturesofDEMSinstallation
+
+--- page 16 ---
+Figure S26.ProposedevolutionpathwaysofdifferentisotopicallylabeledO2productsreleased
+viatheoxidepathway(OPM)inRu0.7Cr0.3O2.Theevolutionpathwaysof 36O2, 34O2,and 32O2inan
+electrolytewithH218Oasthesolvent.Inthefirsttwopathways,H218OparticipatesintheOER,
+whilesurface-adsorbed 16OonlycontributestothethirdOERpathway.
+Figure S27.ProposedevolutionpathwaysofdifferentisotopicallylabeledO2productsreleased
+viatheanionexchangemechanism(AEM)inRu0.7Cr0.3O2.Theevolutionpathwaysof 36O2and
+34O2inanelectrolytewithH218Oasthesolvent.
+
+--- page 17 ---
+Figure S28.ProposedevolutionpathwaysofdifferentisotopicallylabeledO2productsreleased
+viatheoxidepathway(OPM)inRu0.7Cr0.3O2.Theevolutionpathwaysof 32O2, 34O2,and 36O2inan
+electrolytewithH216Oasthesolvent.Inthefirsttwopathways,H216OparticipatesintheOER,
+whilesurface-adsorbed 18OonlycontributestothethirdOERpathway.
+
+--- page 18 ---
+Figure S29.OptimizedstructuresofOERintermediatesadsorbedontheRu0.7Cr0.3O2(110)
+surfaceviatheAEMpathway.
+Figure S30.OptimizedstructuresofOERintermediatesadsorbedontheRu0.7Cr0.3O2(110)
+surfaceviatheOPMpathway.
+Figure S31.OptimizedstructuresofOERintermediatesadsorbedontheRuO2(110)surfacevia
+theOPMpathway.
+Figure S32.OptimizedstructuresofOERintermediatesadsorbedontheRuO2(110)surfacevia
+theAEMpathway.
+
+--- page 19 ---
+Figure S33.GibbsfreeenergydiagramfortheOPMandAEMreactionpathwaysonRuO2.
+Figure S34.(a)ImageoftheCCM-TypemembraneelectrodewithRu0.7Cr0.3O2astheanodeand
+50wt%Pt/Casthecathode,(b)ImageofthePEMWEelectrolyzer.
+
+--- page 20 ---
+Figure S35.ChronopotentiometrycurveoftheAEMWEdevicewithRu0.7Cr0.3O2astheanodeat
+1Acm−2.
+Figure S36. Time evolution of H2 production and Faradaic efficiency: (a) PEMWE and (b)
+AEMWE.
+
+--- page 21 ---
+Table S1.ICP-MSResultsofRu0.7Cr0.3O2andHome.RuO2.
+Catalyst Ru(wt%) Cr(wt%)
+Loadingamount
+(mgcm-2)
+Ru0.7Cr0.3O2 60.13% 12.28% 0.59
+Home.RuO2 76.31% \ 0.56
+Table S2.EXAFSfittingparametersattheRuK-edgeforvarioussamples（Ѕ02=0.78fromRu-
+foil）
+Shell can Rb(Å) σ2c(Å2) ΔE0d(eV) Rfactor
+Ru-foil Ru-Ru 12 2.67±0.01 0.0035 -5.3±0.8 0.0079
+Ru0.7Cr0.3O2
+Ru-O 12 1.98±0.01 0.0051
+-4.4±2.5 0.0136Ru-Ru/Cr 5.4±0.2 3.12±0.01 0.0109
+Ru-Ru/Cr 3.1±0.6 3.61±0.01 0.0030
+aCN: coordination numbers; bR: bond distance; cσ2: Debye-Waller factors; d ΔE0: the inner
+potential correction. R factor: goodness of fit. Error bounds that characterize the structural
+parametersobtainedbyEXAFSspectroscopywereestimatedasCN±20%;R ± 1%;σ2 ± 20%.
+
+--- page 22 ---
+Table S3.EXAFSfittingparametersattheCrK-edgeforvarioussamples（Ѕ02=0.76fromCr-
+foil）
+Shell CNa Rb(Å) σ2c(Å2) ΔE0d(eV) Rfactor
+Cr-foil
+Cr-Cr1 8 2.49±0.01 0.0062
+3.4±1.9 0.0065
+Cr-Cr2 6 2.86±0.01 0.0046
+Ru0.7Cr0.3O2
+Cr-O 5.7±0.3 1.95±0.01 0.0056
+6.8±2.0 0.0178Cr-Cr/Ru1 1.1±0.4 2.89±0.02 0.0051
+Cr-Cr/Ru2 2.6±0.6 3.44±0.02 0.0040
+aCN: coordination numbers; bR: bond distance; cσ2: Debye-Waller factors; d ΔE0: the inner
+potential correction. R factor: goodness of fit. A reasonable range of EXAFS fitting parameters:
+0.70< Ѕ02<1.00;CN>0; σ2>0Å2;|ΔE0|<15eV;Rfactor<0.02.
+Table S4.CdlandECSAParametersofdfferentcatalysts
+Catalyst Cdl(mF) ECSA(cm2)
+Ru0.7Cr0.3O2 9.72 278
+Ru0.9Cr0.1O2 6.95 199
+Ru0.5Cr0.5O2 9.65 256
+Home.RuO2 3.96 113
+Com.RuO2 1.37 39
+
+--- page 23 ---
+Table S5.ComparisonoftherecentlyreportedRu/Ir-basedelectrocatalyticinacidicconditions.
+Catalyst electrolyte
+Overpotential
+(mV)@10mA/cm2
+Stability(h)
+@10mA/cm2
+Ref.
+Ru0.7Cr0.3O2 0.1MHClO4 213 800 Thiswork
+Y2Ru2O7-x 0.1MHClO4 310 8 [1]
+Nd2IrO7 0.1MHClO4 325 2.8
+[2]
+Pr2Ir2O7 0.1MHClO4 300 2.8
+Ir-STO 0.1MHClO4 247 20 [3]
+Ru-N-C 0.5MH2SO4 267 30 [4]
+Pt-RuO2 0.5MH2SO4 228 100 [5]
+RuOOH 0.1MHClO4 225 6 [6]
+6H-SrIrO3 0.5MH2SO4 248 30 [7]
+Li-IrOx 0.5MH2SO4 270 10 [8]
+Ba2YIrO6 0.1MHClO4 318 1 [9]
+Ru1–Pt3Cu 0.5MH2SO4 220 28 [10]
+Pr3Ir1−xMoxO7 0.1MHClO4 159 200 [11]
+Y2MnRuO7 0.1MHClO4 270 40 [12]
+IrO2@TaB2 0.1MHClO4 288 120 [13]
+Ru5W1Ox 0.5MH2SO4 235 550 [14]
+Ir-Co3O4 0.5MH2SO4 236 30 [15]
+Ir0.06Co2.94O4 0.1MHClO4 290 200 [16]
+Ir-MnO2 0.5MH2SO4 218 650 [17]
+Ti-IrOx/Ir 0.5MH2SO4 254 100 [18]
+C-RuO2-RuSe 0.5MH2SO4 212 50 [5]
+h-HL-IrSACs 0.1MHClO4 216 60 [19]
+IrOx 0.5MH2SO4 231 100 [20]
+RuO2-WC 0.5MH2SO4 347 10 [21]
+
+--- page 24 ---
+References
+[1] J. Kim, P.-C. Shih, K.-C. Tsao, Y.-T. Pan, X. Yin, C.-J. Sun, H. Yang, High-
+performance pyrochlore-type yttrium ruthenate electrocatalyst for oxygen
+evolution reaction in acidic media, Journal of the American Chemical Society
+139(34)(2017)12076-12083.
+[2]C.Shang,C.Cao,D.Yu,Y.Yan,Y.Lin,H.Li,T.Zheng,X.Yan,W.Yu,S.Zhou,
+Electron correlations engineer catalytic activity of pyrochlore iridates for acidic
+wateroxidation,AdvancedMaterials31(6)(2019)1805104.
+[3]X.Liang,L.Shi,Y.Liu,H.Chen,R.Si, W.Yan,Q.Zhang,G.D.Li,L.Yang,X.
+Zou, Activating inert, nonprecious perovskites with iridium dopants for efficient
+oxygen evolution reaction under acidic conditions, Angewandte Chemie
+InternationalEdition58(23)(2019)7631-7635.
+[4] L. Cao, Q. Luo, J. Chen, L. Wang, Y. Lin, H. Wang, X. Liu, X. Shen, W. Zhang,
+W. Liu, Dynamic oxygen adsorption on single-atomic Ruthenium catalyst with
+high performance for acidic oxygen evolution reaction, Nature Communications
+10(1)(2019)4849.
+[5]J.Wang,H.Yang,F.Li,L.Li,J.Wu,S.Liu,T.Cheng,Y.Xu,Q.Shao,X.Huang,
+Single-site Pt-doped RuO2 hollow nanospheres with interstitial C for high-
+performanceacidicoverallwatersplitting,Scienceadvances8(9)(2022)eabl9271.
+[6]S.Laha,Y.Lee,F.Podjaski,D.Weber,V.Duppel,L.M.Schoop,F.Pielnhofer,C.
+Scheurer,K.Müller,U.Starke,Rutheniumoxidenanosheetsforenhancedoxygen
+evolution catalysis in acidic medium, Advanced Energy Materials 9(15) (2019)
+1803795.
+[7]L.Yang,G.Yu,X.Ai,W.Yan,H.Duan,W.Chen,X.Li,T.Wang,C.Zhang,X.
+Huang, Efficient oxygen evolution electrocatalysis in acid by a perovskite with
+face-sharingIrO6octahedraldimers,Naturecommunications9(1)(2018)5236.
+[8]J.Gao,C.-Q.Xu,S.-F.Hung,W.Liu,W.Cai,Z.Zeng,C.Jia,H.M.Chen,H.Xiao,
+J.Li,Breakinglong-rangeorderiniridiumoxidebyalkaliionforefficientwater
+oxidation,JournaloftheAmericanChemicalSociety141(7)(2019)3014-3023.
+[9] O. Diaz-Morales, S. Raaijman, R. Kortlever, P.J. Kooyman, T. Wezendonk, J.
+Gascon,W.Fu,M.T.Koper,Iridium-baseddoubleperovskitesforefficientwater
+oxidationinacidmedia,Naturecommunications7(1)(2016)12363.
+[10] Y. Yao, Engineering the electronic structure of single atom Ru sites via
+compressive strain boosts acidic water oxidation electrocatalysis, Controllable
+Synthesis and AtomicScale Regulation of Noble MetalCatalysts, Springer2022,
+pp.55-92.
+[11]S.Chen,S.Zhang,L.Guo,L.Pan,C.Shi,X.Zhang,Z.-F.Huang,G.Yang,J.-J.
+Zou,ReconstructedIr‒O‒MospecieswithstrongBrønstedacidityforacidicwater
+oxidation,NatureCommunications14(1)(2023)4127.
+[12] D. Galyamin, J. Torrero, I. Rodríguez, M.J. Kolb, P. Ferrer, L. Pascual, M.A.
+Salam, D. Gianolio, V. Celorrio, M. Mokhtar, Active and durable R2MnRuO7
+pyrochlores with low Ru content for acidic oxygen evolution, Nature
+
+--- page 25 ---
+Communications14(1)(2023)2010.
+[13]Y.Wang,M.Zhang,Z.Kang,L.Shi,Y.Shen,B.Tian,Y.Zou,H.Chen,X.Zou,
+Nano-metal diborides-supported anode catalyst with strongly coupled TaOx/IrO2
+catalytic layer for low-iridium-loading proton exchange membrane electrolyzer,
+Naturecommunications14(1)(2023)5119.
+[14]Y.Wen,C.Liu,R.Huang,H.Zhang,X.Li,F.P.GarcíadeArquer,Z.Liu,Y.Li,
+B. Zhang, Introducing Brønsted acid sites to accelerate the bridging-oxygen-
+assisted deprotonation in acidic water oxidation, Nature Communications 13(1)
+(2022)4871.
+[15]Y.Zhu,J.Wang,T.Koketsu,M.Kroschel,J.-M.Chen,S.-Y.Hsu,G.Henkelman,
+Z. Hu, P. Strasser, J. Ma, Iridium single atoms incorporated in Co3O4 efficiently
+catalyzetheoxygenevolutioninacidicconditions,NatureCommunications13(1)
+(2022)7754.
+[16] J. Shan, C. Ye, S. Chen, T. Sun, Y. Jiao, L. Liu, C. Zhu, L. Song, Y. Han, M.
+Jaroniec, Short-range ordered iridium single atoms integrated into cobalt oxide
+spinelstructureforhighlyefficientelectrocatalyticwateroxidation,Journalofthe
+AmericanChemicalSociety143(13)(2021)5201-5211.
+[17] Z. Shi, Y. Wang, J. Li, X. Wang, Y. Wang, Y. Li, W. Xu, Z. Jiang, C. Liu, W.
+Xing,ConfinedIrsinglesiteswithtriggeredlatticeoxygenredox:Towardboosted
+andsustainedwateroxidationcatalysis,Joule5(8)(2021)2164-2176.
+[18]Y.Wang,R.Ma,Z.Shi,H.Wu,S.Hou,Y.Wang,C.Liu,J.Ge,W.Xing,Inverse
+doping IrOx/Ti with weakened Ir-O interaction toward stable and efficient acidic
+oxygenevolution,Chem9(10)(2023)2931-2942.
+[19] X. Zhang, C. Yang, C. Gong, M. Liu, W. Zhou, H. Su, F. Yu, F. Hu, Q. Liu, S.
+Wei, Fast modulation of d-band holes quantity in the early reaction stages for
+boosting acidic oxygen evolution, Angewandte Chemie International Edition
+135(33)(2023)e202308082.
+[20] H. Gao, Z. Xiao, S. Du,T. Liu, Y.C. Huang, J.Shi, Y.Zhu, G. Huang, B. Zhou,
+Y. He, Reducing the Ir−O Coordination Number in Anodic Catalysts based on
+IrOx Nanoparticles towards Enhanced Proton-exchange-membrane Water
+Electrolysis, Angewandte Chemie International Edition 62(49) (2023)
+e202313954.
+[21] S.C. Sun, H. Jiang, Z.Y. Chen, Q. Chen, M.Y. Ma, L. Zhen, B. Song, C.Y. Xu,
+BifunctionalWC-supportedRuO2nanoparticlesforrobustwatersplittinginacidic
+media,AngewandteChemieInternationalEdition61(21)(2022)e202202519.

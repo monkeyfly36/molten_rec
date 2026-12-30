@@ -1,0 +1,188 @@
+
+--- page 1 ---
+Supporting Materials 
+ 
+ 
+Highly active and stable IrO2 and IrO2-Ta2O5 
+catalysts for oxygen evolution reaction  
+ 
+ 
+Huibin Lia, Yinzhi Pana, Lei Wua, Rui Hea, Zirong, Qina, Shasha Luob, Lijun Yangb, Jianhuang 
+Zenga, b * 
+ 
+aSchool of Chemistry and Chemical Engineering, South China University of Technology; 
+Guangdong Key Lab for Fuel Cell Technology, Guangzhou 510641, China 
+bSino-Science Hydrogen Co. Ltd., No. 25 Huanshi Road, Guangzhou 511458, China 
+ 
+ 
+ 
+*Corresponding author, cejhzeng@scut.edu.cn (J.H. Zeng) 
+ 
+
+--- page 2 ---
+Table S1. Comparison of the oxygen evolution reaction activity and catalyst loadings of IrO2-400 
+with those of reported in the reference 
+Sample name 
+Overpotential at 
+10 mA cm−2 
+(mV) 
+Catalyst loading 
+(μg cm−2) Electrolyte Ref. 
+IrO2-400 315 30 0.5 M H2SO4 This work 
+IrO2-Ta2O5(7: 3) 326 30 0.5 M H2SO4 This work 
+IrO2 NN-L 313 250 1 M H2SO4 [1] 
+G–450 309  100 0.1 M HClO4 [2] 
+IrO2-350(1: 3) 260 450 0.5 M H2SO4 [3] 
+IrOx-400(1: 10) 252 127 0.5 M H2SO4 [4] 
+IrO2 (1: 100)-450  282 379 0.5 M H2SO4 [5] 
+IrNiOx-ATO 330 10.2 0.05 M H2SO4 [6] 
+ 
+ 
+
+--- page 3 ---
+Table S2. Overpotential (η), mass activity, electrochemically active surface area estimated from 
+double layer capacitance (Cdl) and specific activity of IrO2 lamella prepared under different 
+calcination temperatures and DT- IrO2 
+Catalyst 
+η 
+(mV) 
+MA 
+(A mg−1IrO2) 
+Cdl 
+(mF cm−2) 
+ECSA 
+(m2 g−1) 
+Specific activity 
+(mA cm−2) 
+IrO2 -350 336 0.691 2.036 33.9 2.037 
+IrO2 -400 315 1.104 0.807 13.5 8.208 
+IrO2 -450 330 0.795 2.141 35.7 2.280 
+IrO2 -500 370 0.328 0.321 5.4 6.124 
+DT-IrO2 365 0.373 5.214 86.9 0.429 
+ 
+ 
+
+--- page 4 ---
+Table S3. Overpotential (η), mass activity, electrochemically active surface area estimated from 
+double layer capacitance (Cdl) and specific activity of IrO2-Ta2O5(x: y) and DT- IrO2 
+Sample 
+η 
+(mV) 
+MA 
+(A mg−1IrO2) 
+Cdl 
+(mF cm−2) 
+ECSA 
+(m2 g−1) 
+Specific activity 
+(mA cm−2) 
+IrO2-Ta2O5(5: 5) 331 0.776 0.451 6.8 11.411 
+IrO2-Ta2O5(6: 4) 330 0.864 0.562 9.4 9.225 
+IrO2-Ta2O5(7: 3) 326 0.901 0.526 8.8 10.244 
+IrO2-Ta2O5(8: 2) 324 0.966 0.756 12.6 7.667 
+IrO2-Ta2O5(9: 1) 318 1.048 2.209 36.8 2.846 
+DT-IrO2 365 0.373 5.214 86.9 0.429 
+ 
+ 
+
+--- page 5 ---
+Table S4. Comparison of the catalysts before and after 2 h CP OER operation at 10 mA cm−2, before 
+and after 10 h CA operation at 1.5V 
+Catalyst 
+Before Stability 
+CA-10h 
+(1.5V) MA loss 
+(%) 
+CP-2h 
+(10 mA cm−2) MA loss 
+(%) η 
+(mV) 
+MA 
+(A mg−1IrO2) 
+η 
+ (mV) 
+MA 
+(A mg−1IrO2) 
+η 
+(mV) 
+MA 
+(A mg−1IrO2) 
+IrO2-Ta2O5(5: 5) 331 0.776 351 0.618 20% 350 0.601 22% 
+IrO2-Ta2O5(6: 4) 330 0.864 345 0.727 16% 346 0.492 44% 
+IrO2-Ta2O5(7: 3) 326 0.901 335 0.812 10% 331 0.742 17% 
+IrO2-Ta2O5(8: 2) 324 0.966 336 0.776 20% 339 0.644 33% 
+IrO2-Ta2O5(9: 1) 318 1.048 331 0.791 25% 347 0.529 50% 
+IrO2-400 315 1.104 335 0.792 28% 345 0.537 52% 
+DT-IrO2 365 0.373 408 0.140 62% 400 0.091 76% 
+ 
+ 
+ 
+
+--- page 6 ---
+ 
+Fig. S1 Illustration of the preparation process for IrO2 and IrO2-Ta2O5 
+ 
+ 
+Fig. S2 UV-Vis spectra for IrCl3, cysteamine-HCl and Ir-cysteamine complex 
+ 
+ 
+ 
+
+
+--- page 7 ---
+ 
+Fig. S3 TG-DTG curve for the freeze-dried precursor powder 
+ 
+ 
+ 
+Fig. S4 TEM image of DT-IrO2 and particle size distribution 
+ 
+
+
+--- page 8 ---
+ 
+Fig. S5 (a) CA curves of IrO2-400, IrO2-Ta2O5(7: 3) and DT-IrO2 measured at 1.5 V for 10 h, (b) 
+LSV curves monitored with a scan rate of 10 mV s−1 before and after 10 h at 1.5 V, (c) Tafel plot, and 
+(d) Change in overpotentials after the durability test, x-axis represents initial overpotential and y-axis 
+overpotential after the durability test 
+
+
+--- page 9 ---
+ 
+Fig. S6 TEM image of (a) DT-IrO2, (b) IrO2-Ta2O5(7: 3) and (c) IrO2-400 after 2 h 
+chronopotentiometry at 10 mA cm−2 
+
+
+--- page 10 ---
+ 
+
+
+--- page 11 ---
+ 
+
+
+--- page 12 ---
+ 
+Fig. S7 CV of the catalysts with different scan rates for (a) IrO2-350, (b) IrO2-400, (c) IrO2-450, (d) 
+IrO2-500, (e) DT-IrO2, (f) IrO2-Ta2O5(9:1), (g) IrO2-Ta2O5(8:2), (h) IrO2-Ta2O5(7:3), (i) IrO2-
+Ta2O5(6:4), and (j) IrO2-Ta2O5(5:5) 
+ 
+
+
+--- page 13 ---
+References 
+[1] J. Lim, D. Park, S.S. Jeon, C.-W. Roh, J. Choi, D. Yoon, M. Park, H. Jung, H. Lee, Ultrathin IrO2 
+Nanoneedles for Electrochemical Water Oxidation, Adv Funct Mater, 28 (2018) 1704796. 
+[2] C. Baik, S.W. Lee, C. Pak, Glycine -induced ultrahigh-surface-area IrO2@IrOx catalyst with 
+balanced activity and stability for efficient water splitting, Electrochim Acta, 390 (2021)138885. 
+[3] C. Felix, B. Bladergroen, V. Linkov, B. Pollet, S. Pasupathi, Ex -Situ Electrochemical 
+Characterization of IrO 2 Synthesized by a Modified Adams Fusion Method for the Oxygen 
+Evolution Reaction, Catal., 9 (2019) 318. 
+[4] Y. Liu, C. Wang, Y. Lei, F. Liu, B. Tian, J. Wang, Investigation of high -performance IrO2 
+electrocatalysts prepared by Adams method, nt J Hydrogen Energy, 43 (2018) 19460-19467. 
+[5] G. Li, S. Li, M. Xiao, J. Ge, C. Liu, W. Xing, Nanoporous IrO2 catalyst with enhanced activity and 
+durability for water oxidation owing to its micro/mesoporous structure, Nanoscale, 9 (2017) 9291-
+9298. 
+[6] H.N. Nong, L. Gan, E. Willinger, D. Teschner, P. Strasser, IrOx core-shell nanocatalysts for cost-
+and energy-efficient electrochemical water splitting, Chem. Sci., 5 (2014) 2955-2963. 
+ 

@@ -1,0 +1,27 @@
+
+--- page 1 ---
+Supporting Information for 
+C/N doped Nano-size IrO2 catalyst as promising electrocatalyst 
+having high activity and stability for oxygen evolution reaction 
+Hong Lv,*, a Yongwen Sun, a Sen Wang,a Wenxuan Ji,a Wei Zhou,a Cunman Zhanga 
+ 
+a Institute of Fuel Cell Composite Power Sources , Clean Energy Automotive 
+Engineering Center, School of Automotive Studies, Tongji University, Shanghai 201804, 
+P. R. China. 
+ 
+*Corresponding Authors 
+Email: lvhong@tongji.edu.cn. (Hong Lv) 
+Telephone Number: +86(21) 69583850 
+ 
+
+--- page 2 ---
+ 
+Fig. S1 TEM images of (a) 6-IrO2 (b) N-CN. 
+ 
+Fig. S2 XPS survey spectra of 6-IrO2  
+
+
+--- page 3 ---
+ 
+Fig. S3 CV curves of (a) IrO2, (b) 2-IrO2, (c) 4-IrO2 and (d) 8-IrO2,measured within 
+the range of 0.87–0.97 V vs. RHE. 

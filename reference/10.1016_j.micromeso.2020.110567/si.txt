@@ -1,0 +1,187 @@
+
+--- page 1 ---
+Supporting Information  
+ 
+Control of the pore size distribution inside the RuO2 catalyst by using silica 
+nanosphere particle for highly efficient water electrolysis  
+Chaekyung Baik, Seung Woo Lee, Chanho Pak* 
+Graduate Program of Energy Technology, School of Integrated Technology, Institute of 
+Integrated Technology, Gwangju Institute of Science and Technology, Gwangju 61005, 
+Republic of Korea  
+* Corresponding author. Email address: chanho.pak@gist.ac.kr (C.P.) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- page 2 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure S1. (a) SEM image and (b) size distribu tions of 120 nm SNP, (c) TEM image 
+and (b) size distributions of LUDOX® HS-40 SNP. 
+
+--- page 3 ---
+ 
+ 
+ 
+ 
+Figure S2. Cumulative pore volumes of the RuO2 catalysts  
+ 
+Figure S3. (a) N2 adsorption–desorption isotherms and (b) NLDFT pore size 
+distribution of Macro-RuO2 (550). 
+
+--- page 4 ---
+ 
+ 
+ 
+Table S1. Surface areas and micro-/meso-/macropore volumes of Macro-RuO2 (550) 
+ 
+ Specific 
+surface area 
+(m
+2
+g-1) 
+Pore volume 
+(cm3 g-1) 
+Micropore 
+volume 
+(cm3 g-1) 
+Mesopore 
+volume 
+(cm3 g-1) 
+Macropore volume 
+(cm3 g-1) 
+Macro-RuO2 
+(550) 
+264 0.532 0.047 0.252 0.233 
+ 
+
+--- page 5 ---
+ 
+ 
+Figure S4. Electrochemical capacitances as a function of the scan rate 
+
+--- page 6 ---
+ 
+  
+Figure S6. EIS spectra of RuO2 catalysts. Inset shows the equivalent circuit. Rs, Rpor, and 
+Rct represent the solution, electrode porosity, and charge transfer resistances, respectively. 
+CPE is the constant-phase angle element. 
+ 
+Figure S5. OER Tafel slopes of the RuO2 catalysts  
+
+--- page 7 ---
+ 
+Figure S7. OER activity of the RuO2 catalysts after AST. 
+ 
+
+--- page 8 ---
+ 
+(a)
+ 
+ 
+490 485 480 475 470 465 460
+490 485 480 475 470 465 460
+Before AST
+Intensity
+Binding energy (eV)
+Ru 3p
+463.35
+Ru 3p
+Intensity
+Binding energy (eV)
+463.35
+After AST
+(b)
+ 
+Figure S8. (a) TEM image of Macro-RuO2 after AST. Inset shows the corresponding 
+high-magnification image. (b) Ru 3p spectra of Macro-RuO2 before and after AST 
+(black line: fit, red dots: raw XPS data, red dashed line: background). 
+
+--- page 9 ---
+ 
+Figure S9. OER activity of Macro-RuO2 (550) before and after AST. 
+ 
+Table S2  Comparison of the surface areas and pore volume analyses of the RuO 2 
+catalysts  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sample name 
+Dp < 10 nm 
+(cm3 g-1) 
+Percentage 
+(%) 
+10 nm < Dp  
+(cm3 g-1) 
+Percentage 
+(%) 
+Macro-RuO2  0.199 36.8 0.342 63.2 
+Macro-RuO2 (550) 0.216 40.6 0.316 59.4 
+Meso-RuO2 0.183 64.7 0.1 35.3 
+ Adams-RuO2 0.234 78.8 0.063 21.2 
+
+--- page 10 ---
+ 
+Figure S10. OER activity of commercial RuO2. 
+ 
+
+--- page 11 ---
+Table S3 Comparison of the overpotential  and Tafel slope of the Macro-RuO2 catalyst 
+developed in this study with those of other recently reported OER catalysts. 
+Sample name Electrolyte  
+Initial
+   
+(mVRHE at  
+10 mA cm
+-2
+) 
+IR- 
+correction 
+Initial Tafel 
+slope 
+(mV dec-1) (*) Ref. 
+Macro-RuO2 0.1 M HClO4 263 X 46 This work 
+Nanoporous IrO2 0.5 M H2SO4 282 O 61.8 [S1] 
+IrO2 NN-L 1 M H2SO4 313 X 57 [S2] 
+Cr0.6Ru0.4O2 0.5 M H2SO4 178 O 58 [S3] 
+Meso-RuO2 0.1 M HClO4 266 X 46 [S4] 
+Ruthenate 
+nanosheet 0.1 M HClO4 255 O 38 [S5] 
+Mesoporous IrOx 
+nanosheet 0.5 M H2SO4 250 O 47 [S6] 
+ 
+References 
+[S1] G. Li, S. Li, M. Xiao, J. Ge, C. Liu, W. Xing, Nanoscale 9 (2017) 9291-9298, 
+https://doi.org/10.1039/c7nr02899g 
+[S2] J. Lim, D. Park, S.S. Jeon, C.W. Roh, J. Choi, D. Yoon, M. Park, H. Jung, H. Lee, 
+Adv. Funct. Mater. 28 (2018) 1704796, https://doi.org/10.1002/adfm.201704796 
+[S3] Y. Lin, Z. Tian, L. Zhang, J. Ma, Z. Jiang, B.J. Deibert, R. Ge, L. Chen, Nat. 
+Commun. 10 (2019) 162, https://doi.org/10.1038/s41467-018-08144-3 
+[S4] S.W. Lee, C. Baik, C. Pak, Catal. Today (2019) in press, 
+https://doi.org/10.1016/j.cattod.2019.12.003 
+[S5] S. Laha, Y. Lee, F. Podjaski, D. Weber, V. Duppel, L.M. Schoop, F. Pielnhofer, C. 
+Scheurer, K. Müller, U. Starke, K. Reuter, B.V. Lotsch, Adv. Energy Mater. 9 (2019) 
+1803795, https://doi.org/10.1002/aenm.201803795 
+[S6] B. Jiang, J. Kim, Y. Guo, K.C.W. Wu, S.M. Alshehri, T. Ahamad, N. Alhokbany, J. 
+Henzie, Y. Yamachi, Catal. Sci. Technol. 9 (2019) 3697–3702, 
+https://doi.org/10.1039/c9cy00302a 

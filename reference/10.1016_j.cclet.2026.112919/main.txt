@@ -1,0 +1,371 @@
+
+--- page 1 ---
+ 
+Journal Pre-proof
+TiO2-supported IrPtOx as efﬁcient low-iridium catalysts for water
+oxidation in proton exchange membrane electrolyzer
+Qian Peng , Songru Fang , Haoyang Lin , Yue Huang ,
+Miaoyu Lin , Huaiqin Fu , Xiaoxiao Mao , Fangxin Mao ,
+Pengfei Liu , Huagui Yang
+PII: S1001-8417(26)00562-0
+DOI: https://doi.org/10.1016/j.cclet.2026.112919
+Reference: CCLET 112919
+To appear in: Chinese Chemical Letters
+Received date: 1 April 2026
+Revised date: 6 May 2026
+Accepted date: 11 May 2026
+Please cite this article as: Qian Peng , Songru Fang , Haoyang Lin , Yue Huang , Miaoyu Lin ,
+Huaiqin Fu , Xiaoxiao Mao , Fangxin Mao , Pengfei Liu , Huagui Yang , TiO 2-supported IrPtO x as
+efﬁcient low-iridium catalysts for water oxidation in proton exchange membrane electrolyzer, Chinese
+Chemical Letters (2026), doi: https://doi.org/10.1016/j.cclet.2026.112919
+This is a PDF of an article that has undergone enhancements after acceptance, such as the ad-
+dition of a cover page and metadata, and formatting for readability. This version will undergo addi-
+tional copyediting, typesetting and review before it is published in its ﬁnal form. As such, this ver-
+sion is no longer the Accepted Manuscript, but it is not yet the deﬁnitive Version of Record; we are
+providing this early version to give early visibility of the article. Please note that Elsevier’s sharing
+policy for the Published Journal Article applies to this version, see: https://www.elsevier.com/about/
+policies-and-standards/sharing#4-published-journal-article. Please also note that, during the produc-
+tion process, errors may be discovered which could affect the content, and all legal disclaimers that
+apply to the journal pertain.
+© 2026 Published by Elsevier B.V. on behalf of Chinese Chemical Society and Institute of Materia
+Medica, Chinese Academy of Medical Sciences.
+
+--- page 2 ---
+ 
+Chinese Chemical Letters 
+journal homepage: www.elsevier.c om  
+ 
+TiO2-supported IrPtOx as efficient low-iridium catalysts for water oxidation in proton 
+exchange membrane electrolyzer 
+ 
+Qian Penga, Songru Fanga, Haoyang Lina, Yue Huanga, Miaoyu Lina, Huaiqin Fub, Xiaoxiao Maoa, Fangxin 
+Maoa, , Pengfei Liua, , Huagui Yanga 
+a Key Laboratory for Ultrafine Materials of Ministry of Education, Shanghai Engineering Research Center of Hierarchical Nanomaterials, School of Materials 
+Science and Engineering, East China University of Science and Technology, Shanghai 200237, China 
+b School of Environment and Science, Gold Coast Campus, Griffith University, Gold Coast, QLD 4222, Australia 
+Hydrogen, particularly "green hydrogen" generated through water electrolysis using renewable energy sources such as solar and wind 
+power, is widely recognized as a cornerstone of the future decarbonized global energy economy  [1,2]. Among existing electrolysis 
+technologies, proton exchange membrane water electrolyzer  (PEMWE) stands out due to its compelling advantages, including high 
+operating current density (>1 A /cm2), compact system design, rapid dynamic response, and high gas purity (>99.99  %) [3,4]. In 
+industrial PEMWE systems, iridium-based noble metals are the scarce available catalysts for the anode oxygen evolution reaction (OER) 
+due to their high activity and stability. However, the high iridium  (Ir) loading (2-4 mg/cm2) required for anode catalysts in conventional 
+PEMWE [5], coupled with the low abundance and high cost of Ir, severely hind ers the large-scale deployment of this technology  [6,7]. 
+The U.S. Department of Energy (DOE) promulgated the PEMWE technical targets including of reducing total platinum group metal 
+loading that of 0.5 mg/cm2 at 2026 and 0.125 mg/cm2 for the ultimate target, in which Ir accounts for much to meet the requirements of 
+cost and performance [8]. It remains a critical challenge to maintain both high activity and stability while reducing the Ir loading to 0.5 
+mgIr/cm2 for large-scale implementation of PEMWE. 
+To reduce the consumption of noble metal, stabilizing noble metal on suitable substrates is an effective strategy to improve noble  
+metal atom utilization and minimize their usage  [9,10]. Carbon-based supports are prone to severe corrosion under the highly anodic 
+conditions in PEMWE, which leads to catalyst detachment and performance deterioration  [11,12]. In contrast, metal oxides demonstrate 
+significantly superior corrosion resistance, rendering them promising alternative catalyst supports in such harsh oxidizing environments. 
+Especially, titanium dioxide (TiO 2) has garnered significant interest owing to its exceptional stability in acidic and high -potential 
+environments, low cost, and environmental benignity. Its robust corrosion resistance and strong metal -support interactions contribute to 
+the stabilization of catalyst nanoparticles  [13]. As a result, TiO 2 has been extensively investigated as a durable support material for 
+anode catal ysts in PEMWE. Recently, a few emerging commercial electrocatalysts, such as Elyst Ir75 0480 (Umicore, 75 wt%) and 
+P2X (Heraeus, 45 wt%), use TiO2 as supports to disperse active Ir species for low-Ir electrocatalysts. Nevertheless, even these 
+supported catalysts typically require loadings between 0.5 mg Ir/cm2 and 2 mg Ir/cm2 to maintain satisfactory activity and stability under 
+operational conditions [14,15]. TiO2 supporting strategy presents a promising route to further redu cing Ir usage and boost ing PEMWE 
+performances. 
+To improve both catalytic activity and stability, researchers have developed binary or ternary catalysts by alloying Ir with other 
+elements to form active compounds  [16]. For instance, IrPt alloy stands out as a highly promising anode catalys t material owing to its 
+unique electronic structure, exceptional catalytic activity, and remarkable stability. Yim and colleagues  [17,18] conducted a systematic 
+evaluation of a series of bifunctional catalysts, encompassing Pt -based, Pt-Ir, Pt-Ru, and Pt -Ru-Ir systems. They discovered that Pt -Ir 
+composites exhibited the optimal overall performance, stability, and cycling efficiency. In another approach, Debe’s group  [19] 
+                                                 
+ Corresponding authors.  
+E-mail addresses: pfliu@ecust.edu.cn (P.F. Liu), fxmao@ecust.edu.cn (F. Mao). 
+ 
+A RT I CLE  I N FO AB ST R ACT  
+Article history: 
+Received 
+Received in revised form 
+Accepted 
+Available online 
+Developing anode catalysts that can reduce the utilization of iridium noble metal, one state -of-
+art catalyst for acidic water oxidation, while maintaining high catalytic activity and stability is of 
+crucial significance for the advancement  of proton exchange membrane water electrolyzer 
+(PEMWE). In this study, we present iridium-platinum oxide solid solution nanoparticles (IrPtOx) 
+supported on commercial rutile TiO 2 with 45 wt% Ir content for oxygen evolution reaction 
+(OER), reducing the Ir loading to 0.18 mg Ir/cm2 in PEMWE . Epitaxial growth of platinum 
+oxides layer onto TiO 2 facilitates the active species generation in the following Ir integration by 
+molten salt process. We evidence that an optimized charge redistribution between Ir and Pt in 
+the IrPtOx alters the predominant OER mechanism to enhance dual activity and stability, 
+incorporating the adsorbate evolution mechanism (AEM)  with the lattice oxygen mechanism 
+(LOM). Notably, the assembled device achieves a current density of 1 A/cm2 at a cell voltage of 
+1.66 V and good durability over 270 h. 
+Keywords: 
+Iridium oxides 
+Oxygen evolution reaction 
+Proton exchange membrane 
+Titanium dioxide 
+Supports 
+         
+         
+
+--- page 3 ---
+employed sputtering to deposit Pt -Ir nanoparticles onto organic whisker arrays, fabrica ting nanostructured thin films (NSTF) that 
+achieved high current density as large as 2 A /cm2 at 1.81 V with an anode Ir loading of 0.3 mg Ir/cm2. Chong et al. [20] synthesized a 
+material consisting of an amorphous IrPtO x shell and an IrPt alloy core supported on La/Ni -Co3O4 for the OER, finding that the 
+amorphous IrPtO x shell provided abundant active sites and facilitated charge transfer, with the OER mechanism following a binuclear 
+pathway on the typical Ir-O-Pt sites. Notwithstanding these encouraging advancements, the requisite Ir and Pt loading, coupled with the 
+restricted long-term durability of the majority of contemporary catalysts, still fail to meet the requirements for commercial PEMWE 
+applications.  
+Herein, we p resent a two -step synthesis strategy for fabricating Ir -Pt oxide solid solution nanoparticles (IrPtO x) supported on the 
+rutile TiO 2, designed to serve as an efficient OER catalyst (E -IrPtOx/TiO2). Structural characterization and electrochemical analysis 
+indicate that strong electronic interactions within the local structure of IrPtO x, shifting the reaction pathway from the lattice oxygen 
+mechanism (LOM)-dominated to the adsorbate evolution mechanism (AEM) -dominated, thereby significantly improving the mater ial’s 
+stability. The PEMWE equipped with the E -IrPtOx/TiO2 anode catalyst exhibits low voltages of 1.66 V and 1.81 V at current densities 
+of 1 and 2 A/cm2, respectively, with an ultralow Ir loading of 0.18 mgIr/cm2, and demonstrates durable operation for 270 h at 1 A/cm2. 
+The E -IrPtOx/TiO2 catalyst was synthesized via a two -step method as shown in the schematic illustration of Fig . 1a (refer to the 
+Experimental Section in Supporting information for further details). Specifically, a support material consisting of an epitaxially grown 
+PtO2 shell on commercial rutile TiO2 (denoted as PtO2/TiO2) was synthesized. Ir species were then deposited onto this modified support 
+via a molten salt method. During the fusion step, the Ir precursor t ends to react with PtO 2, leading to the formation of IrPtO x solid 
+solution nanoparticles, ultimately yielding a catalyst with IrPtO x uniformly dispersed on rutile TiO 2 (E-IrPtOx/TiO2). X-ray diffraction 
+(XRD) pattern of as-synthesized PtO2/TiO2 revealed diffraction peaks corresponding to the rutile TiO 2, along with an additional peak at 
+34.86°, indexed to the (101) plane of PtO 2 (Fig. S1 in Supporting information ). This observation is consistent with previous reports 
+indicating a preferential formation of t he PtO 2 (101) shell on rutile TiO 2 surfaces [21]. Scanning electron microscopy (SEM) images 
+revealed a distinct overlayer on the TiO 2 surface, which can be attributed to differences in atomic contrast (Fig. S2  in Supporting 
+information). High-resolution tr ansmission electron microscopy (HRTEM) further confirmed the presence of particulate PtO 2 on the 
+TiO2 surface, and corresponding elemental mapping indicated a highly uniform distribution of PtO 2 (Fig. S3 in Supporting information). 
+However, prior studies h ave shown that such platinum species are sensitive to electron beam irradiation, and their inherent epitaxial 
+structure can only be resolved using low -damage HAADF -STEM imaging. It is likely that the high -energy electron beam during 
+imaging caused damage to the PtO2 shell, resulting in the formation of discrete PtO2 particles. 
+Subsequently, the structures of E -IrPtOx/TiO2 and reference samples, including IrO 2/TiO2 and S-IrPtOx/TiO2, were characterized. 
+XRD patterns of both catalysts (Fig. 1b and Fig. S4 in Supporting information ) exhibited a crystal structure consistent with rutile TiO 2 
+(PDF #73-2224), along with a broadening of the diffraction peak at approximately 34.7°. However, due to the overlapping (101) 
+diffraction peaks of PtO 2 and IrO2, the phase composition of the TiO 2-supported nanoparticles could not be unambiguously determined 
+by XRD analysis alone. Therefore, Raman spectroscopy was employed to precisely elucidate the crystalline phase configuration of the 
+nanoparticles. As shown in Fig. 1c, three characteristic peaks were observed at 143, 258, and 421 cm -1, which correspond to the Raman-
+active modes of rutile TiO 2. Additional peaks observed at 544 and 714 cm -1 correspond to the active modes of IrO 2. In the case of  
+IrO2/TiO2, a distinct Raman band appearing at 593 cm -1 may be assigned to Ir -O-Ti vibrations [22]. For the E -IrPtOx/TiO2 sample, the 
+emergence of a band at 624 cm -1 is likely associated with Ir-O-Pt/Ti vibrational modes. This suggests that during the fusion process, the 
+Ir precursor reacted preferentially with the PtO 2 shell, leading to the formation of IrPtO x solid solution nanoparticles supported on TiO 2. 
+Additionally, the Raman bands corresponding to rutile TiO 2 became weaker and broader in E -IrPtOx/TiO2, possibly due to electronic  
+interactions between IrPtOx and TiO2, as well as corresponding changes in the electronic environment of TiO2. 
+SEM imaging indicated that all three catalysts  possessed a  uniform particle size distribution (Fig. S5  in Supporting information ). 
+HAADF-STEM image and corresponding elemental mapping further confirmed the homogeneous dispersion of IrPtO x across the TiO 2 
+support (Fig. 1d  and Fig. S6 in Supporting information ). Statistical analysis of approximately 80 nanoparticles yielded an average 
+IrPtOx particle size of approximately 1.49 nm (Fig. 1e and Fig. S7 in Supporting information). HRTEM image indicated that the surface 
+of TiO2 was covered with IrPtO x nanoparticles, resulting in the formation of a layer with a thickness of approximately 7 nm (Fig . 1f). 
+As shown in Fig s. 1g and h, lattice fringes with measured spacings of 3.21 and 2.49 Å, corresponding to the (110) and (101) planes of 
+rutile TiO2, which were identified in the regions highlighted by red and blue squares in Fig. 1f. The homogeneous c o-distribution of Ir 
+and Pt throughout the catalyst, as evidenced by elemental mapping (Fig. 1i), supported the formation of an IrPtO x solid solution. 
+         
+         
+
+--- page 4 ---
+ 
+Fig. 1. The synthetic strategy schematic and structural characterization. (a) Scheme of the preparation of the E -IrPtOx/TiO2 electrocatalyst. (b) XRD patterns of 
+rutile TiO2 and E-IrPtOx/TiO2. The standard references of rutile TiO 2 (PDF #73-2224) and IrO 2 (PDF #86-0330) are marked green and purple, respectively. (c) 
+Raman spectra of  E-IrPtOx/TiO2 and IrO2/TiO2. (d) HAADF -STEM image of E -IrPtOx/TiO2. (e) Particle size distribution of  the supported nanoparticles on E-
+IrPtOx/TiO2. (f) HRTEM image of E-IrPtOx/TiO2. (g, h) The enlarged images in the red square and blue square of (f), respectively. (i) High-resolution aberration-
+corrected HAADF-STEM image of E-IrPtOx/TiO2 and corresponding elemental maps of mixed IrPt, Ir, Pt, Ti and O. 
+ 
+We further characterized the chemical states of the catalysts using X -ray photoelectron spectroscopy (XPS). As shown in Fig. S8  
+(Supporting information), originating from the electronic interaction between Ir and Pt due to their electronegativity difference, the Ir 4f 
+binding energy of E-IrPtOx/TiO2 exhibited a 0.16 eV negative shift compared to that of IrO2/TiO2. Furthermore, the high-resolution Ir 4f 
+XPS spectra were deconvolute d through peak fitting, and the fitting results along with the relative content of each species have been 
+updated in Figs. S9 and S10 (Supporting information). The analysis clearly reveals a significant proportion of Ir 3+ in the E-IrPtOx/TiO2. 
+Specifically, the relative content of Ir3+ is approximately 22.79 %, which is notably higher than that observed in the IrO 2/TiO2 (17.59 %). 
+This observation indicates that the presence of Pt suppresses the over-oxidation of Ir, thereby stabilizing a greater fraction of Ir3+ species, 
+which are commonly associated with enhanced catalytic activity. Meanwhile, the Pt 4f spectrum was fitted with a single doublet located 
+at 74.54 and 77.68 eV, consistent with Pt 4+, confirming that platinum remains in an oxidized state (Fig. S 11 in Supporting information ) 
+[23]. This XPS finding is in full agreement with the prior results obtained from Raman spectrosco py and TEM analysis. Additionally, 
+inductively coupled plasma optical emission spectrometry (ICP-OES) confirmed that the Ir content in E -IrPtOx/TiO2 was approximately 
+45 wt%, while that in IrO2/TiO2 was about 40 wt%. 
+The OER performance of the E -IrPtOx/TiO2 and contrast samples was first evaluated in a three -electrode system using 0.1 mol/L 
+HClO4 as the electrolyte. As shown in the linear sweep voltammetry (LSV) curves in Fig. 2a, E-IrPtOx/TiO2 demonstrates superior OER 
+activity compared to IrO 2/TiO2, S-IrPtOx/TiO2 and commercial IrO 2 (c-IrO2). Fig. 2b further reveals that E -IrPtOx/TiO2 requires lower 
+overpotentials to achieve current densities of 10, 20, and 40 mA /cm2. Specifically, an overpotential as low as 280 mV is sufficient for 
+E-IrPtOx/TiO2 to attain a current density of 10 mA /cm2. Given that Ir loading is also a critical performance metric, the mass activity of 
+the materials was further assessed. As illustrated in Fig. 2c, E -IrPtOx/TiO2 reached a mass activity of 175 A /gIr at 1.55 V vs. reversible 
+hydrogen electrode (RHE), larger than those of IrO 2/TiO2 (50 A/gIr), S-IrPtOx/TiO2 (60 A/gIr) and c-IrO2 (9 A/gIr). Moreover, the Tafel 
+slope of E -IrPtOx/TiO2 was determined to be 44.79 mV/dec, which is significantly lower than those of IrO 2/TiO2 (45.81 mV/dec), S-
+IrPtOx/TiO2 (52.8 mV/dec) and c-IrO2 (102.04 mV/dec), indicating faster reaction kinetics (Fig. 2d). As depicted in Fig. 2e and Fig. S12 
+(Supporting information), the electrochemical active surface area (ECSA), estimated from the electrochemical do uble-layer capacitance 
+(Cdl), plays a crucial role in enhancing OER activity. E -IrPtOx/TiO2 demonstrated a higher Cdl value (45.98 mF /cm2), suggesting a 
+substantially increased electrochemical active area. Furthermore, although E -IrPtOx/TiO2 possesses a larger ECSA, the ECSA  
+normalized-LSV curves still revealed higher intrinsic activity for this catalyst. Specifically, the normalized activity of S -IrPtOx/TiO2 
+was found to be superior to that of IrO 2/TiO2, suggesting that the incorporation of Pt species effectively enhances the intrinsic 
+electrocatalytic performance of the material (Fig. 2f). To further investigate the durability of the catalysts, long -term 
+chronopotentiometry tests were conducted using 1 cm 2 carbon paper with a catalyst loading of 1 mg/cm2 (Ir loading: 0.45 mgIr/cm2). As 
+shown in Fig. 2g, the E -IrPtOx/TiO2 catalyst required only 1.51 V vs. RHE, to achieve 10 mA /cm2 and maintained high activity with 
+negligible degradation after 500 h.  In contrast, IrO 2/TiO2 gradually deactivated about 100 h , while the pure carbon paper completely 
+failed within just 2 h. 
+         
+         
+
+--- page 5 ---
+ 
+Fig. 2. OER performance evaluation in 0.1 mol/L HClO4 electrolyte. (a) LSV curves recorded at a scan rate of 5 mV /s. (b) Overpotential at current densities of 
+10, 20 and 40 mA /cm2. (c) LSV curves based on the specific Ir content. (d) Tafel plots obtained from LSV curves. (e) Electrochemical active area (ECSA) 
+analyses. (f) ECSA normalized LSV curves. (g) Chronopotentiometric test of E -IrPtOx/TiO2, IrO2/TiO2 and pure carbon paper (CP) at a constant current density 
+of 10 mA/cm2 for more than 500 h. 
+ 
+Presently, the typical OER mechanisms on Ir -based catalysts include the AEM and LOM. The reaction pathways on the catalysts 
+demonstrate a significant correlation w ith catalytic activity and stability. In acidic conditions, the key intermediates *O 2- and O 22- are 
+involved in different oxygen evolution reaction pathways. These intermediates can be directly probed using tetramethylammoniu m 
+cations (TMA +), as the TMA + coordinates with O 22- species, occupying active sites and consequently suppressing OER activity. This 
+effect enables the use of TMA + as an effective chemical probe for identifying LOM involvement in electrocatalytic systems  [24,25]. As 
+shown in Fig. S1 3 (Supporting information), the introduction of TMA⁺ into the electrolyte suppressed the oxygen evolution activity of 
+both E-IrPtOx/TiO2 and IrO2/TiO2 catalysts, indicating the participation of lattice oxygen via the LOM pathway.  
+In general, the reaction mechanism can also be discerned by examining the dependence on the electrolyte pH. Specifically, 
+catalytic processes following the LOM mechanism involve proton -coupled electron transfer steps, exhibiting a pronounced pH 
+dependence with a theoretical slope of approximately 60 mV/dec. In contrast, those following the AEM mechanism are characterized by 
+proton-decoupled electron transfer steps and show little sensitivity to pH variations  [26]. Therefore, evaluating the pH dependence of 
+the catalyst provides an effective means to identify the dominant reaction pathway . Accordingly, pH-dependent experiments revealed 
+that both E-IrPtOx/TiO2 and IrO2/TiO2 exhibit certain pH dependence, consistent with a LOM mechanism involving lattice oxygen  [27]. 
+However, comparison of the pH dependence revealed that the slopes of the curves for E-IrPtOx/TiO2 were 19.7, 17.6, and 14.7 mV /pH 
+at current densities of 10, 15, and 20 mA /cm2, respectively. These values are significantly lower than those of IrO 2/TiO2, which 
+exhibited slopes of 23.8, 21.1, and 18.7 mV /pH at the same current dens ities. This observation indicates a lower pH dependence for E -
+IrPtOx/TiO2 relative to IrO 2/TiO2, suggesting that the incorporation of Pt effectively suppresses the LOM pathway , thereby enhancing 
+the catalytic stability (Figs. 3a and b, Fig. S14 in Supporting information).  
+To probe the oxygen species involved in the OER process, we employed surface -enhanced infrared absorption spectroscopy 
+(SEIRAS). As illustrated in the corres ponding Figs. 3c and d, when the appli ed bias increased from open circuit potential (OCP) to 1.6 
+V vs. RHE, three absorption peaks emerged at 1109, 1191 and 1233 cm -1 for E-IrPtOx/TiO2. The peak at 1109 cm -1 is associated with 
+the M –OO* reaction intermediate, indicating the involvement of lattice oxygen in the OER process. The absorption at 1191 cm -1 
+corresponds to the *OOH intermediate, suggesting that both LOM and AEM pathways may operate concurrently in E -IrPtOx/TiO2 
+during OER. In contrast, only two peaks at 1119 cm -1 and 1233 cm-1 were observed for IrO 2/TiO2, implying that the contribution of the 
+LOM is relatively high in the OER process [28,29]. To further validate the  pathway transition on them, in situ 18O-labeled differential 
+electrochemical mass spectrometry (DEMS) was employed. The experimental results demonstrate that no distinct 34O2 (16O18O) signal 
+peak is detected in E -IrPtOx/TiO2, whereas IrO 2/TiO2 exhibits a clear 34O2 peak. Furthermore, the 34O2/32O2 ratio derived from isotopic 
+analysis of oxygen species ( 32O2, 34O2, and 36O2) is only 0.033  % for E-IrPtOx/TiO2, markedly lower than the 0.134  % measured for 
+IrO2/TiO2.These findings indicate that the contribution of the LOM mechanism  is significantly suppressed in E-IrPtOx/TiO2 (Fig. 3e and 
+Fig. S15  in Supporting information ). Additionally, XPS characterizations further examined the chemical states of oxygen in the 
+catalysts before and after the reaction (Fig. 3f and Fig. S16 in Supporting information). Deconvolution of the O 1s XPS spectra revealed 
+no significant differences in oxygen species between E -IrPtOx/TiO2 and IrO 2/TiO2 before the reaction. However, after both materials 
+were subjected to a current density of 10 mA /cm2 for 24 h, it was obser ved that the proportion of oxygen vacancies in IrO 2/TiO2 
+increased significantly, which may be attributed to the fact that IrO 2/TiO2 follows the LOM. Furthermore, the E -IrPtOx/TiO2 catalyst 
+exhibited only a minor change in the Ir oxidation state before and after the reaction, as evidenced by XPS analysis (Fig. S1 7 in 
+Supporting information ). This is attributed to the presence of the AEM pathway, which helps to prevent the catalysts from entering 
+high-energy states or unstable structures that are prone to excessive oxidation.  XRD characterization of the post -reaction samples 
+revealed that distinct diffraction peaks of IrO 2 remained detectable in the E -IrPtOx/TiO2 sample. In contrast, no clear IrO 2 diffraction 
+peaks were observed in the IrO 2/TiO2 sample (Fig. S1 8 in Supporting information ). These observations suggest that extensive 
+participation of lattice oxygen in the reaction may lead to the generation of a large number of oxygen vac ancies, resulting in structural 
+collapse of the material and consequently impairing its long -term stability. To further investigate the enhanced stability, we monitored 
+         
+         
+
+--- page 6 ---
+the dissolution rates of both E-IrPtOx/TiO2 and IrO 2/TiO2 catalysts during 100 h of OER  operation in a three -electrode system. As 
+illustrated in Fig . S19 ( Supporting information ), the dissolution rate of E-IrPtOx/TiO2 is markedly lower than that of IrO 2/TiO2 
+throughout the testing period.  This result provides direct evidence that the E -IrPtOx/TiO2 exhibits superior operational stability under 
+harsh OER conditions. 
+ 
+Fig. 3. Verification of OER pathway. pH dependence on the OER potential at different current densities (10, 15 and 20 mA /cm2) for (a) E-IrPtOx/TiO2 and (b) 
+IrO2/TiO2. Operando SEIRAS spectra of the (c) E-IrPtOx/TiO2 and (d) IrO2/TiO2 sample in 0.01 mol/L HClO4 electrolyte at different applied bias (from OCP to 
+1.6 V  vs. RHE). (e) 34O2/32O2 ratios derived from DEMS measurements for 18O-labeled E-IrPtOx/TiO2 and IrO 2/TiO2. (f) The XPS spectra of O 1s of E-
+IrPtOx/TiO2 and IrO2/TiO2 after reaction (24 h @ 10 mA/cm2 in 0.1 mol/L HClO4).  
+ 
+The performance of E -IrPtOx/TiO2 as an anode catalyst was evaluated in a PEMWE device. As shown in Fig. 4a, the PEMWE cell 
+was constructed using platinum -coated titanium felt and carbon paper as the anode and cathode diffusion layers, respectively. A 
+catalyst-coated membrane (CCM) with a n active area of 5 cm 2 was fabricated using a hot -pressing method. Inductively coupled plasma 
+optical emission spectrometry (ICP -OES) confirmed that the Ir loading amount in the E -IrPtOx/TiO2 catalyst was only 0.18 mg Ir/cm2. 
+Cross-sectional SEM analysis of the CCM revealed a catalyst layer thickness of approximately 2.84 μm at this loading level (Fig. 4b). 
+When using N115 as the proton exchange membrane, the polarization curve demonstrated that the cell voltages at current densit ies 
+of 1.0 and 2.0 A/cm2 were only 1.66 and 1.81 V, respectively, which are significantly lower than those of the  IrO2/TiO2 catalyst (1.68 
+and 1.82 V at the same current densities, S-IrPtOx/TiO2 catalyst (1.70 and 1.87 V at the same current densities) and c-IrO2 catalyst (1.78 
+and 1.95 V at the same current densities, Fig. 4c). With N212 as the membrane, the cell voltages further decreased to 1.63 and 1.75 V at 
+1.0 and 2.0 A /cm2, respectively, indicating markedly superior polarization performance compared to IrO 2/TiO2 (1.67 and 1.79 V ), S-
+IrPtOx/TiO2 catalyst (1.65 and 1.80 V) and c-IrO2 catalyst (1.75 and 1.94 V, Fig. 4d). It is worth noting that the electrolyzer using N212 
+as the proton exchange membrane exhibits better performance than the one using N115. This is because the thickne ss of the N212 
+membrane is approximately 40  % that of N115. Since the ohmic overpotential of the membrane is proportional to its thickness, the 
+electrolyzer with the N212 membrane demonstrates superior performance at the same current density  [30,31]. To elucidate the origin of 
+the performance differences, electrochemical impedance spectroscopy (EIS) was performed on PEMWE cells equipped with both N11 5 
+and N212 membranes. As shown in Fig s. 4e  and f and  Fig. S20 (Supporting information) , the introduction of P tO2 during catalyst 
+synthesis resulted in smaller and more uniformly distributed IrPtOx nanoparticles on TiO2, which enhanced the electrical conductivity of 
+the catalyst layer and led to the lowest observed ohmic resistance in the system. Furthermore, the voltage distribution of the N212-based 
+PEMWE was deconvoluted into kinetic overpotential ( ηKinetic), ohmic overpotential ( ηOhmic), and mass transport overpotential ( ηMass 
+transfer). Notably, E -IrPtOx/TiO2 also exhibited suppressed mass transport overpotent ial compared to IrO 2/TiO2 (Fig. S21 in Supporting 
+information). In a stability test conducted at 1 A /cm2, the E -IrPtOx/TiO2 catalyst demonstrated stable operation for 270 h without 
+significant performance degradation, outperforming the IrO2/TiO2 reference (Fig. 4g). 
+         
+         
+
+--- page 7 ---
+ 
+Fig. 4. PEM electrolysis performance. (a) Digital image of the PEM WE. (b) SEM image of the anodic catalyst layer in MEA with E -IrPtOx/TiO2 loading of 0.4 
+mg/cm2. (c, d) Polarization curves of the PEM WE operating at 80 °C using N115 and N212 membrane. (e, f) EIS curves of PEMWE using N115 and N212 
+operated at 1 A/cm2. (g) Chronopotentiometry curve of the PEMWE using E-IrPtOx/TiO2 and IrO2/TiO2 catalysts operated at 1 A/cm2 using N115 at 80 °C. 
+ 
+In summary, we have successfully developed a low -Ir anode electrocatalyst, E -IrPtOx/TiO2, via a two-step solid phase synthesis 
+approach. It was found that the pre -grown PtO 2 layer facilitates the uniform dispersion of subsequently deposited Ir species. SEIRAS 
+and in situ DEMS revealed strong electronic interactions between Ir and Pt,  which reduced the proportion of the LOM pathway. This 
+transition reduces the possibility of catalyst structural degradation and significantly enhances catalytic stability. Specifi cally, the E -
+IrPtOx/TiO2 catalyst exhibits highly efficient and stable oxygen evolution performance in PEMWE. With an ultralow Ir loading of on ly 
+0.18 mgIr/cm2, it demonstrates stable operation for 270 h at a current density of 1 A/cm2. This study not only provides a new strategy for 
+the precise regulation of oxygen evolution pathways in acidic media but also offers a cost -effective and efficient solution for green 
+hydrogen production. 
+Declaration of competing interest 
+The authors declare no competing financial interest. 
+Acknowledgments 
+This work was financially supported by the National Natural Science Foundation of China ( No. 22239001), the Shanghai Pilot 
+Program for Basic Research ( No. 22TQ1400100-12), the Science and Technology Commission of Shanghai Municipality ( Nos. 
+23520710700 and 25DZ3000301), and the Fundamental Research Funds for the Central Universities. 
+References 
+[1] S. Zaman, M. Khalid, S. Shahgaldi, ACS Energy Lett. 9 (2024) 2922-2935. 
+[2] X. Han, T. Mou, S. Kang, et al., Angew. Chem. Int. Ed. 64 (2025) e202507468. 
+[3] L. Deng, H. Chen, S.F. Hung, et al., J. Am. Chem. Soc. 146 (2024) 35438-35448. 
+[4] L. Li, G. Zhang, C. Zhou, et al., Nat. Commun. 15 (2024) 4974. 
+[5] A.L. Li, K. Adachi, H. Ooka, et al., Science 384 (2024) 666–670. 
+[6] G. Shi, T. Tano, D.A. Tryk, et al., ACS Catal. 13 (2023) 12299-12309. 
+[7] C. Wang, K. Lee, C.P. Liu, et al., Int. Mater. Rev. 69 (2024) 3-18. 
+[8] S.R. Fang, H.X. Yang, H.Y. Lin, et al., Energy Environ. Sci. 18 (2025) 5470-5481. 
+[9] H.Y. Lin, W.J. Li, M.Y. Lin, et al., Angew. Chem. Int. Ed. 64 (2025) e202504212. 
+[10] K. Sun, W. Mao, L. Jin, et al., Angew. Chem. Int. Ed. 64 (2025) e202502250. 
+[11] Y. Wang, M. Zhang, Z. Kang, et al., Nat. Commun. 14 (2023) 5119. 
+[12] Y. Wang, Z. Zhao, X. Liang, et al., Adv. Mater. 36 (2024) 2407717. 
+[13] Y. Li, G. Zhao, S. Zuo, et al., Adv. Mater. 37 (2024) 2407386. 
+[14] M. Bernt, C. Schramm, J. Schröter, et al., J. Electrochem. Soc. 168 (2021) 084513. 
+[15] M. Möckl, M.F. Ernst, M. Kornherr, et al., J. Electrochem. Soc. 169 (2022) 064505. 
+[16] L. Tao, F. Lv, D. Wang, et al., Joule 8 (2024) 450-460. 
+[17] R.E. Fuentes, H.R. Colón-Mercado, M.J. Martínez-Rodríguez, J. Electrochem. Soc. 161 (2013) F77-F82. 
+[18] S. Yim, G. Park, Y. Sohn, et al., Int. J. Hydrogen Energy 30 (2005) 1345-1350. 
+[19] M.K. Debe, S.M. Hendricks, G.D. Vernstrom, et al., J. Electrochem. Soc. 159 (2012) K165-K176. 
+[20] Y. Liu, X. Er, X. Wang, et al., Nano-Micro Lett. 17 (2025) 329. 
+[21] X. Tang, A. Yu, Q. Yang, et al., J. Am. Chem. Soc. 146 (2024) 3764-3772. 
+[22] L. Li, Q. Shen, J. Cheng, et al., App. Catal. B: Environ. 93 (2010) 259-266. 
+[23] Z. Li, Y. Mu, Q. Zhang, et al., Energy Environ. Sci. 17 (2024) 1580-1591. 
+[24] F. Wang, P. Zou, Y. Zhang, et al., Nat. Commun. 14 (2023) 6019. 
+[25] P. Ye, K. Fang, H. Wang, et al., Nat. Commun. 15 (2024) 1012. 
+[26] M.T.M. Koper, Chem. Sci. 4 (2013) 2710-2723. 
+[27] X. Song, M. Ayyob, P. Su, et al., Small 21 (2025) 2503357. 
+[28] Z. Luo, Y. Qian, Z. Yang, et al., Adv. Funct. Mater. 35 (2025) 2500044. 
+[29] M. Qi, X. Du, X. Shi, et al., J. Am. Chem. Soc. 147 (2025) 18295-18306. 
+[30] T.T. Phan, S.K. Kim, J. Islam, et al., Int. J. Hydrogen Energy 49 (2024) 875-885. 
+[31] H.J. Choi, H. j. Choi, J. Kim, et al., Int. J. Hydrogen Energy 119 (2025) 161-172. 
+         
+         
+
+--- page 8 ---
+Graphical Abstract 
+ 
+A high-performance, low-iridium-loading anode catalyst ( E-IrPtOx/TiO2) is reported for proton exchange 
+membrane water electrolysis. The catalyst exhibits remarkable electrocatalytic activity and operational 
+stability, demonstrating a cell voltage of 1.66 V at 1 A/cm2 and sustaining stable performance for more than 
+2470 h. 
+ 
+ 
+Declaration of interests 
+  
+☒ The authors declare that they have no known competing financial interests or personal relationships that 
+could have appeared to influence the work reported in this paper. 
+  
+☐ The authors declare the following financial interests/personal relationships which may be considered as 
+potential competing interests: 
+ 
+ 
+  
+  
+  
+ 
+ 
+H+
+H+
+H+
+e-
+Ti Pt Ir O
+ H
+E-IrPtOx/TiO2
+         
+         

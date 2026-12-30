@@ -1,0 +1,522 @@
+
+--- page 1 ---
+Performance of a PEM water electrolyser combining
+an IrRu-oxide anode electrocatalyst and a short-
+side chain Aquivion membrane
+S. Siracusano a, V. Baglio a, E. Moukheiber b, L. Merlo b, A.S. Aric /C18o a,*
+a CNR-ITAE, Via Salita S. Lucia Sopra Contesse 5, 98126 Messina, Italy
+b Solvay Specialty Polymers Italy SpA, Viale Lombardia, 20, 20021 Bollate, Italy
+article info
+Article history:
+Received 18 February 2015
+Received in revised form
+27 March 2015
+Accepted 30 April 2015
+Available online 26 May 2015
+Keywords:
+Water electrolysis
+Iridium ruthenium oxide electro-
+catalyst
+Polymer electrolyte membrane
+Oxygen evolution reaction
+Short-side chain ionomer
+abstract
+An Ir 0.7Ru0.3Ox nanosized anode electrocatalyst was coupled to an Aquivion short-side
+chain perﬂuoro-sulfonic acid membrane (120 mm; EW: 870 g/eq) for operation in a PEM
+electrolyser. A conventional carbon supported Pt catalyst was used as cathode. An excel-
+lent performance, of 4 A cm /C02 at 1.9 V at 90 /C14C, was achieved for this electrolyser conﬁg-
+uration in the presence of a moderate noble metal loading (1.5 mg cm /C02 Ir þ Ru;
+0.5 mg cm /C02 Pt). The interface of IrRuOx with Aquivion provided a 10% enhancement in
+performance compared to an equivalent interface with a Naﬁon membrane of similar
+thickness but characterized by a larger equivalent weight (EW: 1100 g/eq). The enhanced
+performance essentially derived from a decrease of polarization resistance. This appeared
+to be due to better interface characteristics between the electrodes and Aquivion ® ionomer
+giving rise to an increased catalyst utilization. Whereas, no signiﬁcant change in Tafel
+slope and activation energy was recorded indicating a similar reaction mechanism.
+Copyright © 2015, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights
+reserved.
+Introduction
+Several renewable energy plants, such as solar or wind power
+sources, are characterized by an intermittent behaviour thus
+requiring the storage of the excess energy that can not be fed
+into the grid. Among the various technologies of electric en-
+ergy storage, conversion of excess electrical energy into
+chemical energy through hydrogen generation by water elec-
+trolysis is notable for its high efﬁciency (80 e90%) [1e5]. Proton
+Exchange Membrane (PEM) water electrolysis technology is a
+very promising alternative to the more conventional liquid
+electrolyte alkaline water electrolysis [6e10]. The PEM
+electrolysis system allows to achieve higher current densities
+at higher cell efﬁciencies and better hydrogen purity than
+alkaline systems. PEM electrolysis systems can, also, operate
+in a wide range of load (10 e100% of nominal load). The main
+drawbacks are however associated to the high costs of the
+titanium bipolar plates, perﬂuorinated membranes and noble
+metal electrocatalysts [3,4]. On the other hand, operation at
+current densities which are typically one order of magnitude
+larger than alkaline electrolysis (at the same level of efﬁ-
+ciency) can provide means to reduce capital costs.
+Perﬂuorosulfonated ion-exchange Naﬁon® membranes are
+widely used as Solid Polymer Electrolytes (Naﬁon ® is a trade-
+mark of E.I. du Pont de Nemours for its perﬂuorosulfonic acid
+* Corresponding author . Tel.: þ39 090624237; fax: þ39 090624247.
+E-mail address: arico@itae.cnr.it (A.S. Aric /C18o).
+Available online at www.sciencedirect.com
+ScienceDirect
+journal homepage: www.elsevier.com/locate/he
+international journal of hydrogen energy 40 (2015) 14430 e14435
+http://dx.doi.org/10.1016/j.ijhydene.2015.04.159
+0360-3199/Copyright © 2015, Hydrogen Energy Publications, LLC. Published by Elsevier Ltd. All rights reserved.
+
+--- page 2 ---
+polymer membranes). This electrolyte material, which is
+widely used in fuel cell systems, exhibits excellent electro-
+chemical and mechanical stability, high proton conductivity
+and low gas permeability. However, despite its wide use, the
+cost of Naﬁon ® is still signiﬁcantly high. Several per-
+ﬂuorosulfonic acid (PFSA) membranes, alternative to Naﬁon ®,
+with shorter pendant side-chain and higher conductivity have
+been developed [4,11e14]. Among these polymers, the Aqui-
+vion® membranes produced by Solvay Specialty Polymers
+provides good perspectives of cost reduction being obtained
+through a cost-effective procedure [13]. Moreover, the Aqui-
+vion® membrane and related ionomer dispersion are charac-
+terized by larger crystallinity, higher glass transition
+temperature and lower equivalent weight than Naﬁon ® (870
+vs. 1100 g/eq). However, it is appropriate to verify if beside the
+different conductivity, also different electrocatalytic proper-
+ties occur at the catalysteelectrolyte interface. In both fuel cell
+and PEM electrolysers, the oxygen reaction is the rate deter-
+mining step. However, different electrocatlysts are used for
+the oxygen reduction in fuel cell (Pt/C) and oxygen evolution
+in PEM electrolysis (noble metal oxides). Whereas a similar
+electrocatalyst i.e. Pt/C is used in fuel cells and PEM electrol-
+ysis for the hydrogen process which is relatively fast. The
+interface between the Aquivion ® electrolyte and a carbon
+supported Pt catalyst in fuel cells has been investigated
+[12,15]. Less attempts have instead been addressed to inves-
+tigate the interface between mixed oxide catalysts and Aqui-
+vion® [13,16].
+The catalyst providing the highest intrinsic activity for the
+oxygen evolution reaction (OER) appears to be RuO 2 [3].
+However, in acidic media, pure RuO 2 is subjected to erosion
+during O2 evolution and looses its activity rapidly. To improve
+the stability of RuO 2, inert oxide components like TiO 2,T a2O5,
+SnO2 or ZrO 2 are added to form mixed oxides [17e20]. Beside
+RuO2, also IrO 2 is an excellent electrocatalyst for the OER
+[21e25], IrO 2 is known for being one of the most resistant
+materials under O 2 evolution conditions in strong acidic en-
+vironments; yet, its activity is slightly lower than RuO 2 and its
+cost higher [24]. Mixed oxides, like Ir xRu1-xO2, appear to pro-
+vide a good compromise in terms of activity and stability for
+the OER in acidic electrolyte. However, the IrRuOx electro-
+catalysts have been essentially validated using Naﬁon ® ion-
+omers [26e28]. To our best knowledge, no efforts have been
+addressed to investigate the electrocatalytic behaviour of the
+mixed IrRu-oxide in the presence of Aquivion ® for the oxygen
+evolution.
+The objective of the present study is to investigate the
+electrochemical properties of the electrolysis cell based on a
+mixed IrRu-oxide anode electrocatalyst in combination with
+the Aquivion ® short side-chain perﬂuorosulfonic acid (PFSA)
+membranes and ionomer dispersion.
+The electrocatalyst has been evaluated in a single cell
+polymer electrolyte water electrolyser by linear sweep vol-
+tammetry and electrochemical impedance spectroscopy.
+A comparison of the electrochemical properties for the
+electrocatalyst interface with Aquivion® and Naﬁon® has been
+carried out. Ac-impedance spectroscopy has allowed to
+deconvolute the effects of ohmic drop from the polarization
+resistance which is essentially affected by the catalyst-
+ionomer electrolyte interface. The analysis of Tafel slope
+and activation energy for the different catalyst ionomer in-
+terfaces has allowed to get insights into the reaction
+mechanism.
+Experimental
+Preparation of Ir 0.7Ru0.3Ox and Pt/C electrocatalysts
+Adams fusion method [15,16] was used to prepare an
+Ir0.7Ru0.3Ox electrocatalyst. Dry salts containing metal pre-
+cursors (IrCl 4,xH2O and RuCl 3,xH2O, Strem Chemicals) and
+NaNO3 (Aldrich) were treated in a furnace at 500 /C14C for 10 min.
+The fused salt-oxide product was cooled down, washed,
+ﬁltered and dried in an oven at 80 /C14C for all night. A pre-
+leaching procedure in HClO 4 (0.1 M, 80 /C14C, 30 min) was used
+to completely remove the impurities providing a crystalline
+nanosized IrRu-oxide.
+The hydrogen evolution catalyst of the MEAs was prepared
+according to a sulphite complex route [29] allowing to obtain
+30% Pt/Vulcan XC-72 catalyst.
+Catalyst characterization
+XRD was performed on the Ir 0.7Ru0.3Ox catalyst powder by a
+Philips X-Pert diffractometer equipped with a CuK a radiation
+source. This diffractometer operated at 40 kV and 20 mA, with
+a scan rate of 0.5 2 q min/C01 and angular resolution of 0.005 /C14 2q.
+The diffraction patterns were ﬁtted to Joint Committee on
+Powder Diffraction Standards (JCPDS).
+The morphology of the electrocatalyst was investigated by
+TEM using a FEI CM12 instrument. The specimen was pre-
+pared by ultrasonic dispersion of the catalyst in isopropyl
+alcohol and subsequently depositing a drop of the suspension
+on a carbon-coated Cu grid.
+Scanning Electron Microscopy (SEM) with Energy Disper-
+sive X-Ray (EDX) analysis was carried out by a FEI XL30 SFEG
+microscope. The instrument was operated at 25 kV and the
+EDX probe was used to determine the bulk elemental
+composition of the samples.
+Aquivion® preparation
+The Aquivion® SSC ionomer membrane (E87-12S) with 120 mm
+thickness and EW of 870 g/eq was obtained from a free radical
+copolymerization of the Sulfonyl Fluoride Vinyl Ether (SFVE)
+monomer with the tetraﬂuoroethylene (TFE). The polymer in
+eSO2F form was melt-extruded into ﬁlms at a temperature
+higher than the melting temperature of the polymer. The ﬁlm
+was then hydrolysed ﬁrst in hot, strong bases and a subse-
+quently in strong acid, before washing with demi water.
+Membrane-electrode assemblies (MEAs) preparation
+Two types of membrane-electrode assemblies were prepared
+by using Aquivion ® (E87-12S) or Naﬁon ® 115 membranes and
+ionomers. The ionomer dispersion (D83-06A) used for elec-
+trode manufacturing in the Aquivion ®-based MEA had similar
+structure/composition of the membrane; it was in acid form
+and contained as solvents 20% water, 40% 1-Propanol and 40%
+international journal of hydrogen energy 40 (2015) 14430 e14435 14431
+
+--- page 3 ---
+2-Propanol. Whereas, for the Naﬁon ®-based MEAs a Naﬁon ®
+ionomer (5 wt.% Ion Power solution) was used.
+The cathode catalyst was spread on carbon cloth backing
+(GDL ELAT from ETEK) with a Pt loading of 0.4 mg cm /C02. The
+ionomer content in the cathode layer (Aquivion ® or Naﬁon ®)
+was 33 wt.% after drying. For the oxygen electrode, a slurry
+composed of 80 wt.% catalyst and 20 wt.% (dry weight) ion-
+omer (Aquivion ® or Naﬁon ®) was prepared. The slurry was
+directly deposited onto one face of the membrane by using a
+spray coating technique. The anode catalyst loading was
+1.5 mg cm /C02. A Ti ﬁbre mesh (Bekaert Toko Metal Fiber Co.)
+was used as backing layer for the anode side.
+MEAs were thus subjected to a hot-pressing procedure and
+subsequently installed in an electrolysis test ﬁxture.
+The PEM single cell (5 cm 2) electrolyser performance was
+evaluated in a temperature range from 30 /C14 to 90 /C14C under at-
+mospheric pressure. Deionised water was circulated by a
+pump at a ﬂow rate of 2 ml min /C01 and supplied to the anode
+compartment. The water was maintained at the same tem-
+perature of the cell. Measurements of cell potential as a
+function of current density and electrochemical impedance
+spectroscopy (EIS, 1 MHz e10 mHz) were carried out by an
+Autolab PGSTAT 302 Potentiostat/Galvanostat equipped with
+a 20 A booster (Metrohm). The series resistance was deter-
+mined from the high frequency intercept on the real axis of
+the Nyquist plot. The polarization resistance was taken as the
+difference between the extrapolated low frequency intercept
+and the high frequency intercept on the real axis.
+Results and discussion
+Fig. 1a shows the XRD pattern of the Ir 0.7Ru0.3Ox catalyst. The
+diffraction peaks were assigned to the rutile structure JCPDS
+(no. 15870), of the Ir 0.7Ru0.3Ox catalyst. The tetragonal crys-
+tallographic structure showed a small shift towards higher
+Bragg angles due to the presence of the ruthenium causing
+lattice contraction [27]. The crystallite size, estimated using
+the Debye-Scherrer equation, was 6 nm. The catalyst showed
+the presence of large agglomerates composed of ﬁne particles,
+as evidenced from electron microscopy ( Fig. 1a, inset). Fig. 1b
+shows the crystalline lattice fringes of the tetragonal
+Ir0.7Ru0.3Ox structure ( Fig. 1b). The mean particle size derived
+by TEM was ~5.4 nm for Ir 0.7Ru0.3Ox. This was essentially
+similar to that obtained from XRD. EDX spectra for Ir 0.7Ru0.3Ox
+catalyst obtained at low magniﬁcation (150 /C2) are reported in
+the inset of Fig. 1 b. The EDX analysis was utilized to investi-
+gate the bulk elemental composition. This was Ir:Ru ¼ 70:30
+at in agreement with the nominal one.
+Fig. 2 shows the oxygen evolution polarization curves at
+different temperatures for the cell equipped with Ir 0.7Ru0.3Ox
+anode electrocatalyst and the Aquivion ® membrane. The best
+performance at high current densities for water electrolysis
+was obtained at 90 /C14C. Higher temperatures were not
+addressed to avoid dehydration of Aquivion ® at ambient
+pressure. The electro-catalytic activity increased as a function
+of temperature, reaching at 90 /C14C a current density of 4 A cm /C02
+at 1.9 V.
+An ac-impedance spectroscopy analysis was carried out at
+different temperatures under potentiostatic operation at 1.5 V
+(Fig. 3). The resistance (Rs) was determined from the intercept
+on the real axis of the Nyquist plot in the high frequency
+range. The polarization resistance (Rp) was obtained by the
+difference between the low and high frequency intercepts.
+Both series and polarization resistances decreased as the
+Fig. 1 e (a) XRD pattern of unsupported Ir 0.7Ru0.3Ox; in the
+inset: TEM micrograph. (b) The crystalline lattice of primary
+particle of the same sample; in the inset: SEM-EDX
+analysis.
+Fig. 2 e Polarization curves at different temperatures for
+the Aquivion ®-based MEA in a PEM electrolyser.
+international journal of hydrogen energy 40 (2015) 14430 e1443514432
+
+--- page 4 ---
+temperature increased. The lowest Rs and Rp values were
+recorded at 90 /C14C i.e. 96 m U cm2 and 64 m U cm2, respectively.
+The polarization curves for the two different PEM single
+cells equipped with Aquivion and Naﬁon membranes are re-
+ported in Fig. 4 . Polarizations were carried out at 90 /C14C and
+atmospheric pressure. The current density value obtained
+with Aquivion ® at 90 /C14C( 4Ac m /C02 at 1.9 V) was higher than
+that measured with the benchmark Naﬁon ® membrane
+(3.6 A cm /C02 at 1.9 V). The gain in performance was about 10%.
+However, in both cases the IrRuOx catalyst provided excellent
+performances. The recorded current density was typically one
+order of magnitude larger than that registered for conven-
+tional liquid electrolyte alkaline electrolysers at the same
+terminal cell voltage. This corresponds to a signiﬁcant
+reduction of capital costs which are directly related to the
+current density and can compensate for the use of noble metal
+catalysts and Ti bipolar plates in the PEM technology.
+In Fig. 5 , the ac-impedance spectra obtained at 1.5 V and
+90 /C14C for two cells equipped with Aquivion and Naﬁon ®
+membranes are compared. The cell with Aquivion ® mem-
+brane showed both lower series and polarization resistance;
+from this comparison, it is observed that the series (ohmic)
+resistance, i.e. the high frequency intercept, is 96 m U cm2 for
+the Aquivion ® at 90 /C14C whereas in the case of Naﬁon ® it is
+98 m U cm2. The ohmic (series) resistance of a PEMWE is
+mainly determined by the membrane properties whereas a
+minor contribution to the ohmic characteristics is given by the
+electrodes and cell hardware. The main difference envisaged
+from the impedance spectra, was the lower polarization
+resistance for Aquivion ® compared to the Naﬁon ® based MEA
+(64 vs. 73 m U cm2). This was about 10% lower for Aquivion ®.
+The, slightly, lower series resistance obtained for the
+electrolyser equipped with Aquivion ® compared to Naﬁon ® is
+clearly related to the higher conductivity of the short-side
+chain perﬂuorosulphonic membrane since the thickness of
+the two membranes is comparable; this is essentially related
+to the smaller equivalent weight (870 vs. 1100 g/eq). Whereas,
+the lower polarization resistance is certainly arising from
+different electrokinetic features being the potential of 1.5 V,
+used in the impedance spectra, corresponding to the activa-
+tion controlled region in the polarization curve. It could be
+attributed to two effects: i) A different interaction between the
+short-side chain ionomer and the catalyst at the three-phase
+reaction zone i.e. the smaller equivalent weight for Aqui-
+vion® can increase the triple-phase boundary region. This
+could be caused by the higher density of sulphonate sites in
+Aquivion® which may enhance transport of protons produced
+in the oxygen evolution process; ii) A different microstructure
+for the catalyst-ionomer interface with Aquivion ® ionomer
+micelles ﬁlling better the catalyst micropores thus involving
+more IrRuOx sites in the reaction. The latter effect should give
+rise to a higher electrochemical surface area. Unfortunately,
+the active area can not be measured properly since the stoi-
+chiometry of the surface electro-adsorption reactions is not
+known exactly for IrRuOx.
+On the other hand, the hydrogen evolution at the Pt/C
+catalyst is not the rate controlling step. Thus, the different
+characteristics of the Pt/C-ionomer interface should not in-
+ﬂuence signiﬁcantly the polarization resistance. However, an
+enhanced electrochemical surface area for the Pt/C-Aquivion®
+compared to the Pt/C-Naﬁon ® interface has been demon-
+strated in the literature [12].
+To get more insights into the electrokinetic features both
+Tafel slopes and activation energy have been studied.
+Fig. 3 e Ac-impedance spectra at different temperatures
+and 1.5 V for water electrolysis at an Aquivion ®-based
+MEA.
+Fig. 4 e Comparison of the water electrolysis polarization
+behaviour for Aquivion ® and Naﬁon®-based MEAs at 90 /C14C.
+Inset: polymer structure for long-side chain Naﬁon ® and
+short-side-chain Aquivion ® perﬂuorosulfonic ionomer
+membranes.
+Fig. 5 e Comparison of the ac-impedance spectra for
+Aquivion® and Naﬁon ®-based MEAs at an electrolysis cell
+voltage of 1.5 V at 90 /C14C.
+international journal of hydrogen energy 40 (2015) 14430 e14435 14433
+
+--- page 5 ---
+IR-free Tafel plots for water splitting in the single cell PEM
+electrolyser at high and low temperatures, for two MEAs
+equipped with Naﬁon ® and Aquivion ®, are shown in Fig. 6 a
+and b. The Tafel slope is the sum of anode and cathode
+contribution. However, the cathode contribution to the Tafel
+slope is generally small (30 mV/dec, corresponding to the
+cleavage of Pt eH bonds). Tafel curves show similar slopes for
+both MEAs in the range 60 e80 mV/dec. The very low Tafel
+slope for the oxygen evolution process (40 e50 mV/dec) is
+likely related to a surface rearrangement of eOH species for
+both interfaces [13].
+The variation of current density at 1.5 V, as a function of
+temperature for the two different MEAs, based on Naﬁon ® and
+Aquivion®, is reported in Fig. 7 as an Arrhenius plot. Linear
+relationships for the log I vs. 1/T were observed in both cases
+according to the Arrhenius relationship. This clearly indicates
+the activation nature of the electrolysis process at the cell
+voltage of 1.5 V. Similar activation energies (Ea) for the overall
+process of about 39.5 kJ mol /C01 and 41.5 kJ mol /C01 were deter-
+mined in the case of the Naﬁon ® and Aquivion ® electrolyte-
+catalyst interface. Thus, being both Tafel slopes and activa-
+tion energies similar, it is derived that the reaction mecha-
+nism should be not affected by the different interface.
+Accordingly, the different IrRuOx - ionomer interface char-
+acteristics should be in principle related to the number of sites
+available for the electrochemical process. This appear as the
+consequence of the different equivalent weight and probably
+ionomer distribution in the catalyst pores.
+The ionomer contents used in the present work are different
+for the supported cathode (33% ionomer, Pt/C) and unsupported
+anode (20% ionomer, IrRuOx) catalytic layers. This aspect was
+initially studied in the context of fuel cells[30] and the catalyst/
+ionomer ratio used in the present catalytic layers was essen-
+tially down-selected from previous works dealing with elec-
+trolysis and involving Naﬁon ionomer [25,27,31]. In this regard,
+some improvements could be achieved by optimising the ion-
+omer content in the Aquivion-based MEA.
+Conclusion
+IrRuOx oxygen evolution electrocatalyst was assessed for
+operation in a PEM electrolyser in combination with an
+Aquivion® membrane and ionomer. This system conﬁrmed
+some properties already observed in the fuel cell for the car-
+bon supported Platinum-Aquivion ® interface i.e. lower polar-
+ization resistance than an equivalent interface with Naﬁon ®.
+Tafel slope and activation energy were similar for both sys-
+tems indicating no signiﬁcant change in the reaction mecha-
+nism. The observed differences were thus attributed to a
+larger catalyst utilization produced by the lower equivalent
+weight of the Aquivion ® ionomer and the larger density of
+ionic functionalities as it would be played by a liquid electro-
+lyte. The IrRuOx catalyst conﬁrmed excellent performance (4
+Ac m /C02 at 1.9 V) in the presence of Aquivion ® with moderate
+noble metal loading (1.5 mg cm /C02). It is envisaged the
+perspective of achieving a considerable decrease of the capital
+costs by operating the PEM electrolyser at high current den-
+sities while maintaining suitable efﬁciency characteristics.
+Fig. 6 e Tafel plots for water electrolysis at 40 /C14C and 90 /C14C
+for the (a) Naﬁon ®-based MEAs and (b) Aquivion ®-based
+MEA.
+Fig. 7 e Arrhenius plot of current density at 1.5 V as a
+function of temperature for the (a) Naﬁon ®-based MEAs
+and (b) Aquivion ®-based MEA.
+international journal of hydrogen energy 40 (2015) 14430 e1443514434
+
+--- page 6 ---
+Acknowledgement
+The authors acknowledge the ﬁnancial support of the EU
+through the FCH JU Electrohypem Project. “The research
+leading to these results has received funding from the Euro-
+pean Community 's Seventh Framework Programme (FP7/
+2010-2013) for the Fuel Cells and Hydrogen Joint Technology
+Initiative under grant agreement Electrohypem n /C14 300081.”
+references
+[1] Barbir F. PEM electrolysis for production of hydrogen from
+renewable energy sources. Sol Energy 2005;78:661 e9.
+[2] Grigoriev SA, Porembsky VI, Fateev VN. Pure hydrogen
+production by PEM electrolysis for hydrogen energy. Int J
+Hydrogen Energy 2006;31:171 e5.
+[3] Carmo M, Fritz DL, Mergel J, Stolten D. A comprehensive
+review on PEM water electrolysis. Int J Hydrogen Energy
+2013;38:4901e34.
+[4] Aric/C18o AS, Siracusano S, Briguglio N, Baglio V, Di Blasi A,
+Antonucci V. Polymer electrolyte membrane water
+electrolysis: status of technologies and potential applications
+in combination with renewable power sources. J Appl
+Electrochem 2013;43:107 e18.
+[5] Briguglio N, Brunaccini G, Siracusano S, Randazzo N,
+Dispenza G, Ferraro M, et al. Design and testing of a compact
+PEM electrolyzer system. Int J Hydrogen Energy
+2013;38:11519e29.
+[6] Andolfatto F, Durand R, Michas A, Millet P, Stevens P. Solid
+polymer electrolyte water electrolysis: electrocatalysis and
+long-term stability. Int J Hydrogen Energy 1994;19:421 e7.
+[7] Marshall A, Børresen B, Hagen G, Tsypkin M, Tunold R.
+Hydrogen production by advanced proton exchange
+membrane (PEM) water electrolysers. Energy 2007;32:431 e6.
+[8] Millet P, Mbemba N, Grigoriev SA, Fateev VN, Aukauloo A,
+Eti/C19evant C. Electrochemical performances of PEM water
+electrolysis cells and perspectives. Int J Hydrogen Energy
+2011;36:4134e42.
+[9] Siracusano S, Baglio V, Di Blasi A, Briguglio N, Stassi A,
+Ornelas R, et al. Electrochemical characterization of single
+cell and short stack PEM electrolyzers based on a nanosized
+IrO2 anode electrocatalyst. Int J Hydrogen Energy
+2010;35:5558e68.
+[10] Siracusano S, Baglio V, Briguglio N, Brunaccini G, Di Blasi A,
+Stassi A, et al. An electrochemical study of a PEM stack for
+water electrolysis. Int J Hydrogen Energy 2012;37:1939 e46.
+[11] Ghielmi A, Vaccarono P, Troglia C, Arcella V. Proton
+exchange membranes based on the short-side-chain
+perﬂuorinated ionomer. J Power Sources 2005;145:108 e15.
+[12] Stassi A, Gatto I, Passalacqua E, Antonucci V, Aric /C18o AS,
+Merlo L, et al. Performance comparison of long and short-
+side chain perﬂuorosulfonic membranes for high
+temperature polymer electrolyte membrane fuel cell
+operation. J Power Sources 2011;196:8925 e30.
+[13] Siracusano S, Baglio V, Stassi A, Merlo L, Moukheiber E,
+Aric/C18o AS. Performance analysis of short-side-chain
+Aquivions perﬂuorosulfonic acid polymer for proton
+exchange membrane water electrolysis. J Membr Sci
+2014;466:1e7.
+[14] Skulimowska A, Dupont M, Zaton M, Sunde S, Merlo L,
+Jones DJ, et al. Proton exchange membrane water electrolysis
+with short-side-chain Aquivion ® membrane and IrO 2 anode
+catalyst. Int J Hydrogen Energy 2014;39:6307 e16.
+[15] Aric/C18o AS, Di Blasi A, Brunaccini G, Sergi F, Dispenza G,
+Andaloro L, et al. High temperature operation of a solid
+polymer electrolyte fuel cell stack based on a new ionomer
+membrane. Fuel Cells 2010;10:1013 e23.
+[16] Wu X, Scott R, Puthiyapura V. Polymer electrolyte membrane
+water electrolyser with Aquivion ® short side chain
+perﬂuorosulfonic acid ionomer binder in catalyst layers. Int J
+Hydrogen Energy 2012;37:13243 e8.
+[17] De Nora O, Bianchi G, Nidola A, Trisoglio G. Method of
+electrowinning metals. US Patent 3,926,751;1975.
+[18] Nanni L, Polizzi S, Benedetti A, De Battisti A. Morphology,
+microstructure, and electrocatalytic properties of RuO 2-SnO2
+thin ﬁlms. J Electrochem Soc 1999;146:220 e5.
+[19] De Oliveira-Sousa A, Da Silva MAS, Avaca LA, Lima-Neto P.
+Inﬂuence of the preparation method on the morphological
+and electrochemical properties of Ti/IrO 2-coated electrodes.
+Electrochim Acta 2000;45:4467 e73.
+[20] Marshall AT, Sunde S, Tsypkin M, Tunold R. Performance of a
+PEM water electrolysis cell using IrxRuyTazO 2
+electrocatalysts for the oxygen evolution electrode. Int J
+Hydrogen Energy 2007;32:2320 e4.
+[21] Trasatti S. In: Wieckowski A, editor. Interfacial
+electrochemistry: theory, practice, applications. New York:
+Marcel Dekker; 1999. p. 69 .
+[22] Slavcheva E, Radev I, Bliznakov S, Topalov G, Andreev P,
+Budevski E. Sputtered iridium oxide ﬁlms as electrocatalysts
+for water splitting via PEM electrolysis. Electrochim Acta
+2007;52:3889e94.
+[23] Santana MHP, De Faria LA. Oxygen and chlorine evolution on
+RuO2 þ TiO2 þ CeO2 þ Nb2O5 mixed oxide electrodes.
+Electrochim Acta 2006;51:3578 e85.
+[24] Hu JM, Zhang JQ, Cao CN. Oxygen evolution reaction on IrO2-
+based DSA ® type electrodes: kinetics analysis of Tafel lines
+and EIS. Int J Hydrogen Energy 2004;29:791 e7.
+[25] Siracusano S, Baglio V, Stassi A, Ornelas R, Antonucci V,
+Aric/C18o AS. Investigation of IrO 2 electrocatalysts prepared by a
+sulﬁte-couplex route for the O 2 evolution reaction in solid
+polymer electrolyte water electrolyzers. Int J Hydrogen
+Energy 2011;36:7822 e31.
+[26] Marshall A, Børresen B, Hagenm G, Tsypkin M, Tunold R.
+Preparation and characterisation of nanocrystalline Ir xSn1-
+xO2 electrocatalytic powders. Mater Chem Phys
+2005;94:226e32.
+[27] Siracusano S, Van Dijk N, Payne-Johnson E, Baglio V,
+Aric/C18o AS. Nanosized IrOx and IrRuOx electrocatalysts for the
+O2 evolution reaction in PEM water electrolysers. Appl Catal
+B Environ 2015;164:488 e95.
+[28] Song S, Zhang H, Ma X, Shao Z, Baker RT, Yi B.
+Electrochemical investigation of electrocatalysts for the
+oxygen evolution reaction in PEM water electrolyzers. Int J
+Hydrogen Energy 2008;33:4955 e61.
+[29] Aric/C18o AS, Stassi A, Modica E, Ornelas R, Gatto I,
+Passalacqua E, et al. Performance and degradation of high
+temperature polymer electrolyte fuel cell catalysts. J Power
+Sources 2008;178:525 e36.
+[30] Aric/C18o AS, Shukla AK, El-Khatib KM, Cretı ` P, Antonucci V.
+Effect of carbon-supported and unsupported Pt-Ru anodes
+on the performance of solid-polymer-electrolyte direct
+methanol fuel cells. J Appl Electrochem 1999;29(6):671 e6.
+[31] Siracusano S, Baglio V, D 'Urso C, Antonucci V, Aric /C18o AS.
+Preparation and characterization of titanium suboxides as
+conductive supports of IrO 2 electrocatalysts for application
+in SPE electrolysers. Electrochim Acta 2009;54(26):6292 e9.
+international journal of hydrogen energy 40 (2015) 14430 e14435 14435

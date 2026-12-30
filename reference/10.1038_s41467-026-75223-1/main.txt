@@ -1,0 +1,819 @@
+
+--- page 1 ---
+Article https://doi.org/10.1038/s41467-026-75223-1
+Activating in-plane dead zones of anode
+catalyst layers in proton exchange
+membrane water electrolyzers
+Zicheng Zhao (赵梓成)1,5, Xiao Liang (梁宵) 1,5,N a nL i n(林楠) 1,
+Zhenye Kang (康振烨) 2, Yuchang Hou (侯宇昌) 1,Y a o x i nW a n g(汪耀新)1,
+Hui Chen (陈辉) 1 & Xiaoxin Zou (邹晓新) 1,3,4
+The utilization of iridium-based anode catalysts in proton exchange mem-
+brane water electrolyzers is largelylimited by the presence of electro-
+chemically inactive“dead zones” within the catalyst layer. Here, by combining
+in-situ visualization of gas bubble evolution with quantitative conductivity
+measurements and electrochemical analysis, we establish that the limited in-
+plane electronic conductivity, dictated by the ionomer disrupting the con-
+ductive network of IrO2 nanocatalysts, is the dominant factor. A sequential
+spray-coating strategy is further developed, which decouples the deposition of
+a pristine conductive catalyst layer from the ionomer and thereby preserves
+continuous electron transport pathways. This approach effectively activates
+the in-plane dead zones, resulting in membrane electrode assemblies that
+exhibit over 30% higher activity (4.2 A cm−2@2.0 V@80 °C; membrane: Naﬁon
+115) than those prepared by the conventional one-step method based on IrO2/
+ionomer mixed inks. Crucially, this approach achieves both low iridium load-
+ing (0.25 mg cm–2) with standard catalysts and demonstrates extended stabi-
+lity over 8300 hours under practical current densities.
+The global imperative for decarbonization has elevated green hydro-
+gen to a critical energy vector 1. Proton exchange membrane water
+electrolysis (PEMWE) stands out among hydrogen production tech-
+nologies due to its high efﬁciency, rapid response to renewable power
+variations, and compact design2–5. Central to the PEMWE is the mem-
+brane electrode assembly (MEA), which integrates the catalyst layers,
+proton exchange membrane (PEM), and porous transport layers (PTLs)
+(Fig. 1a). This integrated structure is responsible for all electrochemical
+reactions, and its performance ultimately determines the electrolyzer’s
+efﬁciency, lifetime, and cost ceiling 6–9. The current mainstream
+approach is based on the catalyst-coated membrane (CCM) structure,
+where the CCM is positioned between two PTLs. The CCM features
+catalyst layers that are directly applied onto the PEM, with Pt- and Ir-
+based materials catalyzing the hydrogen evolution and oxygen evo-
+lution reactions at the cathode and anode, respectively10–14.T h i sd e s i g n
+not only enables precise control over catalyst distribution and superior
+interfacial contact but also lends itself to scalable, continuous manu-
+facturing processes. Nevertheless, the utilization of the Ir-based anode
+catalyst remains intrinsically low, typically below 30% 15,16. This issue
+was visually presented in 2016 by Mo et al. 17, who employed an opti-
+cally accessible electrochemical cell and revealed a highly non-uniform
+distribution of electrochemical activity within the anode catalyst layer
+(ACL). Their work identi ﬁed electrochemically inactive “dead zones”
+located in regions far from the PTL (Fig. 1b), where Ir-based
+Received: 13 February 2026
+Accepted: 26 June 2026
+Check for updates
+1State Key Laboratory of Inorganic Synthesis and Preparative Chemistry, College of Chemistry, Jilin University, Changchun, China.2Key Laboratory of Agro-
+Forestry Environmental Processes and Ecological Regulation of Hainan Province, State Key Laboratory of Tropic Ocean Engineering Materials and Materials
+Evaluation, Hainan Provincial Key Lab of Fine Chem, School of Environmental Science and Engineering, Hainan University, Haikou, China.3Changbaishan
+Laboratory, Changchun, China.4National Demonstration Center for Experimental Chemistry Education, Jilin University, Changchun, China.5These authors
+contributed equally: Zicheng Zhao, Xiao Liang. e-mail: chenhui@jlu.edu.cn; xxzou@jlu.edu.cn
+Nature Communications| (2026) 17:8211 1
+1234567890():,;
+1234567890():,;
+
+--- page 2 ---
+nanocatalysts do not participate in the catalytic reaction. This obser-
+vation provides critical evidence that the low catalyst utilization ori-
+ginates from fundamental transport limitations rather than from the
+catalyst itself, which leads to signi ﬁcant portions of the ACL being
+electrochemically inaccessible under operating conditions.
+In pursuit of higher Ir utilization, this insight has stimulated the
+exploration of alternative MEA fabrication strategies, including the
+catalyst-coated substrate approach18–21, in which the catalyst is directly
+deposited onto the PTLs. In essence, this conﬁguration avoids placing
+any catalyst in the regions that would otherwise become“dead zones”
+in a conventional CCM. Despite considerable advances in reducing Ir
+loading and improving utilization ef ﬁciency22–26, the CCM method
+continues to dominate industrial practice owing to its overall manu-
+facturability and integration advantages. Within the CCM framework,
+however, the fundamental origin of the dead zones remains ambig-
+uous. Although poor electronic conductivity in the ACL has been
+implicated27–29, the quantitative link between conductivity and cataly-
+tic efﬁcacy has not been established, and the main factors governing
+conductivity are still inadequately understood. The development of
+effective approaches to activate these inactive regions thus represents
+a critical and unresolved challenge.
+In this study, by combining in-situ visualization of gas bubble
+evolution with conductivity measurements and electrochemical ana-
+lysis, we establish a quantitative correlation between the extent of
+catalytic activity in so-called“dead zones” and electronic conductivity,
+and ﬁnd that the limited electronic conductivity is primarily due to the
+insulating ionomers that disrupt the conductive network of Ir-based
+nanocatalysts. Furthermore, we introduce a sequential spray-coating
+approach, in which a pristine, conductive catalyst layer is ﬁrst depos-
+ited on the PEM, followed by the application of a separate ionomer
+overlayer. This architecture maintains continuous electron transport
+pathways across the catalyst layer and effectively activates the in-plane
+dead zones. The resulting MEAs show a great enhancement in elec-
+trochemical activity, outperforming conventional one-step spray-
+coated electrodes by over 30%. Our study provides the critical
+experimental demonstration that the inactive regions within the cat-
+alyst layer can be effectively activated.
+Results and discussion
+Gas bubble evolution during electrochemical reaction in an operating
+PEMWE was investigated using a self ‑built visualization system com-
+prising two key components (Fig. 2a and Supplementary Fig. 1). The
+ﬁrst is a transparent, reaction-visible cell that integrates a thin Ti-based
+PTL with straight-through pores (STP-PTL, Supplementary Fig. 2),
+enabling direct optical access to the ACL. The second is a high-speed,
+microscale visualization system capable of capturing the real ‑time
+spatial distribution of bubble nucleation sites within the ACL. The
+spatial distribution of bubble nucleation sites as a proxy for the dis-
+tribution of electrochemically active regions. This integrated setup
+was used to probe the origin of electrochemically inactive zones in a
+conventional ACL, which is fabricated by spray-coating a homo-
+geneous ink of IrO 2 catalyst nanoparticles and ionomer (Fig. 2b). To
+systematically elucidate the governing factors, the catalyst type, cat-
+alyst loading, ionomer type, ionomer/catalyst ratio, and operating
+conditions were varied independently.
+To assess the effect of catalyst type on reaction zone formation, four
+conventional ACLs were prepared using different IrO 2 nanocatalysts,
+including in-house synthesized nanoparticles (Supplementary Fig. 3) and
+three commercial nanocatalysts from Heraeus (Germany, Supplemen-
+tary Fig. 4), YHKC (China, Supplementary Fig. 5), and Energy Chemical
+(China, Supplementary Fig. 6). All ACLs are fabricated with aﬁxed iridium
+loading of 0.25 mg Ir cm−2 and an ionomer/catalyst ratio of 15 wt%
+(DuPont D520), which lies within the typical ionomer range optimized for
+balanced activity and stability in commercial applications30–35.R e s u l t s
+from the in-situ visualization system (Fig.2c and Supplementary Video 1)
+reveal that, regardless of the catalyst type, oxygen bubbles are generated
+exclusively within a narrow zone of the catalyst layer adjacent to the PTL,
+with no bubble formation observed in the middle region of openings.
+Furthermore, systematic variations in catalyst loadings (Fig. 2da n d
+Supplementary Video 2, 0.25–2.0 mg cm−2), ionomer types (Fig.2ea n d
+Supplementary Video 3, DuPont D520, DuPont D521, DY DH3105, and
+DY DH2205), current density (Supplementary Fig. 7 and Video 4,
+0.1–2 . 0Ac m−2), and clamping pressure (Supplementary Video 5, 1–7Nm
+bolt torque) all yield the same pattern that bubble nucleation sites
+remain conﬁned to the boundary region of the PTL and the ACL. These
+c o l l e c t i v er e s u l t sd e m o n s t r a t et h a tt h ef o r m a t i o no fi n - p l a n ed e a dz o n e s
+is a universal phenomenon, independent of catalyst type, catalyst load-
+ing, ionomer type, or operating conditions.
+Next, the ionomer content was varied from 0 to 20 wt% to isolate
+its role, using ACLs fabricated with in-house synthesized IrO 2 at a
+constant iridium loading of 0.25 mg Ir cm−2 (Fig. 2f, Supplementary
+Fig. 8 and Video 6). In-situ gas bubble evolution visualization clearly
+shows that bubble formation depends on the ionomer/catalyst ratio. At
+levels above 10 wt%, it remains strictly conﬁned to the edge of the PTL.
+When the ionomer/catalyst ratio is reduced to 10 wt%, bubble nuclea-
+tion sites begin to emerge in the middle of the openings of the PTL. The
+population of bubbles in this middle region increases progressively
+with further reduction of ionomer/catalyst ratio, with the absence of
+ionomer leading to the most vigorous gas evolution in the middle zone.
+To quantify this effect, the gas volume generated in the middle of the
+openings of the PTL was statistically analyzed and correlated with the
+ionomer/catalyst ratio. As shown in Fig.3a, when the ionomer/catalyst
+Fig. 1 | Schematic diagram of membrane electrode assembly architecture and
+electrochemically active distribution. aSchematic illustration of the architecture
+and working principle of a membrane electrode assembly (MEA) in PEMWE.
+b Schematic of the interface between the porous transport layer (PTL) and the
+anode catalyst layer (ACL), depicting the distribution of electrochemically active
+and inactive (“dead”) zones across the ACL.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 2
+
+--- page 3 ---
+ratio is ≤10 wt%, the gas bubble volume in the middle region increased
+in an approximately linear manner with decreasing ionomer content.
+This trend demonstrates the progressive activation of the electro-
+chemically dead region within the ACL. These results demonstrate that
+the ionomer content dictates whether the reaction occurs solely at the
+PTL edge or extends across the catalyst layer.
+Given the ionomer’s decisive role in spatially con ﬁning the reac-
+tion, understanding its mechanism becomes critical. A prevailing
+hypothesis attributes the formation of dead zones to insuf ﬁcient
+electronic conductivity within the catalyst layer27–29. This notion, how-
+ever, has remained a qualitative speculation lacking direct quantitative
+experimental validation. To establish this crucial relationship, the in-
+plane electronic conductivity of the ACL was systematically measured
+and correlated with the ionomer/catalyst ratio (Fig. 3b and Supple-
+mentary Fig. 9). Using a four-point probe method, conductivity was
+found to increase monotonically as the ionomer content decreased.
+Speciﬁcally, reducing the ionomer/catalyst ratio from 20 wt% to 0
+yields an approximately 12-fold enhancement in conductivity. This
+quantitative evidence conﬁrms that the ionomer is a critical governing
+factor of the electronic conductivity within the catalyst layer.
+A direct relationship between the electronic conductivity of
+the ACL and its in-plane electrochemical activity was further
+established (Fig. 3c). Conductivity was tuned by varying the
+ionomer/catalyst ratio, while the corresponding in-plane activity
+was quanti ﬁed by the gas volume generated in the middle of the
+openings of PTL. A strong positive correlation was observed,
+revealing a critical activation threshold at approximately 63 S m −1.
+Beyond this threshold, the gas bubble volume in the central
+region increased steadily with conductivity as the ionomer/cata-
+lyst ratio was reduced from 20 wt% to 0. These results, therefore,
+establish that the formation of an electrochemical dead zone can
+be attributed directly to the ion omer-induced limitation of in-
+plane electronic conductivity.
+To elucidate the underlying mechanism of the ionomer effect, the
+uniformly mixed ionomer-IrO 2 catalyst ink was ﬁrst investigated.
+Dynamic light scattering (DLS) measurements (Supplementary Fig. 10)
+indicate the formation of agglomerates with an average diameter of
+approximately 400 nm in the ink state. Transmission electron micro-
+scopy (TEM, Supplementary Fig. 11a) of the dried ink reveals dense IrO2
+agglomerates ranging from ~100 nm to 1 μm in size. Elemental map-
+ping (Supplementary Fig. 11b) shows a homogeneous nanoscale dis-
+tribution of ﬂuorine (a signature element of ionomer) throughout
+these agglomerates, con ﬁrming strong interactions between IrO 2
+nanoparticles and the ionomer.
+Fig. 2 | In-situ visualization of gas bubble evolution in the catalyst layer.
+a Schematic of a transparent and reaction-visible PEMWE equipped with a high-
+speed and microscale visualization system.b Schematic of conventional ACL fab-
+ricated by spray-coating a homogeneous ink of IrO2 catalyst nanoparticles and
+ionomer. c–f Front-view visualization of gas bubble evolution occurring within the
+microchannel of PEMWEs employing different catalyst types, catalyst loadings,
+ionomer types, and ionomer/catalyst ratios.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 3
+
+--- page 4 ---
+To gain molecular-level insight into this aggregation process,
+molecular dynamics simulations were performed on systems con-
+taining ionomer and IrO 2 clusters in a water/isopropanol mixed sol-
+vent. The simulations (Supplementary Fig. 12 and Supplementary
+Data 1) reveal that the interaction between IrO 2 clusters and the sul-
+fonate (-SO3H) groups of the ionomer side chains drives the formation
+of the observed dense IrO2/ionomer agglomerates (Fig.3da b o v e ) .
+Further evidence from scanning electron microscopy (SEM, Sup-
+plementary Fig. 13) of the fabricated catalyst layer con ﬁrms that this
+aggregated structure is preserved, with the layer being composed of
+IrO2-ionomer agglomerates on a scale of several hundred nanometers.
+Consequently, the continuous conductive network of IrO 2 nano-
+particles is disrupted by the insulated ionomers (Fig. 3db e l o wa n d
+Supplementary Fig. 14), which fundamentally limits the in-plane elec-
+tronic conductivity of the catalyst layer.
+Inspired by these ﬁndings, we proposed a sequential spray fabri-
+cation strategy to resolve the conﬂicting roles of the ionomer as both
+an essential binder and a proton conductor (Supplementary
+Figs. 15 and 16), which otherwise compromises electronic conductivity.
+As illustrated in Fig. 4a, this approach decouples these functions
+through two distinct steps:ﬁrst, spray-depositing an ionomer-free IrO2
+ink to form a continuous, three-dimensional conductive skeleton;
+then, in ﬁltrating ionomer into this pre ‑formed network to provide
+binding and proton conduction. This architecture maintains mechan-
+ical integrity and ionic pathways while effectively preserving the in-
+plane electron transport network.
+Four catalyst layers were fabricated using the sequential spray
+approach, based on different IrO 2 sources, including an in-house
+synthesized material and three commercial catalysts from Heraeus,
+YHKC, and Energy Chemical. Using the in-house synthesized IrO 2
+as a representative example, characterizations of the ionomer-free
+ink (Supplementary Fig. 17) and the resulting catalyst layer (Fig. 4b
+and Supplementary Fig. 18) con ﬁrm that the IrO 2 nanoparticles
+assemble into an interconnected, three-dimensional framework.
+Furthermore, elemental mapping (Fig. 4c) shows a uniform dis-
+tribution of ﬂuorine throughout the layer, which indicates suc-
+cessful in ﬁltration of the ionomer into this pre ‑constructed
+structure.
+Fig. 3 | The correlation among I/C ratio, electronic conductivity of the catalyst
+layer, and in-plane electrochemical activity. aCorrelation between gas bubble
+volume within a single PTL opening (middle region, 40 ms) and I/C ratio. The inset
+illustrates the activation of the electrochemically dead region within the ACL when
+the I/C ratio is≤10 wt%. b Dependence of the in-plane electronic conductivity of the
+catalyst layer on I/C ratio. The inset shows a schematic of the four-point probe
+method used to measure the electronic conductivity of the ACL. c Correlation
+between the gas bubble volume within a single PTL opening (middle region, 40 ms)
+and the in-plane electronic conductivity of the catalyst layer, revealing a critical
+conductivity threshold required for in-plane electrochemical activation. Note that
+this threshold depends on the PTL geometry and may shift with different PTL
+structures. d Schematic illustration of the ionomer-induced disruption of the
+conductive network of IrO2 nanocatalysts.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 4
+
+--- page 5 ---
+The in-plane electronic conductivity of all catalyst layers prepared
+by the sequential spray process was quanti ﬁed using a four-point
+probe method36, with the corresponding conventionally prepared one-
+step catalyst layers serving as benchmarks. As shown in Fig. 4d, the
+sequential spray layers exhibit conductivities in the range of
+120–150 S m−1 (Supplementary Fig. 19). This represents a three to four
+times enhancement over the conventional one-step layers
+(30–50 S m−1) and exceeds the 63 S m−1 threshold required for in-plane
+activation. Consistent with this, in-situ visualization shows pro-
+nounced bubble formation across the central region of the PTL for the
+sequential spray layers (Fig. 4e and Supplementary Video 7), in stark
+contrast to the conventional layers where reaction remains conﬁned to
+the PTL edge (Fig. 2c). These results demonstrate that the sequential
+spray approach effectively activates the in-plane dead zones. This is
+achieved by creating a continuous conductive framework that coexists
+with the ionomer network required for structural integrity and proton
+transport.
+Based on the in-situ visualization results, the system was further
+used to quantitatively decouple the activity contributions from the
+edge and the central region of the PTL (Fig. 4f). Electrolyzers
+Fig. 4 | Construction of sequentially sprayed catalyst layers with enhanced in-
+plane conductivity. a Schematic illustration of the sequential spray fabrication
+strategy for constructing the catalytic layer.b Focused ion beam SEM image and
+reconstructed 2D model of the catalytic layer fabricated via the sequential spray
+strategy. c Elemental mapping images of Ir, O, and F in the sequentially sprayed
+layer. d In-plane electronic conductivities of sequentially sprayed layers and one-
+step sprayed layers based on four different IrO2 catalysts. The horizontal dashed
+line indicates the 63 S m−1 threshold required for in-plane activation.e Front-view
+visualization of electrochemical reactions occurring within the microchannel of
+PEMWEs employing different sequentially sprayed layers at a current density of
+2Ac m −2. f Activity analysis quantifying the edge and in-plane contributions for cells
+with sequentially sprayed and one-step sprayed layers.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 5
+
+--- page 6 ---
+employing the sequentially sprayed catalyst layers demonstrate sig-
+niﬁcantly higher overall activity than those using conventional one-
+step sprayed catalyst layers. For example, at a cell voltage of 1.6 V, the
+sequentially sprayed catalyst layer achieves a current density of
+1.0 A cm−2, representing a 40% increase over the conventional catalyst
+layer prepared by one-step spraying of a pre-mixed ionomer/IrO2 ink
+(0.7 A cm−2).
+In contrast to the conventional catalyst layers, where activity is
+conﬁned to the PTL edge, the sequentially sprayed layers exhibit
+substantial contributions from both the edge and the central region.
+By statistically analyzing the bubble volumes generated in these two
+zones, their respective activity contributions were quantitatively
+separated. Compared with the conventional layers, approximately 77%
+of the activity enhancement in the sequentially sprayed layer arises
+from the activation of the in ‑plane dead zones, while the remaining
+23% is attributed to improved activity at the edge. This work enables a
+quantitative decoupling of edge and in‑plane activity contributions in a
+PEM water electrolyzer, which was previously inaccessible
+experimentally.
+Given its ability to effectively activate previously inactive regions
+within the catalyst layer, the sequentially sprayed catalyst layer is
+expected to serve as an ef ﬁcient anode in practical PEM water elec-
+trolysis. A full PEMWE single cell was assembled using commercial
+titanium ﬁber felt as the PTL, and Naﬁon 115 as the PEM (5 cm2). High-
+frequency resistance (HFR) derived from electrochemical impedance
+spectroscopy (EIS, Supplementary Fig. 20) con ﬁrmed the enhanced
+electronic connectivity established by the sequential spray strategy.
+The effect of Ir catalyst loading on PEMWE performance was investi-
+gated using in-house-synthesized IrO2 at 80 °C (Fig. 5a and Supple-
+mentary Fig. 21). For both the sequentially sprayed layer and the
+conventional sprayed catalyst layer, the cell performance initially
+increases with increasing Ir loading and eventually reaches a plateau,
+indicating saturation of electrochemically accessible active sites. In the
+case of a conventional sprayed layer, a stable activity is achieved at a
+Fig. 5 | Performance assessment of PEMWEs with sequentially sprayed anodes
+from a single cell to the stack level. a Comparison of PEMWE performance using
+sequentially sprayed layer and one-step sprayed layer as anodes with different Ir
+loadings (80 °C, Naﬁon 115, 2.0 V). The inset shows a photograph of the PEMWE cell.
+b Polarization curves of PEMWEs without iR-corrected using sequentially sprayed
+layer and one-step sprayed layer as anodes at Ir loadings of 0.25 mgIr cm−2.
+c Comparison of PEMWE performance using sequentially sprayed layer and one-
+step sprayed layer as anodes with different catalyst types at Ir loadings of
+0.25 mgIr cm−2 (80 °C, Naﬁon 115, 2.0 V).d Chronopotentiometry curves of PEMWEs
+using sequentially sprayed layer and one-step sprayed layer as anodes at ampere-
+level current densities.e Photograph of a large-area CCM with an active area of
+100 cm2. f Photograph of a 2.1 kW PEMWE stack consisting of six cells. g Steady-
+state polarization curve for the PEMWE stack with sequentially sprayed layer.
+h Chronopotentiometric stability curve of sequentially sprayed layer-based PEM
+stack at a current density of 2 A cm−2.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 6
+
+--- page 7 ---
+high Ir loading of 1.0 mg Ir cm−2, delivering a current density of
+3.8 A cm−2 at 2.0 V. In contrast, the sequentially sprayed layer reaches a
+stable and higher activity at a much lower Ir loading of 0.25 mgIr cm−2,
+achieving a current density of 4.2 A cm −2 at 2.0 V, which exceeds the
+maximum activity attainable by the conventional sprayed layer.
+We evaluated the performance of PEMWEs using sequentially
+sprayed layers and one-step sprayed layers as the anodes, both at the
+same low Ir loading of 0.25 mg Ir cm−2.F i g u r e5bp r e s e n t st h ep o l a r -
+ization curves of the two PEMWEs. Compared with the sequentially
+sprayed layer, the PEMWE employing the conventional sprayed layer
+delivers a substantially lower current density of 3.2 A cm −2 at 2.0 V,
+corresponding to an approximately 31% performance enhancement
+enabled by the sequential spraying strategy. The sequentially sprayed
+anode layer also exhibits a 36.7% larger cyclic voltammetry (CV) area
+compared to the one-step sprayed anode layer (Supplementary
+Fig. 22). This result is consistent with the observed increase in activity,
+suggesting that the primary factor behind the improved performance
+is the enhanced exposure of active sites resulting from the reactivation
+of electrochemically inactive zones. Importantly, similar activity
+enhancements (25–35%) are also observed for sequentially sprayed
+anode layers prepared from three commercial IrO2 catalysts (Heraeus,
+YHKC, and Energy Chemical; Fig. 5c and Supplementary Fig. 23),
+demonstrating the general applicability of the sequential spraying
+strategy for boosting PEMWE anode performance. Furthermore, the
+performance enhancement achieved with the commercial titanium
+ﬁber felt is comparable to that observed in a visual electrolyzer based
+on an STP‑PTL (Fig. 4f), conﬁrming the relevance of the visual obser-
+vations and showing that the sequential spraying strategy is scalable to
+practical PTL structures.
+Stability tests further demonstrated the practical viability of the
+sequentially sprayed catalyst layer (Fig.5d). At a low iridium loading of
+0.25 mgIr cm−2, the PEMWE equipped with the sequentially sprayed
+anode operates continuously for 3100 h at a current density of
+1.0 A cm−2, followed by an additional 5250 h at 2.0 A cm −2.O v e rt h e
+entire durability test exceeding 8000 h (>11 months), the cell exhibits
+low voltage degradation rates of 3.4 and 12.4 µVh −1 at 1 and 2 A cm −2,
+respectively, demonstrating high long‑term durability. Top-view and
+cross-sectional SEM images (Supplementary Fig. 24) further conﬁrmed
+that the catalyst layer structure remained intact after long-term
+operation, with no observable delamination or cracking, indicating
+sufﬁcient mechanical robustness of the sequentially sprayed layer. In
+contrast, a PEMWE with a conventional one‑step sprayed anode under
+the same Ir loading suffers rapid performance decay and fails within
+50 h at 2.0 A cm−2 (Supplementary Fig. 25).
+Encouraged by the outstanding performance of the sequentially
+sprayed layer in the PEMWE single cell, we further evaluated its viabi-
+lity at the stack level. The fabrication of CCMs was scaled up to a large
+active area of 100 cm 2 (Ir loading: 0.25 mg Ir cm−2,P tl o a d i n g :
+0.1 mgPt cm−2;F i g .5e), while maintaining the same CCM preparation
+protocol used for the single cell. Notably, despite a 20-fold increase in
+membrane electrode area, the resulting CCMs exhibited highly uni-
+form catalyst loadings across the entire active area (Supplementary
+Fig. 26), demonstrating the robustness and reliability of the sequential
+spraying process during scale-up.
+The large-area CCMs were then integrated into a 2.1 kW PEMWE
+stack comprising six cells (Fig. 5f). Stack-level electrochemical per-
+formance was evaluated at 60 °C. As shown in Fig.5g, the stack delivers
+high performance, achieving an average operating voltage of 1.75 V at a
+current density of 2.0 A cm −2. Moreover, the long-term operational
+stability of the sequentially sprayed catalyst layer was assessed under
+full-stack operating conditions. The stack operated stably for over
+500 h at a current density of 2 A cm−2 (Fig. 5h), corresponding to a low
+average degradation rate of 60 μVh −1. Collectively, these results
+demonstrate the strong potential of the sequentially sprayed catalyst
+layer for scalable and durable PEMWE applications.
+Conclusions
+This work has successfully identi ﬁed that the limited in-plane
+electronic conductivity, originating from ionomer-induced dis-
+ruption of the conductive network among IrO 2 nanocatalysts, is
+the key factor restricting catalyst-layer utilization. Building on this
+insight, a sequential spray-coating strategy has been developed as
+a general approach to effectively activate in-plane inactive regions
+within the catalyst layer. Membrane electrode assemblies fabri-
+cated using this strategy exhibit three to four times enhancement
+in catalyst-layer electronic conductivity than those prepared by
+the conventional one-step spray method. Notably, this strategy
+surpasses the activity limits of traditional catalyst layers even at
+low iridium loadings while maintaining high stability, as validated
+at both the single-cell and stack levels. This work represents a
+signiﬁcant advance in catalyst layer architecture, offering a scal-
+able pathway toward high-performance, low-iridium electrolysis
+systems. Looking forward, this decoupling strategy can be readily
+extended to industrial coating methods such as doctor blading
+and roll-to-roll processing. In these processes, the catalyst layer is
+ﬁrst deposited from an ionomer-free ink, and the ionomer is
+subsequently introduced via a low-viscosity impregnation step.
+This two-step strategy provides high ﬂexibility for large-scale
+manufacturing.
+Methods
+Chemicals and reagents
+Absolute ethanol (C 2H6O), isopropanol ((CH 3)2CHOH), and NaNO 3
+were purchased from Sinopharm Chemical Reagent Co., Ltd. Na ﬁon®
+perﬂuorinated resin solutions were obtained from Sigma-Aldrich
+(Dupont D520 and Dupont D521) and Shandong Dongyue Future
+Hydrogen Energy Material Co., Ltd (DY DH3105 and DY DH2205).
+IrCl3·H2O was supplied by Yurui (Shanghai) Chemical Co., Ltd. Com-
+mercial IrO2 catalysts were purchased from Heraeus Precious Metals
+Technology Co., Ltd. (Heraeus IrO2), Energy Chemical Co., Ltd. (Energy
+IrO2), and Ningbo Zhongke Kecheng New Energy Technology Co., Ltd.
+(YHKC IrO 2). Pt/C catalyst (40 wt% Pt) was obtained from Johnson
+Matthey. Highly puriﬁed water (>18 MΩ cm resistivity) was produced
+using a PALL PURELAB Plus system.
+Synthesis of IrO2 catalyst
+The in-house synthesized IrO2 catalyst was synthesized by an Adams
+melting method37.B r i eﬂy, 0.37 g of IrCl 3·H2O and 1.1 g of NaNO 3 was
+dissolved in 20 mL of isopropanol to form a homogeneous solution.
+The mixture was dried at 80 °C for 5 h to remove the solvent, followed
+by calcination at 350 °C for 1 h. The resulting powder was immersed in
+0.5 M H 2SO4 to remove residual NaCl species, then washed with
+deionized water and ethanol. Finally, the product was dried at 80 °C to
+obtain the IrO2 catalyst.
+Characterizations
+XRD patterns were conducted by a Bruker D8 Advance dif-
+fractometer with Cu K α radiation ( λ = 1.5418 Å). Low-magni ﬁcation
+TEM images were obtained on a Philips-FEI Tecnai G2S-Twin
+microscope equipped with a ﬁeld emission gun operating at
+200 kV. SEM images were obtained with a ﬁeld emission SEM (JEOL
+7800F), and Elemental mapping analysis was carried out on the
+connected system. DLS measurements were conducted on a
+Malvern Zetasizer Nano-ZS90 instrument (detection range:
+3−3,000 nm). The HFR of the PEMWE cells was measured using the
+Gamry instrument with a 30 A booster.
+Catalyst-coated membrane (CCM) fabrication
+Prior to CCM fabrication, Na ﬁon 115 was sequentially treated with
+3w t % H 2O2, deionized water, and 0.5 M H 2SO4 at 80 °C for 1 h each,
+followed by thorough rinsing with deionized water.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 7
+
+--- page 8 ---
+One-spray strategy (conventional method). For conventional CCM
+fabrication, an anode catalyst ink was prepared by dispersing IrO 2
+catalyst in a mixed solution of isopropyl alcohol and deionized water
+(2:1, w/w). A Naﬁon ionomer solution was then added to the dispersion,
+with the ionomer contentﬁxed at 15 wt% relative to the catalyst unless
+otherwise speciﬁed. The mixture was sonicated for 1.5 h to obtain a
+homogeneous ink, which was subsequently sprayed onto the PEM to
+form the ACL. No conductive or stabilizing supports were used in any
+of the catalyst layers studied in this work.
+Sequential spray strategy. In this approach, an ionomer‑free catalyst
+ink was ﬁrst prepared by dispersing IrO2 catalyst in a mixed solution of
+isopropyl alcohol and deionized water (1.5:1, w/w), followed by soni-
+cation to achieve a uniform dispersion. Separately, a Na ﬁon dilution
+was prepared by mixing a 5 wt% Naﬁon® perﬂuorinated resin solution in
+isopropyl alcohol with a volume ratio of 1:40. The catalyst ink was
+deposited onto the PEM via ultrasonic spraying. Subsequently, the
+Naﬁon dilution was sprayed onto the pre ‑formed catalyst layer to
+obtain an ionomer content of 15 wt% relative to the catalyst. To prepare
+a high-loading catalyst layer (>0.25 mg Ir cm−2), the strategy can be
+readily extended by repeating the“catalyst spray/ionomer spray” cycle
+two or more times. Speci ﬁcally, thin IrO 2 sublayers are sequentially
+deposited and inﬁltrated with ionomer in a stepwise manner to gra-
+dually build up the total catalyst loading.
+For the cathode, a commercial Johnson Matthey Pt/C catalyst
+(40 wt% Pt) was used. The cathode catalyst layer was fabricated using
+the one‑spray strategy and applied to the opposite side of the PEM. The
+resulting CCM, comprising an IrO 2 ACL and a Pt/C cathode catalyst
+layer, was then hot ‑pressed at 130 °C under 10 MPa for 10 min. The
+precious metal mass loading was determined by X-ray ﬂuorescence
+spectrometer analysis.
+Conductivity measurement of the catalytic layer
+The in-plane electrical conductivity of the anode catalytic layer was
+measured via a standard four-probe method. To prevent mechanical
+damage to the catalytic layer during measurement, four metal elec-
+trodes with uniform size and spacing were fabricated directly on the
+membrane electrode by an electron-beam evaporation system (AMOD,
+Canada) in combination with a mask plate method. The mask plate
+contained four circular apertures with a diameter of 2 mm and a
+center-to-center spacing of 0.2 mm. Electrode deposition was carried
+out in two sequential steps: a 20 nm titanium adhesion layer was ﬁrst
+deposited, followed by a 60 nm silver conductive layer. A bench-top
+power supply integrated with a four-point probe system (Keithley
+Instruments, 2440-C 5A Source Meter®) was employed to apply a small
+probing current, while the corresponding voltage was recorded in the
+range of 1–150 mV.
+The bulk resistance Rs (Ω) of the anode catalytic layer was calcu-
+lated based on the classical four-probe theory according to Eq. ( 1)38,
+where I is the applied current and V is the average measured voltage:
+Rs = πlnð2Þ VI =4 :5324 × VI ð1Þ
+Bulk resistivityρ (Ω • m) of the catalytic layer was then determined
+using Eq. (2):
+ρ = Rs ×d ð2Þ
+Where d represents the thickness of the catalytic layer.
+Electrical conductivity σ (S m−1) of the anode catalytic layer was
+determined using Eq. (3):
+σ =1 =ρ ð3Þ
+Electrochemical measurement of PEMWE
+Single-cell PEMWE measurement. The electrochemical performance
+of the PEMWE single cell was evaluated using a commercial test inte-
+gration unit (Hefei Conservation of Momentum Green Energy Co.,
+Ltd.). Naﬁon 115 was employed to fabricate the CCM with an active area
+of 5 cm2. A 0.26 mm-thick titanium felt coated with a 2 μmp l a t i n u m
+layer and a 0.2 mm-thick carbon paper were used as the anode and
+cathode PTLs, respectively. The PEMWE is assembled by tightening the
+bolts to 5 N m, unless otherwise speciﬁed.
+Prior to testing, the assembled PEMWE cell was continuouslyﬂu-
+shed with ultrapure water (measured pH 6.917 ± 0.05, determined
+from three parallel measurements, and reported as pH 7 throughout
+this work) at 80 °C for at least 5 h using a circulating peristaltic pump
+to ensure complete system conditioning. CCM activation was subse-
+quently carried out under galvanostatic operation at current densities
+of 0.1 and 0.5 A cm−2, each maintained for 1 h. Polarization curves were
+recorded by linear sweep voltammetry at a scan rate of 20 mV s−1 over a
+potential range of 1.4–2.1 V using a Gamry electrochemical workstation
+equipped with a 30 A current booster. Long-term durability was
+assessed by chronopotentiometry using a NEWARE battery testing
+system (CT-4008-5V100A). The ohmic resistance of the PEMWE cell
+corresponds to the HFR, which is obtained via EIS. All electrochemical
+parameters were controlled by the Gamry instrument equipped with a
+30 A booster. The frequency range was set from 0.05 to 20,000 Hz, the
+alternating current was 0.091 A rms, the direct current was 1 A, and the
+c a t a l y t i ca r e aw a s5c m2.
+Six-cell PEMWE stack measurement . A six-cell PEMWE stack was
+assembled using a DM6525 PEM. The CCMs were prepared using in-
+house synthesized IrO2 via the sequential spray strategy. Each single-
+cell CCMs had an active area of 100 cm2 (10 cm × 10 cm), with iridium
+and platinum loadings of 0.25 and 0.1 mg cm −2,r e s p e c t i v e l y .F o rt h e
+PTLs, a 200μm-thick titanium PTL plated with platinum was employed
+on the anode side, while a 180μm-thick carbon paper (Toray) was used
+on the cathode side. The stack was assembled by sequentially stacking
+the layers from anode to cathode.
+The test is conducted at a constant temperature of 60 °C
+without external auxiliary heating. After the initial activation, the
+polarization curve of the entire stack is tested. After 10 min of
+standing +10 min of 1 A constant current +10 s of constant current
+gradually increasing, and sampling points are reduced as the
+current density increases to prevent overheating, the test reaches
+4 A cutoff. This step is repeated for repeated testing until the
+polarization performance reach es the optimal or becomes stable.
+The stability test is 100 h of 2 A constant current +5 h of standing,
+with a cumulative test duration of 550 h.
+In-situ visualization measurement of gas bubble evolution
+The bubble evolution was investigated using a self ‑built visualization
+system, which comprised a transparent, reaction-visible PEMWE (Hefei
+Conservation of Momentum Green Energy Co., Ltd.), a high-speed
+camera (Phantom VEO711), a long-working-distance microscope (Inﬁ-
+nity Model K2 DistaMaxTM), and a NEWARE battery testing system
+(CT-4008-5V100A, Shenzhen, China). Image acquisition was per-
+formed at a resolution of 512 × 512 pixels, a sampling rate of 10,000
+frames per second, an exposure time of 71μs, and an exposure index of
+32,000, which was used to capture the bubble generation and
+detachment processes on the electrode under operating conditions.
+All components are mounted on an anti-vibration optical table to
+ensure stability and accuracy. In addition, an adjustable-intensity cold
+light source provided by a gooseneck probe ensures high-quality
+videos and images. To facilitate quantitative analysis of bubble
+dynamics, ultrapure water was circulated through the electrolyzer at a
+controlled constantﬂow rate of 20 mL min−1.
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 8
+
+--- page 9 ---
+Computation methods
+To elucidate the molecular-scale behavior of the ionomer-IrO2 system,
+molecular dynamics simulations were performed using the DFTB+
+package with the integrated GFN2-xTB method39,40. The simulation cell
+had dimensions of 20 × 14 × 36 Å3 and contained two (IrO2)3 clusters41,
+one Naﬁon polymer chain42, 80 water molecules, and 10 isopropanol
+molecules, representing a model catalyst ink environment.
+An initial solvent pre-equilibration was carried out for 4 ps, during
+which the IrO2 clusters and the ionomer polymer chain were heldﬁxed
+while the solvent molecules were allowed to relax. Subsequently, all
+constraints were released, and a 7 ps production simulation was per-
+formed. Both the pre-equilibration and production stages were con-
+ducted in the canonical (NVT) ensemble. Temperature control was
+achieved using a Nosé-Hoover chain thermostat, maintaining the sys-
+tem at 300 K. A time step of 1 fs was employed throughout all
+simulations.
+Data availability
+The data that support theﬁndings of this study are available within the
+article and its Supplementary Information. All other relevant data
+supporting the ﬁndings of this study are available from the corre-
+sponding authors upon request. Source data are provided with
+this paper.
+References
+1. Johnson, N. et al. Realistic roles for hydrogen in the future energy
+transition.Nat. Rev. Clean Technol. 1,3 5 1–371 (2025).
+2. Liu, R.-T. et al. Recent advances in proton exchange membrane
+water electrolysis.Chem. Soc. Rev. 52,5 6 5 2–5683 (2023).
+3. Wang, R. et al. Cathode catalyst layers modi ﬁed with Brønsted acid
+oxides to improve proton exchange membrane electrolysers for
+impure water splitting.Nat. Energy 10,8 8 0–889 (2025).
+4. Lagadec, M. F. & Grimaud, A. Water electrolysers with closed and
+open electrochemical systems.Nat. Mater. 19, 1140–1150 (2020).
+5. Feng, W. et al. Proton exchange membrane water splitting:
+advances in electrode structure and mass-charge transport opti-
+mization. Adv. Mater. 37, 2416012 (2025).
+6. Wang, C. R. et al. Proton exchange membrane (PEM) water elec-
+trolysis: cell-level considerations for gigawatt-scale deployment.
+Chem. Rev. 125,1 2 5 7–1302 (2025).
+7 . P h a m ,C .V . ,E s c a l e r a - L ó p e z ,D . ,M a y r h o f e r ,K . ,C h e r e v k o ,S .&
+Thiele, S. Essentials of high performance water electrolyzers—from
+catalyst layer materials to electrode engineering.Adv. Energy
+Mater. 11, 2101998 (2021).
+8. Xu, J., Yang, Y., Jin, H., Zheng, Y. & Qiao, S.-Z. Bridging gaps
+between lab- and fab-oriented anode design for proton exchange
+membrane water electrolyzers.Chem 11, 102305 (2025).
+9. Qiu, C., Xu, Z., Chen, F.-Y. & Wang, H. Anode engineering for proton
+exchange membrane water electrolyzers.ACS Catal. 14,
+921–954 (2024).
+10. Chen, H., Na, M. & Zou, X. Iridium-based anode catalysts for water
+electrolysis: from fundamentals to industrial applications.CCS
+Chem. 7,3 2 5 9–3274 (2025).
+11. Chatenet, M. et al. Water electrolysis: from textbook knowledge to
+the latest scientiﬁc strategies and industrial developments.Chem.
+Soc. Rev. 51,4 5 8 3–4762 (2022).
+12. Shi, W. et al. Ultrastable supported oxygen evolution electro-
+catalyst formed by ripening-induced embedding.Science 387,
+791–796 (2025).
+13. Niu, X. et al. Bayesian learning-assisted catalyst discovery for ef ﬁ-
+cient iridium utilization in electrochemical water splitting.Sci. Adv.
+11,e a d w 0 8 9 4( 2 0 2 5 ) .
+14. Hao, S. et al. Torsion strained iridium oxide for efﬁcient acidic water
+oxidation in proton exchangem e m b r a n ee l e c t r o l y z e r s .Nat. Nano-
+technol. 16,1 3 7 1–1377 (2021).
+15. Tao, H. B. et al. The gap between academic research on proton
+exchange membrane water electrolysers and industrial demands.
+Nat. Nanotechnol.19,1 0 7 4–1076 (2024).
+16. Padgett, E. et al. Catalyst layer resistance and utilization in PEM
+electrolysis.J. Electrochem. Soc. 170,0 8 4 5 1 2( 2 0 2 3 ) .
+17. Mo, J. et al. Discovery of true elec trochemical reactions for ultra-
+high catalyst mass activity in water splitting.Sci. Adv. 2,
+e1600690 (2016).
+18. Lee, J. K. et al. Ionomer-free and recyclable porous-transport
+electrode for high-performing proton-exchange-membrane water
+electrolysis.Nat. Commun. 14,4 5 9 2( 2 0 2 3 ) .
+1 9 . L e e ,J .K . ,S e o ,J .H . ,L i m ,J . ,P a r k ,S .&J a n g ,H .W .B e s tp r a c t i c e si n
+membrane electrode assembly for water electrolysis.ACS Mater.
+Lett. 6,2 7 5 7–2786 (2024).
+20. Yasutake, M. et al. Catalyst-integrated gas diffusion electrodes for
+polymer electrolyte membrane water electrolysis: porous titanium
+sheets with nanostructured TiO2 surfaces decorated with Ir elec-
+trocatalysts.J. Electrochem. Soc. 167, 124523 (2020).
+21. Oh, J. H. et al. Activity and stability of Ir-based gas diffusion elec-
+trode for proton exchange membrane water electrolyzer.Chem.
+Eng. J. 420, 127696 (2021).
+22. Li, A. et al. Atomically dispersed hexavalent iridium oxide from
+MnO2 reduction for oxygen evolution catalysis.Science 384,
+666–670 (2024).
+23. Yu, S. et al. Tuning catalyst activation and utilization via controlled
+electrode patterning for low-loading and high-efﬁciency water
+electrolyzers.Small 18, 2107745 (2022).
+24. Xie, Z. et al. Ionomer-free nanoporous iridium nanosheet electrodes
+with boosted performance and catalyst utilization for high-
+efﬁciency water electrolyzers.Appl. Catal. B Environ. 341,
+123298 (2024).
+2 5 . B i e r l i n g ,M . ,M c L a u g h l i n ,D . ,M a y e r h ö f e r ,B .&T h i e l e ,S .T o w a r d
+understanding catalyst layer deposition processes and dis-
+tribution in anodic porous transport electrodes in proton
+exchange membrane water electrolyzers. Adv. Energy Mater.
+13, 2203636 (2023).
+26. Yang, G. et al. All-in-one bipolar electrode: a new concept for
+compact and efﬁcient water electrolyzers.Nano Energy 90,
+106551 (2021).
+27. Mo, J. et al. In situ investigation on ultrafast oxygen evolution
+reactions of water splitting in proton exchange membrane elec-
+trolyzer cells. J. Mater. Chem. A 5,1 8 4 6 9–18475 (2017).
+28. Kang, Z. et al. Performance modeling and current mapping of
+proton exchange membrane electrolyzer cells with novel thin/
+tunable liquid/gas diffusion layers.Electrochim. Acta255,
+405–416 (2017).
+29. Yang, G. et al. Building electron/proton nanohighways for full uti-
+lization of water splitting catalysts.Adv. Energy Mater. 10,
+1903871 (2020).
+30. Bernt, M. & Gasteiger, H. A. In ﬂuence of ionomer content in IrO2/
+TiO2 electrodes on PEM water electrolyzer performance.J. Elec-
+trochem. Soc. 163,F 3 1 7 9( 2 0 1 6 ) .
+31. Berlinger, S. A. et al. Iridium surface oxide affects the Na ﬁon inter-
+face in proton-exchange-membrane water electrolysis.ACS Energy
+Lett. 9,4 7 9 2–4799 (2024).
+32. Wang, L. et al. Proton-conducting, vacancy-rich H xIrOy nanosheets
+for the fabrication of low-ionomer-dependent anode catalyst layer
+in PEM water electrolyzer. Angew. Chem. Int. Ed. 64,
+e202501744 (2025).
+33. Liu, H. et al. Optimizing ionomer distribution in anode catalyst layer
+for stable proton exchange membrane water electrolysis.Adv.
+Mater. 36, 2402780 (2024).
+34. Yan, Q. et al. Ionomer engineerin g for optimized water channels in
+industry-scale water electrolysis using non-noble metal catalyst.
+Nat. Commun. 16, 10201 (2025).
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 9
+
+--- page 10 ---
+35. Hong, R. et al. Ionomers: behind-the-scenes inﬂuencer determining
+the performance of membrane electrode assemblies in PEM fuel
+cells/electrolyzers.ACS Energy Lett. 11,1 1 9 3–1207 (2026).
+36. Li, G. et al. Boosted performance of Ir species by employing TiN as
+the support toward oxygen evolution reaction.ACS Appl. Mater.
+Interfaces10, 38117–38124 (2018).
+37. Oakton, E. et al. IrO 2-TiO2: a high-surface-area, active, and stable
+electrocatalyst for the oxygen evolution reaction.ACS Catal. 7,
+2346–2352 (2017).
+38. Ferner, K. J. & Litster, S. Composite anode for PEM water electro-
+lyzers: lowering iridium loadingsand reducing material costs with a
+conductive additive.ACS Appl. Energy Mater. 7,8 1 2 4–8135 (2024).
+39. Hourahine, B. et al. DFTB+, a software package for ef ﬁcient
+approximate density functional theory based atomistic simulations.
+J. Chem. Phys. 152, 124101 (2020).
+4 0 . B a n n w a r t h ,C . ,E h l e r t ,S .&G r i m m e ,S .G F N 2 - x T B—an accurate and
+broadly parametrized self-consistent tight-binding quantum che-
+mical method with multipole electrostatics and density-dependent
+dispersion contributions.J. Chem. Theory Comput. 15,
+1652–1671 (2019).
+41. Ilgaz Aysan, I. et al. Electronic structure, cohesive and magnetic
+properties of iridium oxide clusters adsorbed on graphene.J. Mol.
+Graph. Model. 101, 107726 (2020).
+42. Zhang, D., Ye, K. & Li, X. Customizing catalyst/ionomer interface for
+high-durability electrode of proton exchange membrane fuel cells.
+ACS Appl. Mater. Interfaces15, 46559–46570 (2023).
+Author contributions
+X.Z. and H.C. conceived the project and designed the experiments. Z.Z.
+fabricated the catalyst layers and performed the electrochemical mea-
+surements. X.L. contributed to theexperimental design and designed
+the ﬁgures. Y.H. carried out the theoretical calculations using molecular
+dynamics simulations. N.L. assistedwith electronic conductivity mea-
+surements via the four-point probemethod. Z.K and Y.W. assisted with
+in-situ visualization measurements of gas bubble evolution. Z.Z., H.C.
+and X.Z. wrote the paper. All authors discussed the results, drew con-
+clusions, and commented on the manuscript.
+Funding
+This work was supported by the National Natural Science Foundation of
+China (NSFC) (no. 22579064 and 22279040), the Scientiﬁca n d
+Technological Innovation Project of Changbaishan Laboratory, Jilin
+Province (Grant No. CBS2025003-03), and the Fundamental Research
+Funds for the Central Universities (45124031C008).
+Competing interests
+The authors declare no competing interests.
+Additional information
+Supplementary informationThe online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-026-75223-1.
+Correspondenceand requests for materials should be addressed to
+Hui Chen or Xiaoxin Zou.
+Peer review informationNature Communicationsthanks the anon-
+ymous reviewer(s) for their contribution to the peer review of this work.
+Ap e e rr e v i e wﬁle is available.
+Reprints and permissions informationis available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jur-
+isdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as
+long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate if
+changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visithttp://creativecommons.org/
+licenses/by/4.0/.
+© The Author(s) 2026
+Article https://doi.org/10.1038/s41467-026-75223-1
+Nature Communications| (2026) 17:8211 10

@@ -1,0 +1,438 @@
+
+--- page 1 ---
+S1
+Supporting Information 
+Highly Active and Durable Iridium Nickel Oxide Platelets for a Proton 
+Exchange Membrane Water Electrolyzer with Low Iridium Loading
+Sun Seo Jeon a†, Hyeseong Jeon a†, Jaewon Lee a, Robert Haaring a, Wonjae Lee a, Jeonghyun 
+Nam a, Sung June Cho b*, and Hyunjoo Lee a* 
+a Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science 
+and Technology, Daejeon 34141, South Korea
+b Department of Chemical Engineering, Chonnam National University, Gwangju 61186, South 
+Korea
+* E-mail: sjcho@chonnam.ac.kr, azhyun@kaist.ac.kr 
+† S.S.J. and H.J. equally contributed to this work
+This supporting information includes:
+Additional crystallographic data, characterization and electrochemical data for the synthesized 
+and commercial catalysts
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 2 ---
+S2
+Table S1. Crystallographic data for IrNiOx-crystalline obtained from the Rietveld refinement.
+Material IrNiOx
+Refined structure Ir1.247 Na0.717Ni0.753 O5.360
+symmetry Monoclinic
+space group P 2/c
+a, Å 4.901(5)
+b, Å 3.102(4)
+c, Å 5.375(8)
+,  90
+,  110.86(6)
+,  90
+cell volume, Å3 76.34(17)
+Wavelength/Å 1.5187
+Radiation type Cu K
+No. Observation 3501
+No. Parameters 14
+No. Constraints 1
+Max Change/s.u. 0.0187
+Largest Peak 2.78
+Deepest Hole -1.74
+Rp, % 6.60
+Rwp, % 8.74
+RF, % 4.12
+GOF 5.62
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 3 ---
+S3
+Table S2. Structural parameters for IrNiOx-crystalline obtained from the Rietveld refinement.
+Atom x y z Uiso Multiplicity Occupancy
+Ir 0 0.75 0.25 0.007(4) 2 0.62(19)
+Ni 0 0.75 0.25 0.007(4) 2 0.38(19)
+O 0.206(8) 0.25 0.14(2) 0.03(3) 4 1.3(3)a
+Nab 0.541228 -0.17306 0.310586 0.2 4 0.18(12)
+a The structural disorder referenced from the large thermal displacement factor resulted 
+in the over coordination.
+b The position was obtained using the Fourier difference method and subsequently it was 
+fixed to get a stable convergence while the occupancy was refined.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 4 ---
+S4
+Figure S1. TEM image of a) IrNiOx-crystalline and b) IrOx-crystalline. IrOx-crystalline is 
+synthesized in the same way as IrNiOx-crystalline, but in the absence of Ni precursor. c) XRD 
+pattern of IrNiOx-crystalline and IrOx-crystalline. XRD pattern of IrOx-crystalline is magnified 
+at the right. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 5 ---
+S5
+Table S3. Summary of the Ir L3-edge and Ni K-edge EXAFS best fit parameters for the 
+IrNiOx-crystalline. CN denotes the coordination number of the given scattering path, R 
+indicates the refined path length, σ2 represents the Debye-Waller factor, ΔE is the energy 
+shift, and the R-factor represents the relative error of the fit and data. An amplitude reduction 
+factor of S02 = 0.9 and a fitting window from 0.95 Å to 3.5 Å in R-space was used for both 
+fittings.
+Scattering path CN R(Å) 2(Å2) E (eV) R-factor
+Ir-O 6.0a 2.0110.009 0.00510.0006
+Ir-Ir 3.41.2 3.0930.013 0.00460.0020
+Ir-Ni 2.6 3.1400.015 0.00670.0044
+18.31.9 0.037
+aCoordination number is fixed following the crystal determination when S02 is constrained to 0.9.
+Scattering path CN R(Å) 2(Å2) E (eV) R-factor
+Ni-O 6.0a 2.0520.008 0.00720.0006
+Ni-Ni 2.41.0 3.0870.023 0.01200.0038
+Ni-Ir 3.6 3.1100.007 0.00510.0013
+-0.91.4 0.026
+aCoordination number is fixed following the crystal determination when S02 is constrained to 0.9.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 6 ---
+S6
+Figure S2. a) Ir L3-edge and b) Ni K-edge WT-EXAFS of IrNiOx-crystalline. Comparison of 
+experimental and wavelet reconstructed c) Ir L3-edge and d) Ni K-edge WT-EXAFS projected 
+to k space. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 7 ---
+S7
+ 
+Figure S3. TEM images of a) IrNiOx-500, b) IrNiOx-575, c) IrNiOx-600, d) IrNiOx-650.
+ 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 8 ---
+S8
+Figure S4. a) HAADF-STEM, EDS mapping images of b) Ir and c) Ni of IrNiOx-500 at the 
+same position as a). Yellow dotted line indicates NiO rich region, while blue dotted line 
+indicates rutile IrO2 rich region. d) HAADF-STEM, EDS mapping images of e) Ir and f) Ni of 
+IrNiOx-600 at the same position as d).
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 9 ---
+S9
+Figure S5. Magnified view of XRD patterns of IrNiOx catalysts synthesized at various 
+calcination temperatures.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 10 ---
+S10
+Figure S6. SEM images of a) IrO2-rutile, b) IrNiOx-500, c) IrNiOx-575, d) IrNiOx-600, e) 
+IrNiOx-650.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 11 ---
+S11
+Figure S7. SEM images showing the thicknesses of IrNiOx platelets for a) IrNiOx-575, b) 
+IrNiOx-600 and c) IrNiOx-650. Yellow lines indicate the lines of measurements used to 
+estimate the thickness of IrNiOx platelets. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 12 ---
+S12
+Figure S8. TEM and EDS mapping of IrNiOx-650 synthesized a) with cysteamine and b) 
+without cysteamine. c) XRD patterns of IrNiOx-650 synthesized with and without cysteamine. 
+These catalysts were calcined at 650 °C for 1 h.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 13 ---
+S13
+Figure S9. a) Ir L3-edge and b) Ni K-edge XANES collected in a transmission mode for 
+IrNiOx catalysts. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 14 ---
+S14
+Figure S10. a) Ni 2p XPS of IrNiOx-500, IrNiOx-575, IrNiOx-600, and IrNiOx-650. The ratio 
+between P1 at 854 eV to P2 at 856 eV decreased as the calcination temperature increased, 
+indicating the changes in overall electronic structures of Ni. b) O 1s XPS of IrO2-Adams and 
+IrNiOx catalysts.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 15 ---
+S15
+Figure S11. a) XRD patterns, b) Ir 4f XPS, and c) O 1s XPS spectra of IrO2-Adams and 
+Premion. TEM images of d) IrO2-Adams and e) Premion.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 16 ---
+S16
+Figure S12. Cyclic voltammogram of catalysts obtained from 0.05 VRHE to 1.55 VRHE at a scan 
+rate of 200 mV s-1, 50 cycles. The experiment was conducted in N2-purged 0.05 M H2SO4 
+electrolyte with catalyst loaded on glassy carbon rotating disk electrode (RDE) under 1,600 
+RPM. The catalyst loading was 0.05 mgmetal oxide cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 17 ---
+S17
+Figure S13. BET surface area-normalized (specific) and b) Ir mass-normalized linear sweep 
+voltammetry.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 18 ---
+S18
+Figure S14. a) Chronopotentiometry of Premion, IrNiOx-575 and IrNiOx-600 at 10 mA cm-2, 
+dissolved b) Ir and c) Ni amount during chronopotentiometry.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 19 ---
+S19
+Figure S15. HAADF-STEM EDS mapping images of IrNiOx-crystalline after the stability test 
+performed at 1.6 VRHE for 6 h.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 20 ---
+S20
+Figure S16. Nyquist plot of PEMWE electrochemical impedance spectra (EIS) measurement 
+taken at 1.7 V for (a) Premion, (b) IrOx-Adams, and (c) IrNiOx-600 using Ti PTL at various Ir 
+loading of 0.2 ~ 0.8 mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 21 ---
+S21
+Figure S17. PEMWE performance with Premion, IrO2-Adams and IrNiOx-600 as the anode 
+catalysts using Ti PTL at Ir loading of 0.2 mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 22 ---
+S22
+Figure S18. Nyquist plot of PEMWE electrochemical impedance spectra (EIS) measurement 
+taken at 1.7 V for Premion, IrOx-Adams, and IrNiOx-600 using Ti PTL at Ir loading of 0.2 
+mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 23 ---
+S23
+Figure S19. SEM image of a) Ti PTL and b) Pt-coated Ti PTL. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 24 ---
+S24
+Figure S20. Comparison of PEMWE performance of a) Premion, b) IrOx-Adams, and c) 
+IrNiOx-600 using Ti PTL and Pt-coated Ti PTL at low Ir loading of 0.2 mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 25 ---
+S25
+Figure S21. A cross-sectional SEM image of IrNiOx-600 catalyst layer with Ir loading of 0.2 
+mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 26 ---
+S26
+Table S4. A summary of materials, conditions, and performances of low Ir loading PEMWEs.
+Catalyst
+Ir loading
+[mgIr cm
+-2
+]
+Anode 
+porous 
+transport 
+layer
+Membrane
+(Nafion)
+Cell
+Temp.
+[℃]
+Voltage @ 
+1A cm
+-2
+[V]
+Voltage @ 
+2A cm
+-2
+[V]
+Durability test,
+Degradation rate Ref
+npIrx-NS 0.06 Pt coated Ti PTL 117 80 1.67 1.84
+1.3 – 1.8 V 50000 
+AST cycles (100 mV 
+s-1),
+No apparent 
+degradation
+1 
+IrO2/Ti 0.12 Ti PTL 115 80 1.72 1.94
+1000 h (0-2 A cm-2),
+No apparent 
+degradation
+2
+Ir@WOxNRs 0.14 W foil 115 80 1.75 1.96 1030 h @ 0.5 A cm-2,49.7 μV h-1 3
+IrO2@TaB2 0.14 Pt coated Ti PTL 115 80 1.67 1.83 100 h @ 1 A cm-252.8 μV h-1** 4
+Ta0.1Tm0.1
+Ir0.8O2-δ
+0.16 Pt coated Ti PTL 117 50* 1.77 1.93 500 h @ 1.5 A cm-2137 μV h-1** 5
+IrOx hybrid 0.2 Ti PTL 115 80 1.67 1.82 150 h @ 2 A cm-2,200 μV h-1 6
+IrO2 
+(Commercial) 0.2 Ti PTL 115 80 1.82 2.11 - 7
+IrNiOx-600 
+(This work) 0.2 Ti PTL 212 80 1.70 1.86 150 h @ 1 A cm-2,306 μV h-1 -
+IrNiOx-600 
+(This work) 0.2 Pt coated Ti PTL 212 80 1.68 1.82 500 h @ 1 A cm-2,82.9 μV h-1
+Ir/TiO2-MC 0.27 Ti PTL 115 80 1.68 1.85 72 h @ 1 A cm-2,103 μV h-1** 8
+HC Ir 
+CCLGDL 0.27 Ti PTL 117 80 1.69 1.84 100 h @ 1.8 A cm-2,220 μV h-1 9
+Mn-RuIr 
+NCT 0.31 Ti PTL 115 80 1.70 - 10 h @ 0.1 A cm-2,1.64 mV h-1** 10
+IrOx/Zr2ON2 0.4 - 115 80 1.72 1.97 50 h @ 1 A cm-2,685 μV h-1** 11
+Sr2CaIrO6 0.4 Pt coated Ti PTL 212 80 1.67 1.81 450 h @ 2 A cm-2,No apparent degradation 12
+IrO2@TiO2 0.4 Ti PTL 212 80 1.67 1.78
+150 h @ 2 A cm-2
+(0.5 mgIr cm-2),
+353 μV h-1**
+13
+Ir/TiO2-
+MoOx
+0.5 Ti PTL 115 80 1.74 1.95 50 h @ 1 A cm-2,1.94 mV h-1** 14
+TiIrWOx 0.65 Ti PTL 117 30 * 1.77 1.94
+120 h @ 1 A cm-2,
+No apparent 
+degradation
+15
+Ir-Pt-TiO2-
+ann 0.67 Ti PTL 117 80 1.87 - - 16
+*: 0.5 M H2SO4 electrolyte was used during PEMWE
+**: Degradation rate was extrapolated from the graph in the durability test
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 27 ---
+S27
+Figure S22. Top-view SEM images of a) IrNiOx-500, b) IrNiOx-575, c) IrNiOx-600, d) IrNiOx-
+650 catalyst layers coated on the membrane in two different magnifications. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 28 ---
+S28
+Figure S23. a) STEM image and b) EDS mapping image of IrNiOx-600 catalyst after 150 h of 
+PEMWE operation. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 29 ---
+S29
+Figure S24. a) Ir 4f and b) Ni 2p XPS of IrNiOx-600 catalyst layer casted on membrane before 
+PEMWE durability test. c) Ir 4f and d) Ni 2p XPS of IrNiOx-600 catalyst layer casted on 
+membrane after PEMWE durability test. PEMWE durability test was performed at 1 A cm-2 
+using Ti PTL for anode over 150h. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 30 ---
+S30
+Figure S25. XRD patterns obtained before and after the durability test of IrNiOx-600 
+deposited on carbon paper with Ir loading of 0.2 mgIr cm-2 at 1.7 VRHE for 40 h. 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 31 ---
+S31
+Figure S26. Nyquist plot of PEMWE EIS measurement taken at 1.7 V before and after 
+durability test. The durability test was performed at 1 A cm-2 for 150 h for IrOx-Adams and 
+IrNiOx-600 using Ti PTL at low Ir loading of 0.2 mgIr cm-2.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 32 ---
+S32
+Figure S27. TEM image of MEA cross section with IrNiOx-600 catalyst layer prepared by 
+focused ion beam (FIB) after 500 h PEMWE operation.
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 33 ---
+S33
+References
+(1) Chatterjee, S.; Peng, X.; Intikhab, S.; Zeng, G.; Kariuki, N. N.; Myers, D. J.; Danilovic, 
+N.; Snyder, J. Nanoporous iridium nanosheets for polymer electrolyte membrane 
+electrolysis. Adv. Energy Mater. 2021, 11 (34), 2101438
+(2) Rozain, C.; Mayousse, E.; Guillet, N.; Millet, P. Influence of iridium oxide loadings on 
+the performance of PEM water electrolysis cells: Part II – Advanced oxygen electrodes. 
+Appl. Catal., B 2016, 182, 123-131
+(3) Jiang, G.; Yu, H.; Li, Y.; Yao, D.; Chi, J.; Sun, S.; Shao, Z. Low-loading and highly stable 
+membrane electrode based on an Ir@WO xNR ordered array for PEM water electrolysis. 
+ACS Appl. Mater. Interfaces 2021, 13 (13), 15073-15082
+(4) Wang, Y.; Zhang, M.; Kang, Z.; Shi, L.; Shen, Y.; Tian, B.; Zou, Y.; Chen, H.; Zou, X. 
+Nano-metal diborides-supported anode catalyst with strongly coupled TaOx/IrO2 catalytic 
+layer for low-iridium-loading proton exchange membrane electrolyzer. Nat. Commun. 
+2023, 14 (1), 5119
+(5) Hao, S.; Sheng, H.; Liu, M.; Huang, J.; Zheng, G.; Zhang, F.; Liu, X.; Su, Z.; Hu, J.; Qian, 
+Y.; Zhou, L.; He, Y.; Song, B.; Lei, L.; Zhang, X.; Jin, S. Torsion strained iridium oxide 
+for efficient acidic water oxidation in proton exchange membrane electrolyzers. Nat. 
+Nanotechnol. 2021, 16 (12), 1371-1377
+(6) Hegge, F.; Lombeck, F.; Cruz Ortiz, E.; Bohn, L.; von Holst, M.; Kroschel, M.; Hübner, 
+J.; Breitwieser, M.; Strasser, P.; Vierrath, S. Efficient and stable low iridium loaded 
+anodes for PEM water electrolysis made possible by nanofiber interlayers. ACS Appl. 
+Energy Mater. 2020, 3 (9), 8276-8284
+(7) Rozain, C.; Mayousse, E.; Guillet, N.; Millet, P. Influence of iridium oxide loadings on 
+the performance of PEM water electrolysis cells: Part I–Pure IrO 2-based anodes. Appl. 
+Catal., B 2016, 182, 153-160
+(8) Islam, J.; Yoon, B. S.; Thien, P. T.; Ko, C. H.; Kim, S.-K. Enhancing oxygen evolution 
+reaction performance in PEM water electrolyzers through support pore structure 
+optimization. Catal. Today 2024, 425, 
+(9) Ding, L.; Wang, W.; Xie, Z.; Li, K.; Yu, S.; Capuano, C. B.; Keane, A.; Ayers, K.; Zhang, 
+F.-Y. Highly porous iridium thin electrodes with low loading and improved reaction 
+kinetics for hydrogen generation in PEM electrolyzer cells. ACS Appl. Mater. Interfaces 
+2023, 15 (20), 24284-24295
+(10) Joo, J.; Park, Y.; Kim, J.; Kwon, T.; Jun, M.; Ahn, D.; Baik, H.; Jang, J. H.; Kim, J. Y.; 
+Lee, K. Mn-dopant differentiating the Ru and Ir oxidation states in catalytic oxides toward 
+durable oxygen evolution reaction in acidic electrolyte. Small Methods 2022, 6 (1), 
+e2101236
+(11) Lee, C.; Shin, K.; Park, Y.; Yun, Y. H.; Doo, G.; Jung, G. H.; Kim, M.; Cho, W.-C.; Kim, 
+C.-H.; Lee, H. M.; Kim, H. Y.; Lee, S.; Henkelman, G.; Cho, H.-S. Catalyst-support 
+interactions in Zr2ON2-supported IrOx electrocatalysts to break the trade-off relationship 
+between the activity and stability in the acidic oxygen evolution reaction. Adv. Funct. 
+Mater. 2023, 33 (25), 2301557
+(12) Retuerto, M.; Pascual, L.; Torrero, J.; Salam, M. A.; Tolosana-Moranchel, Á.; Gianolio, 
+D.; Ferrer, P.; Kayser, P.; Wilke, V.; Stiber, S.; Celorrio, V.; Mokthar, M.; Sanchez, D. 
+G.; Gago, A. S.; Friedrich, K. A.; Peña, M. A.; Alonso, J. A.; Rojas, S. Highly active and 
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 34 ---
+S34
+stable OER electrocatalysts derived from Sr2MIrO6 for proton exchange membrane water 
+electrolyzers. Nat. Commun. 2022, 13 (1), 7935
+(13) Pham, C. V.; Bühler, M.; Knöppel, J.; Bierling, M.; Seeberger, D.; Escalera-López, D.; 
+Mayrhofer, K. J. J.; Cherevko, S.; Thiele, S. IrO 2 coated TiO 2 core-shell microparticles 
+advance performance of low loading proton exchange membrane water electrolyzers. 
+Appl. Catal., B 2020, 269, 118762
+(14) Kim, E.-J.; Shin, J.; Bak, J.; Lee, S. J.; Kim, K. h.; Song, D.; Roh, J.; Lee, Y.; Kim, H.; 
+Lee, K.-S.; Cho, E. Stabilizing role of Mo in TiO 2-MoOx supported Ir catalyst toward 
+oxygen evolution reaction. Appl. Catal., B 2021, 280, 119433
+(15) Guan, Z.; Li, J.; Li, S.; Wang, K.; Lei, L.; Wang, Y.; Zhuang, L.; Xu, Z. Multivalence-
+state tungsten species facilitated iridium loading for robust acidic water oxidation. Small 
+Methods 2024, 8, 2301419
+(16) Regmi, Y. N.; Tzanetopoulos, E.; Zeng, G.; Peng, X.; Kushner, D. I.; Kistler, T. A.; King, 
+L. A.; Danilovic, N. Supported oxygen evolution catalysts by design: Toward lower 
+precious metal loading and improved conductivity in proton exchange membrane water 
+electrolyzers. ACS Catal. 2020, 10 (21), 13125-13135
+Downloaded from pubs.​acs.​org/​accacs/​article-supplement/​3691621/​pdf/​cs5c00014_si_002/​ by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026

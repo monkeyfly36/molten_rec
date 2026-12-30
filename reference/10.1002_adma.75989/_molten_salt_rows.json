@@ -1,0 +1,40 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "spinel-type λ-IrO2",
+    "DOI": "10.1002/adma.75989",
+    "Journal": "Advanced Materials",
+    "Publication_date": 2026,
+    "Application": "OER",
+    "Base_precursor": "[\"K2IrCl6\",null]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"LiNO3\",null]]",
+    "Temperature": null,
+    "Time": null,
+    "Product": "λ-IrO2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\": \"Three-Electrode\", \"Electrolyte\": null, \"Temp_C\": null}",
+    "Overpotential": "[[10,280]]",
+    "Stability": "null"
+  },
+  {
+    "uid": "TMP-1",
+    "Structure": "spinel-type λ-IrO2",
+    "DOI": "10.1002/adma.75989",
+    "Journal": "Advanced Materials",
+    "Publication_date": 2026,
+    "Application": "OER",
+    "Base_precursor": "[\"K2IrCl6\",null]",
+    "Dopant_precursor": "[]",
+    "Elements": "[]",
+    "Salt": "[[\"LiNO3\",null]]",
+    "Temperature": null,
+    "Time": null,
+    "Product": "λ-IrO2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\": \"PEMWE\", \"Electrolyte\": \"Pure_Water\", \"Temp_C\": 80}",
+    "Overpotential": "[[1000,1530],[2000,1630],[3000,1720]]",
+    "Stability": "[[1000,2000],[2000,1500]]"
+  }
+]

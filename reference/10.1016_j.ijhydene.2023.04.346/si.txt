@@ -1,0 +1,92 @@
+
+--- page 1 ---
+ 
+Supporting Information  
+for 
+A novel Ir-Ru-based nanoparticle supported on ordered electrochemically 
+synthesized TiO2-nanotube as a highly active and stable oxygen evolution 
+reaction catalyst for water splitting in acidic media 
+Haideh Balali Dehkordi1, Mohammad Zhiani1,2,* 
+ 
+ 1 Department of Chemistry, Isfahan University of Technology, Isfahan 84156- 83111, Iran 
+2 Department of Physical Chemistry, Tarbiat Modares University, Tehran 14115-117, Iran 
+ 
+[*]Corresponding author: m_zhiani@cc.iut.ac.ir 
+Tel.: +98-31-33913263 
+Fax: +98-31-33913263 
+ 
+ 
+ 
+S1. TEM images of supported and unsupported IrO2 in different scales 
+At the 50 nm, 75 nm, 100 nm, 200 nm, and 500 nm scales, the nanoparticles of the understudy 
+electrocatalyst are displayed in TEM images in Figures S1 –S5. At the 75 nm scale, the 
+differences between the catalysts are more distinct and noticeable. As can be seen, Figure S   1  
+shows TEM images of IrRuO x, IrRuO x/TiO2 and IrRuO x/TNT at the 50 nm scale. Titania 
+nanotubes have been synthesized uniformly and with regular dimensions.  
+
+--- page 2 ---
+ 
+Figure S1  TEM images of a) IrRuOx, b) IrRuOx/TiO2 and c) IrRuOx/TNT in scale 50 nm. 
+ 
+Figure S2 shows TEM images of IrRuOx, IrRuOx/TiO2 and IrRuOx/TNT at the 75 nm scale.
+ 
+Figure S2 TEM images of a) IrRuOx, b) IrRuOx/TiO2 and c) IrRuOx/TNT in scale 75 nm. 
+
+
+--- page 3 ---
+Figure S3 shows TEM images of IrRuOx, IrRuOx/TiO2 and IrRuOx/TNT at the 100 nm scale.
+ 
+Figure S3 TEM images of a) IrRuOx, b) IrRuOx/TiO2 and c) IrRuOx/TNT in scale 100 nm. 
+Figure S4 shows TEM images of IrRuOx, IrRuOx/TiO2 and IrRuOx/TNT at the 200 nm scale.
+ 
+Figure S4  TEM images of a) IrRuOx, b) IrRuOx/TiO2 and c) IrRuOx/TNT in scale 200 nm. 
+
+
+--- page 4 ---
+Figure S5 shows TEM images of IrRuOx, IrRuOx/TiO2 and IrRuOx/TNT at the 500 nm scale. 
+ 
+Figure S5  TEM images of a) IrRuOx, b) IrRuOx/TiO2 and c) IrRuOx/TNT in scale 500 nm. 
+ 
+S2. CV method quantitative calculations on the surface properties of catalysts 
+It is well known that IrO2 shows a significant dependence of the voltammetric charge q* to the 
+scan rate (ν), which provides essential information about the morphology of the electrode 
+surface. The scan rate can affect the accessibility of the surface areas; As the scan rate increases, 
+the less accessible surface areas are gradually removed from the redox reactions of equation 1 
+and decrease the value of q* [1, 2]. Suppose q* is divided into "external" and "internal" charges. 
+In that case, it is assumed that at high scan rates, only the oxide material's outer surface 
+participates in the charge transfer process. At the same time, at very low scan rates, the 
+"internal" surface is also accessible, and it is possible to separate the internal and external 
+charges. By plotting 1/q* vs. ν 0.5 and q* vs. ν -0.5 and extrapolating the linear sections to the 
+ordinate, the value of q* at ν= 0 and ν = ∞  can be found, which corresponds to the total 
+
+
+--- page 5 ---
+voltammetric charge qt * and the outer charge qo *  and extrapolating the line to zero (ν → ∞) (eq 
+S1, S2) [1, 3]. 
+q = qouter + k" ( v −1 / 2 )                      (S1) 
+qtotal = qouter + qinner                          (S2) 
+The cyclic voltammograms recorded at different scan rates are shown in Figures S5 a–d. The 
+dependency of voltammograms on voltammetric charge is also shown in Figures 5S e and f. 
+The outer charge, total charge, and inner charge were estimated using Figures 5S e and f. 
+ 
+ 
+Figure S6  Scan rate dependency of voltammetric charges: cyclic voltammograms of IrRuOx (a), IrRuOx/TiO2 (b), 
+IrRuOx/TNT (c) and Commercial RuO2 (d) in 0.5 M H2SO4 in varies scan rates the potential range 0.2 to 1.4 VRHE, and 
+extrapolation of the most accessible charges (q Outer *) (e); extrapolation of the total charge (q Total*) (f). 
+
+
+--- page 6 ---
+S3. Electrochemical impedance diagrams 
+Figure S7  shows the Bode plots and Figure S8  Bode phase plots of catalysts at 1.6 VRHE in 
+the frequency range of 100 kHz to 0.1 Hz with 0.01 V in amplitude in a 0.5 M H2SO4 
+solution. 
+ 
+Figure S7  Diagrams of Bode plot of IrRuOx (a), IrRuOx/TiO2 (b), IrRuOx/TNT (c) and Commercial RuO2 (d) in 0.5 M 
+H2SO4 at the frequency of 100 kHz to 0.01Hz at the potential of 1.6 VRHE. (Blue points: experimental data and red points: 
+calculated data). 
+ 
+ 
+ 
+Figure S8  Diagrams of Bode phase plot of IrRuOx (a), IrRuOx/TiO2 (b), IrRuOx/TNT (c) and Commercial RuO2 (d) in 0.5 M 
+H2SO4 at the frequency of 100 kHz to 0.01Hz at the potential of 1.6 VRHE. (Blue points: experimental data and red points: 
+calculated data). 

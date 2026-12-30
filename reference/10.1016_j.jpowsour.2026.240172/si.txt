@@ -1,0 +1,463 @@
+
+--- page 1 ---
+1 
+ 
+C@Ru-RuO2 bifunctional catalyst prepared by molten salt 
+electrolysis for water splitting  
+Yunfei Chen1,3*, Yixin Wang1,2, Wan Rong1,3, Zhihua Jia1,3, Rui Dang1,3, Ting Jiang1,3 
+ 
+1. State Key Laboratory of Porous Metal Materials, Northwest Institute for Non-ferrous 
+Metal Research, Xi’an 710016, China 
+2. Key Laboratory of Green Development and Utilization of Nonferrous Metal 
+Resources in Shaanxi Province, Xi 'an University of Architecture and Technology, Xi’an 
+710055, China 
+3. Xi’an Key Laboratory of Precious Metal Funcitonal Mateirals, Northwest Institute 
+for Non-ferrous Metal Research, 710016 Xi’an, P. R. China 
+ 
+ 
+*Corresponding author: 
+E-mail: bjchenyunfei@163.com  
+ 
+
+--- page 2 ---
+2 
+ 
+Contents 
+Fig. S1 The phase diagram related to the molten salt composition with Na 2CO3 and 
+Li2CO3.                                                                                                                            3 
+Fig. S2 The full scan of the bifunctional C@Ru-RuO2 catalyst in XPS spectrum.        4 
+Fig. S3 The size distribution of C@Ru-RuO2 bifunctional catalyst                               5 
+Fig. S4 N2 isothermal sorption results of C@Ru-RuO2.                                                  6 
+Fig. S5 The HAADF image and elemental distribution of C, Ru and O by EDS for the 
+C@Ru-RuO2.                                                                                                                   7 
+Fig. S6 (a-c) The CVs with different rates from 10 to 500 mV s-1 in potential window 
+range difference with 0.1 V of S#1-S#3 for HER; (d) the plots of ΔJ versus scan rates 
+for S#1, S#2 and S#3.                                                                                                     8 
+Fig. S7 (a-c) The CVs with different rates from 10 to 500 mV s-1 in potential window 
+range difference with 0.1 V of S#1-S#3 for OER; (d) the plots of ΔJ versus scan rates 
+for S#1, S#2 and S#3.                                                                                                     9 
+Fig. S8 The electrochemical active surface area (ECSA) calculated from Fig. S3 and 
+Fig. S4 of S#1, S#2 and S#3 for HER and OER in 1.0 M KOH.                                   10 
+Table S1 The elemental content detected by EDS of S#1-S#3.                                     11 
+Table S2 The fitted data of EIS curve for HER and OER in 1.0 M KOH.                    12 
+Table S3 Overall water splitting performances of our sample compared with reported 
+result in acidic and alkaline electrolytes.                                                                      13 
+Calculation details                                                                                                       15 
+Table S4 The free energy of different active sites for H2O at Ru(1 1 0), RuO2(1 1 0) 
+and Ru-RuO2.                                                                                                                17 
+Table S5 The free energy of different intermediate on S#1-S#3 for HER                   18 
+Table S6 The free energy of different intermediate on S#1-S#3 for OER                   19 
+Fig. S9 The top and side view for electron density of RuO 2 (110), Ru (110) and Ru-
+RuO2, respectively.                                                                                                       20 
+References                                                                                                                    21 
+ 
+
+--- page 3 ---
+3 
+ 
+ 
+Fig. S1 The phase diagram related to the molten salt composition with Na 2CO3 and 
+Li2CO3.  
+ 
+ 
+
+
+--- page 4 ---
+4 
+ 
+ 
+ 
+ 
+Fig. S2 The full scan of the bifunctional C@Ru-RuO2 catalyst in XPS spectrum.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 5 ---
+5 
+ 
+ 
+Fig. S3 The size distribution of C@Ru-RuO2 bifunctional catalyst  
+ 
+ 
+
+
+--- page 6 ---
+6 
+ 
+ 
+ 
+ 
+Fig. S4 N2 isothermal sorption results of C@Ru-RuO2 (P is the gas pressure after 
+desorption or adsorption and P0 is the saturation vapor pressure of N2).  
+ 
+ 
+ 
+ 
+
+
+--- page 7 ---
+7 
+ 
+ 
+ 
+ 
+Fig. S5 The HAADF image and elemental distribution of C, Ru and O by EDS for the 
+C@Ru-RuO2. 
+ 
+ 
+ 
+
+
+--- page 8 ---
+8 
+ 
+ 
+ 
+ 
+Fig. S6 (a-c) The CVs with different rates from 10 to 500 mV s-1 in potential window 
+range difference with 0.1 V of S#1-S#3 for HER; (d) the plots of ΔJ versus scan rates 
+for S#1, S#2 and S#3.  
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 9 ---
+9 
+ 
+ 
+Fig. S7 (a-c) The CVs with different rates from 10 to 500 mV s-1 in potential window 
+range difference with 0.1 V of S#1-S#3 for OER; (d) the plots of ΔJ versus scan rates 
+for S#1, S#2 and S#3.  
+ 
+ 
+
+
+--- page 10 ---
+10 
+ 
+ 
+ 
+Fig. S8 The electrochemical active surface area (ECSA) calculated from Fig. S3 and 
+Fig. S4 of S#1, S#2 and S#3 for HER and OER in 1.0 M KOH.  
+ 
+S#1 S#2 S#30.0
+0.3
+0.6
+0.9
+1.2  HER
+ OER
+SECSA/ cm2
+Sample
+
+--- page 11 ---
+11 
+ 
+ 
+Table S1 The elemental content detected by EDS of S#1-S#3.  
+Element 
+Content / wt % 
+S#1 S#2 
+S#3(C@Ru-
+RuO2) 
+C 87.88 2.29 74.28 
+O 8.84 4.48 15.48 
+Ru 3.28 93.23 10.24 
+Total 100.00 100.00 100.00 
+ 
+
+--- page 12 ---
+12 
+ 
+ 
+Table S2 The fitted data of EIS curve for HER and OER in 1.0 M KOH.  
+Sample 
+HER (Ω cm-2) OER (Ω cm-2) 
+Rs Rq Rs Rq 
+S#1 1.9 57.42 0.977 12.5 
+S#2 1.286 13.49 0.895 57.03 
+S#3 1.826 44.95 1.446 29.09 
+ 
+ 
+ 
+
+--- page 13 ---
+13 
+ 
+ 
+Table S3 Overall water splitting performances of our sample compared with reported 
+result in acidic and alkaline electrolytes. 
+Ref. Electrolyte Cell 
+voltage/V 
+Catalyst 
+This 
+work 
+1.0M KOH 1.81 C@Ru-RuO2 
+[1] 0.5M 
+H2SO4 
+1.68 Mo-Co9S8@C 
+[2] 0.5M 
+H2SO4 
+1.83 Ru/GDY 
+[3] 1.0M KOH 1.68 PO-Ni/Ni-N-CNFs 
+[4] 1.0M KOH 1.91 Porous Co phosphide/phosphate 
+[5] 1.0M KOH 1.84 Co/NC 
+[6] 1.0M KOH 1.53 Ru/N-BP2000 
+[7]  1.0M KOH 2.0 RuTe2-400 
+[8] 1.0M KOH 1.59 V-CoP  
+[9] 1.0M KOH 1.76 Ni3S2/NF 
+[10] 1.0M KOH 1.8 CoMnOx@CN 
+J. Am. Chem. Soc. 
+2015, 137, 14305-14312. 
+
+--- page 14 ---
+14 
+ 
+[11] 1.0M KOH 1.78 NiS2/CoS2 
+Adv. Mater. 
+2017, 29, 1704681. 
+[12] 1.0M KOH 1.603 Ir1@Co/NC 
+Angew. Chem.-Int. Edit. 2019, 58, 
+11868-11873. 
+[13] 1.0M KOH 1.63 Ru-H2O/CC-350||Ru-H2O/CC-350 
+Appl. Catal. B 2022, 317, 121729. 
+ 
+ 
+
+--- page 15 ---
+15 
+ 
+Calculation details: 
+DFT calculation was carried out using Dmol3 model in the software of Material 
+studio. The exchange -functional was treated using the generalized gradient 
+approximation (GGA) of Perdew-Burke-Ernzerhof (PBE) functional.[14, 15] Under the 
+basic of medium integration accuracy,  an atomic orbital basis sets  plus a d -type 
+polarization function (DND) is adopted to expand wave functions and quickly iterative 
+computations.[16] The van der Waals (vdW) corrected function was introduced to 
+analyze the interactions between the adsorption ion and active material by employing 
+the Tkatchenko-Scheffler (TS) scheme.[17] Geometry optimization was  carried out 
+before the single point energy calculations with the self -consistent-field (SCF) 
+tolerance of 2.0×10-5 Ha, the maximum force of 0.00 4 Ha·Å-1 and the maximum 
+displacement of 0.005 Å. The quality of global orbital cutoff energy for each element 
+was set to medium. The vacuum spacing in a direction perpendicular to the plane of the 
+catalyst was at least 20 Å. Spin polarizations was unconsidered in all calculations. The 
+free energy of the adsorbed group is calculated as[18, 19]:  
+ΔEgroup = Esurf-group ‒ Esurf ‒ Egroup 
+where Esurf-group is the total energies of the surface loaded with group, Esurf is the 
+energy without group, and Egroup is the energy of free group. 
+Moreover, the free energy of the adsorbed state of H on the catalyst  composite 
+micropowder) was calculated as:  
+ΔGH* = ΔEH* + ΔEZPE – TΔS  
+where ΔEH* is the H chemisorption energy, and ΔEZPE is the difference 
+
+--- page 16 ---
+16 
+ 
+corresponding to the zero-point energy between the adsorbed state and gas phase. ΔS is 
+the entropy difference value between the adsorbed state and the gas phase  at the 
+standard conditions. The whole value of (ΔEZPE–TΔS) is generally 0.378 eV [20, 21]. So, 
+the overall expression was taken as:  
+ΔGH* = ΔEH* + 0.378 eV  
+where the ΔEH* represents the differential adsorption energy of H adsorption, 
+which was used to describe the stability of hydrogen. The calculation method being 
+given below:  
+ΔEH* = E(nH*) – E((n-1)H*) – 1/2 E(H2)  
+where E(nH*) is the total energy of n of H atoms adsorbed on the catalytic surface, 
+and E(nH*) is the total energy of n-1 of H atoms adsorbed on the catalytic surface, and 
+E(H2) represents the total energy of a H2 in the gas phase. The associated free energy of 
+chemisorption was then calculated by correcting for both the zero -point vibrational 
+energy and the loss of translation entropy of H 2 (g) on adsorption, and neglecting the 
+smaller vibrational entropy terms. In this calculated process, n is 1.  
+ 
+
+--- page 17 ---
+17 
+ 
+Table S4 The free energy of different active sites for H2O at Ru(1 1 0), RuO2(1 1 0) 
+and Ru-RuO2.  
+Samples No-H2O* A-H2O* B-H2O* C-H2O* D-H2O* 
+Ru (1 1 0) 
+    
+/ 
+Energy 
+(Ha) -3.02363  -3.51952  -3.48031  -3.52129  
+ 
+RuO2(1 1 
+0) 
+     
+Energy 
+(Ha) -6.46870  -6.76008  -6.75351  -6.75970  -6.75172  
+Ru-RuO2 
+     
+Energy 
+(Ha) -10.32863  -10.69871  -10.76018  -10.76491  -10.73936  
+H2O 
+ 
+Energy 
+(Ha) -0.32615  
+Free 
+energy 
+Ru (1 1 0) -0.16975  -0.13054  -0.17152   
+RuO2(1 1 0) 0.03477  0.04134  0.03515  0.04313  
+Ru-RuO2 -0.04393  -0.10540  -0.11013  -0.08458  
+ 
+ 
+ 
+ 
+
+
+--- page 18 ---
+18 
+ 
+Table S5 The free energy of different intermediate on S#1-S#3 for HER 
+ 
+Samples H2O* H-OH* H* 
+Ru (1 1 0) 
+   
+Energy (Ha) -0.13054 -0.22785 -0.27982 
+RuO2(1 1 0) 
+   
+Energy (Ha) 0.03477 0.09104 0.31648 
+Ru-RuO2 
+   
+Energy (Ha) -0.04393 -0.00747 0.18872 
+ 
+ 
+
+
+--- page 19 ---
+19 
+ 
+Table S6 The free energy of different intermediate on S#1-S#3 for OER 
+Samples OH * O* OOH* 
+Ru (1 1 0) 
+   
+Energy (Ha) -0.40826 -0.29876 -0.69518 
+RuO2(1 1 0) 
+   
+Energy (Ha) -0.073 -0.18944 -0.3106 
+Ru-RuO2 
+   
+Energy (Ha) -0.19502 -0.36194 -0.52381 
+ 
+ 
+ 
+
+
+--- page 20 ---
+20 
+ 
+ 
+ 
+Fig. S9 The top and side view for electron density of RuO2(110), Ru(110) and Ru-
+RuO2, respectively.  
+ 
+ 
+
+
+--- page 21 ---
+21 
+ 
+References 
+[1] Ligang Wang, Xinxuan Duan, Xijun Liu, Jing Gu, Rui Si, Yi Qiu, Yaming Qiu, Dier 
+Shi, Fanhong Chen, Xiaoming Sun, Jianhua Lin,Junliang Sun. Atomically Dispersed 
+Mo Supported on Metallic Co9S8 Nanoflakes as an Advanced Noble -Metal-Free 
+Bifunctional Water Splitting Catalyst Working in Universal pH Conditions. Advanced 
+Energy Materials, 2020, 10(4): 1903137. doi: 10.1002/aenm.201903137. 
+[2] Huidi Yu, Lan Hui, Yurui Xue, Yuxin Liu, Yan Fang, Chengyu Xing, Chao Zhang, 
+Danyan Zhang, Xi Chen, Yuncheng Du, Zhongqiang Wang, Yang Gao, Bolong 
+Huang,Yuliang Li. 2D graphdiyne loading ruthenium atoms for high efficiency water 
+splitting. Nano Energy, 2020, 72: 104667. doi: 10.1016/j.nanoen.2020.104667. 
+[3] Zhen-Yu Wu, Wen-Bo Ji, Bi-Cheng Hu, Hai-Wei Liang, Xing-Xing Xu, Zhi-Long 
+Yu, Bo-Yang Li,Shu-Hong Yu. Partially oxidized Ni nanoparticles supported on Ni-N 
+co-doped carbon nanofibers as bifunctional electrocatalysts for overall water splitting. 
+Nano Energy, 2018, 51: 286-293. doi: 10.1016/j.nanoen.2018.06.071. 
+[4] Y. Yang, H. Fei, G. Ruan,J. M. Tour. Porous cobalt-based thin film as a bifunctional 
+catalyst for hydrogen generation and oxygen generation. Adv Mater, 2015, 27(20): 
+3175-3180. doi: 10.1002/adma.201500894. 
+[5] Jing Wang, Dunfeng Gao, Guoxiong Wang, Shu Miao, Haihua Wu, Jiayuan 
+Li,Xinhe Bao. Cobalt nanoparticles encapsulated in nitrogen -doped carbon as a 
+bifunctional catalyst for water electrolysis. Journal of Materials Chemistry A , 2014, 
+2(47): 20067-20074. doi: 10.1039/C4TA04337E. 
+[6] Hao Hu, Farhad M. D. Kazim, Quan Zhang, Konggang Qu, Zehui Yang,Weiwei Cai. 
+
+--- page 22 ---
+22 
+ 
+Nitrogen Atoms as Stabilizers and Promoters for Ru-Cluster-Catalyzed Alkaline Water 
+Splitting[J]. ChemCatChem, 2019, 11(17): 4327-4333. doi: 10.1002/cctc.201900987. 
+[7] Bo Tang, Xudong Yang, Zhenhui Kang,Ligang Feng. Crystallized RuTe2 as 
+unexpected bifunctional catalyst for overall water splitting[J]. Applied Catalysis B: 
+Environmental, 2020, 278: 119281. doi: https://doi.org/10.1016/j.apcatb.2020.119281. 
+[8] Rui Zhang, Zhenhua Wei, Gaoyang Ye, Guanjie Chen, Jiaojiao Miao, Xuehua Zhou, 
+Xiangwei Zhu, Xiaoqun Cao,Xiangnan Sun. “d -Electron Complementation” Induced 
+V-Co Phosphide for Efficient Overall Water Splitting. Advanced Energy Materials, 
+2021, 11(38): 2101758. doi: 10.1002/aenm.202101758. 
+[9] Liang-Liang Feng, Guangtao Yu, Yuanyuan Wu, Guo-Dong Li, Hui Li, Yuanhui Sun, 
+Tewodros Asefa, Wei Chen,Xiaoxin Zou. High-Index Faceted Ni3S2 Nanosheet Arrays 
+as Highly Active and Ultrastable Electrocatalysts for Water Splitting. Journal of the 
+American Chemical Society, 2015, 137(44): 14023-14026. doi: 10.1021/jacs.5b08186. 
+[10]Jun Li, Yongcheng Wang, Tong Zhou, Hui Zhang, Xuhui Sun, Jing Tang, Lijuan 
+Zhang, Abdullah M Al -Enizi, Zhongqin Yang,  Gengfeng Zheng. Nanoparticle 
+superlattices as efficient bifunctional electrocatalysts for water splitting. Journal of the 
+American Chemical Society, 2015, 137(45): 14305-14312. doi: 10.1021/jacs.5b07756. 
+[11] Jie Yin, Yuxuan Li, Fan Lv, Min Lu, Ke Sun, Wei Wang, Lei Wang, Fangyi Cheng, 
+Yefei Li, Pinxian Xi. Oxygen vacancies dominated NiS 2/CoS2 interface porous 
+nanowires for portable Zn–air batteries driven water splitting devices. Advanced 
+Materials, 2017, 29(47): 1704681. doi:10.1002/adma.201704681. 
+[12] Weihong Lai, Lifu Zhang, Weibo Hua, Sylvio Indris, Zichao Yan, Zhe Hu, Binwei 
+
+--- page 23 ---
+23 
+ 
+Zhang, Yani Liu, Li Wang, Min Liu. General π‐electron‐assisted strategy for Ir, Pt, Ru, 
+Pd, Fe, Ni single‐atom electrocatalysts with bifunctional active sites for highly efficient 
+water splitting. Angewandte Chemie International Edition, 2019, 58(34): 11868-11873. 
+doi: 10.1002/anie.201904614. 
+[13] Mingzhu You, Xin Du, Xinghui Hou, Zeyuan Wang, Ying Zhou, Haipeng Ji, Liying 
+Zhang, Zongtao Zhang, Shasha Yi, Deliang Chen. In-situ Growth of Ruthenium-based 
+Nanostructure on Carbon Cloth for Superior Electrocatalytic Activity towards HER and 
+OER. Applied Catalysis B: Environmental , 2022, 317: 121729.  doi: 
+10.1016/j.apcatb.2022.121729. 
+[14] John P. Perdew, Adrienn Ruzsinszky, Gábor I. Csonka, Oleg A. Vydrov, Gustavo 
+E. Scuseria, Lucian A. Constantin, Xiaolan Zhou,Kieron Burke. Restoring the Density-
+Gradient Expansion for Exchange in Solids and Surfaces. Physical review letters, 2008, 
+100(13): 136406. doi: 10.1103/PhysRevLett.100.136406. 
+[15] Roberto Peverati,Donald G. Truhlar. M11 -L: A Local Density Functional That 
+Provides Improved Accuracy for Electronic Structure Calculations in Chemistry and 
+Physics[J]. The Journal of Physical Chemistry Letters , 2012, 3(1): 117 -124. doi: 
+10.1021/jz201525m. 
+[16] B. Delley. Time dependent density functional theory with DMol3. Journal of 
+Physics: Condensed Matter , 2010, 22(38): 384208. doi: 10.1088/0953 -
+8984/22/38/384208. 
+[17] Alexandre Tkatchenko,Matthias Scheffler. Accurate Molecular Van Der Waals 
+Interactions from Ground -State Electron Density and Free -Atom Reference Data. 
+
+--- page 24 ---
+24 
+ 
+Physical review letters, 2009, 102(7): 073005. doi: 10.1103/PhysRevLett.102.073005. 
+[18] Z. Chen, Y. Xu, D. Ding, G. Song, X. Gan, H. Li, W. Wei, J. Chen, Z. Li, Z. Gong, 
+X. Dong, C. Zhu, N. Yang, J. Ma, R. Gao, D. Luo, S. Cong, L. Wang, Z. Zhao,Y. Cui. 
+Thermal migration towards constructing W-W dual-sites for boosted alkaline hydrogen 
+evolution reaction. Nat Commun, 2022, 13(1): 763. doi: 10.1038/s41467-022-28413-6. 
+[19] Weiwei Fu, Yanwei Wang, Huijuan Zhang, Miaomiao He, Ling Fang, Xiaohui 
+Yang, Zhengyong Huang, Jian Li, Xiao Gu,Yu Wang. Epitaxial growth of graphene on 
+V8C7 nanomeshs for highly efficient and stable hydrogen evolution reaction. Journal 
+of Catalysis, 2019, 369: 47-53. doi: 10.1016/j.jcat.2018.10.033. 
+[20] J. S. Li, Y. Wang, C. H. Liu, S. L. Li, Y. G. Wang, L. Z. Dong, Z. H. Dai, Y. F. Li,Y. 
+Q. Lan. Coupled molybdenum carbide and reduced graphene oxide electrocatalysts for 
+efficient hydrogen evolution. Nat Commun , 2016, 7: 11204. doi: 
+10.1038/ncomms11204. 
+[21] Cuncai Lv, Zhipeng Huang, Qianpeng Yang, Guangfeng Wei, Zuofeng Chen, Mark 
+G. Humphrey,Chi Zhang. Ultrafast synthesis of molybdenum carbide nanoparticles for 
+efficient hydrogen generation. Journal of Materials Chemistry A, 2017, 5(43): 22805-
+22812. doi: 10.1039/c7ta06266d.  
+ 

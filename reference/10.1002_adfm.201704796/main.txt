@@ -1,0 +1,633 @@
+
+--- page 1 ---
+FULL PAPER
+www.afm-journal.de
+© 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim1704796 (1 of 7)
+Ultrathin IrO2 Nanoneedles for Electrochemical 
+Water Oxidation
+Jinkyu Lim, Dongmin Park, Sun Seo Jeon, Chi-Woo Roh, Juhyuk Choi, Daejin Yoon, 
+Minju Park, Hyeyoung Jung, and Hyunjoo Lee*
+Electrochemical water splitting is promising for utilizing intermittent 
+renewable energy. The sluggish kinetics of the oxygen evolution reaction 
+(OER), however, is a bottleneck in obtaining high efficiency. Only a few 
+OER electrocatalysts have been developed for the use in acidic media 
+despite the importance of a proton exchange membrane (PEM) water 
+electrolyzer. IrO 2 is the only material that is both active and stable for the 
+OER in highly corrosive acidic conditions. Herein, a facile and scalable 
+synthesis of ultrathin IrO 2 nanoneedles is reported with a diameter of  
+2 nm using a modified molten salt method. The activity and durability for 
+the OER are significantly enhanced on the ultrathin IrO 2 nanoneedles, 
+compared to conventional nanoparticles. The ultrathin nanoneedles are 
+successfully introduced to a PEM electrolyzer single cell with the enhanced 
+cell performance.
+DOI: 10.1002/adfm.201704796
+J. Lim, D. Park, S. S. Jeon, C.-W. Roh, J. Choi, Prof. H. Lee
+Department of Chemical and Biomolecular Engineering
+Korea Advanced Institute of Science and Technology
+Daejeon 34141, South Korea
+E-mail: azhyun@kaist.ac.kr
+D. Yoon, M. Park, H. Jung
+ElchemFaraday R&D Lab.
+Elchemtech Co. Ltd.
+Seoul 08505, South Korea
+The ORCID identification number(s) for the author(s) of this article 
+can be found under https://doi.org/10.1002/adfm.201704796.
+PEM electrolyzer.[9–12] RuO 2 shows better 
+OER activity than IrO 2, but it is easily dis-
+solved and leached out in the highly acidic 
+condition.[11–14] Ir-based multimetallic 
+nanostructures with 3d metals, such as 
+IrNi or IrCu, have been also investigated, 
+but these materials have been studied only 
+in a half-cell, not in a full cell of PEM elec-
+trolyzer.[7,8,15] The secondary metal of Ni 
+or Cu might be leached out easily during 
+OER contaminating Nafion membrane, 
+resulting in degraded cell performance. 
+Some Ir-based nanostructures, such as 
+shaped nanoparticles (NPs), have been syn-
+thesized using wet colloidal method, but 
+it would be very difficult to scale up these 
+syntheses with good shape uniformity. 
+Therefore, controlling the nanostructure of 
+IrO2 in a scalable way is very important.
+The nanostructures of IrO 2 have been controlled, such 
+as mesoporous IrO 2 film, IrO 2 tubes, Ir nanodendrites, and 
+laminar-structured Ir nanoparticles. [16–21] Shaping electrocata-
+lysts to a 1D nanostructure can be a good strategy because of 
+its structural merits of better electron transfer and high sta-
+bility.[21–27] However, most of the 1D electrocatalysts often have 
+large domain sizes with cross-sectional diameters above 10 nm 
+with low electrochemical surface areas (ECSAs). [26] Recently, 
+metallic ultrathin Pt nanowires with a diameter of ≈2 nm were 
+reported with high ECSA and high activity for electrocatalytic 
+oxygen reduction reaction.[27]
+Metal oxide nanoparticles can be obtained by oxidizing 
+metal precursors mixed with sufficient amounts of salts at tem-
+peratures above the melting point of the salts; this is known as 
+the molten salt synthesis method. [28,29] This method has merits 
+for industrial applications because of its simple preparation 
+procedure and scalability. [28–34] IrO 2 electrode catalysts used 
+in commercial water electrolyzers are often synthesized using 
+this method. [35] Herein, we report ultrathin IrO 2 nanoneedles 
+with diameters of about 2 nm obtained by a scalable modified 
+molten salt synthesis method. The optimum synthesis condi-
+tion was found by changing the reactant compositions and 
+calcination temperatures to obtain the best OER performance. 
+The electric conductivity, OER activity, and durability in highly 
+acidic condition were evaluated for the IrO 2 nanoneedles and 
+compared with conventional IrO 2 nanoparticles. The IrO 2 
+nanoneedles and nanoparticles were also applied for a PEM 
+water electrolyzer, and the cell performances and durability 
+were compared.
+Water Electrolysis
+1. Introduction
+The proton exchange membrane (PEM) water electrolyzer has 
+attracted worldwide attention as a promising system to store 
+intermittent renewable energy by converting electric energy 
+into chemical energy.[1,2] Compared to its alkaline counterpart, 
+there are many advantages by using a PEM water electrolyzer, 
+such as fast response, high power density, high efficiency, simple 
+cell structure that enables compact stack design for high pres-
+sure operation and high purity of gas products.[1,2] However, the 
+anode reaction accounts for a major part of performance loss due 
+to the high overpotential of oxygen evolution reaction (OER).[2–6] 
+The development of an efficient electrocatalyst that can lower 
+the overpotential of the OER is an urgent issue. [5–8] Due to the 
+highly corrosive environment of the anode, however, only IrO 2 
+shows both activity and stability acceptable for the OER in the 
+Adv. Funct. Mater. 2018, 28, 1704796
+
+--- page 2 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (2 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+2. Results and Discussion
+2.1. Synthesis and Characterizations of Ultrathin  
+IrO2 Nanoneedles
+Ultrathin IrO 2 nanoneedles were prepared using a modified 
+molten salt synthesis method with NaNO 3 salts, Ir chloride 
+precursor, and cysteamine. Calcining the reactant mixture at  
+450 °C resulted in a 1D nanoneedle shape of IrO 2. The residual 
+alkali metal salts were washed with sufficient amounts of 
+deionized (DI) water. Figure 1 provides information about the 
+morphology of IrO 2 long nanoneedles (NN-L). Their cross-sec-
+tional diameter was only 2.0 ± 0.5 nm. The diffraction ring cor -
+responding to the (101) plane was the most significant in the 
+selected area electron diffraction (SAED) of Figure 1b; this is 
+in accordance with X-ray diffraction (XRD) results in Figure 1e. 
+High-resolution transmission electron microscopy (HR-TEM) 
+image in Figure 1f and high angle annular dark field scan-
+ning TEM (HAADF-STEM) image with an atomic resolution in 
+Figure 1g demonstrate that the ultrathin NN-L consists of about 
+6–8 layers of IrO 2 (110) plane. Comparing to the bulk rutile 
+IrO2 XRD peaks shown in Figure 1e, the XRD peak of the NN-L 
+for (110) plane decreased significantly due to the thin-layer 
+structure. Figure S1 (Supporting Information) demonstrates 
+the details for indexing the electron diffraction spots.
+The aspect ratio of IrO 2 nanoneedles was controlled as 
+shown in Figure 2 by changing the amount of cysteamine 
+Adv. Funct. Mater. 2018, 28, 1704796
+Figure 1. a) TEM image at low magnification, b) SAED, c) TEM image, d) histogram of a diameter, e) XRD pattern, f) HR-TEM image, and g) HAADF-
+STEM image of IrO 2 NN-L. The reference pattern in (e) represents the standard diffraction of rutile IrO 2 (PDF#00-015-0870). The inset of (g) shows 
+corresponding electron diffraction spots.
+Figure 2. TEM images of IrO 2 a) unshaped nanoparticles synthesized 
+without cysteamine, b) NN-S synthesized using 10 mg of cysteamine, 
+c) NN-M synthesized using 25 mg of cysteamine, and d) NN-L synthe-
+sized using 50 mg of cysteamine.
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 3 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (3 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+added for the synthesis. As the amount of cysteamine increased  
+to 10, 25, 50 mg, the aspect ratio also increased. IrO 2 nano-
+needles were denoted, respectively, as short nanoneedles 
+(NN-S) (diameter: 3.2 ± 0.8 nm, length: 7.8 ± 2.5 nm, aspect 
+ratio: 2.5 ± 1.0), medium length nanoneedles (NN-M) (diam-
+eter: 2.3 ± 0.5 nm, length: 16.8 ± 5.1 nm, aspect ratio: 7.4 ± 2.7),  
+and long nanoneedles (NN-L) (diameter: 2.0 ± 0.5 nm, length: 
+29.7 ± 7.0 nm, aspect ratio: 15.9 ± 4.6). The nanoneedles became 
+thinner and longer as the amount of cysteamine increased. The 
+size distributions of the nanoneedles are provided in Figure 
+S2 and Table S1 (Supporting Information). Unshaped IrO 2 
+NPs were obtained with a size of 2.9 ± 0.4 nm in absence of 
+cysteamine. NN-L had an ultrathin 1D shape with the highest 
+aspect ratio. When the amount of cysteamine increased fur -
+ther, the shapes became irregular and the nanoparticles coagu-
+lated. TEM images of these irregular nanoparticles are shown 
+in Figure S3 (Supporting Information). Figure S4 (Supporting 
+Information) provides XRD data of the unshaped nanoparticles 
+and nanoneedles. All the IrO 2 nanoparticles had a rutile IrO 2 
+crystal structure. As the aspect ratio increased, diffraction from 
+the (110) plane gradually receded, but diffraction from the (101) 
+plane became significant. [36,37] The surface properties were 
+investigated using X-ray photoelectron spectroscopy (XPS). 
+Figure S5 (Supporting Information) provides Ir 4f XPS spectra 
+of the prepared IrO 2 particles and commercial Ir black. All the 
+IrO2 nanoneedles and unshaped nanoparticles had the similar 
+oxidation state, mainly Ir4+.
+There have been reports on the synthesis of submicrom-
+eter sized metal oxide rods, such as SnO 2,[38] Mn 3O4,[33] 
+Co3O4,[39] and CuO [40] via molten salt synthesis using chloride 
+salts.[28,29,41] It was tested whether chlorides in the reactants 
+affect the shape evolution in the synthesis of nanoneedles. 
+When cysteamine·HCl salt was replaced with pure cysteamine 
+gel without HCl moiety, nanoneedles were still obtained as 
+shown in Figure S6a (Supporting Information). Because IrCl 3 
+precursor also contains chlorides, Ir acetate precursor was used 
+instead with cysteamine gel without HCl moiety. Then the same 
+shape of nanoneedles was obtained as shown in Figure S6b  
+(Supporting Information). When the same mole number of 
+NaCl was added instead of cysteamine·HCl, IrO 2 unshaped 
+nanoparticles were formed. The unshaped nanoparticles were 
+also obtained when the amount of NaCl increased significantly. 
+From these results, it was demonstrated that cysteamine, not 
+chloride, plays a key role in guiding shape evolution into the 
+nanoneedles.
+The calcination temperatures for the synthesis of IrO 2 NN-L 
+were varied from 350 to 650 °C and the results were shown 
+in Figure S7 (Supporting Information). When the reactants 
+were calcined at 350 °C, no nanoneedle shape was obtained; 
+instead web-like distribution of very small nanoparticles was 
+observed. At elevated temperatures, the nanoneedle shape was 
+clearly observed. When the reactants mixture was calcined 
+without cysteamine, unshaped nanoparticles were obtained as 
+shown in Figure S8 (Supporting Information). As the calcina-
+tion temperature increases from 350 to 650 °C, the nanopar -
+ticle sizes generally become larger. The size distributions of the 
+unshaped nanoparticles and nanoneedles prepared at various 
+calcination temperatures can be found in Table S1 (Supporting 
+Information).
+To investigate how cysteamine works specifically in the syn-
+thesis, the interaction of Ir precursor and cysteamine was ana-
+lyzed. When cysteamine was added to clear dark brownish IrCl3 
+aqueous solution at 80 °C, the color was changed into opaque 
+yellow as shown in Figure S9a (Supporting Information), indi-
+cating the formation of an Ir-cysteamine complex. The yellow 
+complex powders were collected and washed with DI water suf -
+ficiently. UV–vis diffuse reflectance spectroscopy (DRS) results 
+in Figure S9b (Supporting Information) were clearly different 
+for IrCl3 and Ir-cysteamine complex. When the obtained yellow 
+powders were calcined in the presence of NaNO 3 at 450 °C 
+without adding any more cysteamine, IrO 2 nanoneedles were 
+formed as shown in Figure S9c (Supporting Information). 
+When ethylenediamine or ethanedithiol was used instead of 
+cysteamine, nanoneedles were obtained for both cases as shown 
+in Figure S10 (Supporting Information). However, highly vola-
+tile ethylenediamine and ethanedithiol degraded the uniformity 
+of the morphology. In typical Adams’ fusion syntheses, IrO 2 
+would be formed as following[42]
+3NaNOI rCl3 NaCl Ir NO33 3 3()+→ +  (1)
+Ir NO IrON O1 /2O3 3 22 3 2() ()→+ +  (2)
+In the presence of cysteamine, the IrCl3 was replaced with Ir-
+cysteamine complex. Thermogravimetric analysis (TGA) data of 
+Ir-cysteamine complex in Figure S11 (Supporting Information) 
+show that most organics are decomposed below 400 ° C, indi-
+cating that the cysteamine would affect at the early stage of the 
+synthesis. The TEM images of IrO2 nanoneedles or nanoparticles 
+prepared at 350 °C in Figures S7a and S8a (Supporting Informa-
+tion), respectively, indicate that the presence of the cysteamine 
+promoted the linear arrangement of Ir species even at 350 ° C. 
+Figure S12 (Supporting Information) shows the evolution of crys-
+talline peaks as the synthesis temperature increases. Although 
+(101) peak appeared even at 350 ° C, (110) peak, which appears 
+when X-ray passes through (110) horizontal planes of the nanon-
+eedles, hardly appeared even at 380 ° C. This also indicates that 
+IrO2 monomers are linearly aligned at the early stage of crystal-
+lization. It is known that rapid nucleation is preferred to make 
+a 1D structure of metal oxides and organic molecules can accel-
+erate the nucleation.[43–45] The organics can help the formation of 
+stable metal oxide monomers and drive the anisotropic growth 
+along the high energy crystallographic direction. The cross-sec-
+tional facet of the IrO2 nanoneedle has a (112) plane, possibly pro-
+moting the monomers to adsorb preferentially into the tip sites.
+2.2. Electrochemical Measurements
+The ECSAs of the ultrathin IrO 2 nanoneedles were estimated 
+from double layer capacitance (C DL) and specific capacitance 
+(CS) using the following equation[10,11,46]
+CCECSA /DL S=  (3)
+The CS value was found to be 0.14 mF cm −2 in 1 m H2SO4(aq) 
+electrolyte using a polished glassy carbon-rotating disk electrode  
+Adv. Funct. Mater. 2018, 28, 1704796
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 4 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (4 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+(GC RDE) from the cyclic voltammetry (CV) curves in Figure S13  
+(Supporting Information). The C DL values of the IrO 2 nano-
+needles and nanoparticles were estimated from the CV 
+curves in Figure S14 (Supporting Information). Brunauer–
+Emmett–Teller (BET) specific surface areas were also meas-
+ured using N 2 adsorption isotherms as shown in Figure S15  
+(Supporting Information). Comparisons between the ECSA 
+and the BET specific surface area of IrO 2 nanoneedles and 
+unshaped nanoparticles are shown in Table S2 (Supporting 
+Information). The ECSA values are similar to the BET values, 
+although the difference becomes larger as the aspect ratio of 
+the nanoneedles gets larger. It was previously reported that 
+conductive metal oxides show higher values of ECSA/BET ratio 
+compared to insulating oxides.[46]
+Initial OER activities of IrO2 NN-L, NN-M, NN-S, and NP cal-
+cined at 450 °C are shown in Figure 3. The IrO2 NN-L exhibited 
+the highest mass and specific activity. The overpotential meas-
+ured at a current density of 10 mA cm −2 was 0.313 V, which is 
+quite small comparing to other works, as shown in Table S3 
+(Supporting Information). IrNi alloys can have lower overpo-
+tential than IrO 2 NN-L, but Ni might be leached out then con-
+taminate Nafion membrane, degrading full cell performance 
+in water electrolyzer. To identify the effect of the shape on the 
+electron transfer, the electric conductivity of the IrO 2 nanonee-
+dles and nanoparticles was directly measured using a collinear 
+four point probe method as shown in Figure S16 (Supporting 
+Information).[47] The electric conductivity was 25.9 S cm −1 for 
+IrO2 unshaped nanoparticles, while the conductivity was 45.2, 
+94.6, 318.3 S cm −1 for IrO 2 NN-S, NN-M, NN-L, respectively. 
+The conductivity of carbon black was 21.6 S cm −1 from the liter-
+ature.[47] The IrO 2 NN-L made the best use of the metallic con-
+ductivity of IrO2 crystalline structure.[46] The enhanced conduc-
+tivity induced the improvement in OER activity of the nanonee-
+dles. Other factors, such as surface contraction which resulted 
+from ultrathinness of the nanoneedles, might contribute to the 
+improvement as well.[26]
+Stability of the OER catalysts was evaluated by following 
+the method suggested by Jaramillo and co-workers. [10,11] They 
+argued that a high current density of 10 mA cm −2 should 
+be used for the stability test in order to be potentially mean-
+ingful for practical applications. [9–11,46] Figure 4 shows the 
+changes after 2 h of OER at 10 mA cm −2. When IrO 2 NN-L 
+and unshaped nanoparticles were compared, the NN-L shows 
+much less degradation than the unshaped nanoparticles. The 
+Tafel slope was 57 mV decade initially and 63 mV decade after 
+the durability test for the NN-L, 60 mV decade initially and  
+75 mV decade after the test for the unshaped nanoparticles. The 
+increases in Tafel slope were more significant for the unshaped 
+nanoparticles. It has been reported that the activity of the OER 
+catalysts is inversely proportional to their stability. [12,13,48] The 
+more active OER catalysts were usually less stable. However, 
+the NN-L exhibited higher activity and higher stability than 
+the unshaped nanoparticles. The higher electrical conductivity 
+would provide higher activity, and the larger crystalline domain 
+would provide better stability. The shape of the IrO2 nanoneedle 
+was preserved after the durability test, as shown in Figure S17 
+(Supporting Information). Figure 4d shows a comprehensive 
+plot of the overpotentials before and after the durability test. Jar-
+amillo and co-workers suggested that the OER electrocatalysts 
+should fall within the region surrounded by blue dashed lines 
+to be practically useful. [11] The NN-L was surely located inside 
+the target region. Figure S18 (Supporting Information) shows 
+the OER performance of the IrO 2 NN-L and unshaped nano-
+particles synthesized at various temperatures. The NN-L pre-
+pared at 350 °C showed the highest initial activity, but the NN-L 
+prepared at 450 °C showed the highest activity after the dura-
+bility test. Whereas all the IrO 2 nanoparticles fall outside the 
+target region, the IrO 2 nanoneedles synthesized at 350–550 °C  
+fall inside the target region as shown in Figure S18e,f (Sup-
+porting Information).
+The IrO 2 NN-L and unshaped nanoparticles synthesized at 
+450 °C were introduced as the anode of a PEM water electro-
+lyzer single cell. The composition details of the electrolyzer 
+single cell are provided in Figure S19 (Supporting Informa-
+tion). Figure 5 shows the PEM electrolyzer single cell test 
+results. Each point on the polarization curves was recorded 
+from galvanostatic measurements. The electrolyzer with the 
+IrO2 NN-L showed enhanced performance, compared to the 
+unshaped nanoparticles as shown in Figure 5a. The enhance-
+ment was especially larger in the high current density region. 
+Ohmic resistance was reduced in the NN-L as shown in 
+Figure 5b. The enhanced electric conductivity of the NN-L 
+improved the PEM water electrolyzer performance. [49] The 
+durability of the single cell was tested at a high current den-
+sity of 2 A cm −2. The PEM electrolyzer with the NN-L anode 
+functioned much longer with a lower cell voltage than the 
+electrolyzer with the unshaped nanoparticles as shown in 
+Figure 5c.
+Adv. Funct. Mater. 2018, 28, 1704796
+Figure 3. Initial OER performance of IrO 2 NN-L, NN-M, NN-S, and 
+NP calcined at 450 °C. a) LSV curves recorded with a scan rate of  
+10 mV s −1, b) IrO 2 mass activity, and c) specific activity estimated at 
+1.55 V RHE. Measurement conditions: 0.25 mg oxide cm −2, Ar-saturated  
+1 m H2SO4 (aq), GC RDE, 1600 rpm, 25 °C.
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 5 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (5 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+3. Conclusion
+Developing efficient and stable OER electrocatalysts for the 
+operation in acidic condition is an urgent issue because of the 
+industrial importance of the PEM water electrolyzer. Herein, 
+we report the facile and scalable synthesis of ultrathin IrO 2 
+nanoneedles using the molten salt method. The aspect ratio 
+of the nanoneedles was controlled by changing the amount of 
+cysteamine added during the synthesis. The NN-L had diam-
+eters of only 2 nm with 6–8 layers of IrO 2 (110) planes and 
+a length of ≈30 nm. The IrO 2 NN-L showed enhanced elec-
+tric conductivity, which led to improvements in OER perfor -
+mance. IrO2 mass activity was 51.6 A g −1oxide for the NN-L and  
+15.5 A g−1oxide for unshaped IrO2 nanoparticles at 1.55 VRHE when 
+both samples were calcined at 450 °C. The stability was enhanced 
+as well. The IrO2 NN-L was introduced as the anode in the PEM 
+water electrolyzer, and it showed enhanced performance with 
+higher efficiency and durability than the unshaped nanoparticles. 
+The NN-L functioned stably for more than 200 h under a high 
+current density of 2 A cm−2. This work will stimulate the develop-
+ment of highly efficient corrosion-resistant OER electrocatalysts 
+and their application for the PEM water electrolyzer.
+4. Experimental Section
+Chemicals: All the chemicals were used as received from manufactures 
+without further purification. Iridium(III) chloride hydrate (IrCl 3·xH2O), 
+sodium nitrate (NaNO3), cysteamine hydrochloride 
+salt (cysteamine·HCl), and Nafion perfluorinated 
+resin solution (5 wt% in isopropyl alcohol (IPA)) 
+were purchased from Sigma-Aldrich. Ir black was 
+purchased from Alfa Aesar. IPA (99%) was obtained 
+from Junsei and sulfuric acid (H 2SO4, 95%) was 
+obtained from Samchun. DI water with resistivity of 
+more than 18.3 MΩ·cm was prepared with Human 
+Power 2+ Scholar (Human Corporation).
+Synthesis of IrO 2 Nanoneedles: Adams’ fusion 
+method was adopted with modification to 
+synthesize ultrathin IrO 2 nanoneedles. IrCl 3·xH2O 
+100 mg, NaNO 3 2 g, and cysteamine·HCl were 
+dissolved in 5 mL of deionized water. To make 
+NN-L, 50 mg of the cysteamine·HCl was used. 
+NN-M and NN-S were made with 25 and 10 mg 
+additions of the cysteamine·HCl, respectively. The 
+solution was stirred for 1 h at 80 °C and transferred 
+to a convection oven at 80 °C to evaporate the 
+water. The dried powders were finely ground, 
+transferred to an alumina crucible, and calcined in 
+a furnace. The calcination was performed at 450 °C 
+for 30 min. Various calcination temperatures (350, 
+450, 550, and 650 °C) were tested. The calcined 
+samples were cooled to room temperature and 
+thoroughly washed with copious amounts of DI 
+water. IrO2 unshaped NPs were synthesized without 
+cysteamine·HCl at otherwise the same condition as 
+the nanoneedles.
+Electrochemical Measurements: Electrochemical 
+measurements were conducted with a typical three 
+electrodes setup using a potentiostat (CHI 760E, 
+CH Instruments), a GC RDE (PINE), and 1 m H2SO4 
+electrolyte. Pt wire was used as a counterelectrode 
+and a reference electrode was 3 m NaCl Ag/AgCl 
+(RE-5B, BASi). Temperature of the electrochemical 
+cell was maintained at 25 °C. All the potentials were 
+calibrated with a reversible hydrogen electrode (RHE). The RHE was 
+measured by performing hydrogen evolution and hydrogen oxidation 
+on a Pt RDE in a H 2-purged electrolyte prior to each measurement. 
+The catalyst inks were prepared by dispersing 24.5 mg of catalysts into 
+the solution consisting of isopropanol 3.74 mL, DI water 1.24 mL, and  
+20 µL of 5 wt% Nafion solution. The working electrode was prepared 
+by dropping the catalyst ink with a catalyst loading of 0.25 mg cm −2 
+on the GC RDE. [50,51] All the half-cell measurements were conducted in 
+an Ar-saturated electrolyte. The catalysts were activated by performing 
+50 cycles of CV from 0.05 V RHE to 1.5 V RHE with a scan rate of  
+500 mV s −1.[7,8] The C S was estimated using a polished GC RDE, 
+assuming that the GC surface is atomically smooth. [10,11] The C S and 
+the CDL were measured using CV in the nonfaradaic current region with 
+scan rates of 5, 10, 20, 30, 40, 50, 60, and 70 mV s −1. The ECSA was 
+calculated by dividing the C DL with the C S.[10,11,46] The electrochemical 
+impedance spectroscopy (EIS) and linear sweep voltammetry (LSV) were 
+measured at 1600 rpm. EIS was performed at 1.6 V RHE in a frequency 
+range from 10−2 to 106 Hz. LSV was taken from 1.35 VRHE to 1.7 VRHE with 
+a scan rate of 10 mV s −1. Chronopotentiometry at a current density of 
+10 mA cm−2 was performed for 2 h to evaluate the durability of the IrO 2 
+catalysts.[10,11]
+Single cell Fabrication and Operation in a PEM Water Electrolyzer: 
+The membrane electrode assembly was prepared with a commercial 
+30 wt% Pt/C (Premetek) for a cathode, and Nafion 117 for a proton 
+exchange membrane, and the prepared IrO 2 catalysts for an anode. The 
+geometric area was 6.76 cm 2. Catalyst inks were prepared by dispersing 
+the catalysts in the solution consisting of IPA, water, and 5% Nafion 
+solution. The Pt/C ink was sprayed onto a carbon paper (JNTG) for the 
+cathode, and the IrO2 ink was sprayed onto a polytetrafluoroethylene film 
+substrate (Alphaflon) for the anode using an electrospray (NanoNC). 
+The IrO 2 layers were transferred to the Nafion 117 membrane using a 
+Adv. Funct. Mater. 2018, 28, 1704796
+Figure 4. Comparison of OER performance before and after 2 h galvanostatic OER operation 
+at 10 mA cm −2. The solid line represents initial performance and the dashed line represents 
+performance after the durability test. a) LSV curves of IrO 2 NN-L and unshaped nanoparti-
+cles monitored with a scan rate of 10 mV s −1. The inset shows chronopotentiometry curves 
+measured at 10 mA cm −2 for 2 h. b) Tafel plot and c) EIS results of the NN-L and unshaped 
+nanoparticles. EIS was obtained at 1.6 V RHE. d) Change in overpotentials after the durability 
+test; the x-axis represents initial overpotential and the y-axis represents overpotential after the 
+durability test. The region surrounded by blue dashed lines indicates a target area proposed by 
+Jaramillo and co-workers.[11]
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 6 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (6 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+hot-press. Ti diffusion layer (Bekaert) was pretreated in boiling oxalic 
+acid and washed with DI water. The Pt/C coated carbon paper cathode, 
+the IrO2 coated Nafion 117 membrane, and the pretreated Ti diffusion 
+layer were hot-pressed to fabricate a single cell. The catalyst loadings  
+of the Pt/C for the cathode and the IrO 2 for the anode were  
+1.8 mg Pt cm −2 and 4 mg oxide cm −2, respectively. Ti plates were used as 
+a current collector on both anode and cathode. The flow channel was 
+of parallel type. The electrolyzer cell was operated at 80 °C. DI water 
+preheated to 80 °C was supplied to the anode at a constant flow rate 
+of 0.1 mL min −1. Points on the polarization curves were obtained with 
+galvanostatic measurements at current densities of 0.1, 0.2, 0.25, 0.3, 0.4, 
+0.5, 0.75, 1, 1.25, 1.5, 1.75, and 2 A cm−2. EIS curves were obtained at 2 V.  
+The durability of the electrolyzer was tested by chronopotentiometry at a 
+current density of 2 A cm −2.
+Characterizations: TEM images were obtained using a TF30 ST 
+(Tecnai) with an accelerating voltage of 300 kV. HR-TEM and HAADF-
+STEM images were obtained at an acceleration voltage of 200 kV with 
+double spherical aberration (C S) correctors on a Titan cubed G2 60–300 
+(FEI).[52] XPS was performed using a K-alpha (Thermo). Binding energies 
+were calibrated using the advantageous C 1s signal at 284.8 eV as a 
+reference. XRD patterns were obtained using a SmartLab (RIGAKU). BET 
+surface areas of the prepared catalysts were measured by an ASAP 2020 
+(Micromeritics). UV–vis DRS absorption spectra were obtained using a 
+Lambda 1050 (Perkin Elmer). Electrical conductivity was measured at 
+room temperature using the collinear four-point probe method. [47] The 
+pressurized IrO2 pellets were prepared using 300 mg at 200 MPa with 
+a diameter of 13 mm and a thickness of ≈200 µm. The exact thickness 
+was measured using a surface profiler, ASIQ3 (KLA Tencor). A high 
+impedance current source was used and an electrometer (Keithley 236) 
+was used to measure the voltage.
+Supporting Information
+Supporting Information is available from the Wiley Online Library or 
+from the author.
+Acknowledgements
+This work was supported by Korea Institute of Energy Technology 
+Evaluation and Planning (20153010041750), the Global Frontier R&D 
+program of Center for Multiscale Energy System (2011-0031570) and 
+2015R1A2A2A01004467 through the National Research Foundation of 
+Korea.
+Conflict of Interest
+The authors declare no conflict of interest.
+Keywords
+durability, iridium oxide, nanoneedles, oxygen evolution reaction,  
+water oxidation
+Received: August 21, 2017
+Revised: September 27, 2017
+Published online: November 27, 2017
+[1] M. Carmo, D. L. Fritz, J. Merge, D. Stolten, Int. J. Hydrogen Energy 
+2013, 38, 4901.
+[2] D. Bessarabov, H. Wang, H. Li, N. Zhao, PEM Electrolysis for 
+Hydrogen Production – Principles and Applications, CRC Press Taylor 
+& Francis Group, Boca Raton, USA 2015.
+[3] L. R. Ma, S. Sui, Y . C. Zhai, J. Power Sources 2008, 177, 470.
+[4] Y . Surendranath, M. W. Kanan, D. G. Nocera, J. Am. Chem. Soc. 
+2010, 132, 16501.
+[5] E. Antolini, ACS Catal. 2014, 4, 1426.
+[6] A. Grimaud, K. J. May, C. E. Carlton, Y . L. Lee, M. Risch, W. T. Hong, 
+J. G. Zhou, Y . Shao-Horn, Nat. Commun. 2013, 4, 2439.
+[7] J. Lim, S. Yang, C. Kim, C. W. Roh, Y . Kwon, Y . T. Kim, H. Lee, Chem. 
+Commun. 2016, 52, 5641.
+[8] H. N. Nong, H. S. Oh, T. Reier, E. Willinger, M. G. Willinger, V. Petkov, 
+D. Teschner, P. Strasser, Angew. Chem., Int. Ed. 2015, 54, 2975.
+[9] L. C. Seitz, C. F. Dickens, K. Nishio, Y . Hikita, J. Montoya, A. Doyle, 
+C. Kirk, A. Vojvodic, H. Y . Hwang, J. K. Norskov, T. F. Jaramillo,  
+Science 2016, 353, 1011.
+[10] C. C. L. McCrory, S. H. Jung, J. C. Peters, T. F. Jaramillo, J. Am. 
+Chem. Soc. 2013, 135, 16977.
+[11] C. C. L. McCrory, S. Jung, I. M. Ferrer, S. M. Chatman, J. C. Peters, 
+T. F. Jaramillo, J. Am. Chem. Soc. 2015, 137, 4347.
+[12] N. Danilovic, R. Subbaraman, K. C. Chang, S. H. Chang, 
+Y . J. J. Kang, J. Snyder, A. P. Paulikas, D. Strmcnik, Y . T. Kim, D. Myers,  
+V. R. Stamenkovic, N. M. Markovic, J. Phys. Chem. Lett. 2014, 5, 2474.
+[13] N. Danilovic, R. Subbaraman, K. C. Chang, S. H. Chang, 
+Y . J. Kang, J. Snyder, A. P. Paulikas, D. Strmcnik, Y . T. Kim, D. Myers,  
+Adv. Funct. Mater. 2018, 28, 1704796
+Figure 5. PEM water electrolyzer single cell test results measured at  
+80 °C using IrO2 NN-L and NP calcined at 450 °C. a) Polarization curves 
+recorded by galvanostatic measurements, b) EIS at 2 V RHE, and c) chro-
+nopotentiometry curves measured at 2 A cm −2.
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- page 7 ---
+www.afm-journal.dewww.advancedsciencenews.com
+1704796 (7 of 7) © 2017 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim
+Adv. Funct. Mater. 2018, 28, 1704796
+V. R. Stamenkovic, N. M. Markovic, Angew. Chem., Int. Ed. 2014, 53, 
+14016.
+[14] T. Reier, M. Oezaslan, P. Strasser, ACS Catal. 2012, 2, 1765.
+[15] C. Wang, Y . M. Sui, G. J. Xiao, X. Y . Yang, Y . J. Wei, G. T. Zou, B. Zou, 
+J. Mater. Chem. A 2015, 3, 19669.
+[16] D. Chandra, N. Abe, D. Takama, K. Saito, T. Yui, M. Yagi,  
+ChemSusChem 2015, 8, 795.
+[17] M. Bernicke, E. Ortel, T. Reier, A. Bergmann, J. F. de Araujo, 
+P. Strasser, R. Kraehnert, ChemSusChem 2015, 8, 1908.
+[18] W. Hu, Y . Q. Wang, X. H. Hu, Y . Q. Zhou, S. L. Chen, J. Mater. 
+Chem. 2012, 22, 6010.
+[19] H. S. Oh, H. N. Nong, T. Reier, M. Gliech, P. Strasser, Chem. Sci. 
+2015, 6, 3321.
+[20] Y . C. Pi, N. Zhang, S. J. Guo, J. Guo, X. Q. Huang, Nano. Lett. 2016, 
+16, 4424.
+[21] C. X. Zhao, H. T. Yu, Y . C. Li, X. H. Li, L. Ding, L. Z. Fan, J. Electro-
+anal. Chem. 2013, 688, 269.
+[22] J. W. Ko, W. H. Ryu, I. D. Kim, C. B. Park, Chem. Commun. 2013, 49, 
+9725.
+[23] Y . G. Li, P. Hasin, Y . Y . Wu, Adv. Mater. 2010, 22, 1926.
+[24] Y . Q. Zhang, B. Ouyang, J. Xu, G. C. Jia, S. Chen, R. S. Rawat, 
+H. J. Fan, Angew. Chem., Int. Ed. 2016, 55, 8670.
+[25] F. M. Toma, A. Sartorel, M. Iurlo, M. Carraro, P. Parisse, 
+C. Maccato, S. Rapino, B. R. Gonzalez, H. Amenitsch, T. Da Ros, 
+L. Casalis, A. Goldoni, M. Marcaccio, G. Scorrano, G. Scoles, 
+F. Paolucci, M. Prato, M. Bonchio, Nat. Chem. 2010, 2, 826.
+[26] Y . X. Lu, S. F. Du, R. Steinberger-Wilckens, Appl. Catal., B 2016, 199, 
+292.
+[27] M. Li, Z. Zhao, T. Cheng, A. Fortunelli, C. Y . Chen, R. Yu, Q. Zhang, 
+L. Gu, B. V. Merinov, Z. Lin, E. Zhu, T. Yu, Q. Jia, J. Guo, L. Zhang, 
+W. A. Goddard 3rd, Y . Huang, X. Duan, Science 2016, 354, 1414.
+[28] X. F. Liu, N. Fechler, M. Antonietti, Chem. Soc. Rev. 2013, 42, 8237.
+[29] M. A. Einarsrud, T. Grande, Chem. Soc. Rev. 2014, 43, 2187.
+[30] L. H. Li, J. X. Deng, J. Chen, X. Y . Sun, R. B. Yu, G. R. Liu, X. R. Xing, 
+Chem. Mater. 2009, 21, 1207.
+[31] Y . Mao, S. Banerjee, S. S. Wong, J. Am. Chem. Soc. 2003, 125, 15718.
+[32] A. L. Tiano, C. Koenigsmann, A. C. Santulli, S. S. Wong, Chem. 
+Commun. 2010, 46, 8093.
+[33] W. Z. Wang, C. K. Xu, G. H. Wang, Y . K. Liu, C. L. Zheng, Adv. Mater. 
+2002, 14, 837.
+[34] C. Y . Xu, Q. Zhang, H. Zhang, L. Zhen, J. Tang, L. C. Qin, J. Am. 
+Chem. Soc. 2005, 127, 11584.
+[35] S. D. Song, H. M. Zhang, X. P. Ma, Z. G. Shao, R. T. Baker, B. L. Yi, 
+Int. J. Hydrogen Energy 2008, 33, 4955.
+[36] R. S. Chen, Y . S. Huang, Y . M. Liang, D. S. Tsai, Y . Chi, J. J. Kai, 
+J. Mater. Chem. 2003, 13, 2525.
+[37] E. Hosono, S. Fujihara, K. Kakiuchi, H. Imai, J. Am. Chem. Soc. 
+2004, 126, 7790.
+[38] W. Z. Wang, C. K. Xu, X. S. Wang, Y . K. Liu, Y . J. Zhan, C. L. Zheng, 
+F. Q. Song, G. H. Wang, J. Mater. Chem. 2002, 12, 1922.
+[39] Y . K. Liu, G. H. Wang, C. K. Xu, W. Z. Wang, Chem. Commun. 2002, 
+1486.
+[40] C. K. Xu, Y . K. Liu, G. D. Xu, G. H. Wang, Mater. Res. Bull. 2002, 37, 
+2365.
+[41] P. M. Rorvik, T. Lyngdal, R. Saeterli, A. T. J. van Helvoort, 
+R. Holmestad, T. Grande, M. A. Einarsrud, Inorg. Chem. 2008, 47, 
+3173.
+[42] R. Adams, R. L. Shriner, J. Am. Chem. Soc. 1923, 45, 2171.
+[43] Y . W. Jun, J. S. Choi, J. Cheon, Angew. Chem., Int. Ed. 2006, 45, 3414.
+[44] J. Park, E. A. Kang, C. J. Bae, J. G. Park, H. J. Noh, J. Y . Kim,  
+J. H. Park, J. H. Park, T. Hyeon, J. Phys. Chem. B 2004, 108, 13594.
+[45] J. W. Seo, Y . W. Jun, S. J. Ko, J. Cheon, J. Phys. Chem. B 2005, 109, 
+5389.
+[46] S. Jung, C. C. L. McCrory, I. M. Ferrer, J. C. Peters, T. F. Jaramillo, 
+J. Mater. Chem. A 2016, 4, 3068.
+[47] H. S. Oh, H. N. Nong, P. Strasser, Adv. Funct. Mater. 2015, 25, 1074.
+[48] S. H. Chang, N. Danilovic, K. C. Chang, R. Subbaraman, 
+A. P. Paulikas, D. D. Fong, M. J. Highland, P. M. Baldo,  
+V. R. Stamenkovic, J. W. Freeland, J. A. Eastman, N. M. Markovic, 
+Nat. Commun. 2014, 5, 4191.
+[49] J. Polonsky, P. Mazur, M. Paidar, E. Christensen, K. Bouzek, 
+Int. J. Hydrogen Energy 2014, 39, 3072.
+[50] J. Suntivich, K. J. May, H. A. Gasteiger, J. B. Goodenough,  
+Y . Shao-Horn, Science 2011, 334, 1383.
+[51] A. Grimaud, O. Diaz-Morales, B. H. Han, W. T. Hong, Y . L. Lee, 
+L. Giordano, K. A. Stoerzinger, M. T. M. Koper, Y . Shao-Horn, Nat. 
+Chem. 2017, 9, 457.
+[52] H. S. Oh, H. N. Nong, T. Reier, A. Bergmann, M. Gliech, 
+J. F. de Araujo, E. Willinger, R. Schlogl, D. Teschner, P. Strasser,  
+J. Am. Chem. Soc. 2016, 138, 12552.
+ 16163028, 2018, 4, Downloaded from https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.201704796 by East China Uni Of Sci & Tech, Wiley Online Library on [30/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

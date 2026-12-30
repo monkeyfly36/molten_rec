@@ -1,0 +1,317 @@
+
+--- page 1 ---
+Supporting information 
+TiO2-supported IrPtOx as efficient low-iridium catalysts for 
+water oxidation in proton exchange membrane electrolyzer 
+Qian Penga, Songru Fanga, Haoyang Lina, Yue Huanga, Miaoyu Lina, Huaiqin Fub, 
+Xiaoxiao Maoa, Fangxin Maoa, , Pengfei Liua, , Huagui Yanga 
+a Key Laboratory for Ultrafine Materials of Ministry of Education, Shanghai 
+Engineering Research Center of Hierarchical Nanomaterials, School of Materials 
+Science and Engineering, East China University of Science and Technology, Shanghai 
+200237, China 
+b School of Environment and Science, Gold Coast Campus, Griffith University, Gold 
+Coast, QLD 4222, Australia 
+ 
+Experimental Section 
+Chemicals. Titanium dioxide (TiO 2, rutile, 99.8%, 60 nm ) and chloroplatinic acid 
+hexahydrate (H2PtCl6·6H2O) were purchased from Macklin. Sodium nitrate (NaNO3), 
+potassium nitrate (KNO3), hydrochloric acid (HCl) and perchloric acid (HClO 4) were 
+purchased from Sinopharm Chemical Reagent Co., Ltd. Nafion solution (5 wt%) were 
+purchased from Sigma -Aldrich. Iridium(Ⅲ) chloride trihydrate (IrCl 3·3H2O) was 
+purchased from Adamas beta. Platinum on graphitized carbon (Pt/C, 40 wt%) was 
+purchased from Shanghai Hesen Electric Co., Ltd. Iridium dioxide ( IrO2) was 
+purchased from Anhui S hengshui New Energy Technology Co., Ltd.  Sulfuric acid 
+(H2SO4) was purchased from Shanghai Titan Technology Co., Ltd.  N212 and N115 
+ 
+ Corresponding author.  
+E-mail address: pfliu@ecust.edu.cn (P. F. Liu), fxmao@ecust.edu.cn (F. Mao) 
+ 
+
+--- page 2 ---
+proton exchange membrane were purchased from Suzhou Shengernuo Technology Co., 
+Ltd. Platinum-plated titanium felt was purchased from Bekaert New Materials.  All 
+chemicals were used as received without further purification and all deionized water 
+used for synthesis and analysis was purified to >18.2 MΩ cm by Millipore system. 
+Catalysts Synthesis. 
+Synthesis of PtO2/TiO2. PtO2/TiO2 were prepared by a facile epitaxial growth method. 
+Typically, 200 mg of rutile TiO 2 was dispersed in an aqueous H₂PtCl₆ solution under 
+stirring for 0.5 h to form a homogeneous suspension. After aging for 6 h, the mixture 
+was transferred to a freeze dryer and maintained at  -45 ℃ for 24 h, yielding a yellow 
+hybrid powder. The obtained powder was then calcined in a muffle furnace at 400 ℃ 
+for 2 h to produce the PtO2/TiO2 catalyst.  
+Synthesis of E-IrPtOx/TiO2. E -IrPtOx/TiO2 was prepared through a molten salt 
+method. Typically, 15 mg of PtO2/TiO2 was dispersed in 30 mL of deionized water and 
+stirred for 12 h to obtain a homogeneous suspension. Subsequently, 30 mL of ethanol, 
+30 mg of IrCl3, 600 mg of NaNO3, and 400 mg of KNO3 were added to the suspension 
+under continuous stirring for 0.5 h. The mixture was then evaporated to dryness using 
+a rotary evaporator, followed by drying in a vacuum oven at 60 ℃ for 12 h, yielding a 
+yellow mixed powder.  The obtained powder was thoroughly ground in a mortar, 
+transferred to a crucible, and placed in a preheated muffle furnace at 450 °C. After 
+calcination for 30 min, the sample was rapidly removed and allowed to cool naturally 
+to room temperature in air. The  resulting product was washed three times with a 
+deionized water/ethanol mixture. Next, the material was soaked in 1 M HCl for 24 h to 
+
+--- page 3 ---
+remove residual impurities, followed by another three washing cycles with the 
+deionized water/ethanol mixture. Finally, the product was dried under vacuum at 60 °C 
+for 12 h to obtain the E-IrPtOx/TiO₂ catalyst.  
+Synthesis of IrO2/TiO2. The preparation of IrO2/TiO2 was similar to that of E-
+IrPtOx/TiO2, except that rutile TiO2 was used as support. 
+Synthesis of S-IrPtOx/TiO2. The preparation of S-IrPtOx/TiO2 was similar to that of E-
+IrPtOx/TiO2, except that rutile TiO 2 was used as the support, and both iridium and 
+platinum precursors were introduced in a single step during the fusion process. 
+Characterization. The crystal structure of the samples was recorded by X -ray 
+diffraction (XRD, D/max2550V). The morphology of the samples was characterized by 
+scanning electron microscopy (SEM, Hitachi S4800, Thermo Fisher Helios G4 UC), 
+and transmission electron microscopy (TEM, JEOL JEM 2010, operated at 200 kV). 
+Scanning transmission electron microscopy (STEM) characterization was performed 
+using Thermo Fisher Talos F200X. Aberration -corrected scanning transmission 
+electron microscopy (AC-STEM) operated on a Thermo Fisher Themis Z transmission 
+electron microscope equipped with two aberration correctors. High angle annular dark 
+field (HAADF)-STEM images were recorded using a convergence semi angle of 11 
+mrad, and inner- and outer collection angles of 59 and 200 mrad, respectively. Energy 
+dispersive X-ray spectroscopy (EDS) was carried out using 4 in -column Super-X 
+detectors. More detailed chemical compositions were collected on X-ray photoelectron 
+spectroscopy (XPS, Thermo fisher nexsa), and all binding energies were calibrated 
+using the C 1s peak at 284.8 eV as the reference. More detailed structural information 
+
+--- page 4 ---
+was obtained using Raman spectroscopy (Lab RAM HR Evolution, Excitation was 
+performed using a 532 nm laser).  Inductively coupled plasma optical emission 
+spectroscopy (ICP-OES) was carried out on an Agilent 725 to determine the Ir, Pt and 
+Ti concentration, to dissolve the catalyst completely, 2 mg catalyst was dissolved in 20 
+mL aqua regia and subjected to hydrothermal treatment at 140 °C for 12 h.  In-situ 
+SEIRAS was recorded in the home-built reflection accessory with external reflection 
+configuration using an FTIR spectrometer equipped with a PerkinElmer spectrum 100 
+detector, and spectra were obtained from an average of 32 scans with a resolution of 16 
+cm-1. The thin Au film with a thickness of ∼10 nm is prepared on a Si prism using 
+electroless deposition described previously. The electrocatalyst powder (5 mg) was 
+dispersed in a mixture of 960 μL isopropanol and 40 μL Nafion® solution (5 wt%) to 
+prepare the ink. 200 μL ink was dropped on the Au underlayer and dried in the air for 2 
+times. For spectroelectrochemical measurements, the catalyst-coated Si ATR crystal is 
+placed in a three-electrode spectroelectrochemical cell as the working electrode, and 
+platinum wire and Ag/AgCl electrode (3.5 mol/L KCl) were used as the counter and 
+reference electrodes, respectively. Prior to electrochemical measurements, the 
+electrolyte (0.1 mol/L HClO4) was injected into the cells. A CHI 760E electrochemical 
+station was employed to record the electrochemical response. Spectra are presented in 
+absorbance, with positive and negative peaks showing an increase and decrease in 
+signal, respectively. The spectra were collected for every minute at 0.1 V with a dwell 
+time of 20 min. 
+ 
+
+--- page 5 ---
+Electrochemical Measurements. All electrochemical measurements were carried in a 
+three-electrode system with an electrochemical station (CHI 660E) in an H-type cell at 
+room temperature. The electrocatalyst powder (5 mg) was dispersed in a mixture of 960 
+μL isopropanol and 40 μL Nafion® solution (5 wt%). After 30 min of sonication, 5 μL 
+of homogeneous ink was dropped onto a 3 mm diameter GC electrode (area 0.07065 
+cm-2), dried in air for 30 min, and then used as the working electrode. For the Ag/AgCl 
+(3.5 mol/L KCl) electrode, it was used as the reference electrode, and the Pt mesh was 
+used as the counter electrode. The Ag/AgCl (3.5 mol/L KCl) reference electrode was 
+calibrated relative to the RHE. Calibration was performed in a high-purity H2 saturated 
+0.1 mol/L HClO4 electrolyte. CV was performed at a scan rate of 1 mV/s, assuming that 
+the average of the two potentials at which the current exceeded zero was the 
+thermodynamic potential for the hydrogen electrode reaction (0.20 68 V in 0.1 mol/L 
+HClO4). All potentials were referenced to RHE by the following calculation: ERHE = 
+EAg/AgCl + 0.0591× pH + 0.2068 V. For LSV and CV, the scan rate was set to 5 mV/s, 
+unless otherwise specified. And all LSV curves were corrected (100%) using the iR 
+compensation method. When performing LSV, CV tests, the electrolyte was rotated by 
+external magnetic stirring at 550 rpm, sufficient to remove visible bubbles formed on 
+the electrode surfaces. The magnetic stirring was not performed when the CVs were 
+collected for ECSA calculations.  Stability tests were performed using a 
+Chronopotentiometry (CP) test with a current density of 10 mA/cm2 in 0.1 mol/L HClO4 
+with 1 cm2 carbon paper (catalyst loading: 1 mg/cm2). To study the mechanism of the 
+water oxidation reaction, 0.5 mol/L H2SO4 fixed with (CH3)4NCl (c[(CH3)4NCl] = 0.1 
+
+--- page 6 ---
+mol/L) was used. 
+Calculation of Mass Activity. The mass activity of catalysts was determined by the 
+following equation: 
+Mass activity= imcatal.×Ir wt%  (1) 
+where i is the current density, mcatal. is the loading of catalysts on the electrode and 
+Ir wt% is the mass ratio of Ir in catalysts, which is obtained from the results of ICP -
+OES. 
+Calculation of Electrochemical Active Surface Area (ECSA) and Specific Activity. 
+The specific activity ( js) was computed via normalizing the current by ECSA. ECSA 
+was estimated from the electrochemical double-layer capacitance (Cdl) by the following 
+equation:  
+ECSA= Cdl
+0.035 mF cm-2  (2) 
+The value for Cdl was determined via CV scanning in a non -Faradic region from 1.21 
+to 1.31 V vs. RHE with scanning rate of 20, 40, 60, 80, 100 and 120 mV/s. The Cdl was 
+evaluated by the following equation:  
+Cdl=
+|ja| + |jc|
+2v  
+ (3) 
+where ja and jc are the anodic and cathodic current densities, respectively. v is the scan 
+rate. 
+Differential Electrochemical Mass Spectrometric Measurements. A typical test was 
+carried out in a three-electrode cell with N2 saturated 0.1 mol/L HClO4 as electrolyte. 
+Firstly, the pristine samples were labelled with 18O isotopes in 18O-labelled 0.1 mol/L 
+HClO4 solution at 1.5 V for 10 min. The resultant electrodes were then rinsed with 
+
+--- page 7 ---
+H216O for several times and dried in an oven to remove the residual H218O. Before the 
+DEMS measurement, cyclic voltammetry was performed in the range of 0.6 -1.2 V at 
+50 mV/s to further purge the adsorbed 18O species on the electrode. After these 
+processes, the in situ DEMS measurement was carried out with applied potential on the 
+samples. After these processes, in situ DEMS measurements were conducted by 
+applying six potentiostatic cycles (1.5 V for 100 s, followed by open -circuit potential 
+for 100 s). 
+PEMWE Measurements. The membrane electrode assemblies (MEAs) were 
+constructed using N212 or N115 by the catalyst -coated membrane method. The 
+catalysts were first dispersed in a mixture of isopropanol and distilled water with a ratio 
+of 1:1. The Nafion solution (5 wt%) was added with the ionomer amount of 20 wt% for 
+the anode and cathode. The homogeneous inks were sprayed onto Nafion membrane 
+and then under the conditions of 140 °C and 2.5 MPa, it was hot-pressed for 2 min. The 
+catalyst mass loadings were 0.18 mgIr/cm2 and 0.4 mgPt/cm2 for anode and cathode, 
+respectively, as determined by ICP -OES. The 0.4 mm thick Ti felt with 0.3 μm Pt 
+coating (Pt/Ti felt) was used as porous transport layers (PTLs) for anode and carbon 
+paper for cathode PTLs. The active area was 5 cm 2. During the test, the cell was 
+maintained at 80 °C and ambient pressure. 
+The voltage losses (η) were deconvoluted into Ohmic loss ( ηOhmic), kinetic loss 
+(ηKinetic), and mass transport loss ( ηMass transfer ) by combining analyses from 
+Electrochemical Impedance Spectroscopy (EIS) and Tafel plots (Angew. Chem. Int. Ed. 
+14(2026): e5206101). 
+
+--- page 8 ---
+Specifically, the value of ηOhmic is given by Equation (4): 
+                        ηOhmic = j × HFR (V)                          (4) 
+where j represents the current density (A /cm2) and HFR denotes the high -frequency 
+resistance (Ω cm 2) obtained from electrochemical impedance spectroscopy (EIS), 
+equivalent to the ohmic resistance.  
+For detailed overvoltage analysis, the polarization curve was initially corrected for 
+ohmic resistance to obtain EOhmic-corrected. Then, the Tafel slope was obtained from the 
+linear fit of the EOhmic-corrected versus log j in the low current density region. Finally, the 
+tafel curve was extrapolated to the maximum current density to obtain E Kinetic. 
+Assuming the HER is non-polarizable, the overall kinetic overpotential of the cell was 
+attributed to the OER, with a Tafel slope b expressed as 2.303 × 
+𝑅𝑇
+4𝐹 (where R is the 
+ideal gas constant, T is temperature, and F is Faraday’s constant). The value of ηKinetic 
+was calculated by Eq. 5: 
+                         ηKinetic = b × log(
+𝑗
+𝑗0
+)（V）                    (5) 
+where j is the applied current density and j0 is the exchange current density. 
+Finally, the value of ηMass transfer was determined using Eq. 6: 
+                     ηMass transfer = EOhmic-corrected – EKinetic（V）            (6) 
+
+--- page 9 ---
+ 
+Fig. S1. XRD patterns of PtO 2/TiO2 and rutile TiO2. The standard powder diffraction 
+patterns of PtO2 (PDF#75-1059) and rutile TiO2 (PDF#73-2224) are marked pink and 
+green, respectively. 
+ 
+ 
+Fig. S2. SEM image of PtO2/TiO2. 
+Notes: From the SEM micrograph, it is evident that the surface of TiO2 is uniformly 
+coated with a layer of material. 
+ 
+
+
+--- page 10 ---
+ 
+Fig. S3. TEM images of PtO2/TiO2 and corresponding elemental maps of Pt, Ti and O. 
+Notes: From the TEM micrographs, a uniform shell layer of oxidized Pt was formed 
+on the surface of TiO2. 
+ 
+ 
+Fig. S4. XRD patterns of IrO2/TiO2 and S-IrPtOx/TiO2. The standard powder diffraction 
+patterns of IrO2 (PDF#86-0330) and rutile TiO2 (PDF#73-2224) are marked purple and 
+green, respectively. 
+
+
+--- page 11 ---
+ 
+Fig. S5. SEM images of (a) E-IrPtOx/TiO2, (b) IrO2/TiO2 and (c) S-IrPtOx/TiO2. 
+ 
+ 
+Fig. S6. Elemental distribution maps of E-IrPtOx/TiO2 correspond to Fig. 1d. 
+ 
+ 
+ 
+ 
+ 
+
+
+--- page 12 ---
+ 
+Fig. S7. TEM images of E-IrPtOx/TiO2. 
+Notes: The above three images are used to analyze and measure the statistical particle 
+size, and the corresponding particle size data are shown in Fig. 1e. 
+ 
+ 
+Fig. S8. Ir 4f XPS spectra of E-IrPtOx/TiO2 and IrO2/TiO2. 
+ 
+ 
+Fig. S9. The high-resolution Ir 4f XPS spectra of (a) S-IrPtOx/TiO2 and (b) IrO2/TiO2. 
+
+
+--- page 13 ---
+ 
+Fig. S10. Relative content distribution of Ir species with different oxidation states (Ir3+ 
+and Ir4+) calculated from the XPS peak areas. 
+ 
+ 
+Fig. S11. The high-resolution Pt 4f XPS spectrum. 
+
+
+--- page 14 ---
+ 
+ 
+Fig. S12. CV test with scan rate from 20 mV/s to 120 mV/s for (a) E-IrPtOx/TiO2 and 
+(b) IrO2/TiO2 and (c) S-IrPtOx/TiO2 (d) c-IrO2 and (e) the electrochemical active surface 
+area (ECSA) comparison. 
+ 
+
+
+--- page 15 ---
+ 
+Fig. S13. LSV curve s of (a) E-IrPtOx/TiO2 and (b) IrO 2/TiO2 with/without adding 
+TMA+. 
+ 
+Fig. S14. LSV curves of (a) E -IrPtOx/TiO2 and (b) IrO 2/TiO2 under different pH 
+conditions. 
+ 
+Fig. S15. DEMS tests of 16O16O, 18O16O and 18O18O signals from the 18O-labeled (a) 
+E-IrPtOx/TiO2 and (b) IrO2/TiO2 in 0.1 mol/L HClO4 in H216O. 
+
+
+--- page 16 ---
+ 
+Fig. S16. The XPS spectra of O 1s of (a) E-IrPtOx/TiO2 and (b) IrO2/TiO2. 
+ 
+ 
+Fig. S17. Ir 4f XPS spectra of (a) E-IrPtOx/TiO2 and (b) IrO2/TiO2 after reaction (24 
+h@10 mA/cm2 in 0.1 mol/L HClO4). 
+ 
+ 
+
+
+--- page 17 ---
+ 
+Fig. S18. XRD patterns of (a) E-IrPtOx/TiO2 and (b) IrO2/TiO2 after reaction (24 h@10 
+mA/cm2 in 0.1 mol/L HClO4). The standard powder diffraction pattern s of IrO2 
+(PDF#86-0330) and rutile TiO 2 (PDF#73-2224) are marked purple and green, 
+respectively. 
+Notes: The triangles represent the diffraction peaks of the carbon paper, and the 
+pentagram represent the diffraction peaks of IrO2. 
+ 
+ 
+Fig. S19. The dissolution rate of Ir during the 100 h galvanostatic test in three electrodes 
+system, the loading amount of the catalyst is 1 mg/cm2. 
+ 
+
+
+--- page 18 ---
+ 
+Fig. S20. EIS curves of PEMWE using N115 operated at 2 A/cm2. 
+ 
+ 
+Fig. S21. Breakdown of kinetic overpotential, ohmic overpotential, and mass transfer 
+overpotential of the PEMWE using (a) E-IrPtOx/TiO2 and (b) IrO 2/TiO2 anodes, 
+respectively. 
+  

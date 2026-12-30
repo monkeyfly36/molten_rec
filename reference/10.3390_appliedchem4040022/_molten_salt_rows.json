@@ -1,0 +1,21 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "amorphous Ir0.8Ru0.2O2",
+    "DOI": "10.3390/appliedchem4040022",
+    "Journal": "AppliedChem",
+    "Publication_date": "2024",
+    "Application": "OER",
+    "Base_precursor": "[\"H2IrCl6\",null]",
+    "Dopant_precursor": "[[\"RuCl3\",null]]",
+    "Elements": "[\"Ru\"]",
+    "Salt": "[[\"NaNO3\",null]]",
+    "Temperature": "350",
+    "Time": "120",
+    "Product": "Ir0.8Ru0.2O2",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"Three-Electrode\",\"Electrolyte\":\"0.5M_H2SO4\",\"Temp_C\":25}",
+    "Overpotential": "null",
+    "Stability": "[[10,24]]"
+  }
+]

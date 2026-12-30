@@ -1,0 +1,667 @@
+
+--- page 1 ---
+Journal of Materials Science & Technology 300 (2027) 54–62 
+Contents lists available at ScienceDirect 
+Journal of Materials Science & Technology 
+journal homepage: www.elsevier.com/locate/jmst 
+Research Article 
+Molten salt crystallized ZrRuO2 solid solutions with suppressed lattice 
+oxygen redox for durable acidic water oxidation 
+Chengquan Zhang a , b , Yurui Wang b , Guoxuan Pang b ,Y u Yang b ,M a n Liu b ,Y a n Lv a , 
+Linghui Yin a , Yingxia Wei a ,M i n Gyu Kim c , ∗,X u e y a n Wu a , ∗, Jixi Guo a , ∗,Y a n g Liu b , d , ∗
+a State Key Laboratory of Chemistry and Utilization of Carbon Based Energy Resources, College of Chemistry, Xinjiang University, Urumqi 830017, China 
+b Shandong Provincial Key Laboratory for Science of Material Creation and Energy Conversion, Science Center for Material Creation and Energy Conversion, 
+Institute of Frontier Chemistry, School of Chemistry and Chemical Engineering, Shandong University, Qingdao 266237, China 
+c Beamline Research Division, Pohang Accelerator Laboratory, Pohang University of Science and Technology, Pohang 37673, Republic of Korea 
+d Suzhou Research Institute, Shandong University, Suzhou 215123, China 
+a r t i c l e i n f o 
+Article history: 
+Received 26 August 2026 
+Revised 30 November 2026 
+Accepted 30 November 2026 
+Available online 16 December 2026 
+Keywords: 
+Molten salt 
+RuO2 solid solution electrocatalysts 
+Electron localization engineering 
+Suppressed lattice-oxygen redox 
+Acidic OER 
+a b s t r a c t 
+Obtaining ruthenium dioxide (RuO2 ) solid solution electrocatalysts with suppressed lattice oxygen (OL ) 
+redox for the durable and eﬃcient acidic oxygen evolution reaction is urgently desired. Herein, we report 
+a molten salt-mediated synthesis strategy of a ZrRuO2 solid solution in a sodium nitrate (NaNO3 ) ﬂux, 
+wherein the cationic repulsion between Na+ and Ru4 + /Zr4 + ions plays a role in dispersing solute metal 
+atoms and suppressing grain overgrowth. The oxidizing NO3 − anions accelerate the rapid crystallization 
+of the solid-solution oxide. Consequently, a highly crystalline zirconium-substituted solid-solution (MS- 
+ZrRuO2 ) nanocatalyst with an ultra-small size is successfully obtained. The molten salt bath also induces 
+localized tensile strain, which physically stretches the Ru-O bonds. The atomic Zr substitution enhances 
+the electron localization degree of OL , while simultaneously optimizing the Ru electronic structure to 
+prevent its over-oxidation at high potentials. These results are carefully conﬁrmed by comprehensive ex- 
+perimental and theoretical analyses. Our electrode demonstrates a well-balanced activity-stability proﬁle, 
+with an overpotential of 167 mV at 10 mA cm−2 in 0.5 M H2 SO4 and robust stability for over 700 h. In ad- 
+dition, the proton exchange membrane water electrolyzer assembled with the MS-ZrRuO2 anode exhibits 
+notable stable acidic water electrolysis up to 500 h at 50 mA cm−2 . 
+© 2026 Published by Elsevier Ltd on behalf of The editorial oﬃce of Journal of Materials Science & 
+Technology. 
+1. Introduction 
+While highly suited for dynamic and sustainable hydrogen 
+(H2 ) production [ 1–5 ], the widespread application of proton ex- 
+change membrane water electrolysis (PEMWE) is fundamentally 
+hindered by the sluggish kinetics and severe corrosivity of the an- 
+odic oxygen evolution reaction (OER) [ 6–9 ]. Consequently, com- 
+mercial PEMWEs remain dependent on scarce and costly iridium 
+(Ir) catalysts [ 10 , 11 ]. 
+Compared to Ir-based catalysts, ruthenium (Ru)-based catalysts 
+(e.g., ruthenium dioxide (RuO2 )) have emerged as promising anode 
+catalysts due to their high intrinsic OER activity and relatively low 
+cost [ 12–14 ]. However, driven by the electron delocalization of lat- 
+tice oxygen (OL ), the aggravated O 2p and Ru 4d orbital hybridiza- 
+tion results in excessively strong Ru-O covalency, thereby inducing 
+∗ Corresponding authors. 
+E-mail addresses: mgkim@postech.ac.kr (M.G. Kim), Wuxy90@xju.edu.cn (X. 
+Wu), jxguo1012@163.com (J. Guo), youngliu@sdu.edu.cn (Y. Liu) . 
+OL -adsorbed oxygen (Oads , Oads from water) coupling during acidic 
+OER and generating a high concentration of oxygen vacancies (OV ). 
+Those massive OL losses leave the Ru atoms coordinatively unsat- 
+urated, making them susceptible to oxidation into a high-valence 
+state (e.g., RuO4 ) under acidic and high-potential conditions [ 15 ]. 
+Thus, the OL -mediated mechanism (LOM) becomes inevitable 
+[ 9 , 16 ], ultimately leading to the structural collapse of catalysts, ac- 
+companied by a severe decline in both activity and stability. 
+To balance activity and stability, substituting with heteronuclear 
+metal atoms to form a solid solution can effectively regulate the 
+Ru-O bond strength and suppress the LOM pathway [ 17 ]. This ap- 
+proach leverages the dual effects of speciﬁc heteronuclear atoms 
+in achieving electronic modulation and weakening the Ru-O bond. 
+Speciﬁcally, the asymmetry between the dopants and host atoms 
+induces localized lattice distortion, which may improve the elec- 
+tronic delocalization on OL and preserve the stable electronic struc- 
+ture of the Ru site [ 18 ]. Those favorable modulations can decrease 
+O 2p-Ru 4d orbital lateral hybridization and thus weaken Ru-O 
+bonds to inhibit the LOM mechanism, further mitigating the over- 
+https://doi.org/10.1016/j.jmst.2026.11.090 
+1005-0302/© 2026 Published by Elsevier Ltd on behalf of The editorial oﬃce of Journal of Materials Science & Technology. 
+
+--- page 2 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 1. The principle of the catalyst design concept. Schematic illustration for the process of molten salt synthesis, presenting the merits of the molten salt bath and the 
+advantages of catalysts. 
+oxidation of Ru species (Ru> 4 + ) [ 19 ]. However, conventional syn- 
+thesis methodologies to obtain such solid solutions, e.g., thermal 
+decomposition [ 20 ], sol-gel [ 21 ], or hydrothermal methods [ 22 ], 
+face severe bottlenecks: (1) Traditional solid-phase or gas-phase 
+calcination often suffers from inhomogeneous precursor mixing or 
+sluggish solid-phase diffusion, hindering solute atoms’ penetration 
+into the RuO2 lattice. This typically induces inactive surface impu- 
+rities and uneven strain distribution. (2) Although the hydrother- 
+mal method usually features catalysts with large surface areas 
+and abundant defects, it easily induces Ru dissolution under harsh 
+acidic OER conditions. High-temperature calcination can improve 
+crystallinity integrity, but it severely aggravates particle agglomer- 
+ation, reducing the number of active sites. (3) Transition metals 
+(e.g., Co, Ni) effectively optimize the electronic structure of Ru, yet 
+remain thermodynamically unstable under acidic OER conditions. 
+Their rapid leaching triggers uncontrollable surface reconstruction, 
+neutralizing the predesigned electronic modulation. 
+Thus, this work proposes a strategy to fabricate RuO2 solid 
+solutions with sodium nitrate (NaNO3 ) molten salt assistance 
+( Fig. 1 and Fig. S1 in the Supplementary Materials). By inge- 
+niously marrying the unique physicochemical properties of NaNO3 
+with the strong Lewis acidity of the zirconium (Zr) solute atoms, 
+we achieved unprecedented, precise regulation over both the mi- 
+crostructure and electronic environment of RuO2 [ 23–25 ]. Strik- 
+ingly distinct from conventional solid-state reactions, the NaNO3 
+system at high temperatures serves as a dynamic liquid hot bath, 
+reducing the energy barrier of ionic diffusion, allowing Zr4 + and 
+Ru4 + to achieve atomic-level homogeneous mixing within the 
+liquid-phase environment [ 26 ]. The fast mass transport of this 
+molten-salt liquid phase enables an ideal balance between local- 
+ized lattice expansion and uniform Zr substitution, generating a 
+unique localized strain ﬁeld around Ru sites that cannot be at- 
+tained by conventional thermal decomposition or solvothermal 
+routes. Meanwhile, NO3 − works as an oxygen pump to accelerate 
+the nucleation of the ZrRuO2 solid solution. The abundant Na+ ions 
+in the NaNO3 molten salt effectively exert an electrostatic repul- 
+sion between catalyst cations, thereby mitigating agglomeration of 
+newly formed particles [ 27 ]. Consequently, the NaNO3 -assisted ap- 
+proach not only achieves the formation of highly dispersed ZrRuO2 
+nanocrystals at a lower temperature but also eliminates lattice de- 
+fects in the catalyst. This results in the exposure of highly crys- 
+talline active facets and increases the catalytic surface area [ 28 ]. 
+Furthermore, unlike previously reported ZrRuO2 catalysts, which 
+generally fail to simultaneously suppress LOM and lower the ad- 
+sorbate evolution mechanism (AEM) energy barrier, our molten- 
+salt-tailored coordination environment modulates the Ru d-band 
+center to optimize adsorption energies of intermediates (∗OH, ∗O, 
+and ∗OOH) and immobilizes lattice oxygen to restrain OV genera- 
+tion and Ru leaching under acidic OER. This targeted structural de- 
+sign leverages the larger Zr atomic radius to induce lattice tensile 
+strain and weakens the Ru-O covalency. The extrinsic Zr-O bonds 
+with stronger covalency enhance the electron localization at neigh- 
+boring OL and suppress the LOM pathway. Crucially, Zr4 + exhibits 
+more outstanding thermodynamic stability under acidic and high- 
+potential conditions. The larger electronegativity of Ru atoms in- 
+duces electron transfer from Zr to Ru, shifting the Ru d-band cen- 
+ter further away from the Fermi level, which optimizes its aﬃn- 
+ity toward key O-containing intermediates during the AEM path- 
+way. This unique electronic redistribution not only breaks the lin- 
+ear scaling relations of intermediate (∗OH and ∗OOH) adsorption 
+to radically boost intrinsic activity but also prevents Ru from be- 
+ing further oxidized into soluble Ru> 4 + , successfully improving the 
+stability-activity trade-off of RuO2 . 
+The resulting MS-ZrRuO2 obtained at 350 °C exhibits opti- 
+mized catalytic performance, manifested not only by a low over- 
+potential of 167 mV at 10 mA cm−2 but also by an excep- 
+tional durability of MS-ZrRuO2 exceeding 700 h of continuous 
+operation in 0.5 M H2 SO4 . Comprehensive investigations conﬁrm 
+that the higher nanocrystal integrity and reduced Ru-O covalency 
+effectively enhance the stability by bypassing OL leaching and 
+Ru overoxidation, and that the Zr substitution-induced electronic 
+modulation preserves the more favorable Ru state for the AEM 
+process. In addition, the PEMWE assembled with the MS-ZrRuO2 
+anode exhibits notable stability in acidic water electrolysis up to 
+500 h at 50 mA cm−2 . 
+2. Results and discussion 
+2.1. Synthesis and characterization of the nanocatalysts 
+MS-ZrRuO2 nanocatalysts were formed in the molten salt 
+(NaNO3 ) at 350 °C by annealing the precursor with a 0.1 Zr and 
+0.9 Ru molar ratio column feed. Due to the repulsion between 
+cationic Na and Ru, which spreads the nucleation and crystallo- 
+graphic points, such a hot liquid bath allowed the uniform dis- 
+tribution of small-sized nanoparticles with higher crystal phases 
+[ 2 ]. According to the widely accepted LaMer mechanism (Fig. S2) 
+[ 29 ], the precursor in molten salt triggered a rapid reaction, cor- 
+responding to the burst nucleation process [ 30 ]. The differential 
+thermogravimetric analysis (DTG) reveals substantially lower nu- 
+cleation temperature thresholds (300 °C) in molten salt than in 
+the non-molten salt case (400 °C) ( Fig. 2 (a)). This is because NO3 −
+serves as an oxygen pump, continuously extracting O2 into the 
+hot bath. This accelerated oxidation kinetics promotes the trans- 
+55
+
+--- page 3 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 2. Catalyst preparation and morphology. (a) DTG of the precursor. (b) XRD patterns with the local magnetic (110) peak and (101) peak of all catalysts. (c–e) HRTEM 
+images of ZrRuOX , MS-RuO2 , and MS-ZrRuO2 . (f and g) HRTEM images of MS-ZrRuO2 corresponding to the dashed area in (d) and the corresponding geometric phase analysis 
+(GPA) image for strain ( εxy ). (h–k) Scanning transmission electron microscope-energy-dispersive X-ray spectroscopy (STEM-EDX) mapping images of MS-ZrRuO2 . 
+formation of Ru/Zr into ZrRuO2 [ 28 ]. As a result, the nanocata- 
+lyst formation temperature is signiﬁcantly reduced. Furthermore, 
+compared with MS(KNO3 -NaCl)-RuO2 prepared by calcination in a 
+KNO3 /NaCl molten-salt medium, MS-ZrRuO2 exhibits more distinct 
+lattice fringes, a lower formation temperature, and sharper X-ray 
+diffraction (XRD) peaks (Fig. S3). Meanwhile, metal-ion mass trans- 
+fer and the Ru/Zr interdiffusion are promoted simultaneously. 
+The transmission electron microscope (TEM) images ( Figs. 2 (c) 
+and S6(a)) reveal that calcination without molten salt results in 
+a ZrRuOX displaying typical amorphous features. By contrast, the 
+intact nanoparticulate crystals about 5 nm in size and with a 
+dominant (110) facet orientation of MS-ZrRuO2 and MS-RuO2 pre- 
+pared via molten-salt calcination are shown in the TEM and high- 
+resolution TEM (HRTEM) images ( Figs. 2 (d and e), S4(a and b), and 
+S5(a and b)). As observed from the HRTEM images, the average lat- 
+tice spacing along (110) for MS-RuO2 is 0.314 nm ( Fig. 2 (d)), which 
+is rather close to the 0.315 nm of the theoretical value for com- 
+mercial RuO2 (Com-RuO2 , PDF# 00– 040– 1290), but this value 
+increases to 0.319 nm after Zr-doping in MS-ZrRuO2 ( Fig. 2 (e)). 
+In addition, the GPA analysis [ 10 , 31–33 ] ( Figs. 2 (f and g) and 
+S5(e and f)) shows that MS-ZrRuO2 has a more pronounced shear 
+strain compared to MS-RuO2 , which is the primary factor con- 
+tributing to lattice expansion. This tensile strain can also be con- 
+ﬁrmed by the (110) diffraction peak downshifting of MS-ZrRuO2 
+compared to that of MS-RuO2 in the XRD patterns ( Fig. 2 (b)). 
+Meanwhile, the broad diffraction peaks of ZrRuOX are also ob- 
+served in the XRD patterns, providing complementary evidence 
+that aligns well with the observation from the TEM images. High- 
+angle annular dark-ﬁeld-STEM and corresponding EDX elemental 
+mapping images display the atomic homogeneous distribution of 
+Ru (88.97 at.%) and Zr (11.03 at.%) (Table S1) elements among the 
+bulk phase ( Figs. 2 (h–k), S5(c), and S6(c)). 
+To explore the effects of NaNO3 molten salt and atomic Zr sub- 
+stitution on the electronic structures and chemical states, XPS was 
+carried out. The XPS survey spectra (Fig. S7) exhibit distinct Zr 3d 
+characteristic peaks, which provide direct evidence for the success- 
+ful integration of Zr into the RuO2 lattice. In Fig. 3 (a), the XPS 
+spectra of the Ru 3p3/2 peak for the MS-RuO2 can be divided into 
+two peaks located at about 462.3 and 465.3 eV, which can be as- 
+signed to the Ru4 + 3p3/2 and Ru> 4 + 3p3/2 , respectively. Compared 
+with MS-RuO2 , the Ru> 4 + 3p3/2 peak of MS-ZrRuO2 and ZrRuOX 
+demonstrates a lower binding energy (462.1 eV), suggesting the 
+possible electron transfer from Zr to Ru. A similar conclusion can 
+also be obtained from the Zr 3d XPS spectra; Zr doping causes 
+those peaks to shift toward higher binding energy in MS-ZrRuO2 
+and ZrRuOX ( Fig. 3 (b)) [ 34 ]. Relative to MS-RuO2 , the Ru 3p and 
+Zr 3d spectra of ZrRuOX present peak shift proﬁles that mirror 
+those of MS-ZrRuO2 , underscoring the electronic modulation ex- 
+erted by Zr. Moreover, Zr substitution mitigates the LOM by lower- 
+ing the OV concentration, while concurrently promoting the local- 
+ization of OL electronic states, which collectively lead to a substan- 
+tial improvement in stability ( Fig. 3 (c)) [ 35 ]. The superior stability 
+of the molten-salt-synthesized catalyst is validated by the compar- 
+ative analysis, as the ZrRuOX prepared in the absence of molten 
+salt suffers from excessive Oads , which induce signiﬁcant leaching 
+and impair structural integrity. 
+In addition, the change in Ru valence states and Ru-O bond 
+lengths is revealed by the Ru K-edge XANES ( Figs. 3 (d and e), S8, 
+and S9). The absorption edges of MS-ZrRuO2 and MS-RuO2 shift 
+to a higher energy position compared with those of references, in- 
+cluding RuO2 and Ru metal, verifying that the average oxidation 
+state of Ru in MS-ZrRuO2 and MS-RuO2 is higher than 4 + [ 36–
+38 ], which is also consistent with the XPS conclusion about the 
+Ru> 4 + presence. The absorption edge of ZrRuOX closely resembles 
+56
+
+--- page 4 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 3. Electronic structure characterizations. (a–c) Ru 3p, Zr 3d, and O 1s X-ray photoelectron spectroscopy (XPS) spectra on the surface of MS-ZrRuO2 , MS-RuO2 , and ZrRuOX 
+catalysts. (d and e) The Ru K-edge X-ray absorption near-edge structure (XANES) and extended X-ray absorption ﬁne structure (EXAFS) spectra of MS-ZrRuO2 , MS-RuO2 , and 
+ZrRuOX catalysts with Ru foil and RuO2 as references. (f) The Zr K-edge XANES of MS-ZrRuO2 and ZrRuOX catalysts with Zr foil and ZrO2 as references. 
+that of the RuO2 standard, suggesting that the Ru species are in 
+an oxidation state close to + 4. The k3 -weighted Fourier-transform 
+(FT)-EXAFS spectra of RuO2 show two prominent FT peaks in the r - 
+space range between 1.0 and 3.8 ˚A for the Ru K-edge, correspond- 
+ing to the ﬁrst-shell Ru-O and second-shell Ru-O-Ru/Zr bonds, re- 
+spectively ( Fig. 3 (e)). The best-ﬁtting EXAFS results show that the 
+Ru-O bond length in MS-ZrRuO2 (1.994 ˚A) is slightly longer than 
+that in MS-RuO2 (1.961 ˚A), substantiating weaker Ru-O bond in- 
+teraction [ 14 , 39 ]. The amorphous nature of the ZrRuOX is corrob- 
+orated by the FT-EXAFS spectra, which show an absence of high-R 
+coordination shells (after 3.0 ˚A) and signiﬁcantly damped peak in- 
+tensities compared with other catalysts. This indicates a severe loss 
+of long-range periodic order and a highly disordered local coordi- 
+nation environment for the Ru atom, a ﬁnding that is consistent 
+with the broad diffraction features observed in the XRD pattern. 
+XANES at the Zr K-edge shows a closed near-edge absorption en- 
+ergy with commercial ZrO2 , indicating that the Zr oxidation state 
+in MS-ZrRuO2 and ZrRuOX is close to + 4. The corresponding FT- 
+EXAFS spectra at the Zr K-edge show the FT peaks in the r -space 
+range between 1.0 and 3.2 ˚A (Figs. S10 and S11), which can be 
+assigned to the Zr-O and Zr-O-Zr/Ru coordination. The above ex- 
+perimental results imply that the Zr substitution effectively mod- 
+ulates the electronic structure of the RuO2 , weakening the Ru- 
+O covalency and suppressing the participation of OL in the OER 
+through enhanced electron localization. Concurrently, the molten- 
+salt treatment facilitates the formation of a highly crystalline struc- 
+ture, which, in synergy with the modulated electronic properties, 
+signiﬁcantly reinforces the long-term structural stability of the cat- 
+alyst [ 40–42 ]. 
+2.2. Electrocatalytic performance in acidic electrolyte and PEMWE 
+device performance 
+Subsequently, the OER activity of nanocatalysts was evaluated 
+using a typical three-electrode system in 0.5 M H2 SO4 . MS-ZrRuO2 
+with a Zr: Ru ratio of 1:9 and a calcination temperature of 350 °C 
+was selected based on its optimal performance (Fig. S12). As- 
+prepared MS-ZrRuO2 , MS-RuO2 , ZrRuOX , and Com-RuO2 powders 
+are employed as the contrast samples. Linear sweep voltammetry 
+(LSV) curves show that the Zr incorporation and NaNO3 molten 
+salt calcination signiﬁcantly improve the OER activity of RuO2 . The 
+overpotential for MS-ZrRuO2 at 10 mA cm−2 is 167 mV, lower 
+than that of MS-RuO2 (184 mV), ZrRuOX (370 mV), and Com-RuO2 
+(313 mV) ( Figs. 4 (a) and S13). The superior OER activity of MS- 
+ZrRuO2 is also reﬂected in the Tafel slope, with the smallest value 
+of 64.12 mV dec−1 among the tested catalysts, implying favorable 
+OER kinetics ( Fig. 4 (b)). Electrochemical impedance spectroscopy 
+(EIS) reveals that MS-ZrRuO2 exhibits the smallest semicircular arc, 
+which represents the lowest charge transfer resistance compared 
+with MS-RuO2 and ZrRuOX , conﬁrming enhanced kinetics among 
+the catalysts ( Fig. 4 (c)). To compare the intrinsic activity of differ- 
+ent catalysts, electrochemical speciﬁc surface area (ECSA) derived 
+from electrochemical double-layer capacitance ( Cdl ) was calculated 
+( Figs. 4 (d) and S14). The MS-ZrRuO2 shows higher Cdl (76.3 mF 
+cm−2 ) and ECSA (1907.5 cm2 ) than other catalysts, and the ECSA 
+is 1.53 and 14.40 times higher than those of MS-RuO2 and Com- 
+RuO2 , implying that the incorporation of Zr combined with NaNO3 
+molten salt calcination can signiﬁcantly enhance the exposure of 
+active sites ( Fig. 4 (e)). The ECSA-normalized OER activity still fol- 
+lows the order of MS-ZrRuO2 > MS-RuO2 > Com-RuO2 > ZrRuOX 
+(Fig. S15). Notably, the mass activity of MS-ZrRuO2 at 1.48 V vs. re- 
+versible hydrogen electrode (RHE) is 78.5 A g−1 Ru , which is 1.92- 
+and 28.5-fold higher than that of MS-RuO2 and Com-RuO2 , respec- 
+tively ( Fig. 4 (f)). Furthermore, MS-ZrRuO2 achieves a high turnover 
+frequency (TOF) value of up to 18.63 s−1 at 1.48 V vs. RHE, with 
+an overpotential increasing to 250 mV for acidic OER ( Fig. 4 (f)), 
+which is approximately 26.52 times higher than that of Com- 
+RuO2 (0.70 s−1 ), demonstrating the superior catalytic performance 
+of MS-ZrRuO2 . Moreover, cyclic voltammetry (CV) tests were con- 
+ducted to analyze the oxidation behavior of Ru sites during OER 
+(Fig. S16). As can be seen, MS-ZrRuO2 and MS-RuO2 display two 
+sets of redox peaks near 0.60 and 1.25 V, which can be readily 
+57
+
+--- page 5 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 4. OER electrocatalytic performance in acid and PEMWE device performance. (a and b) LSV curves and Tafel slopes for OER of MS-ZrRuO2 , MS-RuO2 , ZrRuOX , and 
+Com-RuO2 catalysts. (c) Nyquist plots of MS-ZrRuO2 , MS-RuO2 , ZrRuOX , and Com-RuO2 electrodes measured at 1.452 V vs. RHE. (d) The Cdl values of MS-ZrRuO2 , MS-RuO2 , 
+ZrRuOX , and Com-RuO2 . (e) The ECSA of MS-ZrRuO2 , MS-RuO2 , ZrRuOX , and Com-RuO2 . (f) The mass activity and TOF values at 1.48 V vs. RHE of MS-ZrRuO2 , MS-RuO2 , and 
+Com- RuO2 . (g) The CP curves at 10 mA cm−2 measured on MS-ZrRuO2 and MS-RuO2 catalysts in 0.5 M H2 SO4 . (h) The comparison of the overpotential at 10 mA cm−2 and 
+the durability in acidic OER between various reported electrocatalysts and our developed catalyst (Table S3). (i) Polarization curve for MS-ZrRuO2 anode-based electrolyzers, 
+and the inset is a schematic diagram of the PEMWE device assembly. (j) CP curve of MS-ZrRuO2 anode-based electrolyzers. 
+attributed to Ru3 + /Ru4 + and Ru4 + /Ru≥4 + , respectively. In compar- 
+ison, MS-ZrRuO2 exhibits a more pronounced cathodic reduction 
+peak within the shaded region (0.5–0.7 V vs. RHE) during the re- 
+verse (cathodic) scan, indicating a larger population of Ru sites ca- 
+pable of undergoing reversible redox transitions and thereby facil- 
+itating more eﬃcient charge transfer at the catalyst/electrolyte in- 
+terface. 
+The stability of the MS-ZrRuO2 was further evaluated by 
+chronopotentiometry (CP) testing at 10 mA cm−2 ( Fig. 4 (g)). Com- 
+pared with MS-RuO2 , which exhibits a limited stability of around 
+400 h, MS-ZrRuO2 sustains robust stability for over 700 h with a 
+negligible decay rate of merely 0.13 mV h−1 . After the 100 h stabil- 
+ity test, TEM characterization was performed. The MS-ZrRuO2 still 
+exhibits intact diffraction rings, distinct lattice fringes, and uniform 
+elemental distribution (Fig. S17). Strikingly, MS-ZrRuO2 delivers ex- 
+ceptionally outstanding OER performance in acidic media ( Fig. 4 (h) 
+and Table S3). 
+To investigate the practical application of the catalysts, we con- 
+structed an electrolyzer using MS-ZrRuO2 as the anode catalyst and 
+commercial 40 wt.% Pt/C as the cathode catalyst, together with 
+a sandwich proton exchange membrane (Naﬁon 212) ( Fig. 4 (i)). 
+The steady-state polarization curves (without iR compensation) at 
+80 °C clearly show that the MS-ZrRuO2 ||Pt/C electrolyzer requires 
+only 1.7 V to reach a current density of 1 A cm−2 . In addition, the 
+long-term stability of the MS-ZrRuO2 ||Pt/C electrolyzer is assessed 
+at a current density of 50 mA cm−2 ( Fig. 4 (j)), showing a negligi- 
+ble increase after operating for 500 h with an average degradation 
+rate of 0.142 mV h−1 . Furthermore, stable operation for 100 h is 
+achieved at a current density of 0.15 A cm−2 (Fig. S18). 
+2.3. Structural characterizations of catalysts after reaction 
+The concentrations of dissolved Ru in the electrolyte during the 
+CP test were determined by ICP-mass spectrometry ( Fig. 5 (a)). The 
+58
+
+--- page 6 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 5. Stability of physical and chemical structure. (a) The inductively coupled plasma (ICP)- optical emission spectroscopy-measured dissolved concentration of Ru from 
+MS-ZrRuO2 and MS-RuO2 working electrodes. (b) HRTEM image of MS-ZrRuO2 after 40 CV cycling reactions. (c–f) Ru 3p and O 1s XPS spectra of MS-ZrRuO2 and ZrRuOX 
+samples before and after 40 CV cycles. (g–i) The Ru K-edge XANES, EXAFS, and Zr K-edge XANES of MS-ZrRuO2 catalysts before and after 40 CV cycles. 
+suppressed dissolution rate of Ru in MS-ZrRuO2 directly underpins 
+the exceptional stability of our catalyst. To gain profound insights 
+into the evolution of structure and electronic states caused by our 
+strategy, the MS-ZrRuO2 , MS-RuO2 , and ZrRuOX electrodes were 
+also characterized after the stability test. The HRTEM images after 
+reaction ( Figs. 5 (b) and S19–S21) reveal that the crystalline struc- 
+ture of MS-ZrRuO2 is well-preserved with clear lattice fringes dis- 
+cernible throughout the catalyst particles. And GPA analysis under- 
+scores a more prominent shear strain in post-reaction MS-ZrRuO2 
+relative to MS-RuO2 (Fig. S22). The Ru 3p XPS spectra analysis in- 
+dicates that post-reaction, the Ru4 + content in the ZrRuOX catalyst 
+decreases sharply relative to MS-ZrRuO2 and MS-RuO2 ( Figs. 5 (c 
+and d) and S23). Meanwhile, a concurrent surge in OV concentra- 
+tion is observed in the O 1s XPS spectra of ZrRuOX ( Fig. 5 (e and 
+f)). Rapid leaching of catalyst components into the electrolyte is 
+observed (Fig. S24). As evidenced by the Ru K-edge XANES and EX- 
+AFS spectra of MS-ZrRuO2 , the electronic state of Ru and the Ru-O 
+coordination bond length are well maintained throughout the OER 
+process ( Figs. 5 (g and h), S25, and S26). A subtle shift toward a 
+higher oxidation state is observed in the Zr K-edge XANES spec- 
+tra. In contrast, both ZrRuOX and MS-RuO2 display elevated Ru ox- 
+idation states (Fig. S27). This divergence demonstrates that Zr in- 
+corporation exerts a protective effect against the overoxidation of 
+Ru in MS-ZrRuO2 , strongly reinforcing the XPS deductions. These 
+provide solid evidence for the structural and crystal stability rein- 
+forced by using NaNO3 molten bath calcination and the Zr atomic 
+incorporation. 
+2.4. Origin of improved stability 
+To elucidate the OER mechanism, we integrated multiple com- 
+plementary experimental characterizations. The pH-dependent LSV 
+analysis approach was ﬁrst used to illustrate the OER mechanism 
+[ 43 ]. In Fig. 6 (a–c), MS-ZrRuO2 shows a weaker pH dependence 
+than MS-RuO2 , suggesting that MS-RuO2 mainly follows the LOM 
+pathway, while the Zr atom substitution inhibits the LOM path- 
+way, shifting the reaction mechanism to the favorable AEM. To 
+further clarify the evolution of catalyst surface states during the 
+OER, in situ Raman spectroscopy was conducted to monitor the 
+structural and chemical valence state of MS-ZrRuO2 and MS-RuO2 
+under a continuous potential sweep from open-circuit potential 
+(OCP) to 1.5 V vs. RHE ( Fig. 6 (d and e)). The prominent vibra- 
+tional peaks observed at approximately 890, 978, and 1043 cm−1 
+are assigned to sulfuric acid (H2 SO4 ) absorption [ 44 ]. The observed 
+bands at 423 and 592 cm−1 are identiﬁed as the Eg and A1g modes 
+of RuO2 , corresponding to the typical Ru-O bonds in rutile struc- 
+tures. Upon anodic polarization from OCP to 1.50 V vs. RHE, dis- 
+tinct potential-dependent intermediate species are captured. No- 
+tably, for MS-ZrRuO2 , a peak emerges at 812 cm−1 with increas- 
+ing voltage, attributed unambiguously to the ∗OOH intermediate 
+59
+
+--- page 7 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 6. OER mechanism identiﬁcation. (a and b) LSV curves of MS-ZrRuO2 and MS-RuO2 in H2 SO4 solutions at different pH values. (c) Current density measured at 1.45 V 
+vs. RHE as a function of pH for MS-ZrRuO2 and MS-RuO2 . (d and e) In situ Raman spectra of MS-RuO2 and MS-ZrRuO2 in 0.5 M H2 SO4 conducted at continuously changing 
+potentials from OCP to 1.50 V vs. RHE. (f and g) In situ attenuated total reﬂection surface-enhanced infrared adsorption spectroscopy (ATR-SEIRAS) spectra measured on MS- 
+ZrRuO2 and MS-RuO2 electrodes from OCP to 1.60 V vs. RHE. (h) Schematic illustration of the operando differential electrochemical mass spectrometry (DEMS) measurement. 
+(i) DEMS signals of 32 O2 (16 O16 O) and 34 O2 (16 O18 O) products for MS-ZrRuO2 and MS-RuO2 . 
+stretching vibration in the AEM pathway. In stark contrast, a new 
+peak gradually emerges at 778 cm−1 under high anodic potentials 
+for MS-RuO2 , which is ascribed to the ∗OO intermediate in the 
+LOM. 
+Similar OER intermediates’ behaviors can also be traced by the 
+in situ ATR-SEIRAS ( Fig. 6 (f and g)). As expected, no distinct sig- 
+nals are detected at the OCP. As the potential increases to the OER 
+region ( > 1.30 V vs. RHE), the characteristic peaks at 1090 and 
+1017 cm−1 in MS-ZrRuO2 are attributed to ∗OOH and ∗OOL inter- 
+mediates, respectively. Notably, the relative weakness of the ∗OOL - 
+associated peak suggests that the OER on MS-ZrRuO2 proceeds pre- 
+dominantly via the AEM, with a minor contribution from the LOM. 
+The exclusive appearance of the ∗OOL intermediate-related char- 
+acteristic peaks for RuO2 veriﬁes the predominance of the LOM. 
+In situ DEMS, featuring high sensitivity, was conducted under the 
+18 O-labeling condition ( Figs. 6 (h) and S28). As shown in Fig. 6 (i), 
+only the weak 34 O2 (16 O18 O) mass signals can be detected on 
+the 18 O-labeled MS-ZrRuO2 surface, while MS-RuO2 displays much 
+stronger 34 O2 signals (Fig. S29). This suggests a dominance of the 
+AEM on the MS-ZrRuO2 catalyst, and a mechanism shift induced 
+by the atomic Zr substitution. 
+2.5. Origin of enhanced activity 
+Once the AEM mechanism is conﬁrmed, the OER activity is 
+mainly controlled by the key species transfer behavior. In situ EIS 
+was measured from 1.00 to 1.60 V vs. RHE within the 10−2 –105 Hz 
+frequency range in 0.5 M H2 SO4 ( Figs. 7 (a), S30, and S31(a)). Cor- 
+responding equivalent circuit models show three tandem compo- 
+nents, wherein the RS represents solution resistance, and the other 
+two tandem components respectively reﬂect the charge-transfer ki- 
+netics in the electrical double layer ( Q1 / R1 ) and intermediate trans- 
+fer among the active sites ( Q2 / R2 ) ( Fig. 7 (b)) [ 45 , 46 ]. Then, the 
+related species transfer numbers and the related resistance were 
+carefully simulated ( Fig. 7 (c and d) and Tables S4 and S5). It is 
+noteworthy that the MS-ZrRuO2 is characterized by a much higher 
+Q1 and lower R1 , manifesting the enlarged active surface area and 
+facilitated charge transfer mainly induced by the Zr dopants. How- 
+ever, the R1 values on these two samples tend to approximate each 
+other as the potential reaches about 1.35 V vs. RHE. And in the 
+low-frequency region, the signiﬁcantly higher Q2 and lower R2 val- 
+ues for MS-ZrRuO2 compared to MS-RuO2 signify enhanced charge- 
+transfer kinetics among active sites. This suggests that the Zr incor- 
+poration facilitates electron transport and exposes a larger number 
+of active sites, thereby accelerating the OER process. 
+Accordingly, the Bode plots with phase angle diagrams were ob- 
+tained ( Figs. 7 (e) and S28(b)), wherein the smaller phase angles in- 
+dicate faster charge diffusion and reaction kinetics during OER. The 
+phase angles of MS-RuO2 are 61.29 θ at 1.40 V and 14.77 θ at 1.50 V 
+(Fig. S31(b)), while MS-ZrRuO2 displays smaller values and a signif- 
+icantly decreased trend within the potential range ( Fig. 7 (e)). These 
+observations highlight the pivotal role of Zr doping in accelerating 
+charge transfer. 
+To comprehend the transfer behavior of key reaction inter- 
+mediates, we performed DRT analysis. Different frequency ranges 
+represent different interface resistances, and the relaxation time 
+τ ( τ = 1/ f , where f is the frequency) reﬂects the magnitude of 
+resistance. The DRT analysis deconvolutes the OER kinetics into 
+60
+
+--- page 8 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+Fig. 7. Experimental study for the origin of enhanced activity and theoretical investigation of balanced activity-stability. (a) In situ EIS spectra simulated on an MS-ZrRuO2 
+electrode from 1.00 to 1.60 V vs. RHE with 50 mV amplitude in 0.5 M H2 SO4 . (b) Diagram of simulated equivalent circuit models RS ( Q1 R1 )( Q2 R2 ). (c and d) Simulated Q1 R1 
+and Q2 R2 values of MS-ZrRuO2 and MS-RuO2 . (e) Bode plots on the MS-ZrRuO2 electrode measured from 1.10 to 1.60 V vs. RHE with an amplitude of 100 mV in 0.5 M H2 SO4 . 
+(f) The distribution of relaxation times (DRT) analysis from 1.00 to 1.60 V vs. RHE with an amplitude of 50 mV in 0.5 M H2 SO4 . (g) H2 O molecule adsorption energy of MS- 
+ZrRuO2 and MS-RuO2 . (h and i) Mechanistic schemes of the LOM and AEM pathways on MS-RuO2 and MS-ZrRuO2 , respectively. (j) Calculated LOM and AEM mechanism 
+energy barrier diagrams for the MS-ZrRuO2 conﬁguration. (k) Density of states (DOS) plots for MS-ZrRuO2 and MS-RuO2 . (l) Schematic molecular-orbital energy diagram for 
+MS-ZrRuO2 and MS-RuO2 toward the OER. 
+three distinct frequency domains: the high-frequency region as- 
+sociated with ohmic/contact resistance, the mid-frequency region 
+representing the charge-transfer process, and the low-frequency 
+region corresponding to the adsorption and transformation of oxy- 
+genated intermediates. The comprehensive shift of these character- 
+istic peaks toward smaller time constants in MS-ZrRuO2 provides 
+solid kinetic evidence for its superior OER performance ( Figs. 7 (f) 
+and S31(c)) [ 47–53 ]. The above analysis cooperatively demonstrates 
+that MS-ZrRuO2 exhibits signiﬁcantly reduced charge transfer re- 
+sistance and accelerated reaction kinetics. 
+2.6. Theoretical investigations 
+To elucidate the mechanistic origin of Zr-induced enhancement 
+in both activity and stability, we conducted systematic density 
+functional theory calculations. Guided by previous studies, the 
+RuO2 (110) facet was selected as the computational model due 
+to its lowest surface energy and thermodynamically stable six- 
+coordinated Ru sites (Fig. S32). First of all, the adsorption energy 
+of H2 O molecules on MS-RuO2 and MS-ZrRuO2 was calculated (Fig. 
+S33). The Ru site in Zr-O-Ru bridging oxygen structures reveals a 
+stronger H2 O adsorption capability (−0.933 eV) than that of Ru- 
+O-Ru (−0.672 eV) ( Fig. 7 (g)). It is evident that the bridging oxy- 
+gen structure in MS-ZrRuO2 is conducive to the formation of in- 
+termediates. To further conﬁrm the favorable OER pathway on MS- 
+ZrRuO2 , the Gibbs free energy was calculated following the AEM 
+and LOM pathways, respectively. Generally, the AEM pathway in- 
+cludes three typical oxygen intermediates (∗OH, ∗O, and ∗OOH) 
+( Figs. 7 (h) and S34), while the LOM pathway involves four oxygen 
+intermediates (∗OH, ∗O, ∗OO-Ov, and Ov-OH) ( Figs. 7 (i) and S35). It 
+can be seen that the potential-determining step (PDS) of the AEM 
+pathway is the ∗OOH formation with a thermodynamic limiting 
+potential of 1.80 eV, and the PDS of the LOM pathway is identiﬁed 
+as the conversion of ∗O to ∗OO-Ov with a thermodynamic limiting 
+potential of 1.85 eV ( Fig. 7 (j)). In comparison, MS-RuO2 exhibits a 
+higher PDS limiting potential (2.06 eV) in the AEM but a lower 
+one (1.65 eV) in the LOM (Figs. S36 and S37). It points out that the 
+Zr introduction is preferred to trigger the favorable AEM pathway, 
+which is also consistent with the above spectroscopy measurement 
+results. 
+Then, the DOS was analyzed to elucidate the electronic ori- 
+gin of the enhanced stability (Fig. S38). The d-band center ( εd ) 
+61
+
+--- page 9 ---
+C. Zhang, Y. Wang, G. Pang et al. Journal of Materials Science & Technology 300 (2027) 54–62
+shifts downward from −2.015 eV (MS-RuO2 ) to −2.296 eV (MS- 
+ZrRuO2 ), mitigating the over-binding of oxygen intermediates on 
+Ru sites to boost OER kinetics. Meanwhile, the O p-band cen- 
+ter ( εp ) also exhibits a prominent downward shift from −3.691 
+to −4.011 eV ( Fig. 7 (k)). This electronic modulation substantially 
+restrains the electron delocalization degree of OL , safeguarding 
+the OL against participating in the reaction. Accompanied by the 
+weaker hybridization of O 2p and Ru 4d ( Fig. 7 (l)), the decreased 
+covalency of the Ru-O bond validates a more stable coordination 
+framework against structural degradation. Consequently, the sup- 
+pressed OL delocalization and modulated Ru-O bonding coopera- 
+tively prevent active site dissolution, well explaining the superior 
+long-term durability of MS-ZrRuO2 observed experimentally. 
+3. Conclusions 
+In conclusion, MS-ZrRuO2 solid solution nanocatalysts featur- 
+ing high crystallinity and small particle size were successfully syn- 
+thesized in a NaNO3 molten bath. Crucially, this molten salt pro- 
+cess ensures structural uniformity and a highly crystalline solid 
+solution. Furthermore, the Zr atomic incorporation induces homo- 
+geneous strain and chemically tailors the electronic structure of 
+OL , thereby appropriately diminishing the Ru-O covalency. Con- 
+currently, the Zr atomic substitution enhances the electron lo- 
+calization degree of OL , while simultaneously optimizing the Ru 
+electronic structure by donating electrons to Ru sites to prevent 
+their over-oxidation at high potentials. The cooperative modula- 
+tion of coordination and electronic structure successfully turns 
+the reaction energetics to favor the more stable and highly eﬃ- 
+cient AEM. The resulting MS-ZrRuO2 electrode successfully breaks 
+the activity-stability trade-off, demonstrating an outstanding lifes- 
+pan while outperforming most reported acidic OER catalysts. This 
+work not only unravels the pivotal contributions of molten salt 
+chemistry and atomic substitution but also showcases an elaborate 
+electronic- and strain-engineering strategy toward state-of-the-art 
+catalysts. 
+CRediT authorship contribution statement 
+Chengquan Zhang: Writing –r e v i e w & editing, Writing – origi- 
+nal draft, Visualization, Validation, Project administration, Method- 
+ology, Investigation, Formal analysis, Data curation, Conceptualiza- 
+tion. Yurui Wang: Writing –r e v i e w & editing. Guoxuan Pang: 
+Writing –r e v i e w & editing. Yu Yang: Writing –r e v i e w & edit- 
+ing. Man Liu: Writing –r e v i e w & editing. Yan Lv: Writing –r e - 
+view & editing, Resources. Linghui Yin: Writing –r e v i e w & editing. 
+Yingxia Wei: Writing –r e v i e w & editing. Min Gyu Kim: Software. 
+Xueyan Wu: Writing –r e v i e w & editing, Resources, Funding ac- 
+quisition. Jixi Guo: Writing –r e v i e w & editing. Yang Liu: Writing 
+–r e v i e w & editing, Supervision, Resources, Project administration, 
+Methodology, Investigation, Funding acquisition. 
+Declaration of competing interest 
+The authors declare that they have no known competing ﬁnan- 
+cial interests or personal relationships that could have appeared to 
+inﬂuence the work reported in this paper. 
+Acknowledgements 
+This work was supported by the Qilu Young Scholars Program of 
+Shandong University (No. 11190082463246), the Taishan Scholars 
+Youth Expert Program of Shandong Province (No. tsqn202408012), 
+the Natural Science Foundation of Shandong Province (Nos. 
+2024HWYQ-031 and ZR2024ZD02), the Natural Science Foundation 
+of Jiangsu Province (No. BK20240419), the National Key Research 
+and Development Project of China (No. 2024YFA1509400), and the 
+Science and Technology Innovation Leader of Xinjiang Uygur Au- 
+tonomous Region of China (No. 2024TSYCCX0019). The authors 
+thank Prof. Min Gyu Kim, who comes from the BL10C beamline of 
+the Pohang Light Source (PLS-II, Korea) Facility for providing syn- 
+chrotron beam time. 
+Supplementary materials 
+Supplementary material associated with this article can be 
+found, in the online version, at doi:10.1016/j.jmst.2026.11.090 . 
+References 
+[1] B. Chong, J. He, D. Soto, Science 380 (2023) 509–515 . 
+[2] Q. Wang, Y. Gu, W. Zhu, Adv. Funct. Mater. 31 (2021) 2106765 . 
+[3] C. Klose, T. Saatkamp, A. Münchinger, Adv. Energy Mater. 10 (2020) 1903995 . 
+[4] W. Zheng, X. Cheng, P. Chen, Nat. Commun. 16 (2025) 337 . 
+[5] R. Liu, Z. Xu, F. Li, Chem. Soc. Rev. 52 (2023) 5652–5683 . 
+[6] S. Kong, A. Li, J. Long, Nat. Catal. 7 (2024) 252–261 . 
+[7] H. Li, Y. Lin, J. Duan, Chem. Soc. Rev. 53 (2024) 10709–10740 . 
+[8] R. Qin, G. Chen, X. Feng, Adv. Sci. 11 (2024) 2309364 . 
+[9] Q. Wang, Y. Cheng, H. Tao, Angew. Chem. Int. Ed. 62 (2023) e202216645 . 
+[10] S. Hao, H. Sheng, M. Liu, Nat. Nanotechnol. 16 (2021) 1371–1377 . 
+[11] Z. Xie, X. Liang, Z. Kang, CCS Chem. 7 (2025) 216–228 . 
+[12] W. He, X. Tan, Y. Guo, Angew. Chem. Int. Ed. 63 (2024) e202405798 . 
+[13] Y. Xue, J. Zhao, L. Huang, Nat. Commun. 14 (2023) 8093 . 
+[14] N. Yao, H. Jia, J. Zhu, Chem 9 (2023) 1882–1896 . 
+[15] Y. Wang, Y. Liu, J. Zhang, Sustain. Chem. Energy Mater. 1 (2025) 10 0 0 04 . 
+[16] H. Jin, X. Liu, P. An, Nat. Commun. 14 (2023) 354 . 
+[17] A. Grimaud, O. Diaz-Morales, B. Han, Nat. Chem. 9 (2017) 457–465 . 
+[18] Y. Liu, Y. Wang, R. Ma, Nano Energy 151 (2026) 111823 . 
+[19] Y. Liu, Y. Wang, H. Li, Nat. Commun. 16 (2025) 1717 . 
+[20] Z. Wu, L. Wang, Y. Kong, Angew. Chem. Int. Ed. 65 (2026) e22216 . 
+[21] J. Liu, Z. Zhao, C. Xu, Chin. J. Catal. 40 (2019) 1438–1487 . 
+[22] L. Lu, M. Lv, D. Wang, Appl. Catal. B-Environ. 200 (2017) 412–419 . 
+[23] L. Deng, H. Chen, S. Hung, J. Am. Chem. Soc. 146 (2024) 35438–35448 . 
+[24] C. Sakurai, T. Fukui, M. Okuyama, J. Am. Ceram. Soc. 76 (1993) 1061–1064 . 
+[25] G. Wang, C. Xie, H. Wang, Adv. Funct. Mater. 34 (2024) 2313672 . 
+[26] D. Kerridge, W. Shakir, Thermochim. Acta 136 (1988) 149–152 . 
+[27] Y. Hayashi, T. Kimura, T. Yamaguchi, J. Mater. Sci. 21 (1986) 757–762 . 
+[28] F. Wang, W. Wang, T. Wang, Angew. Chem. Int. Ed. 64 (2025) e202514922 . 
+[29] V. Lamer, R. Dinegar, J. Am. Chem. Soc. 72 (1950) 4 847–4 854 . 
+[30] H. Wang, C. Liu, Y. Ji, Nat. Mater. 25 (2026) 618–626 . 
+[31] M. Hytch, E. Snoeck, R. Kilaas, Ultramicroscopy 74 (1998) 131–146 . 
+[32] Y. Qin, T. Yu, S. Deng, Nat. Commun. 13 (2022) 3784 . 
+[33] L. Deng, S. Hung, Z. Lin, Adv. Mater. 35 (2023) 2305939 . 
+[34] D. Morgan, Surf. Interface Anal. 47 (2015) 1072–1079 . 
+[35] H. Liu, Z. Zhang, J. Fang, Joule 7 (2023) 558–573 . 
+[36] Z. Wu, F. Chen, B. Lie, Nat. Mater. 22 (2023) 100–108 . 
+[37] Z. Zhao, Q. Wang, X. Huang, Energy Environ. Sci. 13 (2020) 5143–5151 . 
+[38] Q. Feng, Q. Wang, Z. Zhang, Appl. Catal. B-Environ. 244 (2019) 494–501 . 
+[39] Y. Song, T. Liu, W. Feng, J. Am. Chem. Soc. 146 (2024) 31825–31835 . 
+[40] C. Lin, J. Li, X. Li, Nat. Catal. 4 (2021) 1012–1023 . 
+[41] X. Miao, L. Zhang, L. Wu, Nat. Commun. 10 (2019) 3809 . 
+[42] X. Wang, H. Zhong, S. Xi, Adv. Mater. 34 (2022) 2107956 . 
+[43] L. Giordano, B. Han, M. Risch, Catal. Today 262 (2016) 2–10 . 
+[44] T. Zhang, Q. Liu, H. Bao, Nat. Commun. 16 (2025) 1037 . 
+[45] Y. Liu, L. Wang, L. Chen, Angew. Chem. Int. Ed. 61 (2022) e202209555 . 
+[46] Y. Lu, T. Liu, C. Dong, Adv. Mater. 34 (2022) 2107185 . 
+[47] M. Yang, Z. Shi, Y. Cheng, Adv. Funct. Mater. 36 (2026) e75960 . 
+[48] A. Meng, L. Zhang, B. Cheng, Adv. Mater. 31 (2019) 1807660 . 
+[49] H.H. Zhai, P.F. Tan, M. Jiang, ACS Catal. 13 (2023) 8063–8072 . 
+[50] H.X. Liao, G.H. Ni, P.F. Tan, Adv. Mater. 35 (2023) 2300347 . 
+[51] C. Leng, Y. Zhang, J. Zhang, Adv. Funct. Mater. 36 (2026) e77098 . 
+[52] R. Madhu, A. Karmakar, S. Kumaravel, ACS Appl. Mater. Interfaces 14 (2022) 
+1077–1091 . 
+[53] W. Nie, Q. Zhang, X. Xiao, J. Mater. Sci. Technol. 251 (2026) 262–274 . 
+62

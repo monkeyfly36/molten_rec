@@ -1,0 +1,169 @@
+
+--- page 1 ---
+1 
+ 
+Supplementary Material 
+Amorphous/Crystalline Heterophase RuO2 for Efficient and Durable 
+Acidic Oxygen Evolution 
+Xinhui Yang1, Lin Zhang1, Wenyuan Gao1, Man Luo1, Jie Zhang1, Yibing Li1,*, 
+Jie Zhu1,* 
+ 
+ 
+
+--- page 2 ---
+2 
+ 
+Physical characterizations 
+Morphology and elemental mapping characterizations were carried out 
+using a field-emission scanning electron  microscope (FE -SEM) with 
+energy-dispersive X-ray spectroscopy (EDS) and  transmission electron 
+microscopy (TEM) working at a voltage of 200 kV. X-ray diffraction (XRD) of the 
+samples was performed on a PANalytical diffractometer (X'Pert PRO) with Cu 
+Kα (λ = 1.54056 Å) radiation (40 kV, 40 mA). X-ray photoelectron spectroscopy 
+(XPS) was conducted with an ESCALAB 250Xi with Al K α as the excitation 
+source. Raman spectra of samples were  recorded using a Thermo Fisher 
+Scientific DXR with a 532 nm laser. 
+Electrochemical measurements 
+All electrochemical measurements were tested using an electrochemical 
+workstation (CHI 760E, Chenhua, China) in  an O2-saturated 0.5 M H2SO4 
+electrolyte. The graphite rod, Hg/Hg2SO4 electrode, and catalyst samples 
+loaded on a Ti plate in a standard three-electrode cell served as the counter 
+electrode, reference electrode, and working electrode, respectively. All 
+potential values were referenced to a reversible hydrogen electrode (RHE) by 
+using E(RHE) = E(Hg/Hg2SO4) + 0.652. The OER polarization curves were 
+performed using linear sweep voltammetry (LSV) at a scan rate of 5 mV s−1 with 
+90%-iR correction. The electrochemical impedance spectroscopy (EIS) test 
+was acquired at 1.45 V vs. RHE in the frequency range of 100 kHz to 0.01 
+Hz. The double layer capacitance (Cdl) values of the catalysts were obtained 
+by cyclic voltammetry (CV) testing in the potential range of 1.152 to 1.252 V vs. 
+RHE at different scanning rates of 20, 40, 60, 80, and 100 mV s−1, respectively. 
+Chronopotentiometric measurements were conducted on a constant current 
+density of 10 mA cm−2. 
+ 
+
+--- page 3 ---
+3 
+ 
+ 
+Fig. S1. FE-SEM images of (a) a-RuO2, (b) a/c-RuO2, (c) c-RuO2. 
+ 
+
+
+--- page 4 ---
+4 
+ 
+ 
+ 
+Fig. S2. Comparison of overpotentials at 10 mA cm−2 and Tafel slopes for a/c-RuO2 with 
+those of recently reported Ir/Ru-based catalysts in acidic media. 
+ 
+
+
+--- page 5 ---
+5 
+ 
+ 
+ 
+Fig. S3. Mass activity of a-RuO2, a/c-RuO2, c-RuO2, and com-RuO2 at 250 mV 
+overpotential. 
+ 
+
+
+--- page 6 ---
+6 
+ 
+ 
+ 
+Fig. S4. EIS of a-RuO2, a/c-RuO2, c-RuO2, and com-RuO2. 
+ 
+ 
+
+
+--- page 7 ---
+7 
+ 
+ 
+Fig. S5. CV curves of (a) a -RuO2, (b) a/c -RuO2, (c) c -RuO2, and (d) com -RuO2 with 
+different scan rates in 0.5 M H2SO4 solution. 
+ 
+
+
+--- page 8 ---
+8 
+ 
+ 
+ 
+Fig. S6. ECSA-normalized OER polarization curves of a -RuO2, a/c-RuO2, c-RuO2, and 
+com-RuO2. 
+
+
+--- page 9 ---
+9 
+ 
+ 
+ 
+Fig. S7. XRD patterns of a/c-RuO2 after the OER stability test. 
+ 
+
+
+--- page 10 ---
+10 
+ 
+ 
+ 
+Fig. S8. FE-SEM image of a/c-RuO2 after the OER stability test. 
+ 
+
+
+--- page 11 ---
+11 
+ 
+ 
+ 
+Fig. S9. (a) TEM, and (b) HRTEM images of a/c-RuO2 after the stability test, the 
+illustration is the corresponding SAED diagram. 
+ 
+
+
+--- page 12 ---
+12 
+ 
+ 
+ 
+Fig. S10. (a) XPS survey spectrum, (b) Ru 3p, and (c) O 1s high-resolution spectra of 
+a/c-RuO2 after the OER stability test. 
+ 
+
+
+--- page 13 ---
+13 
+ 
+Table S1 TEM-EDS atomic content of a/c-RuO2 
+Element Atomic content (%) 
+Ru 33.7 
+O 66.3 
+Table S2 Comparison of the acidic OER performance of a/c -RuO2 with other 
+recently reported Ru/Ir-based electrocatalysts. 
+Catalyst Overpotential (mV) OER durability Reference 
+a/c-RuO2 163 150 h This work 
+Ru@IrOx 282 24 h Chem 2019, 5, 445-459 
+RuB2 223 10 h ACS Energy Lett. 2020, 5, 2457-2463 
+Cr0.6Ru0.4O2 178 10 h Nat. Commun. 2019, 10, 162 
+Y1.7Sr0.3Ru2O7 264 28 h ACS Nano 2021, 15, 11674-11683 
+ac-Cr0.53Ru0.47O2-δ 239 40 h Small 2024, 20, 2311172 
+IrO2-RuO2@Ru 281 20 h J. Mater. Chem. A 2017, 5, 17221-17229 
+RuSA-N-C 267 30 h Nat. Commun. 2019, 10,4849 
+MnRuOx-300 231 80 h Angew. Chem. Int. Ed. 2024, 63, e202405641 
+RuO2/D-TiO2 180 100 h ACS Catal. 2022, 12, 9437-9445 
+RuO2 NSs 199 80 h Energy Environ. Sci. 2020, 13 (12), 5143-5151 
+Cu-doped RuO2 188 8 h Adv. Mater. 2018, 30,1801351 
+
+--- page 14 ---
+14 
+ 
+Catalyst Overpotential (mV) OER durability Reference 
+La0.05-RuO2 190 150 h Inorg. Chem. 2025, 64, 4571–4579 
+Nd-doped RuO2 200 100 h J. Electroanal. Chem. 2024, 966, 118756 
+Y0.11Ru0.89O2−δ 195 100 h Appl. Surf. Sci. 2026, 717, 164755 
+V0.25Ru0.75O2 235 150 h Fuel. 2026, 422, 139167 
+ 

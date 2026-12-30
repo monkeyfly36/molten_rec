@@ -1,0 +1,1019 @@
+
+--- page 1 ---
+Supporting Information
+Structurally Disordered RuO2 Nanosheets with Rich Oxygen
+Vacancies for Enhanced Nitrate Electroreduction to Ammonia
+Y. Wang, H. Li, W. Zhou, X. Zhang, B. Zhang*, Y. Yu*
+
+--- page 2 ---
+SUPPORTING INFORMATION          
+1 
+ 
+Table of Contents 
+1. Experimental Procedures…………………………………………………..............................................................  2 
+2. Results and Discussion (Figures S1-S19 and Tables S1-S4)  .…....................................……..........................  5 
+3. References..…………………………………………………………………..............................................................29 
+4. Author Contributions.....…………………………………………………...........................................................……30 
+
+--- page 3 ---
+SUPPORTING INFORMATION          
+2 
+ 
+Experimental Procedures 
+1.1 Synthesis of amorphous RuO 2 (a-RuO2) nanosheets grown on carbon paper. First, 20.0 mg ruthenium acetylacetonate 
+(Ru(acac)3) and 37.5 mg potassium bromide (KBr) were dissolved into 15.0 mL ethanol and distilled water mixed solution (the 
+corresponding volume ratio is about 6). Under fierce stirring, the solution gradually became clarified dark red. A piece of clean carbon 
+paper (1 ×  3 cm2) was treated at 60 oC for 24 h using a mixture of water, concentrated nitric acid, and concentrated sulfuric acid with a 
+volume ratio of 1:1:1, and then immersed in the above -mentioned mixed solution. Next, the solution containing the carbon paper was 
+dried at 50 oC until the liquid evaporated. Finally, the carbon paper with the dark red precipitates on the surface was heated in a tube 
+furnace at 260 oC for 30 min with a heating rate of 5 oC min-1 under air. The as-acquired sample was washed with deionized water and 
+ethanol and then dried at room temperature. 
+1.2 Synthesis of low crystalline RuO2 (lc-RuO2) nanosheets grown on carbon paper. The synthesis of lc-RuO2 was similar to that 
+of a-RuO2, except the calcination condition was at 350 oC for 120 min with a heating rate of 5 oC min-1 under air.  
+1.3 Synthesis of high crystalline RuO 2 (hc-RuO2) nanosheets grown on carbon paper. The synthesis of lc -RuO2 was similar to 
+that of a-RuO2, except the calcination condition was at 500 oC for 120 min with a heating rate of 5 oC min-1 under air. 
+1.4 Characterization. The scanning electron microscopy (SEM) images and energy-dispersive X-ray spectroscopic (EDS) elemental 
+distribution mapping were taken with a Hitachi S-4800 scanning electron microscope. Transmission electron microscopy (TEM) images 
+and high-resolution transmission electron microscopy (HRTEM) images were acquired with the JEOL-2100F system. The thickness of 
+nanosheets was measured via atomic force microscopy (AFM) (Bruker multimode 8). The X-ray diffraction (XRD) was obtained with a 
+Bruker D8 Focus Diffraction System using a Cu Kα source. X-ray photoelectron spectrum (XPS) was tested on a PHI 5000 Versaprobe 
+system using monochromatic Al Kα radiation. All binding energies were referenced to the C 1s peak at 284.8 eV. The X-ray absorption 
+spectroscopy (XAS) measurements were performed on the 1W1B beamline of the Beijing Synchrotron Radiation Facility (BSRF). The 
+ultraviolet-visible (UV-Vis) absorbance spectra were measured on Beijing Purkinje General T6 new century spectrophotometer. Raman 
+spectroscopy was conducted on the Renishaw inVia reflex Raman microscope under an excitation of 532 nm laser light. The isoto pe 
+labeling experiments were measured by 1H-NMR measurement (Bruker 600 -MHz system). Fourier transform infrared spectroscopy 
+(FTIR) was conducted on Nicolet 6700 with an MCT detector. The differential electrochemical mass spectrometry (DEMS, QAS 100)  
+was provided by Linglu instruments (Shanghai) Co. Ltd to perform online analysis of produced intermediates and products. 
+1.5 Electrochemical measurements. The electrochemical measurements were conducted by a CHI 650e electrochemical workstation 
+(Chenhua, Shanghai) in an H -type electrolytic cell. The as -prepared materials, saturated calomel electrode (SCE), and graphite rod 
+were used as working electrode, reference electrode, and counter electrode, respectively. The geometric area of the working electrode 
+was set as 1 cm 2. 0.5 M Na2SO4 solution (80 mL) was evenly distributed to the cathode and anode chamber, and NaNO 3 was added 
+into the cathode compartment co ntaining 200 ppm nitrate -N. All potentials were recorded against a reversible hydrogen electrode 
+(RHE). Before nitrate electroreduction test, linear sweep voltammetry (LSV) curves were performed until that the polarization  curves 
+achieve steady-state ones at a rate of 10 mV s-1 from 0.3 to -0.45 V. Then, the potentiostatic test was carried out at different potentials 
+for 2 h with a stirring rate of 350 rpm. Cyclic voltammetry (CV) curves in electrochemical double-layer capacitance (Cdl) determination 
+was measured in a potential window nearly without Faradaic process at different scan rates of 20, 40, 60, 80, 100, 120 mV s-1. The plot 
+of current density at given potential against scan rate has a linear relationship and its slope is the Cdl. 
+1.6 In situ Raman spectroscopy. The in situ Raman measurement was carried out by the Raman microscope and electrochemical 
+workstation. The cell was designed by Teflon with a quartz window between the sample and objective. The working electrode (carbon 
+substrate) was contacted with a graphite electrode closely to ensure conductivity. A platinum wire and SCE were served as the counter 
+and reference electrodes, respectively. LSV curves were conducted from 0.3 to -0.45 V with a scan rate of 10 mV s-1. 
+1.7 In situ ATR-FTIR spectroscopy. In situ attenuated total reflection Fourier transformed infrared spectroscopy (ATR-FTIR) were 
+obtained on a Nicolet 6700 FTIR spectrometer. A thin gold film was chemically deposited on the surface of a silicon crystal. The ink of 
+the sample was dropped on the aforementioned gold film supported by silicon, and the whole was served as the working electrode. 
+Platinum foil and SCE were used as the counter electrode and the reference electrode, respectively. 5000 ppm NO 3--N solution was 
+used as the reactant. LSV curves were conducted from 0.3 to -0.45 V with a scan rate of 10 mV s-1. 
+1.8 Online DEMS measurements. The mass spectrometer and an electrochemical workstation were used for the online differential 
+electrochemical mass spectrometry (DEMS)  measurements. 2000 ppm NO 3--N with 0.5 M Na 2SO4 electrolyte was prepared as the 
+electrolyte. Ar was bubbled into the electrolyte constantly before and during the DEMS measurements. The as -prepared sample, Pt 
+wire, and Ag/AgCl electrode were used as the wo rking electrode, counter electrode, and reference electrode, respectively. 
+Potentiostatic test at -0.35 V was performed and the corresponding mass signals can be detected during this period. After the 
+electrochemical test was over and the mass signal retur ned to baseline, the next cycle was started using the same test conditions to 
+avoid the accidental error during DEMS measurements. The measurement was ended after five cycles. 
+
+--- page 4 ---
+SUPPORTING INFORMATION          
+3 
+ 
+1.9 Determination of ion concentration. The ultraviolet-visible (UV-Vis) spectrophotometer was used to detect the ion concentration 
+of pre- and post-test electrolytes after diluting to appropriate concentration to match the range of calibration curves. The specific 
+detection methods are followed the previous work of our group.[5] 
+1.10 Calculation of the yield, conversion rate, selectivity, and Faradaic efficiency. The yield was calculated by the Eq. 1: 
+YieldNH3 = (cNH3 × V) / (MNH3 × t × S)                                                                          (1) 
+The conversion rate was calculated by Eq. 2: 
+Conversion = ∆cNO3- / c0 ×  100%                                                                               (2) 
+Selectivity of products was obtained by the Eq. 3: 
+Selectivity = c / ∆cNO3- ×  100%                                                                                   (3) 
+The Faradaic efficiency was calculated according to Eq. 4: 
+Faradaic efficiency = (8F × cNH3 × V) / (MNH3 × Q)                                                      (4) 
+where cNH3 is the mass concentration of NH3(aq), V is the volume of electrolyte in the cathode compartment (40 mL), MNH3 is the molar 
+mass of NH3, t is the electrolysis time (2 h), S is the geometric area of working electrode (1 cm2), ∆cNO3- is the concentration difference 
+of NO3- before and after electrolysis, c0 is the initial concentration of NO3-, c is the generated concentration of ammonia or nitrite, F is 
+the Faradaic constant (96485 C mol-1), Q is the total charge passing the electrode. 
+1.11 Isotope labeling experiments. Different concentrations of (15NH4)2SO4 standard solution with external standards of maleic acid 
+were used as the samples, the pH value was adjusted to acidic. 50 μL deuterium oxide (D 2O) was added in 0.5 mL above mixed 
+solution for the NMR test. The calibration can be acquired using the peak area ratio between 15NH4+-15N and maleic acid against the 
+concentration of 15NH4+-15N. Similarly, the calibration curve of 14NH4+-14N can be also o btained by the above method. As for the 
+quantification of generated ammonia via nitrate electroreduction, Na15NO3 with 99.21% isotope abundance and Na14NO3 were used as 
+the reactants, respectively. All the quantifications of ammonia were through the 1H-NMR. 
+1.12 Calculation details. In this work, all calculations were carried out with the Vienna Ab initio Simulation Package (VASP) based on 
+density functional theory (DFT).[1] The projector augmented wave (PAW) pseudopotentials and the generalized gradient approximation 
+(GGA) with the Perdew -Burke-Ernzerhof (PBE) functional taking into account spin polarization were employed in the c alculations.[2] 
+The Grimme method (DFT-D2) was used for the van der Waals (VdW) interaction corrections. [3] The wave-functions were expanded 
+by plane-wave with a cutoff energy of 450 eV, and the total energy and force convergence threshold were set to 10 −5 eV and 10−2 eV 
+Å−1, respectively. The 2 ×  2 × 1 Gamma centered k-points mesh was adopted for the supercell model with 132 total atoms. RuO2 (110) 
+surface was chosen for DFT calculations to be in consistent with the TEM results. To simulate the amorphous structures, the supercell 
+model was relaxed at 1400 K for 5 ps with the ab inito molecular dynamics method. NVT ensemble with Nosé–Hoover thermostat was 
+employed. Considering the melting temperature of bulk RuO2 (1473 K) and the nanosheets morphology of RuO2 employed in this work, 
+MD calculations was carried out at 1400 K to mimic the thermal instability of crystal structures and therefore the amorphous structures. 
+The simulation time of 5 ps (5000 steps for calculations) ensured that the system reached the thermal equilibrium state. The structure 
+of last snapshot was chosen as the equilibrium amorphous structure, since the energy difference of the last 20 snapshot-structures (1 
+snapshot for 1 fs) was less than 510-5 eV shots indicating a equilibrium state. For the amorphous surface model, only the top oxygen 
+and metal layers were allowed to move freely during the structural optimization. The atomic layers below were kept frozen to keep the 
+amorphous configuration. For the crystal surface models, the top four atomic layers were relaxed during the structural optimization. 
+When calculating the free energies of the electrochemical reaction steps, the couple of (H++e) was described in terms of the gas phase 
+energy of hydrogen seizing the equilibrium between (H ++e) in aqueous media and the gas phase hydrogen. The applied potential U 
+was taken into consideration with respect to the computational hydrogen electrode model. 
+For the reaction energy calculations, the reaction processes below were considered (Eqs. 5-14): 
+NO3- + * → NO3*                                                                                                  (5) 
+NO3* + 2H+ + 2e- → NO2* + H2O                                                                          (6) 
+NO2* + 2H+ + 2e- → NO* + H2O                                                                           (7) 
+NO* + H+ + e- → HNO*                                                                                         (8) 
+HNO* + 2H+ + 2e- → NH2OH*                                                                               (9) 
+NH2OH* → NH2OH(l)+ * (By product formation)                                                  (10) 
+
+--- page 5 ---
+SUPPORTING INFORMATION          
+4 
+ 
+HNO* + 2H+ + 2e- → NH* + H2O                                                                         (11) 
+NH* + H+ + e- → NH2*                                                                                          (12) 
+NH2*+ H+ + e- → NH3*                                                                                         (13) 
+NH3* → NH3(g) + *                                                                                               (14) 
+The adsorption energy of NO3* is calculated according to the previous report. [4] The reaction free energy of ΔG is calculated by ΔG = 
+ΔE + ΔZPE – TΔS, where ΔE is the calculated reaction energy from the difference of total energy between the products and reactants, 
+ΔZPE and ΔS are the difference of zero point energy and entropy between the products and reactants obtained from the vibration 
+frequency calculations, respectively. For the other adsorbates, the Gibbs free energies for the formation of the corresponding species 
+are calculated as follows with NO2* as an example (Eqs. 15-16).  
+NO3* + 2(H++e) = NO2*+ H2O                                                                               (15) 
+ΔGr, NO2* = EDFT, NO2* – EDFT, NO3* + (ZPE-TS) NO2* – (ZPE-TS) NO3*+ GH2O – GH2 + 2eU                                (16) 
+EDFT, NO2* and EDFT, NO3* are the DFT binding energy of NO2* and NO3*, respectively. (ZPE-TS) are the combined zero point energy and 
+entropy correnctions of the adsorbates at 298 K. GH2O and GH2 represents the free energies of liquid phase water and gas phase 
+hydrogen, respectively. The couple of (H++e) is described in terms of the gas phase energy of hydrogen seizing the equilibrium between 
+(H++e) in aqueous media and the gas phase hydrogen. The applied potential U was taken into consideration with respect to the 
+computational hydrogen electrode model. 
+  
+
+--- page 6 ---
+SUPPORTING INFORMATION          
+5 
+ 
+Results and Discussion 
+ 
+Figure S1. Schematic illustration for the preparation of RuO 2 nanosheets with different crystallinities. 
+The solid phase molten salt method was employed for the synthesis of these samples. Controlling the annealing temperature and 
+time can realize the modulation of the crystallinity of materials. 
+Ru(acac)3
+KBr
+Carbon paper
+Soaking
+Drying
+Annealing
+Air
+a-RuO2
+hc-RuO2
+T
+t
+
+
+--- page 7 ---
+SUPPORTING INFORMATION          
+6 
+ 
+ 
+Figure S2. SEM image of carbon fiber from carbon paper substrate.  
+It can be seen that the carbon fiber was bare before the sample grew on it. 
+  
+3 μm
+
+--- page 8 ---
+SUPPORTING INFORMATION          
+7 
+ 
+ 
+Figure S3. SEM-EDS elemental mapping images of (a) lc-RuO2 and (c) hc-RuO2. TEM images of (b) lc-RuO2 and (d) hc-RuO2. 
+The morphology of lc-RuO2 and hc-RuO2 was nanosheet, which wrapped on the carbon fiber substrate. The elements of Ru and O 
+were evenly distributed on the carbon fiber. 
+  
+2 μm 2 μm
+2 μm 2 μm
+100 nm
+100 nm
+2 μm
+2 μm 2 μm
+2 μm
+C
+C
+O
+O
+Ru
+Ru
+lc-RuO2
+hc-RuO2
+a b
+c d
+
+--- page 9 ---
+SUPPORTING INFORMATION          
+8 
+ 
+ 
+Figure S4. AFM images of (a) lc-RuO2 and (b) hc-RuO2. 
+The measured thicknesses of lc-RuO2 and hc-RuO2 nanosheets were both about 5.2 nm. 
+0.0 0.4 0.8 1.2
+-4
+-2
+0
+2
+5.2 nm
+ 
+ 
+Height / nm
+Distance / m
+0.0 0.4 0.8 1.2 1.6
+-4
+-2
+0
+2
+5.2 nm
+ 
+ 
+Height / nm
+Distance / m
+400 nm
+400 nm
+a b
+
+--- page 10 ---
+SUPPORTING INFORMATION          
+9 
+ 
+ 
+Figure S5. The calibration curves of (a) nitrate-N, (b) nitrite-N and (c) ammonia-N based on the absorbance of different ion concentrations. 
+All the curves showed an excellent linear relationship. 
+0.0 0.5 1.0 1.5 2.0
+0.0
+0.2
+0.4
+0.6
+ 
+ 
+A
+c (NO3
+-
+-N) / ppm
+A=0.26648c+0.00793
+R
+2
+=0.9994
+0.00 0.05 0.10 0.15 0.20
+0.0
+0.2
+0.4
+0.6
+A=3.34093c+0.00505
+R
+2
+=0.9999
+ 
+ 
+A
+c (NO2
+-
+-N) / ppm
+0.0 0.5 1.0 1.5 2.0
+0.0
+0.1
+0.2
+0.3
+0.4 A=0.18430c+0.0244
+R
+2
+=0.9999
+ 
+ 
+A
+c (NH3-N) / ppm
+a b
+c
+
+--- page 11 ---
+SUPPORTING INFORMATION          
+10 
+ 
+ 
+Figure S6. (a) LSV curves of carbon paper substrate and a-RuO2 during nitrate electroreduction. (b) Ammonia yield rate of a -RuO2 and carbon paper substrate. 
+The current density and the ammonia yield rate of carbon paper substrate were almost negligible, indicating the extremely weak 
+ability of carbon paper substrate for nitrate electroreduction. 
+ 
+a b
+0.00
+0.05
+0.10
+0.15
+ 
+ 
+NH3 yield rate/ mmol h
+-1
+ cm
+-2
+Sample
+a-RuO2 Carbon paper
+0.1158
+0.0001
+-0.6 -0.4 -0.2 0.0 0.2
+-60
+-40
+-20
+0
+ 
+ 
+j / mA cm
+-2
+E / V vs. RHE
+ Carbon paper
+ a-RuO 2
+
+--- page 12 ---
+SUPPORTING INFORMATION          
+11 
+ 
+ 
+Figure S7. CV curves of (a) a-RuO2, (b) lc-RuO2, and (c) hc-RuO2 under different scan rates from 20 to 120 mV s -1. 
+  
+a b
+c
+0.4 0.5 0.6 0.7 0.8 0.9
+-6
+-4
+-2
+0
+2
+4
+6
+ 
+ 
+j / mA cm
+-2
+E / V vs. RHE
+a-RuO 2Increasing scan rate
+0.4 0.5 0.6 0.7 0.8 0.9
+-4
+-2
+0
+2
+4 Increasing scan rate
+ 
+ 
+j / mA cm
+-2
+E / V vs. RHE
+lc-RuO 2
+0.4 0.5 0.6 0.7 0.8 0.9
+-3
+-2
+-1
+0
+1
+2
+3
+Increasing scan rate
+ 
+ 
+j / mA cm
+-2
+E / V vs. RHE
+hc-RuO 2
+
+--- page 13 ---
+SUPPORTING INFORMATION          
+12 
+ 
+ 
+Figure S8. (a) The fitted linear relationship between current density and the scan rate for the as -prepared samples. (b) The current density of nitrate 
+electroreduction which is normalized to the electrochemically active surface area (ECSA). (c) The yield rates of ammonia which are normalized to the 
+corresponding ECSA for different samples. 
+The measured capacitive currents were plotted as a function of scan rate and a linear fit determined the specific capacitance to be 
+39.95 mF cm-2, 20.80 mF cm-2, and 13.40 mF cm-2 for a-RuO2, lc-RuO2 and hc-RuO2, respectively. The specific capacitance for a flat 
+surface was generally found to be in the range of 20-60 µ F cm-2. In the following calculations of electrochemical active surface area 
+we assumed it as 40 µ F cm-2, and the ECSA of the three samples were calculated as follow: 
+𝐴ECSAa−RuO2 = 39.95 mF cm−2 40 µF cm−2 per cmECSA2 = 998.75 cmECSA2  
+𝐴ECSAlc−RuO2 = 20.80 mF cm−2 40 µF cm−2 per cmECSA2 = 520.00 cmECSA2  
+𝐴ECSAhc−RuO2 = 13.40 mF cm−2 40 µF cm−2 per cmECSA2 = 335.00 cmECSA2  
+ 
+  
+20 40 60 80 100 120
+0
+1
+2
+3
+4
+5  a-RuO 2
+ lc-RuO 2
+ hc-RuO 2
+ 
+ 
+j / mA cm
+-2
+Scan rate / mV s
+-1
+-0.6 -0.4 -0.2 0.0 0.2
+-0.06
+-0.04
+-0.02
+0.00
+ 
+ 
+j / mA cm
+-2
+ECSA
+E / V vs. RHE
+ a-RuO 2
+ lc-RuO 2
+ hc-RuO 2
+ba
+c
+0.00
+0.03
+0.06
+0.09
+0.12
+0.15
+ 
+ 
+NH3 yield rate/ mol h-1 cm-2ECSA
+Sample
+0.1159
+0.0428
+0.0039
+a-RuO2 lc-RuO2 hc-RuO2
+
+--- page 14 ---
+SUPPORTING INFORMATION          
+13 
+ 
+ 
+Figure S9. The ammonia yield rate of a-RuO2 in the electrolyte with and without nitrate.  
+The almost undetectable ammonia yield of a-RuO2 in the electrolyte without nitrate reflected the produced ammonia was from the 
+nitrate reduction process. 
+  
+0.00
+0.05
+0.10
+0.15
+0.0006
+ 
+ 
+NH3 yield rate/ mmol h
+-1
+ cm
+-2
+Electrolyte
+With NO3
+-
+Without NO3
+-
+0.1158
+
+--- page 15 ---
+SUPPORTING INFORMATION          
+14 
+ 
+ 
+Figure S10. 1H-NMR spectra of (a) 15NH4+-15N and (b) 14NH4+-14N under different concentrations. 
+The concentration of NH4+-N can be quantitatively determined by 1H-NMR with external standards (maleic acid). The proton signal at 
+δ = 6.31 ppm was assigned to maleic acid. The double peaks at δ = 7.00 and 6.88 ppm were assigned to 15NH4+, while the triple 
+peaks at δ = 7.03, 6.95, and 6.86 ppm were assigned to 14NH4+. 
+ 
+  
+7.0 6.8 6.6 6.4
+ 
+ 
+Intensity / a.u.
+Chemical Shift / ppm
+40 ppm
+60 ppm
+80 ppm
+100 ppm
+120 ppm
+15
+NH4
++
+-
+15
+N
+7.0 6.8 6.6 6.4 6.2
+ 
+ 
+Intensity / a.u.
+Chemical Shift / ppm
+40 ppm
+60 ppm
+80 ppm
+100 ppm
+120 ppm
+14
+NH4
++
+-
+14
+N
+a b
+
+--- page 16 ---
+SUPPORTING INFORMATION          
+15 
+ 
+ 
+Figure S11. In situ Raman spectra of (a) lc-RuO2 and (b) hc-RuO2. 
+The peaks centered at ~520 cm-1, ~640 cm-1, and ~706 cm-1 were ascribed to the characteristic peaks of RuO2. With the applied 
+potential turned more negative, the characteristic peaks of RuO2 were not disappeared, indicating the stable existence of RuO2 under 
+the given potential. 
+  
+a b
+200 300 400 500 600 700 800 900
+hc-RuO2
+ 
+ 
+Intensity / a.u.
+Raman shift / cm
+-1
+Initial
+0.35 V
+0.15 V
+-0.05 V
+-0.25 V
+-0.45 V520 640 706
+200 300 400 500 600 700 800 900
+636
+lc-RuO2
+ 
+ 
+Intensity / a.u.
+Raman shift / cm
+-1
+Initial
+0.35 V
+0.15 V
+-0.05 V
+-0.25 V
+-0.45 V
+516
+
+--- page 17 ---
+SUPPORTING INFORMATION          
+16 
+ 
+ 
+Figure S12. XRD patterns of as-prepared samples after nitrate electroreduction test.  
+The XRD patterns of lc-RuO2 and hc-RuO2 after test were still idential with RuO2, indicating their structural stability. 
+  
+30 40 50 60 70 80
+ Post-test a-RuO2
+ Post-test lc-RuO2
+ Post-test hc-RuO2
+ 
+ 
+Intensity / a.u.
+2  degree
+JCPDS: 43-1027
+
+--- page 18 ---
+SUPPORTING INFORMATION          
+17 
+ 
+ 
+Figure S13. Time-dependent concentration changes of NO 3- for a-RuO2, lc-RuO2 and hc-RuO2. 
+With the proceeding of nitrate reduction, nitrategradually consumed. 
+  
+0 5 10 15 20 25 30
+150
+165
+180
+195
+210
+t / min
+ a-RuO2
+ lc-RuO2
+ hc-RuO2
+cNO3--N / mg L-1
+
+--- page 19 ---
+SUPPORTING INFORMATION          
+18 
+ 
+ 
+ 
+Figure S14. Ru 3p XPS spectra of a-RuO2, lc-RuO2 and hc-RuO2. 
+The XPS peaks of these three samples were all assigned to Ru4+ (462.8 eV) with a slight shifts for lc- and hc-RuO2, indicating the 
+richer electron density of Ru in lc- and hc-RuO2. 
+  
+ 
+490 480 470 460 450
+lc-RuO2
+462.6
+462.8
+Intensity / a.u.
+Binding energy / eV
+Ru 3p
+a-RuO2
+hc-RuO2
+462.5
+
+--- page 20 ---
+SUPPORTING INFORMATION          
+19 
+ 
+ 
+Figure S15. Online DEMS spectra of a-RuO2 during nitrate electroreduction. 
+It can be seen that the by-products of H2, N2 and N2O were generated during test process. 
+  
+ 
+ 
+Intensity / a.u.
+t / s
+1E-9
+200 400 600 800 1000 1200 1400
+7E-10
+m/z=44 N2O
+m/z=28 N2
+m/z=14 N
+m/z=2 H2
+3E-11
+1E-11
+cycle 1 cycle 2 cycle 3 cycle 4 cycle 5
+
+--- page 21 ---
+SUPPORTING INFORMATION          
+20 
+ 
+ 
+Figure S16. Online DEMS spectra of (a) intermediate products and (b) by-products of lc-RuO2 during nitrate electroreduction. Online DEMS spectra of (c) 
+intermediate products and (d) by-products of hc-RuO2 during nitrate electroreduction. 
+The intermediate products of NH2OH and NO and the by-products of H2, N2, N2O were detected on lc- and hc-RuO2, but the intensity 
+of signals was weaker compared with that of a-RuO2. This was possibly attributed to the worse catalytic activity of lc- and hc-RuO2. 
+  
+lc-RuO2
+ 
+ 
+ 
+Intensity / a.u.
+1E-10 
+m/z=17 NH3
+m/z=33 NH2OH
+m/z=30 NO
+2E-13
+350030002500200015001000500
+cycle 5cycle 4cycle 3cycle 2cycle 1
+2E-12
+2.00E-012
+4.00E-012
+6.00E-012
+8.00E-012
+1.00E-011
+1.20E-011
+lc-RuO2
+Intensity / a.u.
+t / s
+ 
+ 
+ 
+500 1000 1500 2000 2500 3000 3500
+cycle 1 cycle 2 cycle 3 cycle 4 cycle 5
+5E-10
+5E-13
+1E-11 
+m/z=44 N2O
+m/z=28 N2
+m/z=14 N
+m/z=2 H2
+3E-12
+ 
+ 
+t / s
+500 1200 1900 2600 3300
+4E-13 
+Intensity / a.u.
+cycle 5cycle 4cycle 3cycle 2cycle 1
+2E-13 
+3E-11
+m/z=17 NH3
+m/z=33 NH2OH
+m/z=30 NO
+hc-RuO2
+Intensity / a.u.
+1200
+ 
+ 
+t / s
+500 1900 2600 3300
+cycle 5cycle 4cycle 3cycle 2cycle 1
+7E-10
+2E-7 
+1E-11
+hc-RuO2
+m/z=44 N2O
+m/z=28 N2
+m/z=14 N
+m/z=2 H2
+1E-12
+a b
+c d
+
+--- page 22 ---
+SUPPORTING INFORMATION          
+21 
+ 
+ 
+Figure S17. In situ ATR-FTIR spectra of (a) lc-RuO2 and (b) hc-RuO2 during nitrate electroreduction. 
+With the potential changes more negative, ammonia was gradually generated as reflected from the inverted peak corresponding to 
+1480 cm-1. The peak at 1590 cm-1 was assigned to N-O bond vibration. 
+  
+2000 1800 1600 1400 1200
+1590
+ 
+ 
+T %
+Wavelength / cm
+-1
+initial
+0.35 V
+0.15 V
+-0.05 V
+-0.25 V
+-0.35 V
+-0.45 V
+lc-RuO2
+1220
+1480
+2000 1800 1600 1400 1200
+1670 1480
+ 
+ 
+T %
+Wavelength / cm
+-1
+hc-RuO2
+initial
+0.35 V
+0.15 V
+-0.05 V
+-0.25 V
+-0.35 V
+-0.45 V
+1225
+ba
+
+--- page 23 ---
+SUPPORTING INFORMATION          
+22 
+ 
+ 
+Figure S18. The tested adsorption geometries of (a) NO 3*, (b) NO2*, (c) NO*, (d) HNO*, (e) NH 2OH*, (f) NH*, (g) NH2* and (h) NH3* on the a-RuO2 surface. Note: 
+ Ru ;  O;  N;  H. 
+ 
+  
+NO3*-geometry-1      NO3*-geometry-2    NO3*-geometry-3               
+a
+NO2*-geometry-1     NO2*-geometry-2    NO2*-geometry-3      NO2*-geometry-4    NO2*-geometry-5             
+b
+NO*-geometry-1       NO*-geometry-2     NO*-geometry-3       NO*-geometry-4     NO*-geometry-5      NO*-geometry-6
+c
+HNO*-geometry-1    HNO*-geometry-2   HNO*-geometry-3    HNO*-geometry-4
+d
+NH2OH*-geometry-1  NH2OH*-geometry-2  NH2OH*-geometry-3  NH2OH*-geometry-4
+e
+NH*-geometry-1       NH*-geometry-2     NH*-geometry-3
+f
+NH2*-geometry-1     NH2*-geometry-2     NH2*-geometry-3
+g
+NH3*-geometry-1     NH3*-geometry-2     NH3*-geometry-3
+h
+
+
+--- page 24 ---
+SUPPORTING INFORMATION          
+23 
+ 
+ 
+ 
+Figure S19. Structural models of (a) crystalline-RuO2 (c-RuO2) and (b) amorphous-RuO2 (a-RuO2) used in this work. 
+  
+ba
+
+
+--- page 25 ---
+SUPPORTING INFORMATION          
+24 
+ 
+Table S1. Comparison of the quantitative approach between 1H-NMR and colorimetric method for nitrate electroreduction at the optimal potential ( -0.35 V). 
+Quantitative 
+method 
+Nitrogen sources Detected ion Concentration (NH4+-N, ppm) Yield rate (NH4+, mmol h-1 cm-2) 
+colorimetric method 14NO3- 14NH4+ 81.06 0. 1158 
+1H-NMR 14NO3- 14NH4+ 73.56 0.1051 
+1H-NMR 15NO3- 15NH4+ 73.57 0.1051 
+The calculated ammonia yield rates of 15NH4+ and 14NH4+ by 1H-NMR were close to the quantitative result of the colorimetric method, confirming the accuracy of 
+different quantitative methods. 
+
+--- page 26 ---
+SUPPORTING INFORMATION          
+25 
+ 
+Table S2. Comparison of ammonia synthesis from nitrate reduction  over a-RuO2 and other reported catalysts. 
+Electrocatalyst Electrolyte Potential / V Performance Ref. 
+a-RuO2 200 ppm NO3--N + 0.5 M Na2SO4 -0.35 V vs. RHE 
+SNH3: 96.42% 
+FENH3: 97.46% 
+YNH3: 0.1158 mmol h-1 cm-2 
+This work 
+Cu/Cu2O NWAs 200 ppm NO3--N + 0.5 M Na2SO4 -0.85 V vs. RHE 
+SNH3: 95.8% 
+FENH3: 81.2% 
+YNH3: 0.2449 mmol h-1 cm-2 
+[5] 
+TiO2-x 50 ppm NO3--N + 0.5 M Na2SO4 -1.6 V vs. SCE 
+SNH3: 87.1% 
+FENH3: 85.0% 
+YNH3: 0.045 mmol h-1 mg-1 
+[6] 
+Co3O4@NiO 200 ppm NO3--N + 0.5 M Na2SO4 -0.7 V vs. RHE 
+SNH3: 62.29% 
+FENH3: 54.97% 
+YNH3: 0.00693 mmol h-1 mg-1 
+[7] 
+Fe SAC 0.5 M KNO3 + 0.1 M K2SO4 -0.66 V vs. RHE 
+SNH3: / 
+FENH3: ~75% 
+YNH3: 0.46 mmol h-1 cm-2 
+[8] 
+Fe-PPy SACs 
+0.1 M KOH + 0.1 
+M KNO3 
+-0.7 V vs. RHE 
+SNH3: / 
+FENH3: 98.43% 
+YNH3: 0.162 mmol h-1 cm-2 
+[9] 
+Strained Ru 
+nanoclusters 
+1 M KOH + 1 M 
+KNO3 
+-0.2 V vs. RHE 
+SNH3: / 
+FENH3: ~100% 
+YNH3: 1.17 mmol h-1 cm-2 
+[10] 
+Cu-Ni alloy 1 M KOH + 0.1 M 
+KNO3 
+-0.15 V vs. RHE 
+SNH3: / 
+FENH3: ~100% 
+YNH3: / 
+[11] 
+Ni35/NC-sd 0.5 M Na2SO4 + 0.3 M NaNO3 -0.5 V vs. RHE 
+SNH3: / 
+FENH3: 99% 
+YNH3: 0.3 mmol h-1 cm-2 
+[12] 
+OD-Ag 0.1 M KCl + 0.1 M NO3- -1.35 V vs. Ag/AgCl FENH3: 76.55% [13] 
+Pd/TiO2 1 M LiCl + 0.25 M LiNO3 -0.7 V vs. RHE 
+SNH3: / 
+FENH3: 92.1% 
+YNH3: 0.066 mmol h-1 cm-2 
+[14] 
+Cu-incorporated 
+PTCDA 500 ppm NO3- + 0.1 M PBS -0.4 V vs. RHE 
+SNH3: / 
+FENH3: 85.9% 
+YNH3: 0.0256 mmol h-1 cm-2 
+[15] 
+Pd (111) 0.1 M Na2SO4 + 0.1 M NO3- -0.7 V vs. RHE 
+SNH3: ~80% 
+FENH3: 79.91% 
+YNH3: 0.5485 mmol h-1 cm-2 
+[16] 
+Cu@Th-BPYDC 1 M KOH + 0.1 M KNO3 0 V vs. RHE 
+SNH3: / 
+FENH3: 92.5% 
+YNH3: 0.2253 mmol h-1 cm-2 
+[17] 
+In-S-G 1 M KOH + 0.1 M KNO3 -0.5 V vs. RHE 
+SNH3: / 
+FENH3: 75% 
+YNH3: 220 mmol h-1 g-1 
+[18] 
+
+--- page 27 ---
+SUPPORTING INFORMATION          
+26 
+ 
+Cu@Cu2+1O NWs/CP 50 ppm NO3--N + 0.5 M K2SO4 -1.2 V vs. SCE 
+SNH3: 76% 
+FENH3: 87.07% 
+YNH3: 576.53 μg h-1 mg-1 
+[19] 
+CuPd(3:1) aerogels 50 ppm NO3--N + 0.5 M K2SO4 -0.46 V vs. RHE 
+SNH3: 77.49% 
+FENH3: 90.02% 
+YNH3: 784.37 μg h-1 mg-1 
+[20] 
+charcoal 0.05 M Na2SO4 + 0.05 M NaNO3 -0.971 V vs. RHE 
+SNH3: 96% 
+FENH3: / 
+YNH3: 0.325 mmol h-1 cm-2 
+[21] 
+pCuO-5 0.05 M KNO3 + 0.05 M H2SO4 -0.6 V vs. RHE 
+SNH3: / 
+FENH3: 80% 
+YNH3: 0.292 mmol h-1 cm-2 
+[22] 
+Defect-rich Cu 
+nanoplates 50 ppm NO3--N + 0.5 M K2SO4 -1.3 V vs. SCE 
+SNH3: 81.99% 
+FENH3: 85.47% 
+YNH3: 781.25μg h-1 mg-1 
+[23] 
+Fluorine doped carbon 0.05 M H2SO4 + 200 ppm KNO3 -0.65 V vs. RHE 
+SNH3: / 
+FENH3: 20% 
+YNH3: 23.8 mmol h-1 g-1 
+[24] 
+Note: 
+SNH3: the selectivity of ammonia; 
+FENH3: the Faradaic efficiency of ammonia; 
+YNH3: the yield of ammonia. 
+  
+
+--- page 28 ---
+SUPPORTING INFORMATION          
+27 
+ 
+Table S3. The calculated ZPE and TS corrections for the most stable adsorbates on a-RuO2 and c-RuO2 surfaces at 298.15 K. The unit of the energy is eV.  
+adsorbates c-RuO2 a-RuO2 
+ZPE TS ZPE TS 
+NO3* 0.41 0.22 0.41 0.22 
+NO2* 0.30 0.15 0.28 0.20 
+NO* 0.19 0.10 0.19 0.14 
+HNO* 0.50 0.10 0.50 0.09 
+NH2OH* 1.12 0.21 1.13 0.20 
+NH* 0.32 0.09 0.35 0.08 
+NH2* 0.67 0.10 0.68 0.11 
+NH3* 1.04 0.15 1.02 0.17 
+ 
+  
+
+--- page 29 ---
+SUPPORTING INFORMATION          
+28 
+ 
+Table S4. ΔGad, NO3*, ΔGr, adsorbates and ΔGde, NH3* (U = 0 V vs RHE) for the various adsorbates on the a-RuO2 surface and c-RuO2 surface. The unit of the energy is 
+eV. 
+ a-RuO2 c-RuO2 
+ΔGad, NO3* -2.51 -2.50 
+ΔGr, NO2* -1.80  -1.68  
+ΔGr, NO* -1.35  -1.78  
+ΔGr, HNO* -0.31  0.60  
+ΔGr, NH2OH* 0.53  -0.72  
+ΔGr, NH* -1.19  -0.34  
+ΔGr, NH2* -1.57  -1.37  
+ΔGr, NH3* 0.08  -0.43  
+ΔGde, NH3* 0.78 0.82 
+ 
+  
+
+--- page 30 ---
+SUPPORTING INFORMATION          
+29 
+ 
+References 
+[1] G. Kresse, J. Hafner, Phys. Rev. B 1993, 47, 558-561. 
+[2] a) P. E. Blö chl, Phys. Rev. B 1994, 50, 17953-17979; b) J. P. Perdew, K. Burke, M. Ernzerhof, Phys. Rev. Lett. 1996, 77, 3865-3868. 
+[3] S. Grimme, J. Comput. Chem. 2004, 25, 1463-1473. 
+[4]  F. Calle-Vallejo, M. Huang, J. B. Henry, M. T. Koper, A. S. Bandarenka, Phys. Chem. Chem. Phys. 2013, 15, 3196-3202. 
+[5] Y. Wang, W. Zhou, R. Jia, Y. Yu, B. Zhang, Angew. Chem. Int. Ed. 2020, 59, 5350-5354; Angew. Chem. 2020, 132, 5388-5392. 
+[6] R. Jia, Y. Wang, C. Wang, Y. Ling, Y. Yu, B. Zhang, ACS Catal. 2020, 10, 3533-3540. 
+[7] Y. Wang, C. Liu, B. Zhang, Y. Yu, Sci. China Mater. 2020, 63, 2530-2538. 
+[8] Z. Y. Wu, M. Karamad, X. Yong, Q. Huang, D. A. Cullen, P. Zhu, C. Xia, Q. Xiao, M. Shakouri, F. Y. Chen, J. Y. T. Kim, Y. Xia , K. Heck, Y. Hu, M. S. Wong, 
+Q. Li, I. Gates, S. Siahrostami, H. Wang, Nat. Commun. 2021, 12, 2870. 
+[9] P. Li, Z. Jin, Z. Fang, G. Yu, Energy Environ. Sci. 2021, 14, 3522-3531. 
+[10] J. Li, G. Zhan, J. Yang, F. Quan, C. Mao, Y. Liu, B. Wang, F. Lei, L. Li, A. W. M. Chan, L. Xu, Y. Shi, Y. Du, W. Hao, P. K. Wong, J. Wang, S. X. Dou, L. 
+Zhang, J. C. Yu, J. Am. Chem. Soc. 2020, 142, 7036-7046. 
+[11] Y. Wang, A. Xu, Z. Wang, L. Huang, J. Li, F. Li, J. Wicks, M. Luo, D. H. Nam, C. S. Tan, Y. Ding, J. Wu, Y. Lum, C. T. Dinh, D. Sinton, G. Zheng, E. H. 
+Sargent, J. Am. Chem. Soc. 2020, 142, 5702-5708. 
+[12] P. Gao, Z. H. Xue, S. N. Zhang, D. Xu,  G. Y. Zhai, Q. Y. Li, J. S. Chen, X. H. Li, Angew. Chem. Int. Ed. 2021, 60, 20711-20716; Angew. Chem. 2021, 133, 
+20879-20884. 
+[13] H. Liu, J. Park, Y. Chen, Y. Qiu, Y. Cheng, K. Srivastava, S. Gu, B. H. Shanks, L. T. Roling, W. Li, ACS Catal. 2021, 11, 8431-8442. 
+[14] Y. Guo, R. Zhang, S. Zhang, Y. Zhao, Q. Yang, Z. Huang, B. Dong, C. Zhi, Energy Environ. Sci. 2021, 14, 3938-3944. 
+[15] G.-F. Chen, Y. Yuan, H. Jiang, S.-Y. Ren, L.-X. Ding, L. Ma, T. Wu, J. Lu, H. Wang, Nature Energy 2020, 5, 605-613. 
+[16] Y. Han, X. Zhang, W. Cai, H. Zhao, Y. Zhang, Y. Sun, Z. Hu, S. Li, J. Lai, L. Wang, J. Colloid Interface Sci. 2021, 600, 620-628. 
+[17] Z. Gao, Y. Lai, Y. Tao, L. Xiao, L. Zhang, F. Luo, ACS Cent. Sci. 2021, 7, 1066-1072. 
+[18] F. Lei, W. Xu, J. Yu, K. Li, J. Xie, P. Hao, G. Cui, B. Tang, Chem. Eng. J. 2021, 426, 131317. 
+[19] T. Ren, K. Ren, M. Wang, M. Liu, Z. Wang, H. Wang, X. Li, L. Wang, Y. Xu, Chem. Eng. J. 2021, 426, 130759. 
+[20] Y. Xu, K. Ren, T. Ren, M. Wang, M. Liu, Z. W ang, X. Li, L. Wang, H. Wang, Chem. Commun. 2021, 57, 7525-7528. 
+[21] X. Li, Y. Gu, S. Wu, S. Chen, X. Quan, H. Yu, Chemosphere 2021, 285, 131501. 
+[22] R. Daiyan, T. Tran -Phu, P. Kumar, K. Iputera, Z. Tong, J. Leverett, M. H. A. Khan, A. Asghar Esmailpour,  A. Jalili, M. Lim, A. Tricoli, R. -S. Liu, X. Lu, E. 
+Lovell, R. Amal, Energy Environ. Sci. 2021, 14, 3588-3598. 
+[23] Y. Xu, M. Wang, K. Ren, T. Ren, M. Liu, Z. Wang, X. Li, L. Wang, H. Wang, J. Mater. Chem. A 2021, 9, 16411-16417 
+[24] Y. Li, S. Xiao, X. Li, C. Chang, M. Xie, J. Xu, Z. Yang, Mater. Today Phys. 2021, 19, 100431. 
+  
+
+--- page 31 ---
+SUPPORTING INFORMATION          
+30 
+ 
+Author Contributions 
+Y.Y. and B.Z. directed the research.  Y.W., Y.Y., and B.Z. designed the experiments.  Y.W. conducted the experiments. X.Z. helped Y.W carry out the in situ ATR-
+FTIR experiments. H.L. and W.Z. performed theoretical calculations. Y.W. wrote the paper with comments from all authors. Y.W., H.L. and W.Z. contributed equally 
+to this work. 
+ 

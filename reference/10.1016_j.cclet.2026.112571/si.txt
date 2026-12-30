@@ -1,0 +1,199 @@
+
+--- page 1 ---
+Supporting information 
+ 
+Hybrid amorphous/crystalline IrO2 via lutetium doping for enhanced acidic 
+oxygen evolution reaction 
+ 
+Experimental Section 
+Chemicals 
+Hexachloroiridium acid hydrate (H 2IrCl6•xH2O, 99%), Lutetium nitrate hydrate 
+(LuN3O9•xH2O, 99.9%), and sodium nitrate (NaNO 3, 99%) were purchased from 
+Aladdin Co., Ltd., China. Nafion solution (5 wt%, DuPont) and Nafion 115 membrane 
+(DuPont) were purchased from Suzhou Sinero technology Co., Ltd. Commercial Pt/C 
+catalysts (60 wt%) and Commercial IrO 2 were purchased from Johnson Matthey and 
+Shanghai Jiuling Chemical Co., Ltd., respectively. Deionized water (DI, 18.2 MΩ cm 
+at 25 ℃) was provided by the ultrapure water system (Milli-Q). All the chemicals were 
+of analytical grade and used as received. 
+Materials fabrication 
+A modified Adams fusion method was employed to synthesize IrO 2 samples. 
+Typically, 48 mg of H2IrCl6•xH2O, 0.96 g of NaNO 3, and 1.81 mg of LuN 3O9•xH2O 
+were dissolved in DI water. The solution was stirred at 80 ℃ to evaporate the water. 
+The resulting dried powders were finely ground and then calcined at 550 ℃ for 30 s 
+under air atmosphere using the HTS equipment (Shenzhen Zhongkejingyan Company). 
+Subsequently, the calcinated powder was washed with deionized water to remove the 
+excess salt and dried overnight. The resultant typical sample was called Lu -IrOx 
+throughout the article. For comparison, we also prepared a blank sample (B-IrO2) using 
+the same method without adding the lutetium doping agent. 
+Materials characterization 
+Bruker D8 Advance X-ray diffractometer (Cu Kα radiation, λ = 1.54056 Å) as the 
+
+--- page 2 ---
+X-ray source was used to profile the power X -ray diffraction (XRD) patterns. The 
+Raman spectra were tested with a Raman spectrometer (Edinburgh RM5) using a 532 
+nm laser. Thermogravimetric analysis (TGA) (NETZSCH STA 449F3) was operated 
+via heating 5 mg of sample under high purity nitrogen from 40 °C to 800 °C at a rate 
+of 5 K/min. To characterize the morphology of the as-prepared samples, field-emission 
+scanning electron microscopy (FE-SEM, FE-JSM-7800F, JEOL, Japan), transmission 
+electron microscopy (TEM, JEM-2100F, JEOL, Japan), and high-resolution scanning 
+transmission electron microscopy (HR-STEM, JEM-ARM200F, JEOL, Japan) were 
+utilized. X-ray photoelectron spectroscopy (XPS) measurements were performed on a 
+spectrometer (ESCALAB 250XI, Thermo Fisher) by adopting the C 1 s peak (284.48 
+eV) as reference for calibration. X-ray absorption spectroscopy (XAS) of the catalysts 
+was recorded in the form fluorescence mode on the BL13SSW beamline of the 
+Shanghai Synchrotron Radiation Facility (SSRF). The raw data was analyzed based on 
+the ATHENA, ARTEMIS software package [1]. 
+Electrochemical Measurement 
+The OER performance of electrocatalysts was measured with a three -electrode 
+system using a CHI 660e electrochemical station. The catalyst ink was prepared by 
+weighing 2 mg samples into a mixed solvent with 50 μL deionized water, 450 μL 
+ethanol and 10 μL of 5 wt% Nafion, which is sonicated for 30 min. And 15 μL of the 
+ink was dripped on the pre -polished glass carbon electrode (diameter: 5 cm), which 
+worked as a working electrode. Pt foil and Hg/Hg2SO4 electrode (saturated potassium 
+sulfate solution) were used as counter electrode and reference electrode, respectively. 
+The electrolyte is 0.5 mol/L H2SO4. All potentials are corrected to reversible hydrogen 
+electrode according to the Nernst equation: E(RHE) = E(Hg/Hg2SO4) + 0.652 + 0.059 
+pH. Liner sweep voltammetry (LSV) was tested at a scan rate of 5 mV s -1 at room 
+temperature. Electrochemical impedance spectroscopy (EIS)  was measured with  
+frequencies range from 100 kHz to 0.01 Hz, and the amplitude of the applied voltage  
+was 5 mV. The Electrochemical active surface area (ECSA) was tested from electrical 
+double-layer capacitance ( Cdl) of the catalytic surface, which scanned cycle 
+
+--- page 3 ---
+voltammogram in the non -Faradaic region with a scan rate of 20-100 mV /s. 
+Chronopotentiometry (CP) test was performed at a constant current density of 200 mA 
+cmgeo-2 by using catalyst-coated carbon paper as working electrode for all catalysts to 
+investigate the catalyst stability. The mass activity (MA) can be calculated according to 
+the following equation:  
+𝑀𝐴=𝐽1.5 𝑉 𝑚𝐼𝑟⁄  
+where J1.5 V is the current density at 1.5 V from the LSV curve (mA/cm2), mIr is the Ir 
+loading on the surface of glass carbon electrode (mg/cm2). 
+PEMWE measurement 
+The preparation of MEA was selected from the Nifion115 membrane with not pre-
+processed. As-prepared catalysts and commercial Pt/C ( 60 wt%) were used as anode 
+catalysts and cathode catalysts, respectively. To prepare the catalyst ink, 4 mg catalysts 
+were dispersed to a mixture of isopropanol and distilled water with a ratio of 4:1. Then, 
+30 μL Nafion solution (5 wt%) was added, the catalyst concentration was controlled at 
+4 mg/mL. After ultrasonic dispersion for 1h, a uniform catalyst ink can be obtained. 
+The preparation of MEA was prepared by spraying with a manual spray gun, the anode 
+and cathode catalysts were directly air sprayed on the two sides of the Nafion 115 
+membrane. The mass loadings of Pt and IrO2 were controlled to be 0.24 and 1.5 mg/cm2. 
+The membrane with electrocatalysts coated and two Ti-fiber felts (0.25 mm thickness, 
+65% porosity, Suzhou Sinero Technology Co., Ltd .) were hot pressed together to 
+establish the MEA under 130 °C with a pressure of 2 MPa for 5 min. To construct the 
+PEM electrolyzer for performance evaluation, the assembly pressure of the fixture is 
+set to 4 N·m. The effective area of the electrode is measured to be 1 m2 and the 60 ℃ 
+pure water was fed to the anode at a rate of 30 mL/min. Finally, steady-state polarization 
+curves were recorded between 1.3 V and 2 V at a step of 50 mV. To assess the long -
+term catalytic stability of Lu -IrOx-based electrolyzer, chronopotentiometry ( V-t) 
+measurement was continuously conducted at a constant current (1 A/cm2) for over 300 
+h. 
+ 
+
+--- page 4 ---
+ 
+Fig. S1. SEM image of B-IrO2. 
+ 
+ 
+Fig. S2. TEM image of B-IrO2.  
+ 
+ 
+Fig. S3. EDX spectrum of Lu-IrOx and the corresponding atomic percentage of each 
+element. 
+ 
+ 
+
+
+--- page 5 ---
+ 
+Fig. S4. XPS survey spectra of Lu-IrOx and B-IrO2. 
+ 
+ 
+Fig. S5. The integrated area of Ir L3-edge white line peak for (a) Lu-IrOx, (b) B-IrO2, 
+and (c) Ir foil. 
+ 
+ 
+
+
+--- page 6 ---
+ 
+Fig. S6. CV curves recorded with (a) Lu-IrOx, (b) B-IrO2, and (c) C-IrO2 in the potential 
+region of 1.122-1.222 V vs. RHE at various scan rates. 
+ 
+ 
+ 
+Fig. S7. TEM image and corresponding EDX spectrum of Lu-IrOx after stability test. 
+ 
+ 
+ 
+ 
+
+
+--- page 7 ---
+ 
+Fig. S8. Comparison of the overpotential at 10 mA/cm2 of Lu-IrOx in acidic media with 
+reported Ir-based catalysts in literatures. 
+ 
+ 
+Table S1. EXAFS fitting parameters at the Ir L3-edge for Lu-IrOx, and B-IrO2. 
+Sample Path CN R (Å) σ2*103 (Å2) ΔE0 (eV) R factor 
+Lu-IrOx Ir-O 5.5 1.98 2.28 12.866 0.006 
+B-IrO2 Ir-O 6.0 1.99 3.87 10.995 0.006 
+Note: The amplitude reduced factor (S02) was set to 0.8 for Ir. CN, coordination number; 
+R, distance between absorber and backscatter atoms; σ2, Debye-Waller (disorder) factor; 
+ΔE0, inner potential correction; R factor indicates the goodness of the fit. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table S2. Comparison of OER performances in 0.5 mol/L H2SO4 of Lu-IrOx with 
+
+
+--- page 8 ---
+literature-reported Ir-based OER electrocatalysts. 
+Electrocatalysts Electrolyte η@10 mA/cm2 (mV) References 
+Lu-IrOx 
+0.5 mol/L 
+H2SO4 
+228 This work 
+IrO2NR 205 [2] 
+AM-IrO2 230 [3] 
+Ir-Ce SSO 238 [4] 
+HEA@Ir-MEO 243 [5] 
+IrO2-9La 245 [6] 
+Re0.1-IrO2 255 [7] 
+Pr3Ir1-xMoxO7 259 [8] 
+Nd-IrO2 263 [9] 
+KIr4O8 266 [10] 
+NiCo-IrO2 285 [11] 
+5%-Gd-pIrO2 287 [12] 
+IrRux@Ir 288 [13] 
+LuIr-AR 300 [14] 
+IrHfxOy 330 [15] 
+Cu0.3Ir0.7Ox 351 [16] 
+ 
+References 
+[1] B. Ravel, M. Newville, J. Synchrotron Radiat. 12 (2005) 537-541. 
+[2] F. Liao, K. Yin, Y. Ji, et al., Nat. Commun. 14 (2023) 1248. 
+[3] H. Yu, F. Liao, W. Zhu, et al., ChemCatChem 15 (2023) e202300737. 
+[4] Z. Dong, C. Zhou, W. Chen, et al., Adv. Funct. Mater. 34 (2024) 2400809. 
+[5] L. Yao, F. Zhang, S. Yang, et al., Adv. Mater. 36 (2024) 2314049. 
+[6] B. Zhou, X. Liu, L. Li, et al., Chem. Eng. J. 521 (2025) 166886. 
+[7] W. Huo, X. Zhou, Y. Jin, et al., Small 19 (2023) 2207847. 
+[8] S. Chen, S. Zhang, L. Guo, et al., Nat. Commun. 14 (2023) 4127. 
+[9] Y. Wang, Y. Qin, R. Wen, et al., Small 20 (2024) 2401964. 
+[10] Z. Li, X. Li, M. Wang, et al., Adv. Mater. 36 (2024) 2402643. 
+[11] W.Q. Zaman, Z, Wang, W. Sun, et al., ACS Energy Lett. 2 (2017) 2786-2793. 
+[12] Y. Wang, S. Hou, R. Ma, et al., ACS Sustainable Chem. Eng. 9 (2021) 10710-10716. 
+[13] Y. Zheng, F. Zhang, G. Wang, et al., J. Power Sources 528 (2022) 231189. 
+[14] C. Ma, W. Sun, W.Q. Zaman, et al., ACS Appl. Mater. Interfaces 12 (2020) 34980-34989. 
+[15] F. Zhao, B. Wen, W. Niu, et al., J. Am. Chem. Soc. 143 (2021) 15616-15623. 
+[16] W. Sun, Y. Song, X.-Q. Gong, et al., Chem. Sci. 6 (2015) 4993. 
+ 
+ 

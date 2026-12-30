@@ -1,0 +1,21 @@
+[
+  {
+    "uid": "TMP-1",
+    "Structure": "Ir-Ru mixed oxide",
+    "DOI": "10.1016/j.ijhydene.2015.04.159",
+    "Journal": "International Journal of Hydrogen Energy",
+    "Publication_date": "2015",
+    "Application": "OER",
+    "Base_precursor": "[\"IrCl4·xH2O\",null]",
+    "Dopant_precursor": "[[\"RuCl3·xH2O\",null]]",
+    "Elements": "[\"Ru\"]",
+    "Salt": "[[\"NaNO3\",null]]",
+    "Temperature": "500",
+    "Time": "10",
+    "Product": "Ir0.7Ru0.3Ox",
+    "Is_pure": "true",
+    "condition": "{\"Platform\":\"PEMWE\",\"Electrolyte\":\"Pure_Water\",\"Temp_C\":90}",
+    "Overpotential": "[[4000,1900]]",
+    "Stability": "null"
+  }
+]

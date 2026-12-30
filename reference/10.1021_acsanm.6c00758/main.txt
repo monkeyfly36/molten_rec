@@ -1,0 +1,1263 @@
+
+--- page 1 ---
+Quenching-ControlledInterfacialElectronicsSwitchingtheOxygen
+EvolutionPathwayinRuO2−CoWO4 NanoscaleReconstruction
+EunjiLee,*,SS| YeonsuHan,MinseoKim,XiaodongShao,KimMyTran,UmairMuhammad,
+KainatTalat,ChangdingGuo,TaThiThuyNga,Chung-LiDong,andHyoyoungLee*
+CiteThis: ACS Appl. Nano Mater. 2026, 9, 9716−9728
+ ReadOnline
+ACCESS
+ Metrics & More
+ Article Recommendations *sı Supporting Information
+ABSTRACT: Controllingactivityanddurabilityinacidicoxygen
+evolutionreaction(OER)electrocatalystsremainschallengingdue
+to structural degradation and uncontrolled lattice oxygen
+participation. Although heterostructure engineering improves
+OER performance, the role of thermal history in governing
+reaction pathways within identical heterostructures remains
+unclear. Here, we report a nanoscale RuO2@CoWO4 (RCWO)
+heterostructuredelectrocatalystpreparedviamoltensaltsynthesis
+followed by water quenching (WQ) or furnace cooling (FC),
+enabling direct comparison of quenching-dependent OER
+mechanisms.BothWQ-andFC-treatedcatalystsformcomparable
+RuO2−CoWO4 heterostructureswithstrongRu−O−Cointerfacial
+bonding; however, their dominant OER pathways differ
+fundamentally. Rapid WQ effectively suppress nanoscale grain growth and preserves Co−O−Co connectivity, favoring an
+adsorbateevolutionmechanism.Incontrast,slowFCinduceslatticeoxygenactivationandstructuralrelaxation,promotingalattice-
+oxygen-mediated mechanism (lattice oxygen mechanism). As a result, the AEM-dominant WQ-RCWO catalyst achieves a low
+overpotentialof197mVat10mAcm−2 in0.5MH2SO4 andmaintainsstableoperationforover1000h.Thisworkestablishes
+quenching-drivenheterostructureengineeringasaneffectivestrategyforselectiveOERpathwaycontrolinacidicelectrocatalysis.
+KEYWORDS: acidicoxygenevolutionreaction,nanoscaleheterostructuredelectrocatalyst,adsorbateevolutionmechanism,
+lattice-oxygen-mediatedmechanism,thermalhistory,waterquenching
+■INTRODUCTION
+CoWO4 hasrecentlyemergedasapromisingcatalystforthe
+oxygen evolution reaction (OER), primarily because of its
+abundanceandcostadvantagesovernoblemetalcatalystslike
+platinum and iridium.1−3 OER is a crucial process in energy
+conversionandstoragetechnologies,includingwater-splitting
+electrolyzers, metal−air batteries, and regenerative fuel cells.
+DevelopingefficientandeconomicallyviablecatalystsforOER
+isessentialforscalinguphydrogenproductionandadvancing
+toward a sustainable energy future.4,5 Despite the promising
+natureofCoWO4,itspracticalapplicationishinderedbyhigh
+overpotential and stability issues in acidic media, especially
+comparedtostate-of-the-artcatalystslikeIrO2 andRuO2.To
+address these challenges, this study introduces a RuO2@
+CoWO4 heterostructure (RCWO) synthesized through a
+molten salt method, followed by rapid water quenching
+(WQ)tokineticallytrapspecificnanoscaleinterfacialproper-
+ties. This approach offers a comparative advantage over
+commercial RuO2 by achieving enhanced performance at a
+significantlylowercostandcomplexity.6,7
+This inefficiency in acidic media is primarily attributed to
+the formation of unstable oxygen intermediates and the
+triggering of the lattice-oxygen-mediated mechanism (LOM)
+duringtheOER,resultinginahigherenergybarrierandsevere
+structural degradation.8 Interestingly, the catalytic activity of
+CoWO4 is highly dependent on its crystallinity, with
+amorphous CoWO4 demonstrating superior performance
+compared to its crystalline counterpart.9−11 While various
+strategies,includingheteroatomintegrationandnanostructur-
+ing, have been explored to enhance the catalytic activity of
+CoWO4, overcoming the high overpotential and poor long-
+term stability in acidic environments remains a formidable
+challenge.12−14AlthoughmodificationsofCoWO4 haveshown
+improvedperformanceinalkalineconditions,achievingsimilar
+results in acidic environments continues to be a major
+challengeduetotheintrinsicmateriallimitations.2,15
+Received: February23,2026
+Revised: May6,2026
+Accepted: May10,2026
+Published: May16,2026
+Articlewww.acsanm.org
+© 2026 American Chemical Society
+9716
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 2 ---
+In this study, we present a novelapproach to synthesizing
+RCWO using a molten salt method, followed by various
+coolingtechniquestoinvestigatetheireffectsonthematerial’s
+structural and catalytic properties. This approach capitalized
+onthehighreactivityandionexchangepropertiesofmolten
+salts, enabling precise interfacial coupling, uniform nanoscale
+morphology, and Ru−O−Co interfacial bonding within
+CoWO4, which are essential for lowering the OER energy
+barrier. More importantly, we demonstrate that the thermal
+history during synthesis critically governs the local lattice
+rearrangement of oxygen atoms at the nanoscale. By tightly
+controlling these nanoscale features through specific cooling
+protocols, we can trap metastable configurations that
+selectively switch the fundamental oxygen evolution pathway
+fromthedegradativeLOMtothestructurallybenignadsorbate
+evolution mechanism (AEM).16−19 Notably, rapid cooling
+techniques,particularlythroughWQ,resultedinsmallergrain
+sizes and improved material homogeneity, which in turn
+significantlyenhancedthecatalyticperformanceofRCWO.
+Our RCWO, synthesized under optimized cooling con-
+ditions,achievedanoverpotentialaslowas197mVat10mA/
+cm2, a substantial improvement compared to the typical
+overpotential values of undoped CoWO4, which are often
+above 588 mV.2,20 Additionally, the catalyst demonstrated
+excellentstability,maintainingitsperformanceover1000hof
+continuous operation at 10 mA/cm2 without structural
+collapse. The study not only confirms the effectiveness of
+RuO2 integration in reducing the overpotential but also
+demonstrates the role of rapid cooling in stabilizing active
+oxygen species and preventing metal dissolution critical for
+enhanced OER performance. The findings highlight that
+RCWO is a viable candidate for efficient OER catalysis in
+acidic environments, extending its applicability beyond the
+limitationsoftraditionalalkalineconditions.
+Furthermore, this positions RCWO as a potential solution
+for addressing the long-standing challenges in CoWO4-based
+OER catalysts. The broader implications of this research
+suggestthatwithproperstructuralandcompositionaltuning,
+CoWO4 can be integrated into diverse energy conversion
+applications, such as proton exchange membrane water
+electrolyzers,establishinganinnovativeparadigmfordesigning
+robustacidicelectrocatalysts.21−24
+■RESULTSANDDISCUSSION
+Quenching-DrivenNanoscaleHeterostructure
+Engineering
+RCWOcatalystsweresynthesizedviaamoltensaltmethodto
+achieve intimate interfacial coupling between RuO2 and
+CoWO4 domains. RuCl3·H2O, Co(NO3)2·6H2O, and
+Na2WO4·2H2Owerehomogeneouslydissolvedandsubjected
+to high-temperature treatment, enabling the formation of a
+mixedoxideframeworkundermoltensaltconditions.Afterthe
+high-temperature reaction, the as-prepared samples were
+subjected to two distinct cooling protocols�rapid WQ or
+conventionalFC�toregulatepost-synthesisstructuralevolu-
+tion while preserving the same heterostructured architecture.
+Atomic-scalestructuralmodelsrevealthatbothcoolingroutes
+yield well-defined RCWO heterostructures featuring Ru−O−
+Co interfacial bonding (Figure 1a), indicating that the
+nanoscale-heterostructure formation itself is robust against
+coolinghistory.Instead,thecoolingprotocolprimarilygoverns
+thelocalbondingtopologyandinterfacialstructuralrelaxation.
+PowderX-raydiffraction(PXRD)patternsconfirmthatboth
+WQ- and FC-RCWO catalysts retain comparable long-range
+crystallinity,withdiffractionfeaturesassignabletoCoWO4 and
+Figure 1.Quenching-drivenheterostructureengineeringandreactionpathwaydifferentiationinRCWOcatalysts.(a)Schematicillustrationofthe
+molten salt synthesis process for RCWO heterostructure formation, showing the homogeneous mixing of Ru, Co, and W precursors at high
+temperatures. (b) PXRD patternsof WQ-and FC-treated RCWO catalysts, confirming heterostructureformation with comparable long-range
+crystallinity.ParticlesizedistributionofWQ-RCWO(c)andFC-RCWO(d).Thehistogramsdisplaythestatisticaldistributionofthemeasured
+nanoparticlediametersinnanometers(nm)derivedfromthecorrespondingTEMimages.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9717
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 3 ---
+RuO2 phases (Figure 1b). For pristine CoWO4, diffraction
+peakslocatedat23.80°,24.62°,30.64°,31.46°,36.26°,36.82°,
+41.36°,53.98°,61.76°,65.08°,and68.66°correspondtothe
+(110),(011),(111),(020),(200),(120),(121),(202),(311),
+(231), and (140) planes, respectively.25 RuO2 exhibits
+characteristic peaks at 27.9°, 38.52°, 41.44°, and 54.06°,
+indexed to the (110), (101), (200), and (211) planes,
+respectively.26 Notably, the diffraction peaks of WQ-RCWO
+shift slightly toward higher 2θ values compared to pure
+CoWO4, indicative of lattice contraction induced by
+heterogeneous RuO2 surface coupling rather than bulk
+substitution. This interpretation is further supported by the
+absenceofdistinctRu-relateddiffractionpeaks,suggestingthat
+RuO2 predominantly exists in an amorphous or highly
+dispersed surface phase. Williamson−Hall analysis (Table
+S1) reveals that the lattice contraction in WQ-RCWO
+introduces significant microstrain, quantified at 7.22%, which
+originatesfromdefectsandlatticedistortionsgeneratedbythe
+externalRuO2 layer.Importantly,thisstrainisconfinedtothe
+near-surfaceregionwithoutRuincorporationintotheCoWO4
+lattice,highlightingasurfacestrain-dominatedheterostructure.
+In addition, WQ-RCWO exhibits the smallest crystallite size
+(1.74 nm) among the samples, markedly smaller than those
+obtained by furnace cooling (FC). This result indicates that
+rapid quenching effectively suppresses grain growth by
+kineticallyhinderingparticlecoarseningduringcrystallization.
+Thecooling-protocol-dependentmorphologicalevolutionwas
+further evaluated by statistical analysis of the particle size
+distributions. As shown in the particle size distribution
+histograms(Figure1c,d),thethermodynamicallyrelaxedFC-
+RCWOexhibitssignificantparticlecoarsening.Incontrast,the
+rapid WQ process in WQ-RCWO effectively suppresses this
+thermal growth, yielding a significantly narrower and more
+uniform nanoparticle diameter distribution. This morpholog-
+ical refinement intrinsically provides a higher density of
+exposed active sites. Collectively, these results demonstrate
+that while heterostructure formation is preserved under both
+cooling conditions, WQ uniquely stabilizes a kinetically
+Figure 2.StructuralandinterfacialcharacterizationofRCWOheterostructuredcatalysts.High-resolutionTEM(HRTEM)imagesofWQ-RCWO
+(a)andFC-RCWO(b),revealingwell-definedlatticefringescorrespondingtoCoWO4 (blue)andRuO2 (pink).Insetsshowthecorresponding
+lineprofiles,highlightingdistinctinterplanarspacingsattheRuO2−CoWO4 heterointerface.Low-magnificationTEMimagesofWQ-RCWO(c)
+andFC-RCWO(e)illustratetheoverallmorphologyoftheheterostructuredparticles.Selected-areaelectrondiffraction(SAED)patternsofWQ-
+RCWO (d) and FC-RCWO (f) are indexed to CoWO4 and RuO2 phases, confirming the coexistence of both crystalline domains within the
+heterostructure. (g) Energy-dispersive X-ray spectroscopy (EDS) elemental mapping of Co, W, Ru, and O demonstrates their homogeneous
+distribution throughout the WQ-RCWO catalyst. (h) Corresponding bright-field TEM image of the mapped region. (i, j) Three-dimensional
+structuralmodelsillustratingtheinterconnectedRuO2−CoWO4 frameworkandtheatomicarrangementattheheterointerface.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9718
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 4 ---
+trapped interfacial structure, which serves as the structural
+originfordivergentOERreactionpathways.
+StructuralandNanoscale-InterfacialCharacterization
+Tocomprehensivelyelucidatethestructuralcharacteristicsof
+RCWOcatalystsandtodecoupletheintrinsicheterostructure
+features from cooling-history-induced effects, a series of
+electronmicroscopyandcompositionalanalysesweresystem-
+aticallyperformed.Low-magnificationSEMimagesrevealthat
+both WQ-RCWO and FC-RCWO consist of aggregated
+nanoscale particles with rough and porous surfaces (Figure
+S2a,b),indicatingthattheoverallmorphologyisnotdrastically
+altered by the cooling protocol. Pristine CoWO4 exhibits
+irregularlyshapedparticleswithrelativelysmoothsurfacesata
+low magnification (Figure S2c), while higher-magnification
+SEM images show densely packed nanograins (Figure S2d),
+serving as a structural reference for the host lattice before
+RuO2 coupling.ElementalcompositionsobtainedfromSEM-
+basedEDSspectrafurtherconfirmthesuccessfulconstruction
+oftheheterostructure(FigureS3).BothWQ-RCWOandFC-
+RCWOdisplayclearsignalsfromRu,Co,W,andO,whereas
+pristine CoWO4 contains only Co, W, and O. Quantitative
+analysisindicatescomparableCo/WratiosforWQ-andFC-
+RCWO,confirmingthatthecoolingprocessdoesnotalterthe
+bulkstoichiometry.Notably,theRusignalismorepronounced
+in RCWO samples but absent in CoWO4, supporting the
+surface-localized incorporation of RuO2 rather than bulk
+substitution. These results demonstrate that both cooling
+routes preserve comparable chemical compositions and that
+any structural differences arise primarily from post-synthesis
+structural evolution rather than compositional variation. The
+crystallographiccharacteristicsofpristineCoWO4 werefurther
+examinedtoestablishabaselineforinterfacialanalysis.TEM
+and HRTEM images of CoWO4 (Figure S4a,b) reveal
+elongated particle morphologies with well-resolved lattice
+fringes. The measured interplanar spacing of ∼0.293 nm
+correspondstotheCoWO4(010)plane,consistentwithSAED
+patterns indexed to the monoclinic CoWO4 phase (Figure
+S4c). These observations confirm the high crystallinity and
+structural integrity of the CoWO4 host lattice prior to
+heterostructureformation.
+Figure 3.X-rayphotoelectronspectroscopy(XPS)andXAS(X-rayabsorptionspectroscopy)characterization.(a)Ru3pXPSspectra,(b)Co2p
+XPSspectra,and(c)W4fXPSspectraofFC-RCWOandWQ-RCWO.(d)CoK-edgeX-rayabsorptionnear-edgestructure(XANES)spectraand
+(e) W L3-edge XANES spectra of CoWO4 and RCWO samples. (f) Ru K-edge XANES spectra of RuO2 and RCWO samples. (g) Fourier-
+transformed(FT)CoK-edgeextendedX-rayabsorptionfinestructure(EXAFS)spectrainR-space.(h)Wavelet-transform(WT)-EXAFSofthe
+CoK-edgeforCoWO4.(i)WT-EXAFSoftheCoK-edgeforWQ-RCWO.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9719
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 5 ---
+Buildingonthisreference,detailedTEMcharacterizationof
+RCWO catalysts reveals pronounced cooling-history-depend-
+entinterfacialreconstruction.HRTEMimagesofWQ-RCWO
+(Figure2a)showtwodistinctyetcoherentlyconnectedlattice
+domains,withinterplanarspacingsof ∼0.289nmand ∼0.312
+nm assigned to CoWO4 (111) and RuO2 (110), respec-
+tively.27−30 Notably, the observed spacing of 0.312 nm is
+slightlycontractedcomparedtothetheoreticalvalueforbulk
+RuO2 (110)(∼0.318nm).Thiscontractionisadirectphysical
+manifestation of the compressive lattice strain kinetically
+trapped during the rapid water-quenching process, which is
+well-consistentwithourmicrostrainanalysis(TableS1).The
+corresponding line profilesindicate minimallattice relaxation
+across the heterointerface, suggesting that rapid quenching
+kineticallypreservesthehigh-temperatureinterfacialgeometry.
+In contrast, FC-RCWO (Figure 2b) exhibits enlarged
+interplanar spacings (∼0.293 nm for CoWO4 (111) and
+∼0.313 nm for RuO2 (110)), indicative of interfacial lattice
+expansionandstructuralrelaxationduringslowcooling.These
+quantitative differences directly demonstrate that while
+heterostructure formation is robust against cooling history,
+thelocalinterfacialgeometryishighlysensitivetothecooling
+protocol.
+Morphological differences at larger length scales further
+support this interpretation. WQ-RCWO consists of highly
+irregular,edge-richaggregateswithabundantsurfacecurvature
+(Figure 2c), whereas FC-RCWO displays comparatively
+coarsened particles with smoother contours (Figure 2e),
+consistent with diffusion-driven grain growth during FC.31
+SAED patterns provide further insight into the structural
+consequencesofthecoolingprotocol.AsshowninFigure2d,
+WQ-RCWO exhibits multiple well-defined diffraction rings
+thatcanbeindexedtoCoWO4 ((101),(010),and(110))and
+RuO2 ((010)and(110)),indicatingthepreservationoflong-
+range crystallographic order despite rapid quenching. The
+coexistence of multiple diffraction rings suggests a broad
+distribution of crystallographic orientations and nanoscale
+domains, which are kinetically stabilized by the quenching
+process.Importantly,this observation demonstratesthat WQ
+doesnotinducecompleteamorphizationbutinsteadfreezesa
+metastablecrystallineframeworkwithretainedperiodicity.In
+contrast,FC-RCWOdisplaysfewerandlessdistinctdiffraction
+features in its SAED pattern (Figure 2f), reflecting reduced
+crystallographic orientation diversity arising from gain
+coarsening and structural relaxation during slow cooling.32
+This behavior is consistent with thermodynamically driven
+interfacial reconstruction, which promotes structural regulari-
+zation at the RuO2−CoWO4 heterointerface. Elemental
+homogeneity at the nanoscale was further confirmed by
+TEM-basedEDSanalysis.ElementalmapsshowthatRu,Co,
+W, and O are uniformly distributed throughout the WQ-
+RCWO particles (Figure 2g), with the corresponding bright-
+field TEM image validating the mapped region (Figure 2h).
+Consistentwiththeseobservations,TEM-EDSspectra(Figure
+S7) quantitatively confirm the coexistence of all constituent
+elementswithoutdetectablephasesegregation,reinforcingthe
+conclusion that RuO2 is intimately coupled to the CoWO4
+frameworkratherthanformingisolatedaggregates.
+Finally, a three-dimensional structural reconstruction and
+atomic model (Figure 2i,j) illustrates the interconnected
+RuO2−CoWO4 framework and highlights plausible Ru−O−
+Cointerfacialbondingmotifs.TakentogetherwiththeSEM,
+TEM,SAED,andEDSresults(FiguresS1−S7),theseanalyses
+establish that both WQ and FC routes yield chemically and
+crystallographically comparable RCWO heterostructures,
+whereas rapid quenching uniquely stabilizes a kinetically
+trapped interfacial structure with reduced lattice relaxation,
+enhancedorientationdiversity,andpreservedlocaldistortion.
+Suchinterfacialcharacteristicsareexpectedtoplayadecisive
+role in regulating oxygen coordination stability and, con-
+sequently, the preferential OER reaction pathway in acidic
+media.
+InterfacialCovalencyandOxygenCoordination
+ModulatedbyQuenching
+Although both WQ and FC samples form RCWO hetero-
+structures with comparable long-range crystallinity, their
+catalytic behaviors under acidic OER conditions differ
+markedly, indicating that the decisive factor lies beyond
+averagephaseidentity.AsschematicallysummarizedinFigure
+3, the OER pathway is governed not by the presence of the
+heterostructureitself,butbytheinterfacialelectronicstructure
+associated with Ru−O−Co linkages, including local bond
+metrics, coordination imperfection, and covalency that
+collectively regulate charge and hole distribution on oxygen.
+In this context, WQ is hypothesized to kinetically trap a
+metastable yet catalytically favorable interfacial configuration,
+whereas FC allowsthermodynamic relaxation toward a more
+equilibratedlatticeenvironment.Thishypothesisissystemati-
+callysubstantiatedbyacombinationofsurface-sensitive XPS
+andbulk-sensitivesynchrotronXAS/EXAFSanalyses(Figures
+S8−S13).
+XPSindicatesthatthecoolingprotocolstronglymodulates
+the near-surface electronic structure in RCWO. WQ-RCWO
+exhibits an enhanced low BE Ru component (Ru0-like),
+consistentwithanelectron-enrichedRuenvironmentstabilized
+by quenching-induced under-coordination and defect for-
+mation at the RuO2−CoWO4 nanoscale-heterointerface
+(Figure 3a).33 In parallel, Co 2p fitting reveals an increased
+Co3+ fraction in WQ-RCWO, implying that rapid quenching
+kinetically traps an electronically polarized interface, where
+charge accumulation on Ru is compensated by oxidation
+within the Co-containing oxide framework (Figure 3b).
+Notably, the W 4f signal of WQ-RCWO shifts to higher
+binding energy relative to FC-RCWO, indicating a more
+electron-deficient (less screened) W environment.19 This
+positive shift is consistent with polarization propagating
+through Co−O−W linkages and with a higher fraction of
+distorted/under-coordinated WOx motifs at the amorphous
+quenched surface, which reduces electronic screening and
+increases the local electrostatic potential at W (Figure 3c).
+Collectively,thequenched,defect-rich,andamorphoussurface
+disrupts extended M−O−M connectivity required for
+cooperative lattice-oxygen redox, thereby favoring an AEM
+dominatedbysurfaceintermediates.34 Bycontrast,FCenables
+defect annealing and interfacial equilibration, suppressing the
+reduced Ru0-like contribution and yielding a more coherent
+metal−oxygenframeworkthatismorecompatiblewithlattice-
+oxygen participation and the experimentally observed LOM
+behaviorinFC-RCWO.35,36
+To directly probe the local coordination and electronic
+structurebeyondthesurface,element-resolvedXASmeasure-
+ments wereperformed.At theRu K-edge, bothWQ-RCWO
+andFC-RCWOexhibitfeaturescharacteristicofoxidizedRu,
+confirmingthatRuremainsinanoxide-likestateratherthan
+beingreducedtometallicRu(FigureS9a).37 Nevertheless,the
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9720
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 6 ---
+corresponding FT-EXAFS spectra reveals cooling-history-
+dependent differences in peak amplitudes and line shapes,
+indicating variations in coordination disorder and medium-
+range connectivity. These differences are consistent with
+quenching suppressing excessive RuO2-like aggregation and
+insteadstabilizinginterfacialRu−O−Coenvironments,where-
+as FC promotes partial relaxation toward a more bulk-like
+RuO2 coordination. In contrast, the W-edge spectra show
+comparativelyminorvariationsbetweenWQ-RCWOandFC-
+RCWO(FiguresS9bandS12),withdominantW−Ofeatures
+retainedinbothcases.34,38,39 Thisrelativeinvarianceindicates
+thatW-centeredpolyhedralintheCoWO4 frameworkactsasa
+structurally robust anchor and is not the primary locus of
+cooling-induced reconstruction. Rather, the cooling-history
+dependence is concentrated within the more labile Co−O
+network and the Ru−O−Co interfacial region, thereby
+narrowing the mechanistic origin of the divergent OER
+behavior.Theroleoftheoxygenelectronicstructureisfurther
+clarified by O K-edge XANES analysis (Figure S10).
+Differencesinpre-edgeandnear-edgefeaturesbetweenWQ-
+RCWOandFC-RCWOreflectmodulationofO2p−metald
+hybridization and the distribution of unoccupied states.
+Because these spectral components are directly linked to
+oxygen hole character and metal−oxygen covalency, the
+observed variations indicate that quenching preserves an
+interfacial hybridization pattern distinct from that of the
+thermallyrelaxedFCsample.Suchelectronictuningprovidesa
+plausible basis for suppressing extensive lattice-oxygen redox
+participationinWQ-RCWOwhilemaintaininghighreactivity
+towardadsorbedOERintermediates.
+Quantitativeinsightintointerfacialbondingisobtainedfrom
+FT-EXAFSand,critically,fromWT-EXAFSanalysis.AttheCo
+K-edge, WT-EXAFS maps for pristine CoWO4 display the
+expected Co−O and Co−W scattering signatures, whereas
+WQ-RCWO exhibits an additional or enhanced intensity
+featureattributabletoaheavierbackscattererconsistentwith
+Ru (Figure S11). This Co−Ru fingerprint directly demon-
+stratesthatRuiscoupledtoCoatinterfacialdistancesviaRu−
+O−Co linkages, rather than existing solely as spatially
+separated RuO2 domains. In FC-RCWO, the attenuation of
+thisCo−Ru-relatedfeature,accompaniedbymorepronounced
+Co−W signatures, indicates that slow cooling favors
+reorganization toward a CoWO4-like local environment and
+partiallossofinterfacialcoupling.ComplementaryWT-EXAFS
+Figure 4.ElectrochemicalperformanceofRCWOcatalystsunderacidicOERconditions.(a)Linearsweepvoltammetry(LSV)curvesofWQ-
+RCWO,FC-RCWO, andreferencesamplesmeasuredina 3-electrodesystem.(b)Overpotentialsrequiredtoreachfixedcurrentdensities for
+different catalysts in a 3-electrode system (c) Tafel plots derived from the polarization curves, highlighting distinct reaction kinetics. (d)
+Chronopotentiometric stability tests at constant current density. (e) Electrochemical impedance spectroscopy (EIS) Nyquist plots showing
+reducedcharge-transferresistanceforWQ-RCWO.(f)Electrochemicallyactivesurfacearea(ECSA)-normalizedcurrentdensities.(g)LSVcurves
+ofWQ-RCWOandFC-RCWO,andreferencesamplesmeasuredintheH-cell.(h)Overpotentialsrequiredtoreachfixedcurrentdensitiesinthe
+H-cell.(i)ChronopotentiometricstabilitytestdemonstratingtheretainedactivityofWQ-RCWO.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9721
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 7 ---
+analyses at the Ru K-edge further support this interpretation
+(Figure S13). Both RCWO samples retain strong Ru−O
+signatures, confirming oxidized Ru coordination, while the
+extentofRu−Ru-relatedintensitydiffersfromthatofRufoil
+and varies with cooling history. The suppression of
+pronounced Ru−Ru signatures in WQ-RCWO is consistent
+with kinetically stabilized interfacial Ru species, whereas FC-
+RCWO shows a greater tendency toward RuO2-like con-
+nectivity.TogetherwiththeW-edgeWTresults,thesefindings
+confirm that quenching selectively stabilizes interfacial Ru−
+O−Co bonding without compromising the integrity of the
+tungstateframework.
+Collectively, the integrated XPS, XANES, FT-EXAFS, and
+WT-EXAFS results converge on a single mechanistic
+conclusion: although both WQ-RCWO and FC-RCWO
+share the same heterostructured composition and long-range
+order, their cooling histories dictate fundamentally different
+interfacialelectronicandatomicconfigurations.WQkinetically
+preservesanonequilibriumRu−O−Cointerfacecharacterized
+by modified covalency, stabilized oxygen coordination, and a
+persistent Co−Ru structural fingerprint, thereby favoring an
+AEM. In contrast, FC enables thermodynamic relaxation
+toward a more lattice-dominated CoWO4 environment,
+enhancing lattice-oxygen reorganization and increasing the
+propensity for lattice oxygen-mediated pathways (LOM),
+whichareoftencoupledtostructuraldegradationunderacidic
+OERconditions.
+ElectrochemicalManifestationofQuenching-Stabilized
+Interfaces
+The intrinsic acidic OER activity of RCWO is benchmarked
+against pristine CoWO4 and RuO2 (Figure 4). Polarization
+curves (Figure 4a) show that both WQ-RCWO and FC-
+RCWOaredramaticallymoreactivethanCoWO4,confirming
+that coupling RuO2 with CoWO4 creates catalytically
+competent sites beyond the parent tungstate lattice.
+Importantly, WQ-RCWO (197 mA cm−2) consistently out-
+performs FC-RCWO (223 mA cm−2), and the overpotential
+comparison (Figure 4b) demonstrates that this advantage
+persists across both moderate and higher current densities,
+indicatingthattheWQ-inducedinterfacialstateisnotalow-
+currentartifactbutarobustkineticbenefit.TheTafelanalysis
+(Figure 4c) further supports a mechanistic distinction: WQ-
+RCWOexhibitsthesmallestslope(−66mVdec−1)compared
+with FC-RCWO (−70 mV dec−1), RuO2 (−106 mV dec−1),
+and CoWO4 (−140 mV dec−1), implying faster potential-
+dependent kinetics and a more favorable surface coverage/
+electron-transfer balance on the WQ-stabilized interface. To
+further quantify the noble-metal utilization efficiency, the
+catalystloadingwasestimatedtobe0.995mgcm−2 fromthe
+inkcompositionanddepositedvolume.Onthisbasis,thetotal
+catalyst mass activities at 1.50 V vs reversible hydrogen
+electrode(RHE)weredeterminedtobe57.5Ag−1cat forWQ-
+RCWOand12.95Ag−1cat forFC-RCWO.Thecorresponding
+Rumassactivitiesweresubsequentlyobtainedbynormalizing
+thesevaluestotheRuweightfractionderivedfromthecatalyst
+composition.Theseresultsfurthersupportthatthequenched
+RCWO interface enables more efficient catalytic output per
+unitmassoftheactivenoble-metalcomponent.28,40 Together,
+theseresultsalignwiththeFigure3frameworkthatquenching
+preservesametastablebutcatalyticallyoptimizedRu−O−Co
+couplingmotifthatpromotesanadsorbate-centeredpathway.
+Beyond activity, the decisive divergence between WQ and
+FCemergesunderprolongedacidicoperation(Figures4dand
+S14).Atademandingconstantcurrent(50mAcm−2),WQ-
+RCWO sustains a nearly invariant potential over extended
+operation,whereasFC-RCWOandRuO2 showrapidpotential
+escalation and/or early failure behavior (Figure 4d). This
+durabilitycontrastisreproducedatlowercurrentoveralonger
+time window (10 mA cm−2; Figure 11), where WQ-RCWO
+maintainsastablepotentialoverhundredsofhours,whileFC-
+RCWO and RuO2 degrade substantially earlier. This excep-
+tional electrochemical durability is directly correlated to the
+robust compositional stability of the kinetically trapped
+interface. Quantitative elemental dissolution tracking via
+inductively coupled plasma optical emission spectroscopy
+(ICP−OES)(FigureS17)revealsthattheleachedRucontent
+for WQ-RCWO remains remarkably low (below 0.03 wt %)
+during continuous operation, significantly outperforming the
+severe Ru dissolution observed in FC-RCWO. Furthermore,
+thismacroscopicstabilityiscross-validatedatthemicroscopic
+level by quantitative TEM-EDS analysis of the recovered
+catalysts(TableS2).WhiletheRuatomicpercentageinWQ-
+RCWO experiences onlya marginaldecrease (from15.62 to
+12.77 at. %) after the long-term stability test, FC-RCWO
+suffersfromdrasticmetaldepletion(droppingfrom11.45to
+1.61at.%).
+Thisquantitativecompositionaldataisvisuallycorroborated
+byhigh-angleannulardark-fieldscanningtransmissionelectron
+microscopy (HAADF-HRTEM) and corresponding EDS
+elemental mapping of the recovered catalysts (Figures S5
+andS6).AsshowninFigureS5,WQ-RCWOperfectlyretains
+its initial nanoscale morphology and uniform Ru dispersion
+evenaftertherigorousacidicOERoperation.Conversely,FC-
+RCWOexhibitsdistinctparticlecoarseningaccompaniedbyan
+almost completedisappearance of theRu signal(Figure S6),
+directlyvisualizingtheseveremetaldissolutionandstructural
+collapse driven by the LOM pathway. These dual lines of
+evidence�minimal Ru leaching and high Ru retention�
+unambiguously confirm that WQ successfully prevents
+structuraldegradation.
+Theseduallinesofevidence�minimalRuleachingandhigh
+Ru retention�unambiguously confirm that WQ successfully
+prevents structural degradation and secures the uniformly
+dispersed active Ru species on the CoWO4 framework via
+strongRu−O−Cointerfacialbonding.Tofurtherhighlightthe
+exceptionalperformanceofthequenching-stabilizedinterface,
+webenchmarkedWQ-RCWOagainstrecentlyreportedstate-
+of-the-art Ru/Co-based acidic OER electrocatalysts. As
+summarized in Table S3, the synergistic combination of a
+lowoverpotential(197mVat10mAcm−2)andextraordinary
+long-termdurability(over1000h)placesWQ-RCWOamong
+thetop-performingacidicOERcatalysts incurrentliterature.
+This robust macroscopic stability is further corroborated by
+crystallographicanalysisoftherecoveredcatalysts(FigureS1).
+Asshowninthepost-stabilityPXRDpatterns,theWQ-RCWO
+catalystperfectlyretainsitsinitialdiffractionfeatureswithout
+any noticeable peak shifts. In stark contrast, the thermody-
+namicallyrelaxedFC-RCWOexhibitsdistinctdiffractionpeak
+shiftsafterthelong-termoperation,providingdirectcrystallo-
+graphic evidence of LOM-induced lattice distortion and
+structuraldegradation.
+In the context of thespectroscopic evidence (Figures S8−
+S13), these electrochemical outcomes are most consistently
+rationalizedbyinterfacial-statecontroloflatticeinvolvement:
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9722
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 8 ---
+FC relaxes the interface toward a more CoWO4-like local
+structure that is comparatively permissive to lattice-oxygen
+redox (LOM-like propensity), while WQ kinetically locks a
+charge-redistributed Ru−O−Co environment that sustains
+catalytic turnover with reduced lattice oxygen participation
+(AEM bias), thereby suppressing structural destabilization in
+acid.
+The impedance response and active-area proxies provide a
+mechanistic bridge between “interface stabilization” and
+“measured kinetics” (Figures 4e−f and S16). Nyquist plots
+(Figure 4e) show a substantially smaller semicircle for WQ-
+RCWO than for FC-RCWO and the references, indicating
+reducedcharge-transferresistanceandmoreefficientinterfacial
+electron transport�consistent with strengthened electronic
+coupling at Ru−O−Co linkages inferred from the cooling-
+dependent spectral shifts and coordination fingerprints
+discussed for Figures 3 and S8−S13. Furthermore, the
+diameter of the semicircle�which directly corresponds to
+the magnitude of the charge-transfer resistance (Rct)�
+provides a clear, quantitative comparison of the intrinsic
+catalytic kinetics among the tested samples. As evident in
+Figure 4e, the WQ-RCWO catalyst exhibits a significantly
+smaller semicirclediametercompared to boththethermody-
+namicallyrelaxedFC-RCWOandthepristineRuO2 reference.
+This substantially lower Rct value indicates a highly facile
+electron-transfer process at the WQ-RCWO interface,
+confirming that the kinetically trapped metastable structure
+optimallylowersthekineticbarriersfortheAEM.Inparallel,
+the capacitive current response versus scan rate (Figure 4f),
+supported by the non-Faradaic cyclic voltammetry (CV)
+envelopes acquired from 0.8−0.9 V over multiple scan rates
+(Figure S16), indicates that WQ-RCWO possesses a larger
+double-layer capacitance and thus a higher electrochemically
+accessible surface area (or higher density of accessible
+interfacial sites) than FC-RCWO. This is consistent with
+quenching preserving a more defect-tolerant, under-coordi-
+nated,andinterface-richarchitecturethatexposescatalytically
+relevant motifs without relaxing into a less reactive, more
+lattice-orderedconfiguration.Finally,Figure4g−iextendsthe
+implication of the WQ-stabilized RCWO interface to device-
+relevantelectrodepairing.WhencoupledwithaPt/Ccounter
+electrode(Figure4g−i),WQ-RCWOdeliversthelowestcell
+voltagerequirement(oroverpotentialcontribution)amongthe
+comparedanodesatpracticalcurrentdensities,reinforcingthat
+thequenching-derivedinterfacialstateisbeneficialundermore
+realistic operating configurations. The long-term operation
+trace (Figure 4i) further demonstrates stable performance of
+theWQ-RCWO-basedpairingoverextendedtime,consistent
+with the stand-alone anode durability trends observed in
+Figures 4d and S14. Collectively, Figures 4, S14 and S15
+translate the “same heterostructure, different interfacial
+electronic structure” concept (Figure 3) into direct electro-
+chemical consequences: quenching stabilizes an interfacial
+Ru−O−Co state with improved charge transfer, higher
+accessible site density, faster OER kinetics, and markedly
+enhanced acidic durability, whereas FC drives interfacial
+relaxation that compromises long-term stability despite
+Figure 5. Mechanistic origin of cooling-history-dependent OER pathways in RCWO. In situ Raman spectra of (a) WQ-RCWO and (b) FC-
+RCWOcollectedfromOCPto1.70V(vsRHE),showingtheevolutionof *OH/*OOHvibrations,W−Omodes,andCo−O−O−Cofeatures.
+DFT-calculatedGibbsfree-energydiagramsforacidicOERon(c)AEMsitesand(d)latticeoxygenmechanism(LOM)sites,comparingWQ-
+RCWO,FC-RCWO,andRuO2.Projecteddensityofstates(PDOS)forRu,Co,W,andOin(e)WQ-RCWOand(f)FC-RCWO.Spin-resolved
+totaldensityofstates(TDOS)of(g)WQ-RCWOand(h)FC-RCWO.(i)SchematicillustrationofdistinctOERpathways:AEM-dominated
+cyclingonWQ-RCWOandLOM-favoredcyclingonFC-RCWO.(j)CalculatedchargedensitydistributionhighlightingactiveoxygensitesinWQ-
+RCWOandFC-RCWO.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9723
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 9 ---
+retainingthesame nominalheterostructureat thelong-range
+level.
+Cooling-ProgrammedInterfacialElectronicsDictating
+AEM/LOMSelectivity
+Figure5integratesoperandospectroscopyandfirst-principles
+analysistoshowthatthecoolinghistorydoesnotchangethe
+existenceoftheRCWOheterostructurebutinsteadrewiresthe
+interfacial electronic structure that governs whether acidic
+OER proceeds through an AEM or LOM. In the operando
+Raman series, WQ-RCWO (Figure 5a) exhibits potential-
+activated features assigned to *OH and *OOH, consistent
+with standard vibrational modes reported for surface
+intermediates in transition-metal electrocatalysts, together
+with comparatively muted evolution of the Co−O−O−Co
+band, whereas FC-RCWO (Figure 5b) shows a more
+pronounced growth and modulation of the Co−O−O−Co
+signatureasthepotentialincreases.41−43 BecauseCo−O−O−
+Co-typevibrations trackthe formation andrearrangement of
+O−O motifs typical of M−O−O−M bridging intermediates,
+their stronger evolution in FC-RCWO is consistent with
+deeperparticipationoftheoxidelatticeinthecatalyticcycle,
+an assignment further supported by the reference CoWO4
+spectra(FigureS19).Incontrast,theWQsamplepreferentially
+amplifies bands associated with adsorbate-derived intermedi-
+ates (*OH/*OOH), supporting a mechanism dominated by
+interfacial adsorption chemistry rather than extensive lattice
+reorganization. This operando distinction aligns with the
+central hypothesis established earlier: quenching kinetically
+preserves a metastable Ru−O−Co interfacial motif and the
+associated charge distribution, thereby biasing the reaction
+away from lattice-oxygen involvement. Additional operando
+Raman spectra of CoWO4 under acidic OER conditions,
+showingthepotential-dependentevolutionofW−OandCo−
+O−O−Co bands, are shown in Figure S19. The optimized
+interfacialmodelsrepresentingkineticallytrappedandrelaxed
+states(FiguresS22andS23,respectively)servedasthebasis
+for free-energy calculations. The computed free-energy
+diagram for the AEM (Figure 5c) shows that WQ-RCWO
+lowers the key uphill step compared with FC-RCWO and
+RuO2, indicating more favorable stabilization of OER
+adsorbates at the quenched interface. The RuO2 free-energy
+valueinFigure5cshouldbeinterpretedasamodel-dependent
+reference obtained under the same computational protocol
+used for WQ-RCWO and FC-RCWO, rather than as a
+universalliteratureconstant,sincethe *O → *OOHenergetics
+on RuO2 can vary with surface termination, adsorbate
+coverage, and solvation treatment. Conversely, the LOM
+(Figure 5d) becomes comparatively less penalized for FC-
+RCWOthanforWQ-RCWO,consistentwithacatalystsurface
+where oxygen-network redox and O−O coupling within/
+throughthelatticearemoreaccessible.Together,Figure5c,d
+provides a thermodynamic underpinning for the operando
+Raman trends: WQ-RCWO is optimized for AEM, whereas
+FC-RCWO more readily accesses LOM. Crucially, this
+spectroscopic and computational divergence is definitively
+validated by our direct isotope-labeling mass spectroscopy
+[differential electrochemical mass spectrometry (DEMS),
+Figure S18] and quantitative elemental dissolution tracking
+(ICP-OES,FigureS17),whichunequivocallyconfirmthestrict
+AEM confinement in WQ-RCWO and the severe LOM-
+induceddegradationinFC-RCWO.
+ThePDOSanalyses(Figure5e,f)revealthatthestatesnear
+theFermilevelinRCWOaredominatedbyO2phybridized
+withtransition-metaldstates,butthedegreeanddistribution
+of this hybridization depend on the cooling history. In WQ-
+RCWO,thenear-EF spectralweightassociatedwithinterfacial
+O and Ru/Co is enhanced in a manner consistent with
+stronger interfacial covalency and more effective charge
+accommodation on adsorbate-coupled oxygen sites. In FC-
+RCWO, the redistribution of DOS suggests a comparatively
+relaxedoxidenetworkwhereelectronicstatesarereorganized
+towardtheCoWO4 framework,whichismorecompatiblewith
+lattice oxygen redox participation under anodic polarization.
+Thecorrespondingspin-resolvedTDOS(Figure5g,h)further
+indicatesthatthetwointerfaceshostdifferentpopulationsof
+near-EFstates,reinforcingthatWQandFCdonotmerelyshift
+averageoxidationstatesbutratheraltertheavailableelectronic
+manifoldforinterfacialchargetransferduringOER.
+FiguresS20andS21establishtheelectronicbaselinesofthe
+individualcomponents:RuO2 (FigureS20)displaysmetallic-
+likeDOSaroundtheFermileveldominatedbyRu−Ohybrid
+states, whereas CoWO4 (Figure S21) exhibits a more
+insulating/semiconducting character with electronic states
+distributed across Co d, W d, and O 2p away from EF.
+Againstthesereferences,theRCWOheterostructureDOSin
+Figure5e−hcanbeinterpretedasaninterfacialreconstruction
+thatpartiallyinheritsRuO2-likeconductivitywhileintroducing
+CoWO4-derived orbital character and oxygen-centered states
+at energetically relevant positions. Critically, the cooling-
+dependent differences in RCWO indicate that WQ more
+effectively locks in an interfacial electronic structure that
+couples Ru/Co d states with oxygen in a way that stabilizes
+adsorbates (favoring AEM), whereas FC promotes electronic
+relaxationtowardtheCoWO4latticeframework,whichismore
+conducivetooxygen-networkparticipation(favoringLOM).
+Figure5providesthemissingfunctionallink:thequenched
+interface (WQ-RCWO) supplies electronically accessible,
+covalentRu−O−Coenvironmentsthatpreferentiallystabilize
+*OH/*O/*OOHwithoutdemandingextensivelatticeoxygen
+rearrangement, thereby promoting an adsorption-dominated
+acidic OER cycle. In contrast, FC-RCWO yields a more
+thermodynamicallyrelaxedoxidenetworkwithstrongerlattice
+fingerprintsinoperandoRamanandafree-energypreference
+that makes lattice oxygen participation comparatively more
+competitive,consistentwithanLOM-leaningregime.Inshort,
+the AEM/LOM divergence arises from the cooling-pro-
+grammed interfacial electronic structure�not from the mere
+presenceoftheheterostructure.
+■CONCLUSION
+This study demonstrates that cooling history is a decisive
+parameter for controlling acidic OER pathways in RuO2-
+coupled CoWO4 nanoscale-heterostructured electrocatalysts.
+Although both water-quenched and furnace-cooled RCWO
+exhibit identical composition, phase constitution, and long-
+range crystallinity, their nanoscale interfacial Ru−O−Co
+electronic structures differ fundamentally. WQ kinetically
+stabilizes a metastable nanointerface, preserving local dis-
+tortionandstrongRu−O−Cocoupling,whereasFCinduces
+thermodynamicrelaxationtowardalattice-dominatedCoWO4
+environment.Asadirectconsequence,WQ-RCWOfavorsan
+AEM pathway with suppressed lattice oxygen participation,
+while FC-RCWO promotes an LOM pathway. Definitive
+isotope-labeledoperandoDEMS,alongwithoperandoRaman
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9724
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 10 ---
+spectroscopy, XPS/XAS/WT-EXAFS, and density functional
+theory(DFT)calculations,consistentlylinksthisAEM/LOM
+divergence to the cooling-programmed interfacial covalency
+and nanoscale oxygen electronic structure, rather than to
+heterostructure formation itself. Benefiting from this precise
+nanoscale interfacial control, WQ-RCWO delivers superior
+acidic OER performance, achieving an overpotential of 197
+mVat10mAcm−2 andmaintainingstableoperationforover
+1000 h in 0.5 M H2SO4 by successfully preventing LOM-
+induced structural degradation and metal dissolution.
+Crucially,thefundamentalprincipleestablishedhere,utilizing
+thermal history to trap specific interfacial configurations and
+regulate catalytic mechanisms, is not limited to the RCWO
+system. These findings establish quenching-controlled nano-
+scale interface engineering as a highly scalable and general-
+izable paradigm to universally resolve the long-standing
+activity−stability trade-off in diverse transition-metal-oxide
+electrocatalystsforpracticalacidicwaterelectrolysis.
+■EXPERIMENTALMETHODS
+SynthesisofWQ-RWCOand FQ-RWCO
+Inthisstudy,amoltensaltmethodusingNaNO3 wasemployedfor
+catalyst synthesis. RuCl3·xH2O, Na2WO4·2H2O, and Co(NO3)2·
+6H2Oweremixedinastoichiometricmolarratioof1:1:1inabeaker
+to maintain charge balance and enhance ion exchange properties
+duringdoping.Theprecursorsweredissolvedin7mLofdeionized
+water to form a homogeneous solution, which was stirred
+continuously using a magnetic stirrer for 12 h to ensure thorough
+mixing.Thesolutionwasthenconcentratedunderreducedpressure
+using a rotary evaporator at 40 °C until the solvent was almost
+completelyremoved,resultinginadryprecursormixture.Thedried
+precursormixture wascarefully groundwith 5 g ofNaNO3 using a
+mortarandpestlefor30mintoachieveauniformandfinepowder,
+ensuringoptimalcontactbetweenthefluxandtheprecursors.NaNO3
+was used as a flux agent to promote phase formation during the
+subsequentheattreatment.Thewell-mixedprecursorwasheatedata
+rateof10 °C/minto450 °Candannealedinamufflefurnaceunder
+ambient air for 2 h. After annealing, the samples were subjected to
+two different cooling methods: WQ, where the sample was rapidly
+cooledbyimmediateimmersioninwater,andFC,wherethesample
+was gradually cooled within the furnace under natural convection.
+Followingthecoolingprocess,thesampleswerethoroughlywashed
+three times with deionized water to remove any residual salts and
+dried in a vacuum oven at 60 °C for 2 h. The dried samples were
+subsequently ground using a mortar to obtain a uniformly fine
+powder.
+PreparationoftheCatalystInkand ElectrodeCoating
+Topreparethecatalystink,5mgofthesynthesizedRCWOpowder
+wasdispersedinamixturecontaining0.5mLofisopropanol(IPA),
+0.5mLofdeionizedwater,and5 μLofa5wt%Nafionsolution.The
+dispersionwassonicatedat40kHzinanicebathfor1htoprevent
+overheatingandtoachieveahomogeneouslydispersedandstableink.
+Thecatalystinkwasthenuniformlydropcastontoa0.5cm ×0.5cm
+piece of precleaned hydrophilic carbon paper using a micropipette,
+ensuringanevendistributionacrossthesurface.Atotalof5 μLofthe
+inkwassequentiallyappliedin10layers,ensuringconsistentcatalyst
+loading across the carbon paper surface. The carbon paper was
+precleanedbysonicationinethanolandacetone,followedbydrying
+onahotplateat60 °Cfor24hbeforeuse.
+CatalystCoatingforCapacitanceDouble-Layer
+Measurements
+Forthecdlmeasurements,thecatalystinkwasappliedontoa4mm
+rotatingdiskelectrode(RDE).Atotalof20 μLofthecatalystinkwas
+preciselycoatedbydepositing0.3 μLoftheinksixtimes,followedby
+afinallayerof0.2 μL,ensuringaconsistentanduniformlayeracross
+the electrode surface. This stepwise application ensured optimized
+loading and uniform distribution of the catalyst on the RDE. For
+comparison, commercial catalysts, including RuO2 and Pt/C, were
+prepared following the identical ink preparation and coating
+procedure. After coating, all samples were dried in a vacuum oven
+at 60 °C for an additional 2 h before proceeding to the
+electrochemicalmeasurements.
+Isotope-LabeledOperandoDEMSMeasurements
+To definitively distinguish the OER pathways, isotope-labeled
+operando DEMS was conducted. The 18O-labeled target electrode
+wasfirstfabricatedbyperforming100potentialcycles(from0.8 to
+1.5VvsRHE)inanAr-saturated0.5MH2SO4 electrolyteprepared
+with isotopically labeled water (H218O). Following this labeling
+process, the electrode was thoroughly rinsed with normal water
+(H216O) to eliminate nonspecifically bound 18O species from the
+surface.ThelabeledelectrodewasthentransferredtoastandardAr-
+saturated0.5MH2SO4 electrolytecomposedentirelyofnormalwater
+(H216O)foroperandotesting.Priortothemeasurement,thegaslines
+connecting the electrochemical cell to the mass spectrometer were
+completelypurgedwithhigh-purityArgastoremoveanyresidualair.
+DuringthesubsequentcontinuousOERpotentialcycling,theevolved
+gaseous products were swept by theAr carrier gasdirectly into the
+massspectrometer.Themass-to-chargeratios(m/z)of32,34,and36
+were continuously monitored in real time to track the evolution of
+32O2 (16O + 16O), 34O2 (16O + 18O), and 36O2 (18O + 18O),
+respectively.
+ICP−OESAnalysis
+To precisely determine the elemental composition and the exact
+loading amounts of Ru, Co, and W in the WQ-RCWO and FC-
+RCWOelectrocatalysts,ICP-OESwasperformed.Aknownmassof
+thesolidcatalystpowderwasfullydigestedinanaquaregiasolution
+(HCl:HNO3 = 3:1 v/v) to ensure the complete dissolution of the
+metalspecies.Thedigestedsolutionwasthendilutedwithdeionized
+water to a suitable volume falling within the standard calibration
+range.Furthermore,toevaluatethechemicaldurabilityandquantify
+any metal dissolution during the prolonged electrocatalytic process,
+the0.5MH2SO4 electrolytewascollectedafterthelong-termOER
+chronopotentiometricstabilitytestanddirectlyanalyzedbyusingthe
+sameICP-OESprocedure.
+CharacterizationandTestingTechniques
+The catalytic activity of the synthesized sample for the OER was
+evaluated by using a three-electrode electrochemical workstation
+(ZIVE MP1). The working electrode was prepared by coating the
+synthesizedsampleontocarbonpaper(2.5cm2 area),withaPtmesh
+serving as the counter electrode and an Ag/AgCl electrode as the
+referenceelectrode.Theexperimentwasconductedin0.5MH2SO4
+asanelectrolyte.LSVwasperformedatascanrateof5mV/s,with
+theinitialpotentialsetat0.8Vandthefinalpotentialat2.0V(vsAg/
+AgCl).Toestimatethe Cdl,CVwascarriedoutbyvaryingthescan
+ratefrom20to100mV/swithinthenon-Faradaicpotentialrangeof
+0.80−0.90 V (vs Ag/AgCl). This potential range was selected to
+ensurethatnoFaradaicprocessesweretakingplace,therebyisolating
+the double-layer charging effect. EIS was conducted at a current
+density of 10 mA/cm2 applied to the working electrode, under a
+controlledpotentialcondition,overafrequencyrangeof100kHz−10
+mHz.Thestabilityofthesamplewasassessedusingchronopotenti-
+ometry(CP)ataconstantcurrentdensityof10mA/cm2 appliedto
+theworkingelectrode,withmeasurementsrecordedoveraperiodof
+12htomonitoranypotentialfluctuations.Theresultswereconverted
+totheRHEscaletofacilitateacomparisonwithotherstudies.The
+correlationbetweenthesynthesisconditionsandtheelectrochemical
+performance of the sample was analyzed, highlighting how specific
+aspectsofthepreparationprocessinfluencedthecatalyticproperties
+observedduringtheOER.
+DensityFunctionalTheoryCalculations
+First-principlescalculationsbasedonDFTwerecarriedoutusingthe
+Vienna Ab initio Simulation Package (VASP). The electron
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9725
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 11 ---
+exchange−correlationinteractionsweretreatedwithinthegeneralized
+gradient approximation using the Perdew−Burke−Ernzerhof (PBE)
+functional.Aplane-wavebasissetwithakineticenergycutoffof520
+eV was employed to ensure sufficient accuracy. The Brillouin zone
+wassampledusingMonkhorst−Packk-pointmeshes,witha6 ×6 ×6
+gridforbulkCoWO4 andRuO2 modelsanda6 ×6 ×1gridforslab
+and heterostructure models. For surface calculations, a vacuum
+spacing of approximately 15 Å was introduced along the surface-
+normal direction to eliminate interactions between periodic images.
+Theprojectoraugmentedwavemethodwasadoptedtodescribeion−
+electron interactions. All structures were fully relaxed until the
+maximumresidualforceoneachatomwasbelow0.02eVÅ−1,andthe
+totalenergychangebetweensuccessiveionicstepswaslessthan1 ×
+10−6 eV.Long-rangedispersioninteractionswereaccountedforusing
+the DFT-D3 correction with Grimme’s scheme. Spin-polarized
+calculations were performed throughout by setting ISPIN = 2.
+ConsistentwiththeantiferromagneticnatureofRuO2,oppositeinitial
+magnetic moments were assigned to neighboring Ru atoms, while
+appropriateinitialmomentswerealsoappliedtoCoandOatomsto
+facilitateconvergence.
+The RCWO models were constructed by interfacing RuO2 slabs
+with CoWO4 surfaces through Ru−O−Co interfacial bonding,
+followedbyfullstructuralrelaxation.Toaccuratelyreflectthedistinct
+structural features induced by the different cooling protocols, the
+kinetically trapped (WQ) and thermodynamically relaxed (FC)
+interfaces were explicitly differentiated. The FC-RCWO model
+(FigureS23)wasfullyrelaxedwithoutspatialconstraintstorepresent
+theequilibratedlattice,whereastheWQ-RCWOmodel(FigureS22)
+explicitlyincorporatedcompressiveinterfacialstrainandcoordination
+defects (oxygen vacancies) to mimic the metastable state. Detailed
+atomic configuration environments for both the kinetically trapped
+and thermodynamically relaxed states, are provided in Figures S22
+andS23.Allatomswereallowedtorelaxunlessotherwisespecified.
+The thermodynamic feasibility of elementary acidic OER steps was
+evaluated using the computational hydrogen electrode model. The
+Gibbsfreeenergychange(ΔG)foreachreactionstepwascalculated
+as
+G E T S G GZPE U pH = + + +
+(1)
+where ΔEistheDFT-derivedadsorptionenergy, ΔZPEisthezero-
+pointenergycorrection,and ΔSrepresentstheentropychange.The
+temperature was set to 298.15 K. The electrochemical potential
+contribution was defined as ΔGU = eU, where e is the elementary
+charge and U is the applied potential referenced to the normal
+hydrogen electrode under standard conditions (pH = 0). The pH
+correction term ΔGpH was included accordingly. Gas-phase H2 and
+H2Omoleculeswereoptimizedinacubiccellwithdimensionsof15
+× 15 × 15 Å3 using Γ-point sampling. Bader charge analysis was
+conductedusingthealgorithmdevelopedbytheHenkelmangroupto
+quantifychargeredistributionattheRu−O−Cointerfaceandactive
+oxygensitesduringOER.
+■ASSOCIATEDCONTENT
+*sı SupportingInformation
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsanm.6c00758.
+Detailed synthesis procedures; structural characteriza-
+tion including PXRD, SEM, TEM, and EDS analyses;
+XPS spectra; XAS (XANES, EXAFS,and WT-EXAFS)
+analysis; electrochemical measurements including CV,
+EIS, and long-term stability tests; operando Raman
+spectroscopy;DEMSresults;ICP-OESresults;andDFT
+calculationdetailsincludingDOSandGibbsfreeenergy
+analysis(PDF)
+■AUTHORINFORMATION
+CorrespondingAuthors
+Eunji Lee −DepartmentofChemistryandNationalInstitute
+ofClimateandEnvironment(NICE),Sungkyunkwan
+University(SKKU),Suwon16419,RepublicofKorea;
+Email:dmsqkd0323@gmail.com
+Hyoyoung Lee −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea;InstituteofQuantumBiophysics,Sungkyunkwan
+University(SKKU),Suwon16419,Korea;
+ orcid.org/
+0000-0002-8031-0791;Email:hyoyoung@skku.edu
+Authors
+Yeonsu Han −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea
+Minseo Kim −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea
+Xiaodong Shao −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea
+Kim My Tran −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea
+Umair Muhammad −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea;
+ orcid.org/0009-0001-6775-1031
+Kainat Talat −DepartmentofChemistryandNational
+InstituteofClimateandEnvironment(NICE),
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea
+Changding Guo −DepartmentofEnergyScience,
+SungkyunkwanUniversity(SKKU),Suwon16419,Republic
+ofKorea;
+ orcid.org/0009-0005-4308-3744
+Ta Thi Thuy Nga −DepartmentofPhysics,Tamkang
+University,NewTaipeiCity251301,Taiwan
+Chung-Li Dong −DepartmentofPhysics,Tamkang
+University,NewTaipeiCity251301,Taiwan;
+ orcid.org/
+0000-0002-4289-4677
+Completecontactinformationisavailableat:
+https://pubs.acs.org/10.1021/acsanm.6c00758
+AuthorContributions
+SS|EunjiLee,HyoyoungLee,ShaoXiaodong,YeonsuHan,and
+MinseoKimmadesubstantialcontributionstotheconception
+and design of the study, as well as to data analysis and
+interpretation.EunjiLee,UmairMuhammad,ShaoXiaodong,
+KainatTalat,andTaThiThuyNga,Chung-LiDong,KimMy
+Tran, and Changding Guo carried out data acquisition and
+providedadministrative,technical,andmaterialsupport.Eunji
+Lee performed all density functional theory (DFT) calcu-
+lations, including structural modeling, electronic structure
+analysis, and Gibbs free energy calculations, and interpreted
+the computational results in connection with experimental
+observations. Eunji Lee and Hyoyoung Lee were responsible
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9726
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 12 ---
+formanuscriptpreparationandcriticalrevisionforimportant
+intellectualcontent.
+Notes
+Theauthorsdeclarenocompetingfinancialinterest.
+■ACKNOWLEDGMENTS
+This work was supported by the National Research
+Foundation of Korea (NRF) grant funded by the Korean
+Government (MSIT) (NRF-2022R1A2C2093415), partially
+supported by the Korea Basic Science Institute (National
+Research Facilities and Equipment Center) grant funded by
+the Ministry of Education (RS-2022-NF000854) and was
+supportedbytheBK21FOUR(GraduateSchoolInnovation)
+funded by the Ministry of Education (MOE, Korea) and
+NationalResearchFoundationofKorea(NRF).
+■REFERENCES
+(1) Arumugam, G.; Murugesan, V.; Chettiannan, B.; Mathan, S.;
+Rajendran, R. Multifunctional CoWO4 2D Array Electrode for
+Electrocatalytic Overall Water Splitting and Supercapacitor Applica-
+tion.EnergyFuels 2024,38(6),5433−5448.
+(2) AlShehri, S. M.; Ahmed, J.; Ahamad, T.; Arunachalam, P.;
+Ahmad, T.; Khan, A. Bifunctional electro-catalytic performances of
+CoWO 4 nanocubes for water redox reactions (OER/ORR). RSC
+Adv. 2017,7(72),45615−45623.
+(3)Ran,J.;Zhang,Z.;Feng,H.;Zhao,H.;Chai,D.-F.;Huang,X.;
+Zhang,W.;Zhao,M.; Dong,G.;Zang,Y.;etal. P-dopedCo-based
+nanoarray heterojunction with multi-interfaces for complementary
+HER/OER electrocatalysts towards high-efficiency overall water
+splittinginalkaline.Int.J.HydrogenEnergy 2024,64,935−946.
+(4) Zhang, K.; Zou, R. Advanced transition metal-based OER
+electrocatalysts: current status, opportunities, and challenges. Small
+2021,17(37),2100129.
+(5)Zhu,K.;Zhu,X.;Yang,W.Applicationofinsitutechniquesfor
+thecharacterizationofNiFe-basedoxygenevolutionreaction(OER)
+electrocatalysts.Angew.Chem.,Int.Ed. 2019,58(5),1252−1265.
+(6)Karkera,G.;Sarkar,T.;Bharadwaj,M.D.;Prakash,A.S.Design
+and development of efficient bifunctional catalysts by tuning the
+electronic properties of cobalt−manganese tungstate for oxygen
+reduction and evolution reactions. ChemCatChem 2017, 9 (19),
+3681−3690.
+(7) Tantraviwat, D.; Anuchai, S.; Ounnunkad, K.; Saipanya, S.;
+Aroonyadet, N.; Rujijanagul, G.; Inceesungvorn, B. Structural
+properties of tungsten-doped cobalt molybdate and its application
+in electrochemical oxygen evolution reaction. J. Mater. Sci.:Mater.
+Electron. 2018,29(15),13103−13111.
+(8)Ling,C.;Zhou,L.Q.;Jia,H.First-principlesstudyofcrystalline
+CoWO 4 as oxygen evolution reaction catalyst. RSC Adv. 2014, 4
+(47),24692−24697.
+(9) Xing, X.; Gui, Y.; Zhang, G.; Song, C. CoWO4 nanoparticles
+prepared by two methods displaying different structures and
+supercapacitiveperformances.Electrochim.Acta 2015,157,15−22.
+(10) Bagwade, P.; Magdum, V.; Malavekar, D.; Chitare, Y.;
+Gunjakar,J.;Patil, U.;Lokhande,C.Synthesis,characterizationand
+visible light driven dye degradation performance of one-pot
+synthesizedamorphousCoWO4powder.J.Mater.Sci.:Mater.Electron.
+2022,33(32),24646−24662.
+(11)Jia,H.;Stark,J.;Zhou,L.Q.;Ling,C.;Sekito,T.;Markin,Z.
+Different catalytic behavior of amorphous and crystalline cobalt
+tungstateforelectrochemicalwateroxidation.RSCAdv. 2012,2(29),
+10874−10881.
+(12)Chen,N.;Wang,Y.;Du,X.;Zhang,X.FacilesynthesisofNi
+doped CoWO4 nanoarrays grown on nickel foam substrates for
+efficient urea oxidation. Int. J. Hydrogen Energy 2021, 46 (49),
+25114−25120.
+(13)Liu,Z.;Xu,J.;Li,Y.;Yu,H.Highperformancephotocatalytic
+based on Ce doped CoWO4: controllable synthesis and enhanced
+photocatalyticactivity.Catal.Lett. 2018,148(10),3205−3213.
+(14) Juliet Josephine Joy, J.; Jaya, V. N. Structural magnetic and
+opticalbehaviorofpristineandYbdopedCoWO4nanostructure. J.
+Mater.Sci.:Mater.Electron. 2013,24(6),1788−1795.
+(15)Wu,J.;Xie,R.;Hu,X.;Nie,Z.;Shi,Y.;Yu,Y.;Yang,N.High-
+performanceoverallwatersplittingbasedonamorphousirondoped
+cobalttungstateviafacileco-precipitation.J.Mater.Chem.A 2021,9
+(15),9753−9760.
+(16)Xu,H.;Wang,C.;He,G.;Chen,H.;Du,Y.Hierarchicalhollow
+CoWO4−Co(OH)2heterostructurednanoboxesenablingefficient
+wateroxidationelectrocatalysis.Inorg.Chem. 2022,61(35),14224−
+14232.
+(17)Zhang,H.;Tian,W.;Li,Y.;Sun,H.;Tadé,M.O.;Wang,S.
+HeterostructuredWO3@CoWO4bilayernanosheetsforenhanced
+visible-light photo, electro and photoelectro-chemical oxidation of
+water.J.Mater.Chem.A 2018,6(15),6265−6272.
+(18)Luo,F.;Xu,R.;Ma,S.;Zhang,Q.;Hu,H.;Qu,K.;Xiao,S.;
+Yang, Z.; Cai, W. Engineering oxygen vacancies of cobalt tungstate
+nanoparticlesenableefficientwatersplittinginalkalinemedium.Appl.
+Catal.,B 2019,259,118090.
+(19) Srirapu, V.; Kumar, A.; Srivastava, P.; Singh, R.; Sinha, A.
+Nanosized CoWO4 and NiWO4 as efficient oxygen-evolving
+electrocatalysts.Electrochim.Acta 2016,209,75−84.
+(20) Wang, T.; Liu, M. Rational phase transformation and
+morphologydesigntooptimizeoxygenevolutionpropertyofcobalt
+tungstate.Nanotechnology 2020,31(14),145603.
+(21) Jothivenkatachalam, K.; Prabhu, S.; Nithya, A.; Chandra
+Mohan,S.;Jeganathan,K.Solar,visibleandUVlightphotocatalytic
+activityofCoWO4forthedecolourizationofmethylorange.Desalin.
+WaterTreat. 2015,54(11),3134−3145.
+(22) Mao, M.; Xu, J.; Yu, X.; Liu, Y. A Z-type heterojunction of
+bimetal sulfide CuNi 2 S 4 and CoWO 4 for catalytic hydrogen
+evolution.DaltonTrans. 2020,49(19),6457−6470.
+(23) Anitha, T.; Reddy, A. E.; Vinodh, R.; Kim, H.-J.; Cho, Y.-R.
+Preparation and characterization of CoWO4/CoMn2O4 nanoflakes
+composites on Ni foam for electrochemical supercapacitor applica-
+tions.J.EnergyStorage 2020,30,101483.
+(24) Chen, S.; Yang, G.; Jia, Y.; Zheng, H. Facile synthesis of
+CoWO4 nanosheet arrays grown on nickel foam substrates for
+asymmetric supercapacitors. ChemElectroChem 2016, 3 (9), 1490−
+1496.
+(25) Zhen, L.; Wang, W.-S.; Xu, C.-Y.; Shao, W.-Z.; Qin, L.-C. A
+facile hydrothermal route to the large-scale synthesis of CoWO4
+nanorods.Mater.Lett. 2008,62(10−11),1740−1742.
+(26) Cruz, J.; Baglio, V.; Siracusano, S.; Antonucci, V.; Aricò, A.;
+Ornelas, R.; Ortiz-Frade, L.; Osorio-Monreal, G.; Durón-Torres, S.;
+Arriaga, L. Preparation and characterization of RuO2 catalysts for
+oxygenevolutioninasolidpolymerelectrolyte.Int.J.Electrochem.Sci.
+2011,6(12),6607−6619.
+(27)Zhang,H.;Liu,L.;Pei,L.;Wang,D.;Wang,X.HighlyActive
+and Stable Nitrogen-Doped Ruthenium Oxide/Titanium Nitride
+Composite Anode Electrocatalyst for Practical Proton Exchange
+Membrane Water Electrolyzers. Adv. Energy Mater. 2025, 15 (29),
+2406074.
+(28)Li,Z.;Sheng,H.;Lin,Y.;Hu,H.;Sun,H.;Dong,Y.;Chen,X.;
+Wei, L.; Tian, Z.; Chen, Q.; et al. Rutile-structured Ru0. 48Mn0.
+52O2solidsolutionforhighlyactiveandstableoxygenevolutionat
+large current density in acidic media. Adv. Funct. Mater. 2024, 34
+(51),2409714.
+(29)Vigil,S.A.;Moreno-Hernandez,I.A.Dissolutionheterogeneity
+observed in anisotropic ruthenium dioxide nanocrystals via liquid-
+phasetransmissionelectronmicroscopy.J.Am.Chem.Soc. 2024,146
+(16),11133−11140.
+(30)Liu,H.;Yang,C.;Guo,W.;Zhang,F.;Lin,H.;Zhao,L.;Ma,
+T.; Lu, X.; Qu, F. CoWO4−x-based photothermal membranes for
+solar-drivenwaterevaporationandeutrophiclakewaterpurification.
+ACSOmega 2020,5(49),31598−31607.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9727
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
+
+
+--- page 13 ---
+(31)Datye,A.K.;Bravo,J.;Nelson,T.R.;Atanasova,P.;Lyubovsky,
+M.; Pfefferle, L. Catalyst microstructure and methane oxidation
+reactivityduringthePd↔PdOtransformationonaluminasupports.
+Appl.Catal.,A 2000,198(1−2),179−196.
+(32)Treacy,M.;Gibson,J.Variablecoherencemicroscopy:Arich
+source of structural information from disordered materials. Found.
+Crystallogr. 1996,52(2),212−220.
+(33)Zhang,L.;Jang,H.;Liu,H.;Kim,M.G.;Yang,D.;Liu,S.;Liu,
+X.;Cho,J.Sodium-decoratedamorphous/crystallineRuO2withrich
+oxygen vacancies: a robust pH-universal oxygen evolution electro-
+catalyst.Angew.Chem. 2021,133(34),18969−18977.
+(34)Cao,X.;Miao,L.;Jia,W.;Qin,H.;Lin,G.;Ma,R.;Jin,T.;Jiao,
+L.StrainheterogeneityinRuO2forefficientacidicoxygenevolution
+reaction in proton exchange membrane water electrolysis. Nat.
+Commun. 2025,16(1),6217.
+(35) Deka, N.; Jones, T. E.; Falling, L. J.; Sandoval-Diaz, L.-E.;
+Lunkenbein, T.; Velasco-Velez, J.-J.; Chan, T.-S.; Chuang, C.-H.;
+Knop-Gericke, A.; Mom, R. V. On the operando structure of
+ruthenium oxides during the oxygen evolution reaction in acidic
+media.ACSCatal. 2023,13(11),7488−7498.
+(36)Xu,J.;Jin,H.;Lu,T.;Li,J.;Liu,Y.;Davey,K.;Zheng,Y.;Qiao,
+S.-Z.IrOx·nH2Owithlatticewater−assistedoxygenexchangefor
+high-performanceprotonexchangemembranewaterelectrolyzers.Sci.
+Adv. 2023,9(25),No.eadh1718.
+(37)Mo,Y.;Antonio,M.R.;Scherson,D.A.InsituRuK-edgeX-
+rayabsorptionfinestructurestudiesofelectroprecipitatedruthenium
+dioxide films with relevance to supercapacitor applications. J. Phys.
+Chem.B 2000,104(42),9777−9779.
+(38)Wang,Y.;Jia,B.;Qin,W.;Wang,Y.;Liu,S.;Qin,Y.;Zhao,Y.;
+Liu,L.;Zhang,D.;Liu,H.;etal.High-densityWsingleatomsintwo-
+dimensionalspinel oxidebreakthestructural integrityfor enhanced
+oxygenevolutioncatalysis.J.Am.Chem.Soc. 2025,147(35),32249−
+32262.
+(39)Bakradze,G.;Kalinko,A.;Kuzmin,A.Evidenceofnickelions
+dimerizationinNiWO4andNiWO4-ZnWO4solidsolutionsprobed
+by EXAFS spectroscopy and reverse Monte Carlo simulations. Acta
+Mater. 2021,217,117171.
+(40)Hu,H.;Liu,S.;Sun,H.;Sun,W.;Tang,J.;Wei,L.;Chen,X.;
+Chen,Q.;Lin,Y.;Tian,Z.;etal.Low-Ir-contentIr0.10Mn0.90O2
+solidsolutionforhighlyactiveoxygenevolutioninacidmedia.Small
+2025,21(21),2412096.
+(41)Yao,T.;Fu,Q.;Wang,K.;Xu,Y.;Lin,L.;Ma,S.;Lei,B.;Wei,
+H.;Zhong,J.;Li,Y.;etal.DecouplingtheEffectsofRutheniumSites
+andOxygenVacanciesontheMechanismRegulationofAcidicWater
+Oxidation.ACSNano 2026,20(2),2510−2522.
+(42) Zeng, Q.; Tang, J.; Ji, Y.; Jiang, Q.; Xia, C. Recent
+Developments in Single-Atom Engineering Ir/Ru-Based Catalysts
+for the Oxygen Evolution Reaction in Acidic Media. Adv. Energy
+Mater. 2026,16(4),No.e04414.
+(43)Zheng,N.;Yang,B.;Xie,J.;Hu,J.;Lu,Z.;Cao,Y.Ru-RuO2@
+Co/CNFbifunctionalcatalystswithenhancedHERandOERactivity
+for efficient acidic and alkaline overall water splitting. Chem. Eng. J.
+2026,529,173158.
+ACSAppliedNanoMaterials www.acsanm.org Article
+https://doi.org/10.1021/acsanm.6c00758
+ACS Appl. Nano Mater. 2026, 9, 9716−9728
+9728
+Downloaded from pubs.​acs.​org/​aanmf6/​article-pdf/​9/​21/​9716/​65320176/​an6c00758.​pdf by EAST CHINA UNIV SCIENCE & TECHLGY user on 30 December 2026
